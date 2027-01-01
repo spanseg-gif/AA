@@ -12165,3 +12165,40 @@ applyTfaGroupCrossCheck(
     "Do not deliberately make a puffer inflate. Avoid handling and use a container if transfer is needed."
   ]
 );
+
+
+const TFA_SHARKS_CROSSCHECK_IDS = [
+  "garra-flavatra", "garra-rufa", "epalzeorhynchos-bicolor",
+  "epalzeorhynchos-kalopterus", "epalzeorhynchos-frenatum",
+  "crossocheilus-oblongus", "gyrinocheilus-aymonieri",
+  "ariopsis-seemanni", "balantiocheilos-melanopterus",
+  "myxocyprinus-asiaticus", "pangasianodon-hypophthalmus"
+];
+applyTfaGroupCrossCheck(
+  TFA_SHARKS_CROSSCHECK_IDS,
+  "Tropical Fish & Aquariums — Freshwater Sharks comparison",
+  "https://tropicalfishandaquariums.com/sharks/",
+  [
+    "The aquarium-trade label freshwater shark is a shape-based name, not a taxonomic group. Red-tail, rainbow and bala sharks are cyprinids; Columbian and iridescent sharks are catfish; Chinese high-fin banded shark is a sucker.",
+    "Bala Sharks are active schooling fish and need a long aquarium and a group; red-tail and rainbow sharks are territorial bottom fish and are usually kept singly.",
+    "The Chinese High-fin Banded Shark is a cool-water, very large sucker. Do not use a tropical temperature range or a small-tank juvenile estimate for adult planning.",
+    "Garra and algae-eating cyprinids need clean, oxygen-rich water and grazing surfaces; the Chinese Algae Eater can become territorial as it grows.",
+    "Columbian Shark is a brackish-tolerant catfish and should not inherit the freshwater water target of the cyprinid shark-shaped fish.",
+    "All shark-shaped freshwater fish need adult-size planning before purchase; many juveniles are sold far smaller than their eventual size."
+  ]
+);
+const TFA_GOLDFISH_CROSSCHECK_IDS = ["carassius-auratus"];
+applyTfaGroupCrossCheck(
+  TFA_GOLDFISH_CROSSCHECK_IDS,
+  "Tropical Fish & Aquariums — Goldfish and Coldwater Fish comparison",
+  "https://tropicalfishandaquariums.com/goldfish/",
+  [
+    "All domestic goldfish varieties are one species, Carassius auratus. Keep varieties as searchable aliases and do not create duplicate species records.",
+    "Single-tail varieties such as common, comet, wakin, shubunkin and Tamasaba grow larger and swim faster; plan for at least 40–50 US gal for one and a pond or very large aquarium for adult groups.",
+    "Fancy varieties such as fantail, ryukin, oranda, ranchu, lionhead, pearlscale, veiltail, black moor, telescope, butterfly tail, celestial eye and bubble eye are slower and more fragile. TF&A gives 20 US gal for the first fancy fish and about 10 US gal for each additional fish.",
+    "Goldfish are cool-water fish, not tropical fish. TF&A gives 16–24°C and pH 7.0–8.0, with a shared range around 20–22°C.",
+    "Goldfish produce heavy waste. Use strong filtration, high oxygenation, regular water changes and a fully cycled aquarium. Sinking or gel foods reduce surface air gulping; include vegetables and small invertebrate foods.",
+    "Fancy goldfish with delicate eyes, head growths or unusual body shape need smooth décor and calm tankmates. Do not mix fast single-tail fish with slow fancy forms where food competition is likely.",
+    "Koi are a separate carp species and are pond fish, not goldfish varieties or aquarium catalogue entries."
+  ]
+);
