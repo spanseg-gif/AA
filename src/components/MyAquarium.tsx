@@ -39,7 +39,7 @@ const fields=[
 const uid=()=>String(Date.now())+'-'+Math.random().toString(36).slice(2,8);
 const categories=['General note','Water test','Treatment / additive','Feeding','Livestock / behaviour','Plants','Equipment','Maintenance / water change','Health / incident','Cycling'];
 
-export default function MyAquarium({onTanksChange,onSelectTank,onCheckAddition}:Props){
+export default function MyAquarium({onTanksChange,onSelectTank}:Props){
  const [tanks,setTanks]=useState<TankRecord[]>([]),[name,setName]=useState(''),[open,setOpen]=useState(''),[message,setMessage]=useState('');
  const [drafts,setDrafts]=useState<Record<string,{category:string;title:string;body:string}>>({});
  const [editing,setEditing]=useState<{tank:string;entry:string}|null>(null),[edit,setEdit]=useState({category:'General note',title:'',body:''});
