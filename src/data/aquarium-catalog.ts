@@ -122,6 +122,19 @@ const REGISTERED_FISH_PRIMARY_WATER_OVERRIDES: Record<string, 'Freshwater' | 'Br
   // Mangrove red snapper and tarpon move into estuaries/freshwater as juveniles but adults use marine habitats.
   'lutjanus-argentimaculatus': 'Marine',
   'megalops-atlanticus': 'Marine',
+  // Freshwater-capable species remain Freshwater even when they tolerate brackish habitat.
+  'toxotes-microlepis': 'Freshwater',
+  'etroplus-suratensis': 'Freshwater',
+  'pseudetroplus-maculatus': 'Freshwater',
+  'hypseleotris-compressa': 'Freshwater',
+  'zenarchopterus-dunckeri': 'Freshwater',
+  'datnioides-campbelli': 'Freshwater',
+  'polynemus-paradiseus': 'Freshwater',
+  'oryzias-dancena': 'Freshwater',
+  'platystacus-cotylephorus': 'Freshwater',
+  'selenotoca-multifasciata': 'Marine',
+  'omobranchus-zebra': 'Brackish',
+  'pseudomugil-cyanodorsalis': 'Brackish',
 };
 
 const REGISTERED_FISH_WATER_TYPE_PENDING = new Set([
@@ -145,6 +158,10 @@ const REGISTERED_FISH_WATER_TYPE_PENDING = new Set([
   'plotosus-canius',
   'bostrychus-sinensis',
   'scatophagus-tetracanthus',
+  // Population- or habitat-dependent species without a reliable captive salinity target.
+  'oryzias-javanicus',
+  'fundulus-grandis',
+  'zenarchopterus-dispar',
 ]);
 function resolveOrganismPath(category: string, rawSubcategory: string, waterTypes: string[] = [], primaryWaterType?: string) {
   const categoryAliases: Record<string, string[]> = {
