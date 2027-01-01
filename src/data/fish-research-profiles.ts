@@ -12123,3 +12123,24 @@ applyTfaGroupCrossCheck(
     "Climbing Perch is Anabantidae, not a true gourami; it remains Freshwater with a brackish-tolerant note and is not duplicated in Brackish Water."
   ]
 );
+
+
+const TFA_AROWANA_PIRANHA_CROSSCHECK_IDS = [
+  "scleropages-formosus", "osteoglossum-ferreirai", "scleropages-jardinii",
+  "osteoglossum-bicirrhosum", "pygocentrus-nattereri", "pygocentrus-cariba",
+  "serrasalmus-rhombeus", "serrasalmus-gibbus", "serrasalmus-elongatus",
+  "piaractus-brachypomus", "metynnis-argenteus"
+];
+applyTfaGroupCrossCheck(
+  TFA_AROWANA_PIRANHA_CROSSCHECK_IDS,
+  "Tropical Fish & Aquariums — Arowanas, Piranhas & Pacu comparison",
+  "https://tropicalfishandaquariums.com/arowana/",
+  [
+    "Arowanas are surface predators and powerful jumpers. Adult tanks need a very tight, heavy lid, long open surface space, strong filtration and a clear turning radius. Juvenile shop size is not a safe planning size.",
+    "Arowanas are usually solitary; select only large, calm tankmates that occupy lower levels and cannot be swallowed. Breeding and parental care details vary by species and should not be generalised.",
+    "Piranha social structure is species-specific: Pygocentrus nattereri and P. cariba are shoaling fish, while Serrasalmus rhombeus, S. gibbus and S. elongatus are solitary predators. Do not mix genera or use a generic piranha stocking rule.",
+    "Piranhas and pacu create a heavy waste load. Use powerful filtration, high oxygenation, regular large water changes and a tight lid. Feed with tools rather than hands and remove uneaten food promptly.",
+    "Piranhas are carnivorous/scavenging fish; avoid live feeder fish and use varied seafood and suitable prepared foods. Pacu is a plant-heavy omnivore and must not inherit the piranha diet.",
+    "Silver dollars are related serrasalmids, not piranhas. Do not apply solitary predator behaviour or a meat-heavy diet to Metynnis."
+  ]
+);
