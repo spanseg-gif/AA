@@ -357,40 +357,5 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_04: Record<string, Draft> = {
       'Newly imported fish may be in poor condition and can be difficult to acclimatise. Avoid sudden changes and aggressive tankmates.',
       'Lake Inle endemic; do not mistake it for a blackwater species or the celestial pearl danio. Preserve the cooler-water requirement.'
     )
-  }),
-  'betta-splendens': profile('betta-splendens', {
-    reviewedOn: '2027-01-01',
-    identification: 'Siamese fighting fish (Betta) — Betta splendens Regan, 1910; family Osphronemidae. Domestic colour and fin forms are selectively bred forms of this species. Some metallic trade strains have complex hybrid ancestry, but do not assume every domestic Betta is a multi-species hybrid.',
-    adultSizeAndFootprint: 'Usually about 5–7 cm body length, with show finnage increasing overall length. Provide a heated, covered aquarium with at least 20 L of water and adequate horizontal swimming space; larger, well-structured aquaria are easier to keep stable.',
-    originAndHabitat: 'Native to Southeast Asia, especially the lower Mekong and Chao Phraya regions. Wild habitats include shallow, slow-moving or standing waters such as vegetated marshes, floodplains and rice-field margins.',
-    waterAndStability: 'Freshwater. A practical captive range is 24–28°C, pH 6.0–8.0 and GH about 4–12 dGH. Keep temperature stable and water clean; domestic strains tolerate a wider chemistry range than some wild Betta species.',
-    flowOxygenSubstrate: 'Use gentle filtration with a baffled outlet or sponge filter, dense planting and clear access to the surface. Provide a secure lid, warm humid air space and broad leaves or resting perches near the surface. Avoid strong current, especially for heavy-finned forms.',
-    socialBehaviour: 'Adult males are strongly territorial toward other male Betta splendens and may attack fish with similar colours or flowing fins. Individual temperament varies. A single male is the safest default; females are not automatically safe in groups and sororities require specialist management and substantial space.',
-    dietAndHealth: 'Primarily insectivorous/carnivorous, taking aquatic and terrestrial invertebrates. Use a quality Betta pellet or small floating granule as a staple, supplemented with Daphnia, Artemia, mosquito larvae and other suitable live or frozen invertebrates. Feed small measured portions once or twice daily, vary the diet, remove leftovers and monitor body condition. Avoid treating plant-heavy generic flakes as a complete staple.',
-    lifespanGrowthSourcing: 'Often kept for approximately 2–5 years; lifespan varies with genetics, breeding line, husbandry and health. Many ornamental fish are captive-bred and selected for colour and finnage.',
-    breeding: 'Bubble-nest breeder with male paternal care. A compatible conditioned pair is introduced under close supervision in warm, calm water with a floating nest anchor. The male builds and guards the nest; eggs are placed in the bubbles and the male retrieves falling eggs and larvae. Remove the female if aggression escalates and remove the male once fry are free-swimming. Do not publish one fixed egg count or hatch schedule as universal; both vary between pairs and conditions.',
-    communitySuitability: { verdict: 'Conditional', reason: 'A single Betta may coexist with carefully selected peaceful tankmates in a sufficiently spacious, planted, low-flow aquarium, but individual temperament determines success. Avoid fin-nippers, persistent fast feeders, similar-looking long-finned fish and any fish that harass the Betta. Shrimp may be hunted; compatibility is not guaranteed.' },
-    southAfricaLegal: '',
-    unresolved: ['Captive lifespan varies widely and does not support one guaranteed maximum.', 'Exact egg counts, hatch timing and fry development depend on temperature and brood conditions.', 'Community compatibility must be assessed by the individual fish and aquarium layout.'],
-    sources: [
-      { label: 'University of Florida IFAS — Evolution, Culture, and Care for Betta splendens', url: 'https://ask.ifas.ufl.edu/publication/fa212' },
-      { label: 'OATA — How to look after Siamese fighting fish (Bettas)', url: 'https://ornamentalfish.org/what-we-do/advice-information/care-sheets/caresheets-tropical-freshwater-fish/how-to-look-after-siamese-fighting-fish-bettas/' },
-      { label: 'Anabantoid Association of Great Britain — Betta splendens care guidelines', url: 'https://aagb.org/PDF/Bettaguide.pdf' },
-      { label: 'Care and Use of Siamese Fighting Fish for Research', url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC9334006/' }
-    ],
-    appliedResearchNotes: [
-      { section: '1. Fish identification', notes: ['Common name: Siamese fighting fish (Betta). Scientific name: Betta splendens. Domestic colour and fin forms remain one species record; do not assume every ornamental strain is a multi-species hybrid.'] },
-      { section: '2. Physical characteristics', notes: ['Males commonly have longer fins and a more prominent beard; females often have shorter fins and may show an ovipositor. These traits vary by domestic strain, especially in short-fin Plakats.'] },
-      { section: '3. Aquarium size and environment', notes: ['Use a heated, covered aquarium of at least 20 L, with gentle filtration, planting, resting leaves and direct surface access.'] },
-      { section: '4. Water parameters', notes: ['Target 24–28°C, pH 6.0–8.0 and GH 4–12 dGH for domestic captive strains; stability and clean water matter.'] },
-      { section: '5. Substrate and aquarium layout', notes: ['Avoid strong flow. Heavy-finned varieties may struggle in current; use broad-leaved rests and keep sharp decor away from delicate fins.'] },
-      { section: '6. Feeding and nutrition', notes: ['Offer small portions of a quality Betta staple and rotate suitable aquatic invertebrates. Monitor intake, body condition and leftovers.'] },
-      { section: '7. Behaviour and temperament', notes: ['Keep adult males singly. Female groups are not a beginner default; temperament and hierarchy can change.'] },
-      { section: '8. Tankmates and compatibility', notes: ['Compatibility is individual. Avoid persistent fin-nippers, fast competitive feeders and similar-looking long-finned fish; shrimp may be prey.'] },
-      { section: '9. Breeding and reproduction', notes: ['Bubble-nest breeder. The male guards the nest and retrieves eggs/larvae; supervise the pair and separate adults at appropriate stages.'] },
-      { section: '10. Health and common problems', notes: ['Poor water quality, cold conditions, fin damage and chronic stress increase health risks. A tight lid helps maintain a warm humid air layer above the water.'] },
-      { section: '11. Special considerations', notes: ['The labyrinth organ allows atmospheric-air breathing but does not replace clean water, filtration or adequate aquarium space.'] },
-      { section: '12. Overall care assessment', notes: ['Easy to moderate depending on fin form and setup; heavy-finned show strains need especially gentle flow and careful fin-health monitoring.'] }
-    ]
-  }),
+  })
 };
