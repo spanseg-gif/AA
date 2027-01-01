@@ -1,4 +1,4 @@
-import { AQUARIUM_CATALOG, type FishPreviewRecord } from '../data/aquarium-catalog';
+import { AQUARIUM_CATALOG, type FishPreviewRecord, type PlantCatalogueRecord } from '../data/aquarium-catalog';
 
 export type CompatibilitySubject = { name: string; group?: string; quantity?: number; catalogueId?: string; isProposedAddition?: boolean };
 export type CompatibilityTank = {
@@ -40,6 +40,40 @@ function range(value: string): [number, number] | null {
   return numbers.length === 1 ? [numbers[0], numbers[0]] : [Math.min(numbers[0], numbers[1]), Math.max(numbers[0], numbers[1])];
 }
 function overlap(a: [number,number], b: [number,number]) { return Math.max(a[0],b[0]) <= Math.min(a[1],b[1]); }
+
+
+export function assessPlantCompatibility(plant: PlantCatalogueRecord | undefined, plantName: string, inhabitants: CompatibilitySubject[], tank?: CompatibilityTank): CompatibilityAssessment {
+  const findings: CompatibilityFinding[] = [];
+  const name = plant?.commonName || plantName || 'Unidentified plant';
+  const add = (finding: CompatibilityFinding) => findings.push(finding);
+  if (!plant) {
+    add({severity:'unknown',topic:'Plant identity and care evidence unavailable',organisms:[name],explanation:'This plant is not matched to a catalogue research record. Its identity, water tolerance, lighting, growth requirements and interaction with tank animals are unknown. Do not treat the absence of a recorded conflict as compatibility.',evidence:'No matching plant research profile'});
+  } else {
+    if (tank?.waterType) {
+      if (plant.waterTypes.length && !plant.waterTypes.includes(tank.waterType as 'Freshwater'|'Brackish'|'Marine')) add({severity:'high concern',topic:'Plant water-type mismatch',organisms:[name],explanation:`The plant profile lists ${plant.waterTypes.join(', ')} rather than ${tank.waterType}. Check the exact species and habitat requirements before adding it.`,evidence:plant.evidenceLabel+' · '+plant.evidenceUrl});
+      else if (!plant.waterTypes.length) add({severity:'unknown',topic:'Plant water type not established',organisms:[name],explanation:'The plant record does not establish a suitable water type for this tank.',evidence:plant.evidenceLabel});
+    } else add({severity:'unknown',topic:'Tank water type not recorded',organisms:[name],explanation:'Enter the tank water type before assessing whether this plant is suitable for freshwater, brackish or marine conditions.',evidence:'Tank water type not supplied'});
+    const lighting=(tank?.parameters?.lighting||'').toLowerCase();
+    const demand=(plant.care.lightDemand||'').toLowerCase();
+    if (!lighting) add({severity:'unknown',topic:'Lighting match not established',organisms:[name],explanation:`The plant is listed as having ${plant.care.lightDemand||'unspecified'} light demand, but the tank lighting details are not recorded. Check fixture output, intensity and photoperiod.`,evidence:plant.evidenceLabel});
+    else if (demand && !lighting.includes(demand.split(/[ /,]/)[0]) && !/adjustable|programmable|par/i.test(lighting)) add({severity:'information',topic:'Check lighting against plant demand',organisms:[name],explanation:`Plant light demand: ${plant.care.lightDemand}. Tank lighting note: ${tank?.parameters?.lighting}. Compare actual intensity and photoperiod; the text notes alone cannot establish a match.`,evidence:plant.evidenceLabel});
+    const co2=(tank?.parameters?.co2||'').trim();
+    if (/medium|high|very high/i.test(plant.care.co2Demand||'') && !co2) add({severity:'caution',topic:'CO₂ demand may not be met',organisms:[name],explanation:`The plant profile lists ${plant.care.co2Demand} CO₂ demand, but no CO₂ information is recorded for this tank. Confirm whether supplementation is needed and keep animal safety in mind.`,evidence:plant.evidenceLabel});
+    else if (!co2) add({severity:'information',topic:'CO₂ setup not recorded',organisms:[name],explanation:`Plant CO₂ demand: ${plant.care.co2Demand||'not specified'}. The tank has no CO₂ note, so confirm whether ambient CO₂ is sufficient for this plant.`,evidence:plant.evidenceLabel});
+    add({severity:'information',topic:'Plant care preview',organisms:[name],explanation:`Growth form: ${plant.care.growthForm}. Placement: ${plant.care.placement}. Growth rate: ${plant.care.growthRate}. Light: ${plant.care.lightDemand}. CO₂: ${plant.care.co2Demand}. ${plant.care.plantingOrAttachment}`,evidence:plant.evidenceLabel+' · '+plant.evidenceUrl});
+  }
+  if (!inhabitants.length) add({severity:'information',topic:'No existing animals recorded',organisms:[name],explanation:'No animals are currently listed in this tank, so animal-related plant damage or predation risks cannot be assessed.',evidence:'Current My Aquarium tank record'});
+  const risky = inhabitants.filter(item => /crayfish|freshwater crab|goldfish|koi|silver dollar|scat|mbuna|tilapia|pleco|common carp|grass carp|plant.?eating|herbivor/i.test((item.name+' '+(item.group||''))));
+  for (const animal of risky) {
+    const crustacean = /crayfish|freshwater crab/i.test(animal.name+' '+(animal.group||''));
+    add({severity:crustacean?'high concern':'caution',topic:crustacean?'Plant uprooting and damage from crayfish or crabs':'Possible plant grazing or damage',organisms:[name,animal.name],explanation:crustacean?'Crayfish and freshwater crabs may uproot, cut, carry or consume aquarium plants. Risk varies by exact species, plant toughness, feeding and access to shelter; do not assume a planted tank will remain intact.':`This tank contains ${animal.name}, a group commonly associated with plant grazing or damage. The risk depends on the exact species, diet, plant toughness and individual behaviour; this is a caution, not proof that every plant will be eaten.`,evidence:plant?.evidenceLabel||'General interaction risk; exact species-specific plant evidence not connected'});
+  }
+  const unknown = inhabitants.filter(item => !item.catalogueId || !AQUARIUM_CATALOG.some(record=>record.id===item.catalogueId));
+  if (unknown.length) add({severity:'unknown',topic:'Some animal identities lack linked catalogue records',organisms:unknown.map(item=>item.name),explanation:'Plant interaction risks cannot be checked reliably for every recorded animal because one or more entries are not linked to a catalogue record. Verify the exact animal identity and its feeding behaviour.',evidence:'My Aquarium inhabitant records'});
+  add({severity:'unknown',topic:'Limits of the plant interaction check',organisms:[name],explanation:'The current plant records do not provide a complete set of species-specific temperature, pH, hardness, toxicity, grazing or allelopathy data. Review the exact plant and each animal before relying on this result. A lack of a flagged interaction is not confirmation of safety.',evidence:plant?.evidenceLabel||'Plant research not available'});
+  const headline=findings.some(item=>item.severity==='high concern'||item.severity==='caution')?'Potential plant and tank compatibility concerns identified':'Plant compatibility remains preliminary — verify the missing care and interaction evidence';
+  return {headline,findings,unknownOrganisms:plant?[]:[name],limitations:['Plant catalogue entries are research previews, not completed care profiles.','The tank lighting and CO₂ fields are free-text notes; they are not measured PAR, dissolved CO₂ or a verified plant-care match.','Animal plant-grazing and damage warnings are screening flags, not a species-specific guarantee.','Temperature, pH, hardness, toxicity and detailed plant-animal interactions are not comprehensively covered.'],sources:plant?[{label:plant.evidenceLabel,url:plant.evidenceUrl}]:[]};
+}
 
 export function assessCompatibility(subjects: CompatibilitySubject[], tank?: CompatibilityTank): CompatibilityAssessment {
   const unique = subjects.filter(s => s.name.trim()).filter((s,i,all) => all.findIndex(x=>normalise(x.name)===normalise(s.name))===i);
