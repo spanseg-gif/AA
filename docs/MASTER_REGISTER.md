@@ -2323,3 +2323,12 @@ Batch 91 contains 15 unique Freshwater-only fish: Glowlight Danio, Three-spot Go
 - L439/L491 remain separate pending comparative diagnosis despite a DATZ summary calling them highly likely identical; both are recorded from the Rio Jauaperi and Welsfans notes a spotting difference.
 - L446/L447 remain separate: DATZ 11/2010 records different bycatch associations. L446 is “Villavicencio III”; no established English common name was found for L447.
 - Updated the live catalogue source, research profile, image backlog, reference notes and regression checks. Deployment verification is pending.
+
+
+## 2027-01-01 — L224/L388 confirmed identity merge
+
+- Research confirmed L224 and L388 are both records of *Hypostomus latirostris*. The 2018 redescription cites both L-number photographs; L-Welse explicitly identifies L388 as *H. latirostris*.
+- Merged L388 into the L224 canonical record. The app now displays **Cuiabá Hypostomus (L224 / L388)**, scientific name *Hypostomus latirostris*, and searches both codes. Removed the duplicate L388 catalogue row, separate profile, and duplicate image slot.
+- L389 remains separate because its possible *Hypostomus renestoi* relationship is unresolved. L233 remains separate as *H. fuscomaculatus*.
+- Inventory change: **927 → 926** total canonical fish; pleco listings **523 → 522**. Freshwater assignments **856 → 855**; total habitat memberships **1086 → 1085**. The freshwater-primary count decreases **771 → 770**.
+- Updated the register, runtime alias map, L224 profile, image backlog, references and regression tests. Deployment verification is pending.
