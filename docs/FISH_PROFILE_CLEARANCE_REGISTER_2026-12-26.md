@@ -561,6 +561,9 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Grey Corydoras** — *Hoplisoma griseum* · Corydoras & Aspidoras · Freshwater · `hoplisoma-griseum`
 - **Guianan Corydoras** — *Hoplisoma guianense* · Corydoras & Aspidoras · Freshwater · `hoplisoma-guianense`
 - **Salt-and-pepper catfish** — *Hoplisoma habrosum* · Corydoras & Aspidoras · Freshwater · `hoplisoma-habrosum`
+- **Ornatus Cory** — *Corydoras ornatus* · Corydoras & Aspidoras · Freshwater · `corydoras-ornatus`
+- **Flagtail Cory** — *Brochis robineae* · Corydoras & Aspidoras · Freshwater · `brochis-robineae`
+- **Green Laser Cory (CW009)** — *Osteogaster sp. CW009* · Corydoras & Aspidoras · Freshwater · `osteogaster-sp-cw009`
 - **Mosaic Corydoras** — *Brochis haraldschultzi* · Corydoras & Aspidoras · Freshwater · `brochis-haraldschultzi`
 - **Imitator Cory** — *Brochis imitator* · Corydoras & Aspidoras · Freshwater · `brochis-imitator`
 - **Kane's Cory** — *Hoplisoma kanei* · Corydoras & Aspidoras · Freshwater · `hoplisoma-kanei`
@@ -600,6 +603,20 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Common hatchetfish** — *Gasteropelecus sternicla* · Hatchetfish · Freshwater · `gasteropelecus-sternicla`
 - **Homaloptera river loach** — *Homaloptera orthogoniata* · Hillstream and river loaches · Freshwater · `homaloptera-orthogoniata`
 - **Hoplo catfish** — *Megalechis thoracata* · Hoplo & other armoured catfish · Freshwater · `megalechis-thoracata`
+- **Glass Catfish** — *Kryptopterus vitreolus* · Other freshwater catfish · Freshwater · `kryptopterus-vitreolus`
+- **African Glass Catfish** — *Pareutropius debauwi* · Other freshwater catfish · Freshwater · `pareutropius-debauwi`
+- **Three-striped African Glass Catfish** — *Pareutropius buffei* · Other freshwater catfish · Freshwater · `pareutropius-buffei`
+- **Upside-down Catfish** — *Synodontis nigriventris* · Other freshwater catfish · Freshwater · `synodontis-nigriventris`
+- **Banjo Catfish** — *Bunocephalus coracoideus* · Banjo catfish · Freshwater · `bunocephalus-coracoideus`
+- **Pictus Catfish** — *Pimelodus pictus* · Other freshwater catfish · Freshwater · `pimelodus-pictus`
+- **Cuckoo Catfish** — *Synodontis multipunctatus* · Other freshwater catfish · Freshwater · `synodontis-multipunctatus`
+- **Striped Raphael Catfish** — *Platydoras armatulus* · Raphael & talking catfish · Freshwater · `platydoras-armatulus`
+- **Iridescent Shark** — *Pangasianodon hypophthalmus* · Other freshwater catfish · Freshwater · `pangasianodon-hypophthalmus`
+- **Redtail Catfish** — *Phractocephalus hemioliopterus* · Other freshwater catfish · Freshwater · `phractocephalus-hemioliopterus`
+- **Channel Catfish** — *Ictalurus punctatus* · Other freshwater catfish · Freshwater · `ictalurus-punctatus`
+- **Tiger Shovelnose Catfish** — *Pseudoplatystoma fasciatum* · Other freshwater catfish · Freshwater · `pseudoplatystoma-fasciatum`
+- **South American Bumblebee Catfish** — *Microglanis iheringi* · Other freshwater catfish · Freshwater · `microglanis-iheringi`
+- **Sun Catfish** — *Horabagrus brachysoma* · Other freshwater catfish · Freshwater · `horabagrus-brachysoma`
 - **Clown killifish** — *Epiplatys annulatus* · Killifish · Freshwater · `epiplatys-annulatus`
 - **Johnston's topminnow** — *Micropanchax johnstoni* · Killifish · Freshwater · `micropanchax-johnstoni`
 - **Natal topminnow** — *Lacustricola myaposae* · Killifish · Freshwater · `lacustricola-myaposae`
