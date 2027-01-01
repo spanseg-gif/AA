@@ -1240,10 +1240,10 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **New Guinea tiger perch** — *Datnioides campbelli* · Other freshwater fish · Freshwater, Brackish · `datnioides-campbelli`
 - **Paradise threadfin** — *Polynemus paradiseus* · Other freshwater fish · Freshwater, Brackish, Marine · `polynemus-paradiseus`
 - **Indian ricefish** — *Oryzias dancena* · Ricefish · Freshwater, Brackish · `oryzias-dancena`
-- **Banded Banjo Catfish** — *Platystacus cotylephorus* · Catfish · Freshwater, Brackish · `platystacus-cotylephorus`
+- **Banded Banjo Catfish** — *Platystacus cotylephorus* · Banjo catfish · Freshwater, Brackish · `platystacus-cotylephorus`
 - **Neon Blue-eye** — *Pseudomugil cyanodorsalis* · Rainbowfish · Freshwater, Brackish, Marine · `pseudomugil-cyanodorsalis`
 - **Inconspicuous Blue-eye** — *Pseudomugil inconspicuus* · Rainbowfish · Freshwater, Brackish, Marine · `pseudomugil-inconspicuus`
-- **Colombian Shark Catfish** — *Ariopsis seemanni* · Catfish · Freshwater, Brackish, Marine · `ariopsis-seemanni`
+- **Colombian Shark Catfish** — *Ariopsis seemanni* · Other freshwater catfish · Freshwater, Brackish, Marine · `ariopsis-seemanni`
 - **Elegant Paradise Fish** — *Polynemus multifilis* · Other freshwater fish · Freshwater, Brackish · `polynemus-multifilis`
 - **Four-eyed Sleeper** — *Bostrychus sinensis* · Gobies · Freshwater, Brackish, Marine · `bostrychus-sinensis`
 - **Duckbill Sleeper** — *Butis butis* · Gobies · Freshwater, Brackish · `butis-butis`
@@ -1294,13 +1294,13 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 
 - **Greenback Mullet** — *Planiliza subviridis* · Mullets · Freshwater, Brackish, Marine · `planiliza-subviridis`
 - **Mangrove Red Snapper** — *Lutjanus argentimaculatus* · Other marine fish · Freshwater, Brackish, Marine · `lutjanus-argentimaculatus`
-- **Long-whiskered Catfish** — *Mystus gulio* · Catfish · Freshwater, Brackish · `mystus-gulio`
+- **Long-whiskered Catfish** — *Mystus gulio* · Bagrid & Mystus catfish · Freshwater, Brackish · `mystus-gulio`
 - **Largescale Four-eyes** — *Anableps anableps* · Other brackish fish · Freshwater, Brackish · `anableps-anableps`
 - **Blackchin Tilapia** — *Sarotherodon melanotheron* · African cichlids · Freshwater, Brackish, Marine · `sarotherodon-melanotheron`
 - **Blacktail** — *Diplodus capensis* · Seabreams · Brackish, Marine · `diplodus-capensis`
 - **White Steenbras** — *Lithognathus lithognathus* · Seabreams · Brackish, Marine · `lithognathus-lithognathus`
 - **Striped Eel Catfish** — *Plotosus lineatus* · Catfish · Brackish, Marine · `plotosus-lineatus`
-- **Grey Eel-catfish** — *Plotosus canius* · Catfish · Freshwater, Brackish, Marine · `plotosus-canius`
+- **Grey Eel-catfish** — *Plotosus canius* · Other freshwater catfish · Freshwater, Brackish, Marine · `plotosus-canius`
 - **Grunting Toadfish** — *Allenbatrachus grunniens* · Toadfish · Brackish, Marine · `allenbatrachus-grunniens`
 - **Indian Tongue Sole** — *Brachirus panoides* · Flatheads and flounders · Freshwater, Brackish · `brachirus-panoides`
 - **Four-barred Tigerfish** — *Datnioides polota* · Tigerfish & datnoids · Freshwater, Brackish · `datnioides-polota`
