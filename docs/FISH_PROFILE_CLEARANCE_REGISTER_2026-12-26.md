@@ -673,7 +673,7 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Amapá Grande Whiptail** — *Loricaria sp.* · Whiptails & twig catfish · Freshwater · `pleco-l062`
 - **Peppermint Bristlenose (L071 / L181 / L249)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l071`
 - **Black Rio Negro Ancistrus (L088)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l088`
-- **Purus Bristlenose (L089)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l089`
+- **Honeycomb-patterned Ancistrus (L089)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l089`
 - **Powder-spot Bristlenose (L100)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l100`
 - **Mosaic Bristlenose (L111)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l111`
 - **Silver-spot Bristlenose (L125)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l125`
@@ -943,7 +943,7 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Marañón Spotted Panaqolus (L426)** — *Panaqolus cf. albomaculatus* · Plecos & suckermouth catfish · Freshwater · `pleco-l426`
 - **Margarita Pleco (L404)** — *Hypancistrus margaritatus* · Plecos & suckermouth catfish · Freshwater · `pleco-l404`
 - **Mazaruni Stream Pleco (L376)** — *Hypostominae sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l376`
-- **Mazaruni Unplaced Hypostominae (LDA50)** — *Hypostominae sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda50`
+- **Unplaced Hypostominae (LDA50)** — *Hypostominae sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda50`
 - **Mazaruni-Rio Branco Paralithoxus (L435)** — *Paralithoxus cf. raso* · Plecos & suckermouth catfish · Freshwater · `pleco-l435`
 - **Maze Pleco (L164)** — *Pterygoplichthys sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l164`
 - **Medusa Pleco (L034)** — *Ancistrus ranunculus* · Plecos & suckermouth catfish · Freshwater · `pleco-l034`
@@ -1427,7 +1427,7 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 The active fish inventory and image backlog now use source-supported names instead of repeating the generic labels “Ancistrus Pleco” and “Ancistrini Pleco” for every L-number. This is a naming correction only; it does not merge or remove any records.
 
 - L088 remains a distinct, undescribed *Ancistrus* entry; no sufficiently supported distinctive common name was established in this pass, so the identifier-led label “Black Rio Negro Ancistrus (L088)” is retained.
-- L089 is labelled Purus Bristlenose; its persistent honeycomb pattern is a key distinguishing feature. Some references call it Honeycomb Patterned Ancistrus or Purus catfish. Keep it separate from LDA093: specialist sources warn that LDA093 has sometimes been misidentified as L089.
+- L089 is the Honeycomb-patterned Ancistrus. Ancistrus.at treats LDA93 as a separate Purus Bristlenose and warns that it has sometimes been misidentified as L089. L089 is exported via Manaus; the exact collection locality is uncertain, so do not assign it to the Purus solely from older trade reports.
 - L100 is Powder-spot Bristlenose; LDA075 is the same allocation and is now searchable as an alias of L100, not a separate catalogue entry.
 - L111 is Mosaic Bristlenose.
 - L125 is Silver-spot Bristlenose. A secondary list links L150 to L125, but that allocation is not applied without stronger corroboration.
