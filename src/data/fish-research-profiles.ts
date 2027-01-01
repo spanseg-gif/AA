@@ -12227,3 +12227,30 @@ applyTfaGroupCrossCheck(
     "TFA's Channa and Potamotrygon entries are genus-level, not species-level. AA does not add generic placeholder records without an identified species."
   ]
 );
+
+
+const TFA_MARINE_FISH_CROSSCHECK_IDS = [
+  "amphiprion-ocellaris", "nemateleotris-magnifica", "gramma-loreto",
+  "chromis-viridis", "pseudocheilinus-hexataenia", "synchiropus-splendidus",
+  "labroides-dimidiatus", "salarias-fasciatus", "centropyge-bispinosa",
+  "centropyge-loriculus", "calloplesiops-altivelis", "zebrasoma-flavescens",
+  "acanthurus-leucosternon", "paracanthurus-hepatus", "naso-lituratus",
+  "rhinecanthus-aculeatus", "balistoides-conspicillum", "pterois-volitans",
+  "coris-gaimard", "holacanthus-tricolor", "pygoplites-diacanthus",
+  "pomacanthus-imperator", "holacanthus-ciliaris", "pomacanthus-paru"
+];
+applyTfaGroupCrossCheck(
+  TFA_MARINE_FISH_CROSSCHECK_IDS,
+  "Tropical Fish & Aquariums — Saltwater and Reef Fish comparison",
+  "https://tropicalfishandaquariums.com/saltwater/",
+  [
+    "Marine fish need stable full-strength seawater, typically SG 1.023–1.026, salinity about 32–35 ppt, pH 8.1–8.4 and roughly 24–27°C. Replace evaporation with fresh RO/DI water, not saltwater, and measure salinity with a refractometer.",
+    "Adult size and swimming behaviour determine tank footprint. Tangs need long open swimming lanes; large angels, triggers and lionfish need very large systems and are not nano-reef fish.",
+    "Reef compatibility is species-specific. Triggerfish, lionfish and many large angelfish eat crustaceans, snails, corals or other invertebrates; do not label them reef safe by default.",
+    "Tangs are algae grazers and need marine algae or nori daily, often more than once a day. Similar-shaped tangs may fight; add cautiously and avoid cramped systems.",
+    "Wrasses need secure lids because they jump. Red Coris Wrasse needs a deep fine-sand bed for sleeping; cleaner wrasse needs a mature tank with enough client fish and frequent small feedings.",
+    "Bluestreak Cleaner Wrasse is an expert-only specialist feeder that often starves in aquaria. Buy only a fish already eating prepared foods and provide several tiny feedings daily.",
+    "Marine Betta is shy and nocturnal, needs deep caves and may swallow small fish or shrimp. Lionfish has venomous spines and should be moved with tools, never handled directly.",
+    "TF&A's Damselfish and Squirrelfish entries are family-level, and Seahorses is genus-level Hippocampus. AA does not create generic placeholders without an identified species."
+  ]
+);
