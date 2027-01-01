@@ -25,6 +25,7 @@ import { FISH_APPEARANCE_PROFILES, type FishAppearancePhoto } from './data/fish-
 import AuthPanel from './components/AuthPanel';
 import ImageSearchPanel from './components/ImageSearchPanel';
 import { supabase } from './auth/supabase';
+import { getTfaAquariumGuide } from './data/tfa-aquarium-guides';
 import batch001Markdown from '../research/catalogue/master-intake/batch-001-organism-information.md?raw';
 import batch002Markdown from '../research/catalogue/master-intake/batch-002-organism-information.md?raw';
 
@@ -1549,7 +1550,18 @@ function App() {
                                 </>
                               ) : (
                                 <>
-                                  <div className="chemistry-detail-card"><strong>{subcategory.label} information</strong><p>This section is reserved for focused explanations, testing guidance and evidence-checked product references. Product placement follows the selected chemistry subcategory, not a manually assembled general list.</p></div>
+                                  {(() => {
+                                    const tfaGuide = getTfaAquariumGuide(chemistryDirectoryCategory, chemistryDirectorySubcategory);
+                                    return tfaGuide ? (
+                                      <div className="chemistry-detail-card tfa-guide-content">
+                                        <p>{tfaGuide.summary}</p>
+                                        {tfaGuide.sections.map(section => <section key={section.heading}><h4>{section.heading}</h4><ul>{section.points.map(point => <li key={point}>{point}</li>)}</ul></section>)}
+                                        <p className="topic-help">Supporting reference: <a href={tfaGuide.sourceUrl} target="_blank" rel="noreferrer">{tfaGuide.sourceLabel}</a>. AA guidance is cross-checked and adapted to the aquarium type and inhabitants.</p>
+                                      </div>
+                                    ) : (
+                                      <div className="chemistry-detail-card"><strong>{subcategory.label} information</strong><p>This section is reserved for focused explanations, testing guidance and evidence-checked product references. Product placement follows the selected chemistry subcategory, not a manually assembled general list.</p></div>
+                                    );
+                                  })()}
                                   <h4>Product references in this subcategory</h4>
                                   <div className="product-preview-grid">{getCatalogueRecords('Chemistry', chemistryDirectorySubcategory).filter(record => record.kind === 'chemistry-product').map(record => <ProductPreviewCard key={record.id} product={record.sourceRecord as AquariumProductPreview}/> )}</div>
                                   {!getCatalogueRecords('Chemistry', chemistryDirectorySubcategory).some(record => record.kind === 'chemistry-product') && <p className="topic-help">No product reference has been assigned here yet. This does not mean the category is unavailable; its educational information can still be developed independently.</p>}
