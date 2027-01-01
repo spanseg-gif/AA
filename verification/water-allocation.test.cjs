@@ -13,6 +13,7 @@ const brackishBatch14 = fs.readFileSync(path.join(root, 'src/data/brackish-fish-
 const marineBatch02 = fs.readFileSync(path.join(root, 'src/data/marine-fish-research-batch-02.ts'), 'utf8');
 const profileAggregator = fs.readFileSync(path.join(root, 'src/data/fish-research-profiles.ts'), 'utf8');
 const catalogueResearch = fs.readFileSync(path.join(root, 'src/data/catalogue-research.ts'), 'utf8');
+const plantCatalogue = fs.readFileSync(path.join(root, 'src/data/plant-catalogue.ts'), 'utf8');
 const freshwaterFishBatch84 = fs.readFileSync(path.join(root, 'src/data/freshwater-fish-research-candidates-84.ts'), 'utf8');
 const freshwaterFishBatch90 = fs.readFileSync(path.join(root, 'src/data/freshwater-fish-research-candidates-90.ts'), 'utf8');
 const freshwaterFishBatch91 = fs.readFileSync(path.join(root, 'src/data/freshwater-fish-research-candidates-91.ts'), 'utf8');
@@ -518,4 +519,34 @@ test('New freshwater shrimp image candidates preserve exact and qualified taxon 
   assert.equal(babaulti.imageTargetId, 'caridina-babaulti');
   assert.equal(babaulti.imageStatus, 'lookalike_authorised');
   assert.match(babaulti.imageNotes, /Caridina cf\. babaulti/);
+});
+
+
+test('Plants and molluscs use water-type arrays without duplicate canonical entries', () => {
+  const habitatOnlyWetlandPlants = [
+    'bolboschoenus-maritimus',
+    'schoenoplectus-articulatus',
+    'pycreus-nitidus',
+    'zannichellia-palustris',
+  ];
+  const plantLines = plantCatalogue.split('\n');
+  for (const id of habitatOnlyWetlandPlants) {
+    const line = plantLines.find(item => item.includes('"id":"' + id + '"'));
+    assert.ok(line, id + ' must exist in the plant catalogue');
+    assert.match(line, /"waterTypes":\["Freshwater"\]/, id + ' must not be placed in Brackish from habitat records alone');
+  }
+  assert.match(app, /record\.waterTypes\.includes\(plantWaterType\)/);
+  assert.match(app, /record\.mainCategory === 'Snails and molluscs' \|\| record\.mainCategory === 'Aquatic plants' \|\| record\.mainCategory === 'Marine plants and algae'/);
+  assert.match(app, /mainCategory === 'Snails and molluscs' && record\.waterTypes\.includes\(currentWaterType\)/);
+  assert.match(app, /dynamicMainCategory === 'Snails and molluscs' && !!currentWaterType && record\.waterTypes\.includes\(currentWaterType\)/);
+  assert.match(app, /molluscSubcategoryForWaterType/);
+
+  const snailBlocks = catalogueResearch.split(/\n\},\s*\n/).filter(block => block.includes("category: 'Snails and molluscs'"));
+  const snailIds = snailBlocks.map(block => block.match(/id:\s*'([^']+)'/)?.[1]).filter(Boolean);
+  assert.equal(new Set(snailIds).size, snailIds.length, 'snail research records must not be duplicated');
+  const multiWaterSnails = snailBlocks.filter(block => {
+    const water = block.match(/waterTypes:\s*\[([^\]]+)\]/)?.[1] || '';
+    return water.split(',').length > 1;
+  });
+  assert.equal(multiWaterSnails.length, 0, 'current snail records must only be cross-listed where aquarium water compatibility is verified');
 });
