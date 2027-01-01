@@ -4523,6 +4523,438 @@ const MARINE_ANEMONE_RESEARCH_CANDIDATES_106: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'
 }
 
+,
+{
+  id: 'biotodoma-cupido',
+  commonName: 'Cupid Cichlid',
+  scientificName: 'Biotodoma cupido',
+  category: 'Fish',
+  subcategory: 'South American cichlids',
+  waterTypes: ['Freshwater'],
+  primaryWaterType: 'Freshwater',
+  aliases: ['Green-streaked Eartheater'],
+  summary: 'A peaceful, sand-sifting Amazonian eartheater that needs soft water, a mature aquarium and a large footprint for a group.',
+  caution: 'Not a small-tank dwarf cichlid. Specialist guidance recommends a 150 × 45 cm base; it is sensitive to deteriorating water quality and should not enter an immature aquarium.',
+  sourceUrl: 'https://www.seriouslyfish.com/species/biotodoma-cupido/',
+  references: [
+    'Tropical Fish & Aquariums — South American Cichlids: https://tropicalfishandaquariums.com/south-american-cichlids/',
+    'Seriously Fish — Biotodoma cupido: https://www.seriouslyfish.com/species/biotodoma-cupido/'
+  ],
+  researchNotes: [
+    'Identity: Biotodoma cupido, Cupid Cichlid; formerly Geophagus cupido. Do not confuse with B. wavrini.',
+    'Adult size: up to about 100 mm standard length in the specialist profile.',
+    'Range and habitat: Amazon basin and neighbouring South American drainages, including records from the Guaporé and Rio Negro. Habitat is variable, with seasonal changes in depth, turbidity and flow; avoid assuming all populations occupy identical water.',
+    'Aquarium footprint: specialist guidance recommends 150 × 45 cm or larger. This is a large-footprint eartheater, despite its relatively compact body.',
+    'Water: 20–30°C, pH 5.0–7.0 and GH 1–5 dGH in the specialist profile. A studied stream had mean pH 6.1 and temperature 27.6°C. KH/TDS are not established.',
+    'Aquarium: mature, very clean, soft-water aquarium with fine sand, open bottom area, roots and subdued lighting. Specialist advice recommends large weekly water changes; adapt the amount to the tank’s measured waste and stability rather than treating one percentage as universal.',
+    'Social behaviour: peaceful outside breeding but group-oriented. Keep a group with adequate floor area; spawning pairs may defend a site.',
+    'Diet: benthophagous/sand-sifting feeder taking small invertebrates and organic material. Provide fine sinking foods and suitably small frozen/live foods; ensure all fish feed and keep sand clean.',
+    'Compatibility: calm, similarly sized fish sharing soft-water needs. Avoid aggressive or fast feeders that outcompete it.',
+    'Breeding and fry schedule require further species-specific verification; do not infer parental gill-carrying from the etymology of the genus name.'
+  ],
+  profile: {
+    identification: 'Small-to-medium eartheater cichlid with a dark flank blotch above the upper lateral line; locality-related colour and shape variation occurs.',
+    origin: 'Amazon basin and adjacent South American drainages, including records from Brazil, Peru, Colombia, Guyana and Bolivia.',
+    habitat: 'Variable river and floodplain habitats with seasonal changes in water depth, turbidity and flow; some populations inhabit clear, tannin-stained streams.',
+    aquariumRequirements: 'A mature, spacious soft-water aquarium with a large sand-covered floor area, roots, subdued lighting and very clean water. Specialist guidance recommends a 150 × 45 cm base.',
+    substrate: 'Fine, soft sand is essential for natural sifting behaviour.',
+    filtration: 'High-capacity mature filtration and careful removal of fine suspended waste; maintain excellent water quality.',
+    lighting: 'Subdued to moderate lighting with shaded areas.',
+    waterParameters: 'pH 5.0–7.0 and GH 1–5 dGH from specialist guidance. KH and TDS are not established.',
+    temperature: '20–30°C in the specialist profile; a studied habitat averaged about 27.6°C.',
+    feeding: 'Sand-sifting omnivore/micropredator. Offer fine sinking pellets and varied small live or frozen invertebrates. Feed measured portions across the group and remove leftovers; avoid coarse foods too large to sift or swallow.',
+    suitableTankmates: 'Peaceful, similarly sized soft-water fish that do not outcompete it for bottom foods.',
+    incompatibleSpecies: 'Avoid aggressive territorial cichlids, large predators and fast feeders that monopolise food.',
+    commonProblems: 'Stress and stunting in undersized aquaria; poor feeding where substrate is unsuitable; deterioration in water quality; damage or wear from coarse substrate.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Peaceful outside breeding but requires a large footprint, soft water and excellent maintenance; choose tankmates carefully.' },
+    reproduction: {
+      breedingConditions: 'Provide a mature, stable, soft-water aquarium with sand and potential spawning surfaces. Exact captive breeding protocol needs further confirmation.',
+      eggsOrYoung: 'Egg and fry schedule not fully established in the sources reviewed.',
+      parentalCare: 'Species-specific parental-care details remain unresolved; do not infer gill-carrying from the genus etymology.'
+    },
+    southAfricaStatus: '',
+    researchStatus: 'Identity, adult size, footprint and water chemistry researched from specialist species sources. Exact group size, diet schedule and breeding details remain incomplete.'
+  },
+  researchUpdateBatch: 108,
+  reviewedOn: '2027-01-01',
+  status: 'Research candidate — not verified for stocking advice'
+},
+{
+  id: 'trichromis-salvini',
+  commonName: 'Salvini Cichlid',
+  scientificName: 'Trichromis salvini',
+  category: 'Fish',
+  subcategory: 'Central American cichlids',
+  waterTypes: ['Freshwater'],
+  primaryWaterType: 'Freshwater',
+  aliases: ["Salvin's Cichlid", 'Cichlasoma salvini'],
+  summary: 'A colourful but territorial Central American cichlid that preys on smaller fish and becomes especially aggressive while breeding.',
+  caution: 'Not a peaceful community cichlid. It will eat fish that fit in its mouth and needs carefully selected robust tankmates or a species-focused setup.',
+  sourceUrl: 'https://www.seriouslyfish.com/species/trichromis-salvini/',
+  references: [
+    'Tropical Fish & Aquariums — Central American Cichlids: https://tropicalfishandaquariums.com/central-american-cichlids/',
+    'Seriously Fish — Trichromis salvini: https://www.seriouslyfish.com/species/trichromis-salvini/'
+  ],
+  researchNotes: [
+    'Identity: Trichromis salvini; formerly Cichlasoma salvini. Common name Salvini or Salvin’s Cichlid.',
+    'Adult size: specialist profile gives about 152 mm standard length; males may be larger than females.',
+    'Range and habitat: eastern parts of southern Mexico, Guatemala and Belize; occurs in rivers and tributaries, including flowing sections.',
+    'Water: 22–26°C, pH 6.5–8.0 and GH 8–15 dGH from specialist aquarium guidance. KH/TDS are not established.',
+    'Footprint: specialist reference gives a 90 × 30 cm base as a minimum context for one fish/pair; more space is needed for multiple adults or mixed communities.',
+    'Behaviour: territorial and aggressive, especially when breeding. It may prey on any fish it can swallow; do not use small community fish as tankmates.',
+    'Diet: omnivorous in captivity but primarily carnivorous in nature, taking aquatic invertebrates and small fish. Use quality cichlid pellets with varied frozen/live foods and occasional vegetable matter.',
+    'Breeding: pair formation can be difficult; specialist advice suggests growing a group of juveniles to allow a compatible pair to form. Both parents guard eggs and fry; reported clutch size and fry schedule vary.'
+  ],
+  profile: {
+    identification: 'Medium-sized Central American cichlid with strong yellow, orange and dark patterning; males tend to show more vivid colours and pointed fin tips.',
+    origin: 'Eastern southern Mexico, Guatemala and Belize.',
+    habitat: 'Rivers and tributaries, including flowing central channels and quieter margins.',
+    aquariumRequirements: 'A mature, well-filtered aquarium with sand, secure décor, hiding places and open swimming space. Use a species-focused setup or robust tankmates of similar size and temperament.',
+    substrate: 'Sand or fine smooth gravel with secure rocks and wood.',
+    filtration: 'Efficient biological filtration and strong water quality; maintain stable, oxygenated water.',
+    lighting: 'Moderate lighting with caves and sight breaks.',
+    waterParameters: 'pH 6.5–8.0; GH 8–15 dGH. KH and TDS are not established.',
+    temperature: '22–26°C.',
+    feeding: 'Omnivorous in captivity, with a carnivorous natural diet. Use a quality cichlid pellet as staple and rotate suitable frozen/live foods with occasional vegetable matter. Feed measured portions and remove leftovers.',
+    suitableTankmates: 'Only robust, similarly sized Central American cichlids that can tolerate territorial behaviour; a single fish or compatible pair may be safer.',
+    incompatibleSpecies: 'Avoid small fish, dwarf shrimp, peaceful community fish and slow or long-finned tankmates that may be eaten or bullied.',
+    commonProblems: 'Severe aggression during pair formation and breeding; predation on smaller fish; injury from territorial conflict; water quality decline in a heavily stocked tank.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Suitable only for a carefully planned aggressive-cichlid community or species-focused aquarium; not for a peaceful community tank.' },
+    reproduction: {
+      breedingConditions: 'Allow a compatible pair to form in a spacious, structured aquarium. A group of juveniles may be grown on to allow pair selection.',
+      eggsOrYoung: 'Eggs are laid on cleaned surfaces; both parents guard eggs and fry. Exact incubation and first-food timing need further confirmation.',
+      parentalCare: 'Both parents guard the clutch and young.'
+    },
+    southAfricaStatus: '',
+    researchStatus: 'Identity, size, water parameters, aggression and breeding behaviour researched from specialist aquarium sources. Exact fry schedule remains unresolved.'
+  },
+  researchUpdateBatch: 108,
+  reviewedOn: '2027-01-01',
+  status: 'Researched profile — care guidance available'
+},
+{
+  id: 'vieja-melanurus',
+  commonName: 'Redhead Cichlid',
+  scientificName: 'Vieja melanurus',
+  category: 'Fish',
+  subcategory: 'Central American cichlids',
+  waterTypes: ['Freshwater'],
+  primaryWaterType: 'Freshwater',
+  aliases: ['Vieja synspila', 'Redhead Cichlid (older trade name)'],
+  summary: 'A large Central American cichlid from the Usumacinta basin. It is commonly sold under the older name Vieja synspila and needs a very large aquarium.',
+  caution: 'Do not use the older trade spelling as the accepted species name. Adult pairs need a very large footprint; this is not a medium community fish.',
+  sourceUrl: 'https://www.seriouslyfish.com/species/vieja-melanurus/',
+  references: [
+    'Tropical Fish & Aquariums — Central American Cichlids: https://tropicalfishandaquariums.com/central-american-cichlids/',
+    'Seriously Fish — Vieja melanurus: https://www.seriouslyfish.com/species/vieja-melanurus/'
+  ],
+  researchNotes: [
+    'Identity: Vieja melanurus (Günther, 1862). Older aquarium literature and trade labels frequently use Vieja synspila; retain that as a searchable alias, not a second entry.',
+    'Adult size: up to about 350 mm standard length in the specialist profile.',
+    'Range and habitat: endemic to the Usumacinta basin in Mexico, Guatemala and Belize; found in still or slow-moving lowland rivers and lakes.',
+    'Water: 24–30°C, pH about 7.0 and GH 10–15 dGH from specialist guidance. Some wild occurrences in mildly brackish conditions are reported, but long-term tolerance is unknown; keep this aquarium profile Freshwater only.',
+    'Aquarium footprint: specialist guidance cites about 120 × 60 × 60 cm (500 L) for a pair of adults. Secure hardscape because large fish can dislodge décor.',
+    'Diet: omnivorous, with meaningful plant/algal material as well as suitable animal foods. Use a quality large-cichlid staple and varied vegetables and frozen foods; avoid overfeeding.',
+    'Behaviour: large and moderately aggressive; territorial behaviour increases around breeding. Avoid small tankmates.',
+    'Breeding: substrate-spawning cichlid with parental care; exact captive fry schedule requires further confirmation.'
+  ],
+  profile: {
+    identification: 'Large, deep-bodied Central American cichlid with a red/orange head and colourful adult patterning. Commonly sold under the older name Vieja synspila.',
+    origin: 'Usumacinta River basin, including Mexico, Guatemala and Belize.',
+    habitat: 'Still or slow-moving lowland rivers and lakes with soft substrate and submerged structure.',
+    aquariumRequirements: 'Very large, robustly filtered freshwater aquarium with secure rockwork and wood. A specialist reference gives approximately 500 L and a 120 × 60 cm base for an adult pair.',
+    substrate: 'Sand or fine gravel; secure all hardscape against digging and movement.',
+    filtration: 'High-capacity biological and mechanical filtration with good oxygenation.',
+    lighting: 'Normal aquarium lighting; provide shaded retreats.',
+    waterParameters: 'pH about 7.0 and GH 10–15 dGH. Mildly brackish occurrence is reported in nature, but long-term salinity tolerance is unknown; catalogue as Freshwater.',
+    temperature: '24–30°C.',
+    feeding: 'Omnivore. Use a quality large-cichlid pellet with vegetable/algal foods and suitable frozen or live animal foods. Offer measured portions, ensure subordinate fish feed and remove leftovers.',
+    suitableTankmates: 'Only very large, robust fish with compatible water needs and temperament; a species-focused pair is often safer.',
+    incompatibleSpecies: 'Avoid small fish, shrimp, snails and delicate or peaceful tankmates that may be eaten, injured or bullied.',
+    commonProblems: 'Insufficient adult footprint; damaged décor from digging; aggression; poor water quality from heavy feeding and large body size.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Can be kept with carefully chosen robust large fish, but a dedicated species aquarium is the safer default.' },
+    reproduction: {
+      breedingConditions: 'Provide a large stable aquarium with a cleaned spawning surface and room for the pair to defend a territory.',
+      eggsOrYoung: 'Eggs are laid on a surface and guarded; exact incubation and fry feeding details need further species-specific confirmation.',
+      parentalCare: 'Parental guarding is typical of the group; exact duration for this entry remains unresolved.'
+    },
+    southAfricaStatus: '',
+    researchStatus: 'Accepted name, former trade name, adult size, habitat and water ranges researched. Exact adult social arrangement and fry schedule need further verification.'
+  },
+  researchUpdateBatch: 108,
+  reviewedOn: '2027-01-01',
+  status: 'Researched profile — care guidance available'
+},
+{
+  id: 'parachromis-managuensis',
+  commonName: 'Jaguar Cichlid',
+  scientificName: 'Parachromis managuensis',
+  category: 'Fish',
+  subcategory: 'Central American cichlids',
+  waterTypes: ['Freshwater'],
+  primaryWaterType: 'Freshwater',
+  aliases: ['Jaguar Guapote', 'Managuense'],
+  summary: 'A very large, predatory Central American cichlid that requires a huge, secure aquarium and should be treated as a specialist predator.',
+  caution: 'Can reach around 55 cm total length in FishBase; small fish and invertebrates are prey. Do not use a generic 200 L figure as an adult stocking recommendation.',
+  sourceUrl: 'https://www.seriouslyfish.com/species/parachromis-managuensis/',
+  references: [
+    'Tropical Fish & Aquariums — Central American Cichlids: https://tropicalfishandaquariums.com/central-american-cichlids/',
+    'Seriously Fish — Parachromis managuensis: https://www.seriouslyfish.com/species/parachromis-managuensis/',
+    'FishBase — Parachromis managuensis: https://www.fishbase.se/Fieldguide/FieldGuideSummary.php?c_code=344&genusname=Parachromis&speciesname=managuensis'
+  ],
+  researchNotes: [
+    'Identity: Parachromis managuensis, Jaguar Cichlid or Jaguar Guapote.',
+    'Adult size: FishBase reports up to 55 cm total length. Seriously Fish reports 610 mm standard length, a substantially larger figure and a different measurement basis; use 55 cm TL as the conservative verified reference while flagging the specialist discrepancy.',
+    'Range and habitat: eastern Central America from Honduras through Nicaragua to Costa Rica; inhabits lakes, ponds and streams with variable turbidity and substrate.',
+    'Water: 24–30°C, pH 6.0–8.0 and GH 6–18 dGH from specialist aquarium guidance. FishBase reports pH 7.0–8.7 and GH 10–15. Use overlap cautiously and avoid implying narrow limits.',
+    'Aquarium: requires a very large, secure aquarium with strong filtration, robust hardscape and substantial swimming space. The 120 × 38 cm specialist base is not adequate for the largest adults; use a much larger custom system as the fish grows.',
+    'Behaviour: highly territorial and predatory; smaller fish are food. A large individual or compatible pair may be maintained alone or with very large robust companions only after careful planning.',
+    'Diet: primarily carnivorous in nature, taking fish and invertebrates. In aquaria use nutritionally complete large-predator pellets with varied appropriate frozen foods; avoid feeding live feeder fish as a staple.',
+    'Breeding: substrate spawner with strong parental care. Large spawns can produce thousands of fry; plan for space and responsible fry management before breeding.'
+  ],
+  profile: {
+    identification: 'Large, elongated Central American cichlid with a reticulated pattern of dark spots and blotches resembling a jaguar coat.',
+    origin: 'Atlantic-slope Central America from Honduras through Nicaragua to Costa Rica.',
+    habitat: 'Warm lakes, ponds and streams with varied substrates, from silty and murky waters to clearer flowing habitats.',
+    aquariumRequirements: 'Very large, secure freshwater aquarium with substantial swimming room, heavy-duty filtration and robust hardscape. Increase tank size substantially as the fish approaches adult size; do not treat a 200 L listing as adequate for a 55 cm predator.',
+    substrate: 'Sand or smooth gravel with stable, heavy décor.',
+    filtration: 'Very high-capacity biological and mechanical filtration with strong oxygenation.',
+    lighting: 'Normal aquarium lighting with secure retreats.',
+    waterParameters: 'Specialist aquarium guidance: pH 6.0–8.0, GH 6–18 dGH. FishBase reports pH 7.0–8.7 and GH 10–15; the sources overlap broadly around neutral-to-alkaline water.',
+    temperature: '24–30°C.',
+    feeding: 'Carnivorous predator. Use complete large-cichlid/predator pellets and varied suitable frozen foods. Avoid relying on live feeder fish; offer measured portions and remove leftovers.',
+    suitableTankmates: 'Only very large, robust fish that cannot be swallowed and can withstand territorial behaviour; a species-focused setup is safest.',
+    incompatibleSpecies: 'Avoid small fish, shrimp, snails and all delicate or slow-moving tankmates that may be eaten.',
+    commonProblems: 'Outgrowing undersized tanks; predation; severe territorial aggression; excessive waste and filtration demand; injury from unsecured décor.',
+    communitySuitability: { verdict: 'No', reason: 'A large predator with high space and filtration demands; ordinary community stocking is unsafe.' },
+    reproduction: {
+      breedingConditions: 'A compatible pair requires a very large aquarium and a cleaned hard spawning surface. Do not encourage breeding without a plan for the large number of fry.',
+      eggsOrYoung: 'Eggs are laid on a cleaned surface and guarded; fry are moved to pits after hatching. Large spawns may number in the thousands.',
+      parentalCare: 'Both parents can guard eggs and young; care may continue for several weeks.'
+    },
+    southAfricaStatus: '',
+    researchStatus: 'Species identity, range, predatory behaviour and water ranges researched. Maximum size sources conflict; adult tank footprint and reliable fry schedule need further review.'
+  },
+  researchUpdateBatch: 108,
+  reviewedOn: '2027-01-01',
+  status: 'Research candidate — not verified for stocking advice'
+},
+{
+  id: 'neolamprologus-buescheri',
+  commonName: 'Striped Lamprologus',
+  scientificName: 'Neolamprologus buescheri',
+  category: 'Fish',
+  subcategory: 'Lake Tanganyika cichlids',
+  waterTypes: ['Freshwater'],
+  primaryWaterType: 'Freshwater',
+  aliases: ['Buescheri Cichlid'],
+  summary: 'A small but highly aggressive Lake Tanganyika rock-dwelling cichlid that needs alkaline water, extensive caves and a carefully structured group.',
+  caution: 'Small size does not mean peaceful. Specialist guidance describes it as one of the most aggressive small cichlids; not suitable for beginners or a generic community tank.',
+  sourceUrl: 'https://www.seriouslyfish.com/species/neolamprologus-buescheri/',
+  references: [
+    'Tropical Fish & Aquariums — Lake Tanganyika Cichlids: https://tropicalfishandaquariums.com/lake-tanganyika-cichlids/',
+    'Seriously Fish — Neolamprologus buescheri: https://www.seriouslyfish.com/species/neolamprologus-buescheri'
+  ],
+  researchNotes: [
+    'Identity: Neolamprologus buescheri, Striped Lamprologus; several geographic morphs occur, including Gombi, Kachese, Kamakonde and Zaire. Keep locality labels as variants, not separate species.',
+    'Adult size: about 70 mm standard length.',
+    'Range and habitat: endemic to the southern part of Lake Tanganyika; inhabits deep rocky areas with sandy substrate at approximately 15–40 m.',
+    'Water: 24–28°C, pH 8.5–9.0 and GH 8–25 dGH from specialist guidance. Maintain stable alkaline water; KH/TDS not established.',
+    'Aquarium footprint: specialist source gives 90 × 38 cm base (about 103 L) for one male with several females. This is a specific harem context, not a universal community minimum.',
+    'Social behaviour: highly aggressive toward conspecifics; use one male with several females and provide numerous caves and hiding places for subordinate fish.',
+    'Diet and compatibility: exact diet details are limited; use suitable small sinking cichlid foods and varied invertebrate foods. Avoid mixing with similarly shaped or more aggressive cave-dwelling Tanganyikans unless the tank is planned for it.'
+  ],
+  profile: {
+    identification: 'Small striped rock-dwelling Tanganyika cichlid with several locality-associated colour forms.',
+    origin: 'Southern Lake Tanganyika, East Africa.',
+    habitat: 'Deep rocky shorelines with piles of rock over sand, typically around 15–40 m depth.',
+    aquariumRequirements: 'Alkaline Lake Tanganyika aquarium with extensive rock piles, numerous caves and hiding places. Specialist guidance gives a 90 × 38 cm base for one male with several females.',
+    substrate: 'Sand with stable piles of rocks and caves.',
+    filtration: 'Mature, efficient filtration with stable, highly oxygenated alkaline water.',
+    lighting: 'Moderate lighting with shaded caves.',
+    waterParameters: 'pH 8.5–9.0; GH 8–25 dGH. KH and TDS are not established.',
+    temperature: '24–28°C.',
+    feeding: 'Offer small sinking cichlid pellets and varied suitable frozen/live invertebrate foods. Exact natural diet is not fully described; feed measured portions and ensure subordinate fish can access food.',
+    suitableTankmates: 'Best in a species-focused harem. Any tankmates must be robust Tanganyika species with matching water needs and enough territory separation.',
+    incompatibleSpecies: 'Avoid similar cave-dwelling species that intensify territorial conflict, small vulnerable fish and peaceful community fish.',
+    commonProblems: 'Severe conspecific aggression; lack of caves; unstable alkaline water; subordinate fish being trapped or excluded from food.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Suitable only for an experienced Lake Tanganyika setup with a carefully managed harem and extensive rockwork.' },
+    reproduction: {
+      breedingConditions: 'Provide caves and a stable alkaline environment; a male with several females is the specialist recommendation.',
+      eggsOrYoung: 'Species-specific egg count, incubation and fry schedule need further confirmation.',
+      parentalCare: 'Parental care details remain incomplete in the sources reviewed.'
+    },
+    southAfricaStatus: '',
+    researchStatus: 'Identity, locality, size, water chemistry and harem footprint researched. Exact diet and fry schedule remain unresolved.'
+  },
+  researchUpdateBatch: 108,
+  reviewedOn: '2027-01-01',
+  status: 'Research candidate — not verified for stocking advice'
+},
+{
+  id: 'eretmodus-cyanostictus',
+  commonName: 'Striped Goby Cichlid',
+  scientificName: 'Eretmodus cyanostictus',
+  category: 'Fish',
+  subcategory: 'Lake Tanganyika cichlids',
+  waterTypes: ['Freshwater'],
+  primaryWaterType: 'Freshwater',
+  aliases: ['Blue-spotted Goby Cichlid'],
+  summary: 'A specialised Lake Tanganyika rock-grazing cichlid adapted to surge zones, with reduced buoyancy and a diet based on algae-covered rock surfaces.',
+  caution: 'Delicate in aquaria and not recommended for beginners. It needs very high water quality, strong oxygenation, alkaline water and a specialised plant/algae-rich diet.',
+  sourceUrl: 'https://www.seriouslyfish.com/species/eretmodus-cyanostictus',
+  references: [
+    'Tropical Fish & Aquariums — Lake Tanganyika Cichlids: https://tropicalfishandaquariums.com/lake-tanganyika-cichlids/',
+    'Seriously Fish — Eretmodus cyanostictus: https://www.seriouslyfish.com/species/eretmodus-cyanostictus'
+  ],
+  researchNotes: [
+    'Identity: Eretmodus cyanostictus, Striped Goby Cichlid; a Lake Tanganyika goby cichlid.',
+    'Adult size: about 80 mm standard length.',
+    'Habitat: rocky shoreline surge zones and shallow rock surfaces in Lake Tanganyika.',
+    'Water: 24–28°C, pH 8.0–9.0 and GH 10–25 dGH in specialist guidance. KH/TDS not established.',
+    'Aquarium footprint: 90 × 30 cm base is given by specialist guidance. Provide extensive rockwork, open grazing surfaces, strong oxygenation and a soft sandy substrate.',
+    'Feeding: scrapes algae and biofilm from rocks using specialised teeth. Avoid meaty foods as a staple; provide algae-rich grazing surfaces and suitable herbivore foods.',
+    'Behaviour: territorial and adapted to surge zones; reduced swim bladder buoyancy keeps it close to rock surfaces. Do not treat it as a general community cichlid.',
+    'Breeding and pair structure require further species-specific review; do not infer details from other goby cichlids.'
+  ],
+  profile: {
+    identification: 'Goby-shaped Tanganyika cichlid with blue spotting and a specialised body adapted to remain close to rocky surfaces.',
+    origin: 'Lake Tanganyika, East Africa.',
+    habitat: 'Rocky shorelines in the surge zone, especially shallow surfaces with algae growth.',
+    aquariumRequirements: 'Specialist Lake Tanganyika aquarium with extensive rockwork, strong oxygenation, high water quality and open grazing surfaces. Not recommended for beginners.',
+    substrate: 'Soft sand is essential; specialist sources suggest it may aid digestion.',
+    filtration: 'Very efficient biological filtration, strong oxygenation and stable alkaline water.',
+    lighting: 'Strong lighting to encourage natural algal growth on rock surfaces.',
+    waterParameters: 'pH 8.0–9.0 and GH 10–25 dGH. KH and TDS not established.',
+    temperature: '24–28°C.',
+    feeding: 'Specialised algae/biofilm grazer. Encourage natural growth on rock and offer suitable algae-rich herbivore foods. Avoid meaty foods as a staple and monitor body condition.',
+    suitableTankmates: 'Only carefully selected Lake Tanganyika species with matching alkaline water and non-competing feeding habits; a species-focused setup may be safer.',
+    incompatibleSpecies: 'Avoid predatory fish, aggressive tankmates and species that compete heavily for grazing surfaces or require different water conditions.',
+    commonProblems: 'Poor water quality; inadequate algal/plant-based nutrition; stress from insufficient oxygen or unsuitable flow; failure to provide sand and rock grazing surfaces.',
+    communitySuitability: { verdict: 'Conditional', reason: 'A specialised Tanganyika cichlid for experienced keepers; not suitable for a general community aquarium.' },
+    reproduction: {
+      breedingConditions: 'Exact captive breeding requirements need further species-specific confirmation.',
+      eggsOrYoung: 'Egg and fry details remain unresolved in this research pass.',
+      parentalCare: 'Not established in the sources reviewed.'
+    },
+    southAfricaStatus: '',
+    researchStatus: 'Identity, habitat, size, water chemistry and specialised grazing diet researched. Social structure and breeding details require further verification.'
+  },
+  researchUpdateBatch: 108,
+  reviewedOn: '2027-01-01',
+  status: 'Research candidate — not verified for stocking advice'
+},
+{
+  id: 'iodotropheus-sprengerae',
+  commonName: 'Rusty Cichlid',
+  scientificName: 'Iodotropheus sprengerae',
+  category: 'Fish',
+  subcategory: 'African cichlids',
+  waterTypes: ['Freshwater'],
+  primaryWaterType: 'Freshwater',
+  aliases: ['Lavender Cichlid'],
+  summary: 'A relatively small, less aggressive Lake Malawi mbuna that grazes rocky surfaces and is best kept in a harem with stable hard alkaline water.',
+  caution: 'It is easily outcompeted by larger mbuna. Avoid mixing it with large or highly aggressive species that dominate food and shelter.',
+  sourceUrl: 'https://www.seriouslyfish.com/species/iodotropheus-sprengerae',
+  references: [
+    'Tropical Fish & Aquariums — African Cichlids: https://tropicalfishandaquariums.com/african-cichlids/',
+    'Seriously Fish — Iodotropheus sprengerae: https://www.seriouslyfish.com/species/iodotropheus-sprengerae',
+    'Cichlid Room Companion — Iodotropheus sprengerae: https://cichlidae.com/species.php?id=49'
+  ],
+  researchNotes: [
+    'Identity: Iodotropheus sprengerae, Rusty Cichlid or Lavender Cichlid; distinct from Labidochromis vellicans, with which it may be confused.',
+    'Adult size: about 100 mm standard length.',
+    'Range and habitat: endemic to the southern part of Lake Malawi around Boadzulu, Chinyankwazi and Chinyamwezi islands; inhabits shallow rocky littoral zones.',
+    'Water: 25–29°C, pH 7.5–8.8 and GH 10–25 dGH in specialist guidance. KH/TDS not established.',
+    'Aquarium footprint: 90 × 30 cm base for one male and a small group of females; a longer tank is advisable with multiple males.',
+    'Social behaviour: one of the smaller and less aggressive mbuna but can be outcompeted by larger species. Use a harem arrangement and provide rockwork and sight breaks.',
+    'Diet: algae/periphyton grazer. Provide spirulina and vegetable-rich mbuna foods with limited animal-protein supplements; avoid a high-protein carnivore diet.',
+    'Breeding: maternal mouthbrooder and readily bred in aquaria, but exact incubation and fry first-food schedule require further corroboration.'
+  ],
+  profile: {
+    identification: 'Small Malawi mbuna with a rusty purple-brown colour; may be confused with certain Labidochromis vellicans populations.',
+    origin: 'Southern Lake Malawi around Boadzulu, Chinyankwazi and Chinyamwezi islands.',
+    habitat: 'Shallow rocky littoral zones with algae-covered surfaces.',
+    aquariumRequirements: 'Hard, alkaline Lake Malawi aquarium with rockwork, caves and open grazing surfaces. Keep a harem; avoid large aggressive mbuna that outcompete it.',
+    substrate: 'Sand or fine gravel with secure rock piles.',
+    filtration: 'Efficient filtration and strong oxygenation; maintain stable alkaline water.',
+    lighting: 'Moderate to strong lighting to support natural algal growth.',
+    waterParameters: 'pH 7.5–8.8; GH 10–25 dGH. KH and TDS are not established.',
+    temperature: '25–29°C.',
+    feeding: 'Primarily graze algae/periphyton. Use spirulina- and vegetable-rich mbuna foods as the staple, with limited suitable animal protein. Feed controlled portions and avoid excessive rich foods.',
+    suitableTankmates: 'Smaller, less aggressive Lake Malawi mbuna with similar feeding and water requirements; choose tankmates that will not outcompete it.',
+    incompatibleSpecies: 'Avoid large aggressive mbuna, piscivores and fast dominant feeders that prevent it accessing food.',
+    commonProblems: 'Being outcompeted; poor diet balance; aggression in unsuitable mbuna communities; unstable hard alkaline water.',
+    communitySuitability: { verdict: 'Conditional', reason: 'One of the milder mbuna but best kept in a carefully planned Malawi community or species-focused harem.' },
+    reproduction: {
+      breedingConditions: 'Maintain a harem in stable hard alkaline water with rockwork and secure retreats.',
+      eggsOrYoung: 'Maternal mouthbrooder. Exact incubation duration and fry release timing need further confirmation.',
+      parentalCare: 'Female mouthbroods eggs and developing young.'
+    },
+    southAfricaStatus: '',
+    researchStatus: 'Identity, size, locality, water chemistry, diet and maternal mouthbrooding researched from specialist references. Exact fry schedule remains unresolved.'
+  },
+  researchUpdateBatch: 108,
+  reviewedOn: '2027-01-01',
+  status: 'Research candidate — not verified for stocking advice'
+},
+{
+  id: 'chindongo-saulosi',
+  commonName: 'Saulosi Cichlid',
+  scientificName: 'Chindongo saulosi',
+  category: 'Fish',
+  subcategory: 'African cichlids',
+  waterTypes: ['Freshwater'],
+  primaryWaterType: 'Freshwater',
+  aliases: ['Saulosi Mbuna', 'Pseudotropheus saulosi'],
+  summary: 'A small, strongly dimorphic Lake Malawi mbuna that inhabits rocky reefs and grazes biofilm. It needs a group, rockwork and carefully managed male aggression.',
+  caution: 'The species is assessed as Critically Endangered in the 2018 IUCN assessment; prioritise verified captive-bred stock. Male aggression and hybridisation risk require careful group planning.',
+  sourceUrl: 'https://www.fishbase.se/summary/8341',
+  references: [
+    'Tropical Fish & Aquariums — African Cichlids: https://tropicalfishandaquariums.com/african-cichlids/',
+    'FishBase — Chindongo saulosi: https://www.fishbase.se/summary/8341',
+    'Cichlid Room Companion — Chindongo saulosi: https://cichlidae.com/species.php?id=419',
+    'Swedish 3Rs Center — Aquarium furnishings guide, Saulosi cichlid: https://jordbruksverket.se/download/18.67d9d786191d9acf038a3de/1732279994721/Aquarium-furnishings-for-fish-housed-in-a-laboratory-environment-%20a-guide-from-%20the-Swedish-3Rs-Center-tga.pdf'
+  ],
+  researchNotes: [
+    'Identity: Chindongo saulosi (Konings, 1990); formerly Pseudotropheus saulosi. Common name Saulosi Cichlid.',
+    'Adult size: FishBase reports maximum 8.6 cm total length.',
+    'Range and habitat: endemic to Lake Malawi, especially Taiwanee Reef; occupies sediment-free rocky habitat with current and abundant biocover/periphyton.',
+    'Water: FishBase reports 23–27°C, pH 7.4–8.4 and GH 7–30 dH. Aquarium references commonly give 24–28°C and pH 7.5–8.5. Keep hard alkaline water stable; KH/TDS need further species-specific verification.',
+    'Aquarium: rock-heavy Malawi setup with caves, strong filtration and oxygenation, sandy substrate and grazing surfaces. Group management is essential.',
+    'Social behaviour: males are territorial, while females are yellow and males develop blue/black bars. Keep one male with several females or a carefully planned mbuna group; avoid mixing with lookalike species where hybridisation may occur.',
+    'Diet: grazer of biocover/periphyton, including algae, diatoms, fungi and small invertebrates. Use a vegetable/spirulina-rich mbuna staple; add small amounts of suitable invertebrate foods rather than feeding a rich carnivore diet.',
+    'Conservation: IUCN assessment dated 22 May 2018 lists the species as Critically Endangered. This does not change its freshwater category or aquarium water needs; it supports preference for captive-bred fish.',
+    'Breeding: maternal mouthbrooder. Exact clutch size and fry schedule remain unresolved in this pass.'
+  ],
+  profile: {
+    identification: 'Small Malawi mbuna with pronounced sexual dimorphism: mature males are blue with dark vertical bars, while females remain bright yellow.',
+    origin: 'Taiwanee Reef, Lake Malawi, East Africa.',
+    habitat: 'Rocky reef with strong current and abundant biocover on sediment-free surfaces.',
+    aquariumRequirements: 'Rock-heavy Lake Malawi aquarium with caves, sight breaks, grazing surfaces, strong filtration and good oxygenation. Maintain a carefully structured group with more females than males.',
+    substrate: 'Sand or fine gravel with extensive stable rockwork.',
+    filtration: 'Strong biological filtration and high oxygenation; maintain stable hard alkaline water.',
+    lighting: 'Moderate to strong lighting to encourage natural biofilm and algae growth.',
+    waterParameters: 'pH 7.4–8.4; GH 7–30 dGH from FishBase. Aquarium sources often use pH 7.5–8.5. KH and TDS are not established.',
+    temperature: '23–27°C from FishBase; aquarium sources commonly give 24–28°C.',
+    feeding: 'Biofilm/periphyton grazer. Feed a vegetable- and spirulina-rich mbuna staple, with occasional suitable invertebrate foods. Avoid excessive protein and ensure subordinate fish can graze and feed.',
+    suitableTankmates: 'Compatible Lake Malawi mbuna of similar size and temperament, with adequate group size and space. Avoid lookalike species where hybridisation is a concern.',
+    incompatibleSpecies: 'Avoid large predators, highly aggressive mbuna and soft-water community fish.',
+    commonProblems: 'Male aggression; hybridisation with similar-looking mbuna; poor diet balance; loss of grazing access; unstable alkaline water.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Suitable only for a planned Malawi mbuna aquarium with carefully managed group composition and rockwork.' },
+    reproduction: {
+      breedingConditions: 'Maintain a harem or carefully planned group in stable hard alkaline water.',
+      eggsOrYoung: 'Maternal mouthbrooder; exact incubation and fry release timing remain unresolved.',
+      parentalCare: 'Female carries eggs and developing young in the mouth.'
+    },
+    southAfricaStatus: '',
+    researchStatus: 'Identity, habitat, size, water ranges, diet and conservation assessment researched. Exact breeding schedule and optimal group ratio need further verification.'
+  },
+  researchUpdateBatch: 108,
+  reviewedOn: '2027-01-01',
+  status: 'Research candidate — not verified for stocking advice'
+}
+
 ];
 
 export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATALOGUE_RESEARCH_CANDIDATES_BASE.map<CatalogueResearchCandidate>(candidate => ({
