@@ -19,7 +19,7 @@ permissions:
 
 concurrency:
   group: aa-pages-deploy-${{ github.ref }}
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   build:
