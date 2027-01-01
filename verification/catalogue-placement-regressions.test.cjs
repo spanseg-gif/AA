@@ -125,6 +125,8 @@ test('L020 and L354 resolve to one canonical Spectracanthicus zuanoni record', (
   assert.equal(zuanoni[0].id, 'pleco-l020');
   assert.ok(catalogue.includes("'pleco-l020': ['Polka-dot Pleco', 'Brick Pleco', 'L020', 'L20', 'L354', 'Oligancistrus zuanoni']"));
   assert.ok(!catalogue.includes("'pleco-l354':"));
+  assert.ok(catalogue.includes("'pleco-l379': ['Gurupi Hypostomus', 'Hypostomus sp. L379', 'L379']"));
+  assert.ok(!catalogue.includes("'pleco-l381': ['Gurupi Cochliodon', 'Gurupi Hypostomus'"), 'Do not give L381 the duplicate Gurupi Hypostomus alias');
 });
 
 test('directory counts and group visibility use the same visible-record exclusion', () => {
