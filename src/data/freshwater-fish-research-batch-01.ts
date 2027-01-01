@@ -14,13 +14,13 @@ const feeding = (foods: string, method: string, access: string, fry: string) => 
   'Signs of underfeeding: Progressive thinning, hollow abdomen, poor growth, reduced activity or repeated failure to reach food.',
   'Signs of overfeeding: Persistent leftovers, bloating, excess waste, fouled substrate or deteriorating water quality.'
 ];
-const applied = (identity: string, size: string, setup: string, water: string, layout: string, behaviour: string, compatibility: string, breeding: string, feed: string[], sourceCrossCheck?: string) => [
+const applied = (identity: string, size: string, setup: string, water: string, layout: string, behaviour: string, compatibility: string, breeding: string, feed: string[] | string, sourceCrossCheck?: string) => [
   { section: '1. Fish identification', notes: [identity] },
   { section: '2. Physical characteristics', notes: [size, 'Do not show separate male/female adult-size lines unless a reliable species-specific difference is established.'] },
   { section: '3. Aquarium size and environment', notes: [setup, 'Choose dimensions for adult swimming space and social behaviour; volume alone does not establish suitability.'] },
   { section: '4. Water parameters', notes: [water, 'Maintain stable, clean, oxygenated water. Ammonia and nitrite should remain at 0; keep nitrate controlled through filtration and maintenance.'] },
   { section: '5. Substrate and aquarium layout', notes: [layout] },
-  { section: '6. Feeding and nutrition', notes: feed },
+  { section: '6. Feeding and nutrition', notes: Array.isArray(feed) ? feed : [feed] },
   { section: '7. Behaviour and temperament', notes: [behaviour] },
   { section: '8. Tankmates and compatibility', notes: [compatibility] },
   { section: '9. Breeding and reproduction', notes: [breeding] },
