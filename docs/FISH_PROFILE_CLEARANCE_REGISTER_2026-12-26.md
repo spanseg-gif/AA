@@ -765,8 +765,7 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Copper Pleco (L198)** — *Ancistrini sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l198`
 - **Cotton-spotted Pleco (L068)** — *Ancistrini sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l068`
 - **Cuiabá Cochliodon Pleco (L310)** — *Hypostomus cochliodon* · Plecos & suckermouth catfish · Freshwater · `pleco-l310`
-- **Cuiabá Hypostomus (L224)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l224`
-- **Cuiabá Hypostomus (L388)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l388`
+- **Cuiabá Hypostomus (L224 / L388)** — *Hypostomus latirostris* · Plecos & suckermouth catfish · Freshwater · `pleco-l224`
 - **Cuiabá Hypostomus (L389)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l389`
 - **Cumina Pseudancistrus (L251)** — *Pseudancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l251`
 - **Curuá Cactus Pleco (L520)** — *Pseudacanthicus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l520`
