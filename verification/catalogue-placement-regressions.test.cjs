@@ -162,6 +162,27 @@ test('Inconspicuous Blue-eye uses a provisional exact-species fish image candida
   assert.equal(imageCandidates['pseudomugil-inconspicuus'].imageStatus, 'needs_review');
 });
 
+test('Coal Pleco L350 is present in the active inventory and searchable by its trade names', () => {
+  const row = byId.get('pleco-l350');
+  assert.ok(row, 'Coal Pleco L350 must exist in the active canonical fish inventory');
+  assert.equal(row.commonName, 'Coal Pleco (L350)');
+  assert.equal(row.group, 'Plecos & suckermouth catfish');
+  assert.ok(catalogue.includes("'pleco-l350': ['Coal Pleco', 'Imperial Pleco', 'Black Lyretail Pleco', 'L350', 'Peckoltia pankimpuju', 'Hemiancistrus pankimpuju']"));
+  assert.ok(catalogue.includes('FRESHWATER_FISH_RESEARCH_BATCH_14'), 'L350 research must remain connected to the active profile map');
+});
+
+test('fish subcategory resolution stays inside the selected exclusive water-type taxonomy', () => {
+  const start = catalogue.indexOf('function resolveOrganismPath');
+  const end = catalogue.indexOf('const foodSubcategoryById', start);
+  assert.ok(start >= 0 && end > start, 'The canonical organism path resolver must exist');
+  const resolver = catalogue.slice(start, end);
+  assert.match(resolver, /const selectedWaterType =/);
+  assert.match(resolver, /WATER_TYPE_CATEGORIES\[selectedWaterType\]\.find/);
+  assert.match(resolver, /selectedWaterType === 'Freshwater' \? 'Other freshwater fish'/);
+  assert.match(resolver, /selectedWaterType === 'Brackish' \? 'Other brackish fish'/);
+  assert.doesNotMatch(resolver, /allWaterTypes|preferredWaterTypes|const taxonomies/);
+});
+
 test('directory counts and group visibility use the same visible-record exclusion', () => {
   assert.match(app, /getHomeKeepingLegalSummary\(record\.researchProfile\?\.southAfricaLegal\) !== 'No'/);
   assert.match(app, /fish · \$\{childGroupCount\} \$\{childGroupCount === 1 \? 'subgroup' : 'subgroups'\}/);
