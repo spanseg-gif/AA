@@ -1437,6 +1437,8 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Rosy Red Minnow** — *Pimephales promelas* · Minnows · Freshwater · `pimephales-promelas`
 - **Three-spot Gourami** — *Trichopodus trichopterus* · Gouramis · Freshwater · `trichopodus-trichopterus`
 - **Bolivian Ram** — *Mikrogeophagus altispinosus* · Cichlids · Freshwater · `mikrogeophagus-altispinosus`
+- **German Blue Ram** — *Mikrogeophagus ramirezi* · Cichlids · Freshwater · `mikrogeophagus-ramirezi`
+- **Curviceps (Flag Acara)** — *Laetacara curviceps* · Cichlids · Freshwater · `laetacara-curviceps`
 - **Cockatoo Cichlid** — *Apistogramma cacatuoides* · Cichlids · Freshwater · `apistogramma-cacatuoides`
 - **Discus** — *Symphysodon aequifasciatus* · Cichlids · Freshwater · `symphysodon-aequifasciatus`
 - **Yellow Lab Cichlid** — *Labidochromis caeruleus* · Cichlids · Freshwater · `labidochromis-caeruleus`
