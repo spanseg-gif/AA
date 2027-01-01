@@ -24,6 +24,16 @@
 | Pyramid top snail — *Tectus pyramis* | Existing record | Existing Batch 89 record retained. Kept distinct from *Tectus fenestratus* and *Rochia nilotica*. |
 | Tapestry turban — *Turbo petholatus* | Existing record | Existing Batch 90 record retained. No duplicate created. |
 
+## User-supplied source integration
+
+The user-provided Fishipedia mollusc directory was applied to the new record, not left as an unused reference:
+
+- Species page: https://www.fishi-pedia.com/molluscs/rochia-nilotica
+- Directory: https://www.fishi-pedia.com/molluscs
+- The species page supports saltwater identity, algae-eating lifestyle, radula and 11–15 cm size. It explicitly states that the sheet is still being prepared, so it does not supply a verified aquarium temperature, pH, minimum volume, feeding schedule, compatibility or captive-breeding protocol. The source has been added to the AA record references and its supported facts are now in the research notes.
+- User-supplied Fishipedia snail index: https://www.fishi-pedia.com/molluscs/type/escargot. This is a freshwater-snail index, so it is retained as a discovery source for the freshwater mollusc workstream, not misapplied as evidence for marine species.
+- User-supplied Shrimp Nation site: https://shrimpnation.co.za/. This is a South African shrimp retailer/knowledge resource, relevant to shrimp and invertebrate availability research, not a mollusc-care source. It is retained for the relevant crustacean workstream and not used to infer snail care.
+
 ## Taxonomy and duplicate control
 
 - WoRMS accepts *Rochia nilotica* (Linnaeus, 1767), AphiaID 1251282.
