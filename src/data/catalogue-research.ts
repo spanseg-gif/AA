@@ -2757,7 +2757,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = ([
     category: 'Crustaceans', subcategory: 'Caridina shrimp', waterTypes: ['Freshwater'],
     aliases: ['Orange Tiger Shrimp'],
     summary: 'An orange/translucent tiger-patterned Caridina trade form, listed separately from the darker Tiger Shrimp and from bee/Taiwan Bee varieties.',
-    caution: 'Some older trade references assign Tangerine Tiger to C. serrata, while expert commentary and more recent hobby taxonomy identify C. cantonensis. Do not silently substitute C. mariae or treat all Tiger names as one species. South African legal status remains unchecked.',
+    caution: 'Some older trade references assign Tangerine Tiger to C. serrata, while expert commentary and more recent hobby taxonomy identify C. cantonensis. Do not silently substitute C. mariae or treat all Tiger names as one species. Confirm the identity of individual stock with the breeder or seller where possible.',
     sourceUrl: 'https://niade.com/critters/tangerine-tiger-shrimp-are-caridina-cantonensis/',
     references: ['https://niade.com/critters/tangerine-tiger-shrimp-are-caridina-cantonensis/', 'https://aquaticarts.com/collections/caridina', 'https://doi.org/10.11646/zootaxa.3889.2.1'],
     researchNotes: ['Tangerine Tiger is a distinct commercial form, not automatically the same taxon as the dark-striped Tiger Shrimp.', 'Expert discussion citing the taxonomic authors assigns Tangerine Tiger to C. cantonensis; some aquarium retailers still use C. serrata, so the naming conflict must remain visible pending specimen/breeder confirmation.', 'Do not copy the C. mariae identity for this entry.'],
