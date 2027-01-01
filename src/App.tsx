@@ -553,6 +553,7 @@ function App() {
   const [treatmentTopic, setTreatmentTopic] = useState('white-spots');
   const [foodTopic, setFoodTopic] = useState('spirulina');
   const [foodSpeciesId, setFoodSpeciesId] = useState('poecilia-reticulata');
+  const [beginnerTopic, setBeginnerTopic] = useState('water-types');
   const [imageOverrides, setImageOverrides] = useState<Record<string, CatalogueImageOverride>>({});
   useEffect(() => {
     let active = true;
@@ -1782,7 +1783,22 @@ function App() {
                     <span className="eyebrow">MY TANK / START HERE</span>
                     <h2>Build a healthy aquarium step by step</h2>
                     <p className="chemistry-readable">This guide is for someone starting with no aquarium experience. Follow the order: plan first, prepare the water, cycle the filter, test, then add suitable inhabitants slowly. You do not need to buy fish or chemicals before understanding what your tank needs.</p>
-                    <section className="beginner-water-types" aria-labelledby="beginner-water-types-title">
+                    <p className="chemistry-readable">Choose a topic below to read just that part of the guide. The topics follow a sensible setup order, but you can return to any topic whenever you need it.</p>
+                    <div className="beginner-topic-tabs" role="tablist" aria-label="Beginner tank topics">
+                      {[
+                        ['water-types', 'Water types'],
+                        ['tank', 'Choose a tank'],
+                        ['inhabitants', 'Plan inhabitants'],
+                        ['equipment', 'Equipment & water'],
+                        ['cycling', 'Cycle the filter'],
+                        ['testing', 'Test the water'],
+                        ['stocking', 'Add inhabitants'],
+                        ['maintenance', 'Maintenance'],
+                        ['acclimation', 'Acclimation'],
+                        ['brackish', 'Brackish setup'],
+                      ].map(([id, label]) => <button key={id} type="button" role="tab" aria-selected={beginnerTopic === id} className={beginnerTopic === id ? 'beginner-topic-tab active' : 'beginner-topic-tab'} onClick={() => setBeginnerTopic(id)}>{label}</button>)}
+                    </div>
+{beginnerTopic === 'water-types' && (<><section className="beginner-water-types" aria-labelledby="beginner-water-types-title">
                       <h3 id="beginner-water-types-title">First, understand the three water types</h3>
                       <div className="beginner-water-type-grid">
                         <article><strong>Freshwater</strong><p>Has very low salinity, close to 0 ppt (specific gravity close to 1.000). It is the normal starting point for freshwater community and planted aquariums. Do not add marine salt unless the chosen species has a researched need for it.</p></article>
@@ -1791,17 +1807,17 @@ function App() {
                       </div>
                       <p className="beginner-water-note"><strong>How to read the difference:</strong> Freshwater is near zero salinity; brackish is a variable estuary range; marine is full-strength seawater. These broad environmental values help explain the three types, but they are not stocking instructions. Specific gravity (SG) depends on temperature and the measuring instrument, so record the instrument, calibration and temperature as well as the reading.</p>
                       <p className="beginner-water-note"><strong>Important:</strong> Choose the water type and exact salinity from the animals' researched long-term needs, not the shop's shelf label. Some fish tolerate more than one salinity, while others change requirements as they mature.</p>
-                    </section>
+                    </section> </>)}
                     <div className="beginner-step-list">
-                      <article><b>01</b><div><h3>Choose the right tank and location</h3><p>Decide whether you want freshwater, marine or brackish water. Choose a stable, level location away from direct sunlight and heat sources. Tank size and footprint affect which species can live comfortably.</p><strong>Why it matters:</strong><span>A larger, appropriately stocked volume is generally more stable and gives animals room; a small tank is not automatically easier.</span></div></article>
-                      <article><b>02</b><div><h3>Plan the inhabitants before buying</h3><p>Research adult size, group needs, temperament, water conditions, swimming space and whether the species can live with plants, shrimp or snails.</p><strong>Why it matters:</strong><span>Fish sold as small juveniles may grow much larger, eat tankmates or need groups. Compatibility depends on the actual combination and tank, not just species names.</span></div></article>
-                      <article><b>03</b><div><h3>Set up equipment and prepare water</h3><p>Install suitable filtration and heating where required. Treat tap water for chlorine or chloramine using a conditioner whose label covers your water supply. Start the filter and provide good oxygenation.</p><strong>Why it matters:</strong><span>Chlorine/chloramine can harm aquatic animals and beneficial bacteria. A water conditioner does not cycle a tank or remove the need for testing.</span></div></article>
-                      <article><b>04</b><div><h3>Cycle the aquarium before adding animals</h3><p>Grow beneficial bacteria in the filter using a controlled fishless ammonia source. The bacteria process ammonia into nitrite, then another group processes nitrite into nitrate.</p><strong>Why it matters:</strong><span>Ammonia and nitrite are toxic to fish and invertebrates. Adding fish to produce waste exposes them to the cycling process and is not recommended.</span></div></article>
-                      <article><b>05</b><div><h3>Test and confirm the cycle</h3><p>Use appropriate tests for ammonia and nitrite during cycling; also monitor nitrate and the water parameters needed by your chosen species. Follow a reliable fishless-cycle method rather than relying on a fixed number of days.</p><strong>Why it matters:</strong><span>Clear water, bubbles, or a bottle claiming to start bacteria cannot prove the filter is ready. Test results are the evidence.</span></div></article>
-                      <article><b>06</b><div><h3>Add inhabitants gradually</h3><p>Only after the cycle is confirmed, acclimate a small, suitable first group. Avoid adding many animals at once. Monitor water quality after each addition and ensure group sizes and tankmates are appropriate.</p><strong>Why it matters:</strong><span>Every new animal adds waste and changes the biological load. Gradual stocking gives the filter time to adjust and makes problems easier to identify.</span></div></article>
-                      <article><b>07</b><div><h3>Maintain the aquarium</h3><p>Keep the filter running, perform appropriate partial water changes, remove excess waste, feed carefully and monitor the animals. Clean filter media gently in removed aquarium water when needed; do not replace all biological media at once.</p><strong>Why it matters:</strong><span>Over-cleaning or replacing the filter media can remove beneficial bacteria and cause ammonia or nitrite spikes.</span></div></article>
+{beginnerTopic === 'tank' && (                      <article><b>01</b><div><h3>Choose the right tank and location</h3><p>Decide whether you want freshwater, marine or brackish water. Choose a stable, level location away from direct sunlight and heat sources. Tank size and footprint affect which species can live comfortably.</p><strong>Why it matters:</strong><span>A larger, appropriately stocked volume is generally more stable and gives animals room; a small tank is not automatically easier.</span></div></article>)}
+{beginnerTopic === 'inhabitants' && (                      <article><b>02</b><div><h3>Plan the inhabitants before buying</h3><p>Research adult size, group needs, temperament, water conditions, swimming space and whether the species can live with plants, shrimp or snails.</p><strong>Why it matters:</strong><span>Fish sold as small juveniles may grow much larger, eat tankmates or need groups. Compatibility depends on the actual combination and tank, not just species names.</span></div></article>)}
+{beginnerTopic === 'equipment' && (                      <article><b>03</b><div><h3>Set up equipment and prepare water</h3><p>Install suitable filtration and heating where required. Treat tap water for chlorine or chloramine using a conditioner whose label covers your water supply. Start the filter and provide good oxygenation.</p><strong>Why it matters:</strong><span>Chlorine/chloramine can harm aquatic animals and beneficial bacteria. A water conditioner does not cycle a tank or remove the need for testing.</span></div></article>)}
+{beginnerTopic === 'cycling' && (                      <article><b>04</b><div><h3>Cycle the aquarium before adding animals</h3><p>Grow beneficial bacteria in the filter using a controlled fishless ammonia source. The bacteria process ammonia into nitrite, then another group processes nitrite into nitrate.</p><strong>Why it matters:</strong><span>Ammonia and nitrite are toxic to fish and invertebrates. Adding fish to produce waste exposes them to the cycling process and is not recommended.</span></div></article>)}
+{beginnerTopic === 'testing' && (                      <article><b>05</b><div><h3>Test and confirm the cycle</h3><p>Use appropriate tests for ammonia and nitrite during cycling; also monitor nitrate and the water parameters needed by your chosen species. Follow a reliable fishless-cycle method rather than relying on a fixed number of days.</p><strong>Why it matters:</strong><span>Clear water, bubbles, or a bottle claiming to start bacteria cannot prove the filter is ready. Test results are the evidence.</span></div></article>)}
+{beginnerTopic === 'stocking' && (                      <article><b>06</b><div><h3>Add inhabitants gradually</h3><p>Only after the cycle is confirmed, acclimate a small, suitable first group. Avoid adding many animals at once. Monitor water quality after each addition and ensure group sizes and tankmates are appropriate.</p><strong>Why it matters:</strong><span>Every new animal adds waste and changes the biological load. Gradual stocking gives the filter time to adjust and makes problems easier to identify.</span></div></article>)}
+{beginnerTopic === 'maintenance' && (                      <article><b>07</b><div><h3>Maintain the aquarium</h3><p>Keep the filter running, perform appropriate partial water changes, remove excess waste, feed carefully and monitor the animals. Clean filter media gently in removed aquarium water when needed; do not replace all biological media at once.</p><strong>Why it matters:</strong><span>Over-cleaning or replacing the filter media can remove beneficial bacteria and cause ammonia or nitrite spikes.</span></div></article>)}
                     </div>
-                    <section className="beginner-brackish-guide" aria-labelledby="beginner-acclimation-title">
+{beginnerTopic === 'acclimation' && (<><section className="beginner-brackish-guide" aria-labelledby="beginner-acclimation-title">
                       <span className="eyebrow">BEGINNER LIVESTOCK GUIDE</span>
                       <h3 id="beginner-acclimation-title">How to acclimate new fish and invertebrates</h3>
                       <p>Acclimation helps new arrivals adjust to the temperature and water conditions of their new aquarium. First make sure the receiving tank is fully cycled, stable and suitable for the species. Acclimation cannot make an unready or incompatible tank safe.</p>
@@ -1823,8 +1839,8 @@ function App() {
                         <a href="https://ornamentalfish.org/what-we-do/advice-information/care-sheets/caresheets-tropical-freshwater-fish/how-to-set-up-and-look-after-a-freshwater-tank-aquarium/" target="_blank" rel="noreferrer">OATA — Acclimating newly purchased freshwater fish</a>
                         <a href="https://www.saia.fish/attachment/50-saia-acclimation-procedures-en-pdf/" target="_blank" rel="noreferrer">Sustainable Aquarium Industry Association — Acclimation procedures</a>
                       </div>
-                    </section>
-                    <section className="beginner-brackish-guide" aria-labelledby="beginner-brackish-title">
+                    </section> </>)}
+{beginnerTopic === 'brackish' && (<><section className="beginner-brackish-guide" aria-labelledby="beginner-brackish-title">
                       <span className="eyebrow">BRACKISH BEGINNER GUIDE</span>
                       <h3 id="beginner-brackish-title">How to set up a brackish aquarium</h3>
                       <p>Plan the exact fish and their adult requirements before mixing salt. A low-salinity goby setup and a system for adult monos or scats are not interchangeable.</p>
@@ -1847,7 +1863,7 @@ function App() {
                         <a href="https://www.aquariumcoop.com/blogs/aquarium/brackish-aquarium" target="_blank" rel="noreferrer">Aquarium Co-Op — Brackish aquarium setup and maintenance</a>
                         <a href="https://ornamentalfish.org/what-we-do/advice-information/care-sheets/brackish-fish/how-to-look-after-monos-scats-archerfish/" target="_blank" rel="noreferrer">OATA — Species-specific guidance for monos, scats and archerfish</a>
                       </div>
-                    </section>
+                    </section> </>)}
                     <div className="chemistry-caution"><AlertCircle size={18}/><span><strong>Beginner rule:</strong> Do not add medicine, salt, pH adjusters or algae treatment “just in case”. Identify the problem, test the water and check whether the product is safe for every fish, plant, shrimp and snail in the aquarium.</span></div>
                     <div className="tank-tools-grid">
                       <button className="tank-tool-card" onClick={() => navigate('Chemistry')}><FlaskConical size={21}/><strong>Learn water chemistry</strong><span>Understand cycling, tests and treatments.</span><b>Open Chemistry <ChevronRight size={15}/></b></button>
