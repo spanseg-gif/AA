@@ -148,7 +148,7 @@ test('Brackish Batch 14 researches nine unique identities, enriches four existin
   assert.equal(imageCandidates['gymnothorax-polyuranodon'].imageStatus, 'generated_ai_user_confirmed_exact', 'owner-confirmed Moray image must not remain provisional');
   assert.equal(entries.find(entry => entry.id === 'catathyridium-jenynsii').water, 'Freshwater');
   assert.equal(entries.find(entry => entry.id === 'datnioides-undecimradiatus').water, 'Freshwater');
-  assert.equal(entries.find(entry => entry.id === 'gymnothorax-polyuranodon').water, 'Freshwater, Brackish');
+  assert.equal(entries.find(entry => entry.id === 'gymnothorax-polyuranodon').water, 'Freshwater');
   assert.ok(profileAggregator.includes("import { BRACKISH_FISH_RESEARCH_BATCH_14 }"), 'Batch 14 must be connected to the shared research profile map');
 });
 
@@ -162,7 +162,7 @@ test('Marine Batch 02 adds 15 unique screened identities with connected incomple
   }
   assert.ok(catalogue.includes("import { MARINE_FISH_RESEARCH_BATCH_02 }"), 'Marine Batch 02 must be imported by the canonical catalogue');
   assert.ok(catalogue.includes('MARINE_FISH_RESEARCH_BATCH_02);'), 'Marine Batch 02 must be merged into the catalogue profile map');
-  assert.equal(entries.find(entry => entry.id === 'chelmon-rostratus')?.water, 'Brackish, Marine', 'Copperband retains documented brackish habitat as well as marine');
+  assert.equal(entries.find(entry => entry.id === 'chelmon-rostratus')?.water, 'Marine', 'Copperband must have one marine browse category');
   assert.equal(entries.find(entry => entry.id === 'pomacanthus-imperator')?.water, 'Marine');
 });
 
@@ -492,7 +492,7 @@ test('Mixed-water gobies use evidence-led primary homes and leave unresolved aqu
     for (const row of rows) assert.ok(row.includes(' · Gobies · '), id + ' must use the Gobies subcategory');
   }
   assert.match(catalogue, /waterTypeAssignmentPending = entry\.waterTypes\.length === 0 \|\| REGISTERED_FISH_WATER_TYPE_PENDING\.has\(entry\.id\)/);
-  assert.match(catalogue, /const primaryWaterType = waterTypeAssignmentPending \? undefined/);
+  assert.match(catalogue, /const primaryWaterType = REGISTERED_FISH_PRIMARY_WATER_OVERRIDES\[entry\.id\] \|\| selectExclusiveWaterType\(entry\.waterTypes\)/);
   assert.match(app, /if \(record\.mainCategory === 'Fish' && record\.waterTypeAssignmentPending === true\) \{[\s\S]*?const pendingHome = record\.waterTypes\.includes\('Freshwater'\) \? 'Freshwater'/);
 });
 
