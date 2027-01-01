@@ -6,7 +6,7 @@ export const FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_101: CatalogueResearchCandida
     commonName: 'Amano Shrimp',
     scientificName: 'Caridina multidentata Stimpson, 1860',
     category: 'Crustaceans', subcategory: 'Amano shrimp', waterTypes: ['Freshwater'],
-    aliases: ['Yamato Shrimp', 'Japanese Shrimp', 'Algae Shrimp', 'Caridina japonica'],
+    aliases: ['Yamato Shrimp', 'Japanese Shrimp', 'Algae Shrimp', 'Caridina japonica', 'Sun Orange Amano Shrimp', 'Orange Amano Shrimp', 'Orange Amano'],
     summary: 'A freshwater East Asian atyid shrimp known for grazing algae and biofilm. Caridina japonica is an older synonym of the accepted name.',
     caution: 'Adults live in freshwater rivers, but the planktonic larval phase requires brackish or marine conditions, so a self-sustaining freshwater aquarium colony should not be promised. It is a grazer and omnivore, not a guaranteed cure for algae. Wild-caught sourcing occurs in the trade; verify the source details. ',
     sourceUrl: 'https://www.fluvalaquatics.com/us/wp-content/uploads/2022/02/Species-Spotlight_Amano-Shrimp_EN.pdf',
@@ -19,6 +19,7 @@ export const FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_101: CatalogueResearchCandida
       'It grazes algae and biofilm and accepts small prepared, frozen and vegetable foods. Avoid claiming that it will eliminate hair algae in every aquarium.',
       'Larvae require brackish/marine rearing conditions; routine freshwater-only breeding is not expected.',
       'Shrimp Nation lists Amano Shrimp in its South African freshwater livestock range and places the same product under both Caridina and Neocaridina category filters. This is a category-tag overlap, not evidence that Amano shrimp are Neocaridina. Retain the existing Caridina multidentata identity and Freshwater adult placement; do not create a duplicate or move it into the Neocaridina group.',
+      'Orange/Sun Orange Amano is used by several aquarium sources for a selectively bred colour form of Caridina multidentata, including South African listings that describe the familiar Amano body size and orange-red side markings. However, the common name is not taxonomically unique: at least one specialist retailer uses Orange Amano for Caridina cf. propinqua. Keep these names as search aliases for this established C. multidentata record only where the seller explicitly identifies the shrimp as C. multidentata or describes the Amano colour form; do not apply the alias to stock identified as C. cf. propinqua or to an unverified specimen.'
     ],
       imageUrl: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Amano_Shrimp.jpg/960px-Amano_Shrimp.jpg",
     imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Amano_Shrimp.jpg",
