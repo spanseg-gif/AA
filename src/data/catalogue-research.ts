@@ -4157,4 +4157,35 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATAL
     status: 'Research candidate — not verified for stocking advice'
   },
 
-  ).map(candidate => candidate).filter(candidate => candidate.id !== 'cambarellus-diminutus').concat(FRESHWATER_FISH_RESEARCH_CANDIDATES_84, FRESHWATER_FISH_RESEARCH_CANDIDATES_90, FRESHWATER_FISH_RESEARCH_CANDIDATES_91, FRESHWATER_FISH_RESEARCH_CANDIDATES_92, FRESHWATER_FISH_RESEARCH_CANDIDATES_93, FRESHWATER_FISH_RESEARCH_CANDIDATES_95, FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_97, FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_101, FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_102, FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_103, FRESHWATER_MOLLUSC_RESEARCH_CANDIDATES_104, FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_105, FRESHWATER_MOLLUSC_RESEARCH_CANDIDATES_106, ...MARINE_MOLLUSC_RESEARCH_CANDIDATES_94, ...MARINE_ANEMONE_RESEARCH_CANDIDATES_106, ...MARINE_CORAL_RESEARCH_CANDIDATES_107) as CatalogueResearchCandidate[];
+  ).map(candidate => candidate).filter(candidate => candidate.id !== 'cambarellus-diminutus').concat(FRESHWATER_FISH_RESEARCH_CANDIDATES_84, FRESHWATER_FISH_RESEARCH_CANDIDATES_90, FRESHWATER_FISH_RESEARCH_CANDIDATES_91, FRESHWATER_FISH_RESEARCH_CANDIDATES_92, FRESHWATER_FISH_RESEARCH_CANDIDATES_93, FRESHWATER_FISH_RESEARCH_CANDIDATES_95, FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_97, FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_101, FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_102, FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_103, FRESHWATER_MOLLUSC_RESEARCH_CANDIDATES_104, FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_105, FRESHWATER_MOLLUSC_RESEARCH_CANDIDATES_106, ...MARINE_MOLLUSC_RESEARCH_CANDIDATES_94, ...MARINE_ANEMONE_RESEARCH_CANDIDATES_106, ...MARINE_CORAL_RESEARCH_CANDIDATES_107,
+  {
+    id: 'za-marine-rochia-nilotica',
+    commonName: 'Nile topsnail (Commercial Trochus)',
+    scientificName: 'Rochia nilotica',
+    category: 'Snails and molluscs',
+    subcategory: 'Reef-associated snails',
+    waterTypes: ['Marine'],
+    aliases: ['Trochus niloticus', 'Tectus niloticus', 'Nile trochus', 'Commercial trochus', 'Pearly top shell', 'Trochus flammeus', 'Trochus montebelloensis', 'Trochus zebra'],
+    summary: 'A large Indo-Pacific top shell traded for marine aquariums. It grazes algal films, turf algae and diatoms on hard surfaces.',
+    caution: 'Research-only candidate; not a small clean-up snail. Reported adult shell size reaches about 10–15 cm. It can become heavy and dislodge unsecured rockwork or coral fragments, and needs a substantial, established grazing area. Do not apply small Trochus-snail stocking ratios or minimum-tank recommendations to this species. No fixed minimum volume or feeding frequency is assigned.',
+    sourceUrl: 'https://www.marinespecies.org/aphia.php?id=1251282&p=taxdetails',
+    batch: 101,
+    references: [
+      'https://www.marinespecies.org/aphia.php?id=1251282&p=taxdetails',
+      'https://www.cmar.csiro.au/data/caab/taxon_report.cfm?caab_code=24046001',
+      'https://www.saltcorner.com/AquariumLibrary/browsespecies.php?CritterID=2766',
+      'https://www.saltcorner.com/LMAM/ShowChapter.php?ChapterID=23',
+      'https://www.reefcleaners.org/bad-snails',
+      'https://www.aquariumarcanum.com/species/trochus-snail/'
+    ],
+    researchNotes: [
+      'WoRMS accepts Rochia nilotica (Linnaeus, 1767), AphiaID 1251282. It lists Trochus niloticus and Tectus niloticus as former combinations; Rochia niloticus is an incorrect gender agreement. These names are searchable aliases under this one record, not separate species.',
+      'CSIRO CAAB also recognises Rochia nilotica and records Trochus niloticus and Tectus niloticus as synonyms. The species is marine and distributed through the Indo-West Pacific.',
+      'Saltcorner reports an adult size around 10 cm, a tropical temperature range of 22–28°C, herbivorous feeding and a 30 US gallon aquarium recommendation. The same source warns that it can become a bulldozer and disturb smaller invertebrates. Its tank-volume figure is a single-source trade recommendation, not a universal minimum.',
+      'The Living Marine Aquarium Manual describes the species as a warm-water grazer that needs a good supply of microalgae and may reach about 15 cm. Reef Cleaners independently warns that commercial Trochus (Rochia nilotica) becomes too large for many ordinary aquariums and can displace rockwork.',
+      'Aquarium Arcanum also distinguishes the large farmed commercial topshell from smaller banded Trochus sold under similar trade labels. Do not transfer small Trochus care values or stocking ratios to Rochia nilotica.',
+      'No species-specific feeding frequency, reliable captive lifespan, or defensible universal minimum aquarium size was established. No image was attached because an exact live-animal image with suitable reuse terms was not cleared.'
+    ],
+    reviewedOn: '2027-01-01',
+    status: 'Research candidate — not verified for stocking advice'
+  }) as CatalogueResearchCandidate[];
