@@ -5634,8 +5634,8 @@ const TFA_INVERTEBRATE_CROSSCHECKS: Record<string, { url: string; notes: string[
     'TFA warns that freshwater clams often starve in clean home aquariums because suspended microalgae and bacteria are insufficient. Do not describe this clam as an easy filter-feeding cleaner or routine beginner invertebrate.'
   ]},
   'pomacea-diffusa': { url: 'https://tropicalfishandaquariums.com/snails/', notes: [
-    'TFA labels the Mystery Snail as Pomacea bridgesii, but GBIF, NCBI and specialist apple-snail references identify the common aquarium Mystery Snail as Pomacea diffusa; P. bridgesii is a separate, much rarer species. Keep AA's P. diffusa record and do not create a duplicate P. bridgesii mystery-snail entry.',
-    'TFA's snail guide supports an above-water egg-laying clutch, omnivorous feeding and a need for calcium/minerals; do not assume the same water range applies to every Pomacea species.'
+    "TFA labels the Mystery Snail as Pomacea bridgesii, but GBIF, NCBI and specialist apple-snail references identify the common aquarium Mystery Snail as Pomacea diffusa; P. bridgesii is a separate, much rarer species. Keep AA's P. diffusa record and do not create a duplicate P. bridgesii mystery-snail entry.",
+    "TFA's snail guide supports an above-water egg-laying clutch, omnivorous feeding and a need for calcium/minerals; do not assume the same water range applies to every Pomacea species."
   ]},
   'vittina-natalensis': { url: 'https://tropicalfishandaquariums.com/snails/', notes: [
     'TFA's Nerite guide cross-checks adult freshwater maintenance and grazing behaviour. Nerite eggs may be laid on hard surfaces but larvae need brackish/marine development; do not promise a freshwater breeding colony.'
