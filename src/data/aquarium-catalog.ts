@@ -201,25 +201,31 @@ function resolveOrganismPath(category: string, rawSubcategory: string, waterType
   };
   const aliases = categoryAliases[category] || [slug(category)];
   const subcategory = category === 'Fish' && sameLabel(rawSubcategory, 'Corydoras') ? 'Corydoras & Aspidoras' : rawSubcategory;
-  const allWaterTypes = Object.keys(WATER_TYPE_CATEGORIES) as (keyof typeof WATER_TYPE_CATEGORIES)[];
   const waterTypePriority = ['Freshwater', 'Brackish', 'Marine'] as (keyof typeof WATER_TYPE_CATEGORIES)[];
-  const validPrimaryWaterType = primaryWaterType && waterTypes.includes(primaryWaterType) && primaryWaterType in WATER_TYPE_CATEGORIES
-    ? [primaryWaterType as keyof typeof WATER_TYPE_CATEGORIES]
-    : [];
-  const preferredWaterTypes = validPrimaryWaterType.length
-    ? [...validPrimaryWaterType, ...waterTypePriority.filter(value => waterTypes.includes(value) && !validPrimaryWaterType.includes(value))]
-    : waterTypePriority.filter(value => waterTypes.includes(value));
-
-  const taxonomies = [...preferredWaterTypes, ...allWaterTypes]
-    .filter((value, index, values) => values.indexOf(value) === index)
-    .flatMap(waterType => WATER_TYPE_CATEGORIES[waterType]);
-  const taxonomy = taxonomies.find(item => aliases.includes(item.id) || sameLabel(item.label, category));
+  // Resolve a fish group only inside its one assigned water-type taxonomy.
+  // Falling through to another water type can place "Other brackish fish"
+  // inside Fresh Water when the fish's primary home is Freshwater.
+  const selectedWaterType = (
+    primaryWaterType && primaryWaterType in WATER_TYPE_CATEGORIES
+      ? primaryWaterType as keyof typeof WATER_TYPE_CATEGORIES
+      : waterTypePriority.find(value => waterTypes.includes(value)) || (category === 'Fish' ? 'Freshwater' : undefined)
+  );
+  const taxonomy = selectedWaterType
+    ? WATER_TYPE_CATEGORIES[selectedWaterType].find(item => aliases.includes(item.id) || sameLabel(item.label, category))
+    : undefined;
   const categoryId = taxonomy?.id || aliases[0];
   if (taxonomy) {
     const nested = Object.entries(taxonomy.nestedSubcategories || {}).find(([, children]) => children.some(child => sameLabel(child, subcategory)));
     if (nested) return { categoryId, parentSubcategoryId: slug(nested[0]), parentSubcategory: nested[0], subcategory, subcategoryId: slug(subcategory) };
     const direct = taxonomy.subcategories.find(item => sameLabel(item, subcategory));
     if (direct) return { categoryId, subcategory: direct, subcategoryId: slug(direct) };
+    if (category === 'Fish') {
+      const fallbackLabel = selectedWaterType === 'Freshwater' ? 'Other freshwater fish'
+        : selectedWaterType === 'Brackish' ? 'Other brackish fish'
+          : 'Other marine fish';
+      const fallback = taxonomy.subcategories.find(item => sameLabel(item, fallbackLabel));
+      if (fallback) return { categoryId, subcategory: fallback, subcategoryId: slug(fallback) };
+    }
   }
   return { categoryId, subcategory, subcategoryId: slug(subcategory) };
 }
@@ -587,6 +593,7 @@ const registeredFishAliasOverrides: Record<string, string[]> = {
   'amphilophus-lyonsi': ["Lyons' cichlid"],
   'dimidiochromis-compressiceps': ['Malawi eye-biter', 'Malawi eyebiter'],
   'pleco-l009': ['Smoky Peckoltia', 'L009'],
+  'pleco-l350': ['Coal Pleco', 'Imperial Pleco', 'Black Lyretail Pleco', 'L350', 'Peckoltia pankimpuju', 'Hemiancistrus pankimpuju'],
   'pleco-l011': ['Red-fin Thresher Pleco', 'Thresher Pleco', 'L011', 'L035', 'L108', 'L116', 'L131'],
   'pleco-l014': ['Goldie Pleco', 'Sunshine Pleco', 'L014'],
   'pleco-l015': ['Candy Stripe Peckoltia', 'Candy Stripe Pleco', 'L015'],
