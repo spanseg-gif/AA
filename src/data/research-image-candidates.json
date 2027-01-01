@@ -4279,5 +4279,17 @@
     "imageStatus": "needs_review",
     "imageReviewedAt": "2026-12-31",
     "imageNotes": "Exact observation taxon is Neocaridina davidi, but this image does not verify any particular captive colour or pattern line. Retained as a provisional species-level image candidate only; visual review remains pending."
+  },
+  "caridina-striata": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Caridina_striata.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Caridina_striata.png",
+    "imageCredit": "Rintelen, Kristina von; Cai, Yixiong",
+    "imageLicense": "CC BY 4.0",
+    "imageStatus": "needs_review",
+    "imageMatchType": "exact",
+    "imageTargetId": "caridina-striata",
+    "imageTargetScientificName": "Caridina striata von Rintelen & Cai, 2009",
+    "imageReviewedAt": "2027-01-01",
+    "imageNotes": "Scientific-name match found through an individual Wikimedia Commons file search. Licence metadata was present; human visual identity review is still required."
   }
 }
