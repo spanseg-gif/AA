@@ -418,6 +418,11 @@ test('confirmed duplicate allocations remain searchable aliases on canonical rec
     "'pleco-l297': ['Aripuanã Hypancistrus', 'L297']",
     "'pleco-l054': ['Araguari Hypostomus', 'L054']",
     "'pleco-l060': ['Filament Pleco', 'Filament Hypostomus', 'L060']",
+    "'pleco-l052': ['Atabapo Butterfly Pleco', 'Butterfly Pleco', 'Flounder Pleco', 'L052']",
+    "'pleco-l168': ['Rio Negro Butterfly Pleco', 'Butterfly Plec', 'Chameleon Plec', 'L168']",
+    "'pleco-l154': ['Orinoco Sailfin Pleco', 'Orinoco Sailfin Catfish', 'Sailfin Pleco', 'L154']",
+    "'pleco-l197': ['Pineapple Pleco', 'Non-spot Pleco', 'L197']",
+    "'pleco-l269': ['Pineapple Pleco', 'Non-spot Pleco', 'L269']",
     "'pleco-l078': ['Parnaíba Hypostomus', 'L078']",
     "'pleco-l117': ['Guyana Hypostomus', 'L117']",
     "'pleco-l118': ['Guyana Hypostomus', 'L118']",
@@ -467,6 +472,11 @@ test('confirmed duplicate allocations remain searchable aliases on canonical rec
   assert.ok(entries.some(entry => entry.id === 'pleco-l332' && entry.name === 'White-rimmed Broadhead Pleco'));
   assert.ok(entries.some(entry => entry.id === 'pleco-l298' && entry.name === 'Aripuanã Hypostomus (L298)'));
   assert.ok(entries.some(entry => entry.id === 'pleco-l358' && entry.name === 'Jamanxim Peckoltia (L358)'));
+  assert.ok(entries.some(entry => entry.id === 'pleco-l052' && entry.name === 'Atabapo Butterfly Pleco (L052)' && entry.scientificName === 'Dekeyseria picta'));
+  assert.ok(entries.some(entry => entry.id === 'pleco-l168' && entry.name === 'Rio Negro Butterfly Pleco (L168)' && entry.scientificName === 'Dekeyseria picta'));
+  assert.ok(entries.some(entry => entry.id === 'pleco-l154' && entry.name === 'Orinoco Sailfin Pleco (L154)' && entry.scientificName === 'Pterygoplichthys multiradiatus'));
+  assert.ok(entries.some(entry => entry.id === 'pleco-l197' && entry.name === 'Pineapple Pleco (L197)' && entry.scientificName === 'Ancistrini sp.'));
+  assert.ok(entries.some(entry => entry.id === 'pleco-l269' && entry.name === 'Pineapple Pleco (L269)'));
 
   assert.ok(!catalogue.includes("'pleco-l121': ['Worm-line Dwarf Pleco', 'Worm-line Peckoltia', 'Wormline Dwarf Pleco', 'L121', 'L135', 'L305']"), 'L121 must not absorb the distinct L135/L305 locality/species records');
   assert.ok(!entries.some(entry => entry.id === 'pleco-l131'), 'L131 must be an alias of the Red-fin Thresher locality-form record');
