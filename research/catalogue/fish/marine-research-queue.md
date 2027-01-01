@@ -348,3 +348,14 @@ Do not add a candidate first and check legal restrictions later. Each section re
 - No new identities or duplicates were created. Five records now have full profiles; ten remain research candidates because species-specific home-aquarium evidence is still incomplete.
 - No images were attached in this husbandry batch.
 - Full evidence and implementation record: `research/catalogue/invertebrates/marine-mollusc-batch-102.md`.
+
+
+## Marine mollusc research batch 103 — South African rocky-shore topshells — 1 January 2027
+
+- Completed a species-level evidence pass on the 15 South African rocky-shore gastropods from Batch 99.
+- Upgraded the existing Alikreukel / Giant Periwinkle (*Turbo sarmaticus*) candidate to a populated care profile using Two Oceans Aquarium, Foster & Hodgson's direct six-macroalgae feeding experiment, South African habitat research and aquarium references.
+- Applied the measured algae list to the feeding section: *Gelidium pristoides*, *Corallina* spp., *Ulva rigida*, *Codium extricatum*, *Ecklonia radiata* and *Iyengaria stellata*. Experimental feeding rates are retained as research data, not converted to a fixed home-aquarium ration.
+- The 14 other species — *Oxystele impervia*, *O. tigrina*, *O. variegata*, *Gibbula multicolor*, *G. beckeri*, *G. capensis*, *G. cicer*, *G. zonata*, *Clanculus puniceus*, *C. miniatus*, *Bolma andersoni*, *B. bathyraphis*, *B. massieri* and *Turbo cidaris* — were reviewed for identity, size/distribution, habitat, feeding and reproduction. The evidence remains natural-history/taxonomic rather than a dependable long-term home-aquarium care protocol; they remain outside the active stocking catalogue.
+- Taxonomic caution: *Oxystele impervia* and *O. variegata* can be confused from shell colour alone; *Bolma bathyraphis* and *B. massieri* have deep-water records; no shallow reef care values were inferred for them.
+- No new identities or duplicates created; no images attached.
+- Full research: `research/catalogue/invertebrates/marine-mollusc-batch-103.md`.
