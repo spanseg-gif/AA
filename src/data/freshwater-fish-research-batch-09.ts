@@ -6,7 +6,7 @@ const profile = (id: string, data: Omit<Draft, 'id' | 'status'>): Draft => ({ id
 export const FRESHWATER_FISH_RESEARCH_BATCH_09: Record<string, Draft> = {
   'symphysodon-aequifasciatus': profile('symphysodon-aequifasciatus', {
     reviewedOn: '2026-12-31',
-    identification: 'Discus are South American freshwater cichlids in the genus Symphysodon (family Cichlidae). The aquarium trade includes wild-type fish, captive-bred species, interspecific hybrids and selected colour strains such as Pigeon Blood, Turquoise, Blue Diamond and Red Melon. Keep one Discus catalogue entry for the trade group; do not create separate species entries for colour strains. The existing species-level candidate Symphysodon aequifasciatus is not a safe identification for every trade discus. Taxonomic treatments of the genus are not fully uniform, so record a species only when its identity is supported.',
+    identification: 'Discus are South American freshwater cichlids in the genus Symphysodon (family Cichlidae). The aquarium trade includes wild-type fish, captive-bred species, interspecific hybrids and selected colour strains such as Pigeon Blood, Turquoise, Blue Diamond and Red Melon. Keep domestic colour strains under the appropriate species record rather than creating separate species entries. Create separate entries only for distinct, supported species such as Heckel Discus (Symphysodon discus); do not assign every trade discus to S. aequifasciatus. Taxonomic treatments of the genus are not fully uniform, so record a species only when its identity is supported.',
     adultSizeAndFootprint: 'Wild Symphysodon aequifasciatus is reported to about 14 cm standard length. Aquarium discus can reach around 20 cm across including body depth and fins, depending on strain and conditions. OATA advises allowing about 50 litres per adult and keeping at least five together; this gives about 250 litres as a practical starting volume for five adults, with a tall, wide footprint and more space preferred. Seriously Fish describes 120 × 45 × 45 cm (about 255 litres) as suitable for a few juveniles or a breeding pair. These are different stocking contexts, not interchangeable guarantees.',
     originAndHabitat: 'Native to the Amazon basin of South America. Wild populations occupy slow-moving tributaries, floodplain forest pools and sheltered deep water around submerged roots, woody debris and rocks. Wild populations and colour forms vary geographically; captive strains may have mixed or undocumented ancestry.',
     waterAndStability: 'Keep warm and stable: 26–30°C. For established tank-bred discus, OATA gives pH 6.0–7.5, GH 4–12 dGH and KH 3–10 dKH. Seriously Fish gives a softer 0–5 dGH range for S. aequifasciatus. Treat the difference as a real wild-type versus captive-line husbandry consideration, not a single universal target. Ask the breeder for the fish’s current water values and acclimate gradually; do not chase a pH number with abrupt chemical changes. TDS has no universal species-wide target established in this review. Ammonia and nitrite must remain at 0; keep nitrate low with regular partial water changes.',
@@ -25,6 +25,8 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_09: Record<string, Draft> = {
       'Image identity and reuse-rights review remains outstanding for the active Discus profile.'
     ],
     sources: [
+      { label: 'Tropical Fish & Aquariums — Discus: species and colour strains', url: 'https://tropicalfishandaquariums.com/discus/' },
+      { label: 'Tropical Fish & Aquariums — Cichlids overview', url: 'https://tropicalfishandaquariums.com/cichlids/' },
       { label: 'Seriously Fish — Symphysodon aequifasciatus', url: 'https://www.seriouslyfish.com/species/symphysodon-aequifasciatus/' },
       { label: 'OATA — How to look after discus', url: 'https://ornamentalfish.org/what-we-do/advice-information/care-sheets/caresheets-tropical-freshwater-fish/how-to-look-after-discus/' },
       { label: 'University of Florida IFAS — Candidate Species for Florida Aquaculture: Discus', url: 'https://ask.ifas.ufl.edu/publication/FA166' },
@@ -36,7 +38,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_09: Record<string, Draft> = {
     appliedResearchNotes: [
       { section: '1. Fish identification', notes: [
         'Common name: Discus. Scientific group: Symphysodon spp.; family Cichlidae. This is a freshwater South American cichlid.',
-        'Keep one Discus trade-group entry. Colour strains and trade names are not separate species. Do not assign every captive hybrid to Symphysodon aequifasciatus.'
+        'Domestic colour strains remain under the appropriate species record; do not create separate species entries for colour strains. Heckel Discus (Symphysodon discus) is a distinct species and now has its own record. Do not assign every captive hybrid to Symphysodon aequifasciatus.'
       ]},
       { section: '2. Physical characteristics', notes: [
         'Wild S. aequifasciatus is reported to about 14 cm standard length; aquarium discus may reach around 20 cm across including body depth and fins.',
