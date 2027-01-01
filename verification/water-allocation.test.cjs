@@ -494,3 +494,19 @@ test('Mixed-water gobies have species-specific primary homes and canonical Gobie
   assert.match(catalogue, /primaryWaterType = REGISTERED_FISH_PRIMARY_WATER_OVERRIDES\[entry\.id\]/);
   assert.match(catalogue, /resolveOrganismPath\('Fish', entry\.subcategory, entry\.waterTypes, primaryWaterType\)/);
 });
+
+
+test('New freshwater shrimp image candidates preserve exact and qualified taxon identity separately', () => {
+  const dennerli = imageCandidates['caridina-dennerli'];
+  assert.ok(dennerli?.imageUrl && dennerli.imageSourceUrl && dennerli.imageCredit && dennerli.imageLicense);
+  assert.equal(dennerli.imageMatchType, 'exact');
+  assert.equal(dennerli.imageTargetScientificName, 'Caridina dennerli');
+  assert.equal(dennerli.imageStatus, 'needs_review');
+
+  const babaulti = imageCandidates['caridina-babaulti'];
+  assert.ok(babaulti?.imageUrl && babaulti.imageSourceUrl && babaulti.imageCredit && babaulti.imageLicense);
+  assert.equal(babaulti.imageMatchType, 'lookalike');
+  assert.equal(babaulti.imageTargetId, 'caridina-babaulti');
+  assert.equal(babaulti.imageStatus, 'lookalike_authorised');
+  assert.match(babaulti.imageNotes, /Caridina cf\. babaulti/);
+});
