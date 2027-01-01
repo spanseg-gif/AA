@@ -16,7 +16,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_31: Record<string, FishResearchProfi
     dietAndHealth: "Omnivore leaning carnivore. Use a high-quality sinking cichlid pellet as the staple with varied frozen foods and occasional peas/vegetable matter. Feed juveniles 3–4 small meals and adults 1–2 meals daily, only what is eaten within about 2 minutes; avoid feeder fish and overfeeding.",
     lifespanGrowthSourcing: "TF&A reports 8–12 years, sometimes around 15. The kok (forehead hump), pearls and colour vary by strain; hormone-enhanced colour/kok products are not a substitute for sound genetics and husbandry.",
     breeding: "Some lines are fertile. Pairs substrate-spawn on a flat plate or stone and guard eggs/fry, but pair aggression is a major risk. TF&A reports hatching in about 48–72 hours and free-swimming fry 4–6 days later; a divider and separate fry plan are essential.",
-    communitySuitability: { verdict: "Not recommended", reason: "Best kept alone. It is highly aggressive and may attack tankmates; only very large specialist tanks with a spare separation tank are appropriate for any trial community." },
+    communitySuitability: { verdict: "No", reason: "Best kept alone. It is highly aggressive and may attack tankmates; only very large specialist tanks with a spare separation tank are appropriate for any trial community." },
     southAfricaLegal: "",
     unresolved: ["Exact parentage differs between lines and is not reliably published.", "Confirm adult size range for individual strain before attaching photos or stocking guidance."],
     sources: [
@@ -70,7 +70,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_31: Record<string, FishResearchProfi
     dietAndHealth: "Carnivore-leaning omnivore. Feed quality large cichlid pellets with suitable frozen meaty foods; avoid feeder fish. Feed once or twice daily in controlled portions and remove leftovers.",
     lifespanGrowthSourcing: "TF&A reports 10–15 years. Appearance varies with parent lines; verify the red head, yellow/orange flanks and greenish back before assigning the Macaw trade name.",
     breeding: "Hybrid fertility varies. Some may spawn and guard eggs, but parentage and offspring phenotype are not predictable; do not cross with pure species.",
-    communitySuitability: { verdict: "Not recommended", reason: "Best kept alone in a large specialist aquarium. It is aggressive and predatory; any tankmate trial needs a very large footprint and immediate separation option." },
+    communitySuitability: { verdict: "No", reason: "Best kept alone in a large specialist aquarium. It is aggressive and predatory; any tankmate trial needs a very large footprint and immediate separation option." },
     southAfricaLegal: "",
     unresolved: ["Confirm exact parentage and whether local trade fish match TF&A's described phenotype.", "Verify fertility and captive breeding details."],
     sources: [
