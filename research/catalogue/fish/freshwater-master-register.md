@@ -159,6 +159,14 @@ These are candidate names to investigate. Scientific names are provisional ident
 - Green terror — *Andinoacara rivulatus*
 - Lyretail checkerboard cichlid — *Dicrossus filamentosus*
 
+### Additional Apistogramma species
+- Borelli's Apisto — *Apistogramma borellii*
+- Macmaster's Dwarf Cichlid — *Apistogramma macmasteri* (A120; A121 red form is not a separate species)
+- Hongslo's Dwarf Cichlid — *Apistogramma hongsloi* (A110; record locality forms where known)
+- Inca Dwarf Cichlid — *Apistogramma baenschi* (A188)
+- Panda Apisto — *Apistogramma nijsseni* (A180)
+- Three-striped Apisto — *Apistogramma trifasciata* (A204; retain A205/A206 locality labels where known)
+
 ### Central American cichlids
 - Convict cichlid — *Amatitlania nigrofasciata*
 - Firemouth cichlid — *Thorichthys meeki*
