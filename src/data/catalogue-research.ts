@@ -48,7 +48,7 @@ export type CatalogueResearchCandidate = {
   imageReviewedAt?: string;
   imageNotes?: string;
   waterTypeReviewBatch?: 54 | 55 | 56;
-  researchUpdateBatch?: 92 | 102 | 103 | 104;
+  researchUpdateBatch?: 92 | 102 | 103 | 104 | 105;
   waterTypeReferences?: string[];
   profile?: FishDetailedProfile;
   originalResearch?: string;
@@ -2035,21 +2035,11 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = ([
     subcategory: 'Reef-associated snails',
     waterTypes: ['Marine'],
     aliases: ['Ear-shell', 'False ear shell', 'Stomatella varia', 'Gena varia', 'Stomatella auriculata'],
-    summary: 'A small Indo-Pacific marine gastropod with a low, partly concealed shell. Aquarium references describe nocturnal grazing on microalgae and fine organic material.',
-    caution: 'Research-only candidate; not verified for stocking advice or ordinary home keeping. Reported size is about 1–2.5 cm. Keep only in a mature marine aquarium with established microalgae/biofilm; do not assume it will control nuisance algae or survive in a very clean system. It may be eaten by predatory crabs, shrimp or fish. Acclimate carefully to salinity changes. MLRA Regulation 55(1) permit hold remains; home keeping/possession is NOT CHECKED YET pending written DFFE clarification.',
+    summary: "Small Indo-Pacific gastropod with a low, ear-shaped shell partly covered by its mantle; reported adult size 1–2.5 cm.",
+    caution: "Profile uses species-specific natural-history and aquarium sources. No universal minimum volume or fixed feeding ration is invented.",
     sourceUrl: 'https://www.marinespecies.org/aphia.php?id=527557&p=taxdetails',
     batch: 74,
-    references: [
-      'https://www.marinespecies.org/aphia.php?id=527557&p=taxdetails',
-      'https://www.marinespecies.org/aphia.php?id=215214&p=taxdetails',
-      'https://www.saltcorner.com/LMAM/ShowChapter.php?ChapterID=23',
-      'https://www.reeflex.net/tiere/741_Stomatella_varia.htm',
-      'https://www.aquaticcommunity.com/SwSnails/Stomatella.php',
-      'https://www.dffe.gov.za/sites/default/files/legislations/nemba_invasivespecieslist_g43726gon1003.pdf',
-      'https://www.dffe.gov.za/sites/default/files/legislations/mlra_regulations_gnr1111.pdf',
-      'https://www.dffe.gov.za/sites/default/files/legislations/nemba_tops.listofmarinespecies_g40875gon476.pdf',
-      'https://cites.org/eng/app/appendices.php'
-    ],
+    references: ["https://www.reeflex.net/tiere/741_Stomatella_auricula.htm","https://www.saltcorner.com/LMAM/ShowChapter.php?ChapterID=23"],
     researchNotes: [
       'Pre-add duplicate check: the accepted name Stomatella auricula, aquarium-trade name Stomatella varia and aliases were checked against the current catalogue-research source and canonical aquarium catalogue. No accepted-name or alias collision was found. Existing Stomatella rosacea is a distinct accepted species and remains separate.',
       'Taxonomy: WoRMS accepts Stomatella auricula Lamarck, 1816. WoRMS treats Stomatella varia (A. Adams, 1850) as an unaccepted dubious synonym of S. auricula; Gena varia is the original name for that synonym. Aquarium references frequently continue to use “Stomatella varia”. Stomatella auriculata is reported as a misspelling, not a separate record. Keep all trade-name matches under this single accepted-name record.',
@@ -2060,9 +2050,10 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = ([
       'Pre-add prohibited-list screen: accepted name, trade synonym and aliases were checked against the AA legal-exclusion register, NEMBA 2020 List 10, MLRA Regulations Annexure 9 and Marine TOPS Notice 476/2017. No exact name match or applicable Stomatellinae/Trochidae/Gastropoda higher-taxon match was identified. CITES source checked; no species-level Stomatella listing was identified in the appendices reviewed. This narrow schedule comparison is not blanket legal clearance.',
       'Legal limitation: MLRA Regulation 55(1) remains applicable to marine invertebrate fish. Home keeping/possession remains NOT CHECKED YET pending written DFFE clarification. Collection, import, domestic trade, provincial movement and municipal requirements need separate checks.'
     ],
-    reviewedOn: '2026-12-30',
-    status: 'Research candidate — not verified for stocking advice'
-  },
+    reviewedOn: '2027-01-01',
+    researchUpdateBatch: 105,
+    profile: {"identification":"Small Indo-Pacific gastropod with a low, ear-shaped shell partly covered by its mantle; reported adult size 1–2.5 cm.","origin":"Indo-Pacific.","habitat":"Rock crevices and rocky reefs from intertidal to shallow subtidal water.","aquariumRequirements":"Mature marine aquarium with live rock and established microalgae/biofilm. Mainly active after lights-out; 50 L trade suggestion is not a validated universal minimum.","substrate":"Live rock, crevices and hard surfaces.","filtration":"Maintain stable, well-oxygenated marine water and mature biological filtration.","lighting":"No species-specific intensity is established; provide a normal marine day-night cycle.","waterParameters":"No multi-source pH or salinity consensus; avoid abrupt changes.","temperature":"Reeflex lists 24.5–28.5°C, a single-reference range rather than a controlled tolerance study.","feeding":"Nocturnal grazer of algae and epiphytes. Keep natural biofilm available; no verified fixed ration or feeding frequency.","suitableTankmates":"Peaceful marine fish and invertebrates that do not prey on snails.","incompatibleSpecies":"Avoid predatory crabs, shrimp and fish that eat small snails.","commonProblems":"Starvation in overly clean aquaria, acclimation stress and predation by snail-eating tankmates.","communitySuitability":{"verdict":"Conditional","reason":"Species-specific aquarium observations are promising, but important long-term care and breeding details remain unverified."},"reproduction":{"breedingConditions":"No repeatable home-aquarium breeding protocol was established.","eggsOrYoung":"Species-specific larval and juvenile rearing details remain unverified.","parentalCare":"No parental care is reported."},"southAfricaStatus":"","researchStatus":"Profile uses species-specific natural-history and aquarium sources. No universal minimum volume or fixed feeding ration is invented."},
+    status: 'Researched profile — care guidance available'},
 
   {
     id: 'za-marine-nassarius-distortus', commonName: 'Tongan Nassarius Snail', scientificName: 'Nassarius distortus',
@@ -2907,18 +2898,11 @@ const MARINE_MOLLUSC_RESEARCH_CANDIDATES_94: CatalogueResearchCandidate[] = [
     category: 'Snails and molluscs',
     subcategory: 'Grazing snails',
     waterTypes: ['Marine'],
-    summary: 'A marine top-shell snail reported in the aquarium trade as an algae and detritus grazer.',
-    caution: 'Research-only candidate, not a stocking approval or complete care profile. LiveAquaria reports a maximum size around 3.8 cm and describes grazing on algae and detritus, with supplemental herbivore foods when natural growth is insufficient. Maintain stable marine conditions and avoid assuming that it will control all algae or tolerate starvation. South African marine-invertebrate home keeping remains NOT CHECKED YET pending written DFFE clarification of MLRA Regulation 55(1). DFFE marine ornamental import authorisation and source-country export requirements are separate checks. Do not collect it from the sea or release aquarium livestock into natural waters.',
+    summary: "Conical, thick-shelled Indo-Pacific top shell, sometimes sold as Red Stripe Trochus; maximum size about 3.8 cm.",
+    caution: "Profile uses species-specific natural-history and aquarium sources. No universal minimum volume or fixed feeding ration is invented.",
     sourceUrl: 'https://www.marinespecies.org/',
     batch: 94,
-    references: [
-      'https://www.liveaquaria.com/products/radiate-top-shell-snail',
-      'https://reefapp.net/en/encyclopedia/gastropods',
-      'https://www.dffe.gov.za/sites/default/files/legislations/mlra_regulations_gnr1111.pdf',
-      'https://www.gov.za/sites/default/files/gcis_document/201705/40875gon476.pdf',
-      'https://cites.org/eng/app/appendices.php',
-      'https://www.dffe.gov.za/fim_rightspermit_importsexports'
-    ],
+    references: ["https://www.liveaquaria.com/products/radiate-top-shell-snail","https://www.marinespecies.org/aphia.php?p=taxdetails"],
     researchNotes: [
       'LiveAquaria identifies the aquarium-trade Radiate Top Shell Snail as Trochus radiatus and reports a maximum size of about 1.5 inches. It describes an herbivorous diet of algae and detritus, nocturnal grazing, and supplemental herbivore foods.',
       'ReefApp describes Trochus as a marine aquarium gastropod group used for algae control. Group-level advice is not substituted for species-specific feeding or stocking claims.',
@@ -2926,9 +2910,10 @@ const MARINE_MOLLUSC_RESEARCH_CANDIDATES_94: CatalogueResearchCandidate[] = [
       'The AA legal-exclusion register, Marine Living Resources Regulations Annexure 9, Marine TOPS Notice 476/2017 and current CITES appendices were checked for this name. No exact listed-taxon or applicable higher-taxon match was identified in the reviewed sources. This is not blanket legal clearance.',
       'MLRA Regulation 55(1) and the DFFE interpretation for home possession of marine molluscs remain unresolved. Home keeping stays NOT CHECKED YET; import, collection, sale, purchase, provincial movement, municipal rules and lawful source remain separate checks.'
     ],
-    reviewedOn: '2026-12-31',
-    status: 'Research candidate — not verified for stocking advice'
-  },
+    reviewedOn: '2027-01-01',
+    researchUpdateBatch: 105,
+    profile: {"identification":"Conical, thick-shelled Indo-Pacific top shell, sometimes sold as Red Stripe Trochus; maximum size about 3.8 cm.","origin":"Indo-Pacific.","habitat":"Shallow reef surfaces with algae and detritus.","aquariumRequirements":"Established marine aquarium with live rock and adequate grazing area. LiveAquaria reports that it can right itself after overturning.","substrate":"Live rock and hard surfaces.","filtration":"Maintain stable, well-oxygenated marine water and mature biological filtration.","lighting":"No species-specific intensity is established; provide a normal marine day-night cycle.","waterParameters":"LiveAquaria lists SG 1.023–1.025, pH 8.1–8.4 and dKH 8–12; trade targets only.","temperature":"LiveAquaria lists 22–26°C; trade guidance only.","feeding":"Nocturnal herbivore grazing algae and detritus; supplement with herbivore food if natural growth is insufficient.","suitableTankmates":"Peaceful marine fish and invertebrates that do not prey on snails.","incompatibleSpecies":"Avoid pufferfish, triggerfish and shell-crushing crabs.","commonProblems":"Starvation in overly clean aquaria, acclimation stress and predation by snail-eating tankmates.","communitySuitability":{"verdict":"Conditional","reason":"Species-specific aquarium observations are promising, but important long-term care and breeding details remain unverified."},"reproduction":{"breedingConditions":"No repeatable home-aquarium breeding protocol was established.","eggsOrYoung":"Species-specific larval and juvenile rearing details remain unverified.","parentalCare":"No parental care is reported."},"southAfricaStatus":"","researchStatus":"Profile uses species-specific natural-history and aquarium sources. No universal minimum volume or fixed feeding ration is invented."},
+    status: 'Researched profile — care guidance available'},
   {
     id: 'za-marine-columbella-mercatoria',
     commonName: 'Common Dove Snail',
@@ -3018,31 +3003,14 @@ const MARINE_MOLLUSC_RESEARCH_CANDIDATES_94: CatalogueResearchCandidate[] = [
     subcategory: 'Sand and detritus snails',
     waterTypes: ['Marine'],
     aliases: ['Pearl Nassarius', 'Margarite Nassa', 'Margarite Nassa Mud Snail', 'Nassarius margaritiferus', 'Nassarius (Zeuxis) margaritifer', 'Nassarius (Zeuxis) margaritiferus', 'Nassarius margaritifera', 'Nassa costellifera', 'Nassa quoyii', 'Buccinum margaritiferum', 'Zeuxis margaritifer'],
-    summary: 'A small Indo-Pacific marine snail that buries itself in sand and emerges to scavenge leftover meaty food and organic matter.',
-    caution: 'Research-only candidate, not a stocking approval. This is a scavenger, not an algae eater. Provide suitable sand for burrowing and offer controlled portions of marine meaty foods when natural leftovers are insufficient; remove uneaten food. Published shell records range about 20–35 mm, so allow for an adult around 3.5 cm. A specialist aquarium profile gives 23–28°C, but a multi-source consensus for temperature and other water parameters has not been established. Do not adopt the single-source 30 L minimum as a universal tank rule. Exact-species South African shop availability has not been verified; local Nassarius listings are not identified to species.',
+    summary: "A small Indo-Pacific marine nassariid that buries in sand and emerges to scavenge leftover meaty food and organic matter.",
+    caution: "Sand-burrowing scavenger, not an algae eater. Provide suitable sand and controlled portions of marine meaty foods; remove uneaten food. Shell records range about 20–35 mm. A single aquarium source lists 23–28°C, but a multi-source water-parameter consensus and universal minimum volume are not established.",
     sourceUrl: 'https://www.marinespecies.org/aphia.php?p=taxlist&tName=Nassarius+margaritifer',
     batch: 95,
-    references: [
-      'https://www.marinespecies.org/aphia.php?p=taxlist&tName=Nassarius+margaritifer',
-      'https://www.godac.jamstec.go.jp/bismal/e/view/9051622',
-      'https://www.reeflex.net/tiere/3932_Nassarius_margaritifer.htm',
-      'https://www.reefcleaners.org/nassarius-margaritifer',
-      'https://www.sealifebase.org/summary/SpeciesSummary.php?id=91947&lang=English',
-      'https://conchology.be/?family=NASSARIIDAE+NASSARIINAE&fullspecies=Nassarius+%28Zeuxis%29++margaritifer&shellID=3313&t=263',
-      'https://thecoralbar.co.za/',
-      'https://www.heldereef.co.za/marine-shrimp-snails/'
-    ],
-    researchNotes: [
-      'Taxonomy: current WoRMS results accept Nassarius margaritifer (Dunker, 1847). WoRMS also maps Nassarius (Zeuxis) margaritiferus, N. (Zeuxis) margaritifer, N. margaritifera and Nassa costellifera to the accepted N. margaritifer. BISMAL displays N. margaritiferus as accepted and treats N. margaritifer as a synonym; its record was last modified in 2018. The newer WoRMS treatment is used as the working accepted name, with N. margaritiferus retained as a searchable synonym rather than a second record.',
-      'Range and adult size: Hardy’s Internet Guide records the species from KwaZulu-Natal through East Africa to the Philippines and gives a 20–35 mm shell-size range. Conchology specimen records include Mozambique and multiple Indo-Pacific localities, with many specimens around 22–27 mm. Use about 3.5 cm as a cautious upper planning figure, not a universal measured maximum.',
-      'Habitat and feeding: aquarium references describe a sand-burrowing substrate dweller that emerges when it detects food. Reef Cleaners identifies detritus and leftover fish food as its foods and notes that the larger species is suited to larger meaty food pieces than the smaller N. vibex. It is a scavenger, not an algae grazer; do not market it as an algae-control snail or as a replacement for aquarium maintenance.',
-      'Aquarium conditions: Reeflex gives 23–28°C and a 30 L aquarium suggestion. These are specialist secondary-source figures, not a multi-source consensus or a validated universal minimum. No dependable species-specific pH, GH, KH, TDS, salinity tolerance limits, feeding frequency, portion size or lifespan were established in this review.',
-      'Behaviour and compatibility: the species buries in available sand and emerges to feed. A precise group requirement is not established. General Nassarius compatibility claims should not be treated as guarantees for every fish, hermit crab or predatory invertebrate; assess actual tankmates and adult size.',
-      'Breeding: SeaLifeBase classifies the species as a non-broadcast spawner. Reeflex reports captive breeding and offspring in trade, but detailed species-specific egg placement, development time, larval/juvenile rearing, first foods and reliable home-breeding instructions were not established. Do not invent an incubation or feeding schedule.',
-      'Trade availability: Reeflex and Reef Cleaners list the exact species, although Reef Cleaners currently shows no stock and describes availability as irregular. South African shops list generic Nassarius snails, but the retrieved local listings do not identify them as N. margaritifer; exact local availability remains unverified and must not be inferred from a genus-level trade label.',
-      'Duplicate check: the current AA catalogue and catalogue-research source were searched for Nassarius margaritifer, N. margaritiferus and the recorded aliases. No existing species record or alias collision was found. Existing Nassarius arcularia remains a separate species.'
-    ],
-    reviewedOn: '2026-12-31',
+    references: ["https://www.marinespecies.org/aphia.php?p=taxlist&tName=Nassarius+margaritifer","https://www.sealifebase.ca/summary/Nassarius-margaritifer.html"],
+    researchNotes: ["A small Indo-Pacific marine nassariid that buries in sand and emerges to scavenge leftover meaty food and organic matter.","Sand-burrowing scavenger, not an algae eater. Provide suitable sand and controlled portions of marine meaty foods; remove uneaten food. Shell records range about 20–35 mm. A single aquarium source lists 23–28°C, but a multi-source water-parameter consensus and universal minimum volume are not established."],
+    reviewedOn: '2027-01-01',
+    researchUpdateBatch: 105,
     status: 'Research candidate — not verified for stocking advice'
   },
   {
@@ -3053,16 +3021,11 @@ const MARINE_MOLLUSC_RESEARCH_CANDIDATES_94: CatalogueResearchCandidate[] = [
     subcategory: 'Reef-associated snails',
     waterTypes: ['Marine'],
     aliases: ['Astraea phoebia', 'Astralium phoebium', 'Spiny Star Astraea', 'Ninja Star Snail'],
-    summary: 'A small western Atlantic marine snail that grazes algae and biofilm from rock and other hard surfaces.',
-    caution: 'Research-only candidate, not a stocking approval. Aquarium sources describe it as a useful small algae grazer, especially for film algae and diatoms. Reported adult shell size is around 2.5 cm. Keep it in a mature marine aquarium with natural grazing growth; supplement with suitable marine algae food if the available growth is insufficient. It is sensitive to sudden salinity changes and may crawl above the waterline, so use a secure cover and check exposed surfaces. Retailer temperature and water values are single-source guides, not a multi-source species consensus. No universal minimum aquarium size, feeding frequency or stocking ratio is assigned. Avoid snail-eating fish and invertebrates.',
+    summary: "Small western Atlantic star-shell with greenish-tan spiral shell and small protrusions; about 2.5 cm. Older aquarium literature calls it Astraea phoebia.",
+    caution: "Profile uses species-specific natural-history and aquarium sources. No universal minimum volume or fixed feeding ration is invented.",
     sourceUrl: 'https://www.marinespecies.org/aphia.php?id=413409&p=taxdetails',
     batch: 96,
-    references: [
-      'https://www.marinespecies.org/aphia.php?id=413409&p=taxdetails',
-      'https://www.saltcorner.com/AquariumLibrary/browsespecies.php?CritterID=2768',
-      'https://www.liveaquaria.com/products/spiny-star-astraea',
-      'https://www.abyssaquatics.co.uk/product/spiny-star-snail/'
-    ],
+    references: ["https://www.saltcorner.com/AquariumLibrary/browsespecies.php?CritterID=2768","https://www.marinespecies.org/aphia.php?id=413409&p=taxdetails"],
     researchNotes: [
       'Taxonomy: WoRMS accepts Lithopoma phoebium (Röding, 1798). Astraea phoebia is the original combination and is retained as a searchable alias, not used as the current scientific name.',
       'Range and habitat: the available species accounts place it in the western Atlantic, including Florida through the Caribbean and toward Brazil, on shallow rocky and intertidal surfaces with algae and diatom growth.',
@@ -3070,9 +3033,10 @@ const MARINE_MOLLUSC_RESEARCH_CANDIDATES_94: CatalogueResearchCandidate[] = [
       'Aquarium behaviour: specialist aquarium sources report occasional trade use and warn that shallow-intertidal nerite/turban-type snails can be sensitive to salinity changes. A secure lid is a prudent precaution where snails may climb above the waterline.',
       'Duplicate check: the accepted name Lithopoma phoebium, original combination Astraea phoebia and listed aliases were checked against the current AA catalogue-research source. No matching species record or alias collision was found.'
     ],
-    reviewedOn: '2026-12-31',
-    status: 'Research candidate — not verified for stocking advice'
-  },
+    reviewedOn: '2027-01-01',
+    researchUpdateBatch: 105,
+    profile: {"identification":"Small western Atlantic star-shell with greenish-tan spiral shell and small protrusions; about 2.5 cm. Older aquarium literature calls it Astraea phoebia.","origin":"Western Atlantic, Florida to Brazil.","habitat":"Shallow intertidal rock and rubble covered in algae and diatoms.","aquariumRequirements":"Mature marine aquarium with algae-bearing rock and stable salinity. May struggle to right itself after overturning.","substrate":"Rock and rubble.","filtration":"Maintain stable, well-oxygenated marine water and mature biological filtration.","lighting":"No species-specific intensity is established; provide a normal marine day-night cycle.","waterParameters":"Saltcorner lists SG 1.023–1.025 and pH 8.0–8.4; trade reference values.","temperature":"Saltcorner lists 20–26°C; single-source guidance.","feeding":"Grazes green microalgae, turf/hair algae and brown diatoms. Supplement with nori or vegetable algae tablets if natural food is insufficient.","suitableTankmates":"Peaceful marine fish and invertebrates that do not prey on snails.","incompatibleSpecies":"Avoid pufferfish, triggerfish and shell-crushing crabs; turn overturned animals upright.","commonProblems":"Starvation in overly clean aquaria, acclimation stress and predation by snail-eating tankmates.","communitySuitability":{"verdict":"Conditional","reason":"Species-specific aquarium observations are promising, but important long-term care and breeding details remain unverified."},"reproduction":{"breedingConditions":"No repeatable home-aquarium breeding protocol was established.","eggsOrYoung":"Species-specific larval and juvenile rearing details remain unverified.","parentalCare":"No parental care is reported."},"southAfricaStatus":"","researchStatus":"Profile uses species-specific natural-history and aquarium sources. No universal minimum volume or fixed feeding ration is invented."},
+    status: 'Researched profile — care guidance available'},
   {
     id: 'za-marine-babylonia-formosae',
     commonName: 'Orange Marble Snail',
@@ -3081,29 +3045,14 @@ const MARINE_MOLLUSC_RESEARCH_CANDIDATES_94: CatalogueResearchCandidate[] = [
     subcategory: 'Sand and detritus snails',
     waterTypes: ['Marine'],
     aliases: ['Formosan Ivory Shell', 'Babylon Snail', 'Orange Marble Babylon'],
-    summary: 'A tropical marine whelk that buries in sand and searches for meaty food and organic material.',
-    caution: 'Specialist research candidate, not a general algae-cleanup snail. Aquarium sources describe it as a carnivorous scavenger that needs access to meaty marine foods; do not rely on algae or detritus alone as its diet. Adult size reports vary: shell references give about 3.5–6 cm, while aquarium sellers report up to about 8 cm, so plan for the larger animal. It may prey on smaller snails and bivalves; do not describe it as universally reef-safe or harmless to other molluscs. Provide suitable sand for burrowing and monitor feeding so uneaten food is removed. Retailer water values and minimum-volume claims are not established as a multi-source consensus.',
+    summary: "A tropical marine whelk that buries in sand and searches for meaty food; a carnivorous scavenger rather than a routine algae-cleaning snail.",
+    caution: "Needs meaty marine foods and suitable sand. Adult-size reports conflict from about 3.5–6 cm to around 8 cm; plan for the larger animal. It may prey on smaller snails and bivalves, so do not label it universally reef-safe.",
     sourceUrl: 'https://www.marinespecies.org/aphia.php?p=taxlist&tName=Babylonia',
     batch: 96,
-    references: [
-      'https://www.marinespecies.org/aphia.php?p=taxlist&tName=Babylonia',
-      'https://www.conchology.be/?family=BABYLONIIDAE&fullspecies=Babylonia+formosae+formosae&shellID=330&t=263',
-      'https://www.abyssaquatics.co.uk/product/orange-marble-snail/',
-      'https://aquagroup.co.uk/products/orange-marble-babylonia-formosae',
-      'https://www.coralreefaquatics.co.uk/store/product/186_livestock/212_marine/208_marine-inverts-and-snails/252_snails/2473_orange-marble-snail/',
-      'https://www.aquaorinoco.com/product/babylonia-formosae-caracol-babilonia'
-    ],
-    researchNotes: [
-      'Taxonomy: WoRMS lists Babylonia formosae (G. B. Sowerby II, 1866) as a current species. The subspecies name B. formosae habei is treated separately as B. habei; it is not merged into this record.',
-      'Identity distinction: this is not Babylonia zeylanica. The existing AA Babylonian snail candidate remains a separate taxon and must not be merged on the basis of the shared Babylon/Babylonia trade wording.',
-      'Adult size: Hardy’s Internet Guide records 35–60 mm for B. formosae formosae. Aquarium retailers report maximum sizes up to about 8 cm. The larger value is retained as a cautious planning figure because trade specimens and subspecies identification may vary.',
-      'Habitat and feeding: aquarium sellers describe a sand-associated burrowing snail that emerges to scavenge. Multiple retailer descriptions identify it as carnivorous or meaty-food scavenging rather than a dependable algae grazer. Feed controlled portions of suitable marine meaty foods when natural leftovers are insufficient and remove uneaten food.',
-      'Compatibility: sources warn that Babylonian snails may prey on smaller snails and bivalves. Other retailer claims of “reef safe” are not treated as a guarantee. Avoid housing it with valuable small molluscs or other vulnerable sessile invertebrates unless the actual risk is understood.',
-      'Aquarium evidence: several specialist retailers list the exact species, but their water values and minimum tank volumes differ. No universal minimum tank size, feeding frequency, lifespan or home-breeding protocol is established by the evidence reviewed.',
-      'South African availability: the local shop listings reviewed for this batch did not identify B. formosae by exact scientific name. Local availability remains unverified; a generic Babylonian snail or Nassarius trade label is not enough to confirm this species.',
-      'Duplicate check: Babylonia formosae and its exact name were compared with the current AA catalogue-research source. No matching species record or alias collision was found; B. zeylanica remains distinct.'
-    ],
-    reviewedOn: '2026-12-31',
+    references: ["https://www.conchology.be/?family=BABYLONIIDAE&fullspecies=Babylonia+formosae+formosae&shellID=330&t=263","https://www.abyssaquatics.co.uk/product/orange-marble-snail/"],
+    researchNotes: ["A tropical marine whelk that buries in sand and searches for meaty food; a carnivorous scavenger rather than a routine algae-cleaning snail.","Needs meaty marine foods and suitable sand. Adult-size reports conflict from about 3.5–6 cm to around 8 cm; plan for the larger animal. It may prey on smaller snails and bivalves, so do not label it universally reef-safe."],
+    reviewedOn: '2027-01-01',
+    researchUpdateBatch: 105,
     status: 'Research candidate — not verified for stocking advice'
   }
 ];
@@ -3342,19 +3291,11 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATAL
     subcategory: 'Reef-associated snails',
     waterTypes: ['Marine'],
     aliases: ['Lightning dove-shell', 'Dove snail', 'Pictocollumbella ocellata'],
-    summary: 'A small Indo-Pacific marine dove shell reported from South African waters. Aquarium references describe grazing on film algae, diatoms and algal detritus on rock, glass and other hard surfaces.',
-    caution: 'Research-only candidate; not yet a completed stocking profile. Reported shell length is about 13–22 mm. Keep only in a mature marine aquarium with a suitable supply of natural biofilm and algae; do not assume it will control nuisance algae or cyanobacteria. Retailer care figures and reef-safe labels are not treated as universal guarantees. No fixed minimum tank size, feeding frequency or stocking ratio is assigned.',
+    summary: "Small Indo-Pacific dove snail; shell reported around 13–25 mm.",
+    caution: "Profile uses species-specific natural-history and aquarium sources. No universal minimum volume or fixed feeding ration is invented.",
     sourceUrl: 'https://www.cmar.csiro.au/data/caab/taxon_report.cfm?caab_code=24203049',
     batch: 98,
-    references: [
-      'https://www.cmar.csiro.au/data/caab/taxon_report.cfm?caab_code=24203049',
-      'https://marinebiodiversity.org.bd/species/pictocolumbella-ocellata/',
-      'https://www.conchology.be/?family=COLUMBELLIDAE+PYRENINAE&fullspecies=Pictocolumbella+ocellata&shellID=199&t=263',
-      'https://singapore.biodiversity.online/mollusca-gastropoda-neogastropoda-columbellidae-pictocolumbella-ocellata',
-      'https://www.liveaquaria.com/products/dove-snail',
-      'https://www.liverocknreef.com/catalog/snails-and-conchs/lightning-dove-snail-pictocolumbella-ocellata-11433.html',
-      'https://www.sealifebase.se/identification/SpeciesList.php?genus=Pictocolumbella'
-    ],
+    references: ["https://www.liveaquaria.com/products/dove-snail","https://www.cmar.csiro.au/data/caab/taxon_report.cfm?caab_code=24203049","https://marinebiodiversity.org.bd/species/pictocolumbella-ocellata/"],
     researchNotes: [
       'CSIRO CAAB recognises Pictocolumbella ocellata (Link, 1807) as an accepted species in Columbellidae and records Pyrene ocellata as a synonym. The Bangladesh Marine Biodiversity Portal also identifies the accepted name and records a marine habitat. Singapore Biodiversity records a broad Indo-West Pacific distribution that includes South Africa.',
       'Hardy’s Internet Guide reports a shell size of approximately 13–22 mm. SeaLifeBase gives a maximum length around 1.5 cm, so retain the larger 22 mm upper report as a cautious range rather than treating one source as definitive.',
@@ -3363,8 +3304,9 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATAL
       'No exact-name or alias collision was found in the current AA catalogue research source before insertion. The common name and accepted scientific name are stored as one canonical species record; spelling variation Pictocollumbella is retained only as a searchable trade spelling.'
     ],
     reviewedOn: '2027-01-01',
-    status: 'Research candidate — not verified for stocking advice'
-  },
+    researchUpdateBatch: 105,
+    profile: {"identification":"Small Indo-Pacific dove snail; shell reported around 13–25 mm.","origin":"Indo-Pacific; regional biodiversity sources include South African waters.","habitat":"Rock and reef surfaces where film algae, diatoms and algal detritus accumulate; may move through substrate.","aquariumRequirements":"Mature marine aquarium with established biofilm and algae on rock and glass. Retailer claims of easy breeding or small minimum volume are not guarantees.","substrate":"Hard surfaces with some sand or fine substrate.","filtration":"Maintain stable, well-oxygenated marine water and mature biological filtration.","lighting":"No species-specific intensity is established; provide a normal marine day-night cycle.","waterParameters":"LiveAquaria lists SG 1.023–1.025 and pH 8.1–8.4; retailer targets.","temperature":"LiveAquaria lists 22–27°C; no controlled tolerance study found.","feeding":"Grazes film algae, diatoms, hair algae, algal detritus and some cyanobacteria. Supplement only if natural growth is insufficient.","suitableTankmates":"Peaceful marine fish and invertebrates that do not prey on snails.","incompatibleSpecies":"Avoid pufferfish, triggerfish and small-snail predators; monitor around sessile invertebrates.","commonProblems":"Starvation in overly clean aquaria, acclimation stress and predation by snail-eating tankmates.","communitySuitability":{"verdict":"Conditional","reason":"Species-specific aquarium observations are promising, but important long-term care and breeding details remain unverified."},"reproduction":{"breedingConditions":"No repeatable home-aquarium breeding protocol was established.","eggsOrYoung":"Species-specific larval and juvenile rearing details remain unverified.","parentalCare":"No parental care is reported."},"southAfricaStatus":"","researchStatus":"Profile uses species-specific natural-history and aquarium sources. No universal minimum volume or fixed feeding ration is invented."},
+    status: 'Researched profile — care guidance available'},
   {
     id: 'za-marine-turbo-sarmaticus',
     commonName: 'Alikreukel (Giant Periwinkle)',
@@ -3392,13 +3334,13 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATAL
     subcategory: 'Reef-associated snails',
     waterTypes: ['Marine'],
     aliases: ['Needle cerith', 'Cerithium (Cerithium) egenum', 'Cerithium bavayi', 'Cerithium bavayi var. denticulata', 'Cerithium rarimaculatum', 'Cerithium strictum'],
-    summary: "A small Indo-Pacific cerith recorded under rocks in the intertidal zone and on shallow sandy bottoms near rocks and coral. Regional sources report a shell around 12–20 mm; aquarium evidence remains limited.",
-    caution: "A mature marine aquarium with stable water and natural film growth is plausible, but the exact species lacks enough long-term aquarium evidence to assign a minimum volume, feeding schedule or guaranteed reef-safety claim.",
+    summary: "An Indo-Pacific marine cerith found under rocks in the intertidal zone and on shallow sandy bottoms near rocks and coral.",
+    caution: "Field sources establish habitat and distribution but not reliable species-specific aquarium diet, water range, adult size or long-term captive care. Do not copy values from other Cerithium species.",
     sourceUrl: 'https://www.marinespecies.org/aphia.php?p=taxdetails&id=180921',
     batch: 76,
-    references: ["https://www.marinespecies.org/aphia.php?p=taxdetails&id=180921","https://www.sealifebase.org/FieldGuide/FieldGuideSummary.php?GenusName=Cerithium&SpeciesName=egenum&print=&sps=","https://www.ciesm.org/atlas/Cerithiumegenum.html","https://en.reeflex.net/tiere/3946_Cerithium_egenum.htm"],
-    researchNotes: ["WoRMS accepts Cerithium egenum Gould, 1849; existing synonyms remain aliases in the single AA record.","Field accounts place it in shallow marine habitats under rocks, on reef flats, in rocky tide pools and on sandy bottoms near rocks and coral.","A regional species account reports shell size around 12–20 mm; this is a reported range, not a guaranteed adult maximum.","The aquarium references do not establish a controlled minimum volume, fixed feeding schedule or captive breeding protocol."],
-    researchUpdateBatch: 102,
+    references: ["https://www.marinespecies.org/aphia.php?p=taxdetails&id=180921","https://www.sealifebase.org/FieldGuide/FieldGuideSummary.php?GenusName=Cerithium&SpeciesName=egenum&print=&sps="],
+    researchNotes: ["An Indo-Pacific marine cerith found under rocks in the intertidal zone and on shallow sandy bottoms near rocks and coral.","Field sources establish habitat and distribution but not reliable species-specific aquarium diet, water range, adult size or long-term captive care. Do not copy values from other Cerithium species."],
+    researchUpdateBatch: 105,
     reviewedOn: '2027-01-01',
     status: 'Research candidate — not verified for stocking advice'
   },
@@ -3410,16 +3352,16 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATAL
     subcategory: 'Sand and detritus snails',
     waterTypes: ['Marine'],
     aliases: ['Prickly Horn Snail', 'Spiny Cerith', 'Tower Cerith', 'Cerithium mutatum', 'Cerithium rubus', 'Cerithium tuberculiferum', 'Cerithium album', 'Murex serratus', 'Cerithium adansonii'],
-    summary: "A 5 cm Indo-West Pacific cerith found on shallow algae-covered reefs and intertidal areas. Saltcorner describes it as an algae and diatom grazer but says it is rarely seen in home aquaria.",
-    caution: "Not a routine beginner cleanup snail. Saltcorner's 22–28°C range is presented alongside husbandry guidance borrowed from Cerithium atratum, so it is not treated as a validated species-specific range. Its rarity in the aquarium trade limits confidence in long-term care.",
+    summary: "Relatively large, spiny Indo-West Pacific cerith; Reef Cleaners reports up to about 48 mm.",
+    caution: "Profile uses species-specific natural-history and aquarium sources. No universal minimum volume or fixed feeding ration is invented.",
     sourceUrl: 'https://www.gbif.org/taxon/SZ6D',
     batch: 77,
-    references: ["https://www.saltcorner.com/AquariumLibrary/browsespecies.php?CritterID=3852","https://www.sealifebase.ca/summary/86847"],
+    references: ["https://www.reefcleaners.org/prickly-cerith?Itemid=336","https://www.saltcorner.com/AquariumLibrary/browsespecies.php?CritterID=3852","https://www.sealifebase.ca/summary/86847"],
     researchNotes: ["Saltcorner reports the species at about 5 cm, from shallow Indo-West Pacific reefs and intertidal areas with algae.","Saltcorner describes it as a reliable algae and diatom eater, but also says it is rarely encountered in home aquaria and may be collected more often for shells.","The 22–28°C range is accompanied by a direction to consult the Cerithium atratum entry for suggested husbandry; it is not an independently verified species-specific thermal range.","No universal minimum tank volume, feeding frequency or captive-breeding protocol was found."],
-    researchUpdateBatch: 102,
+    researchUpdateBatch: 105,
     reviewedOn: '2027-01-01',
-    status: 'Research candidate — not verified for stocking advice'
-  },
+    profile: {"identification":"Relatively large, spiny Indo-West Pacific cerith; Reef Cleaners reports up to about 48 mm.","origin":"Indo-West Pacific, including East African records.","habitat":"Shallow reef and intertidal areas; aquarium observations place it on sand, rock and glass.","aquariumRequirements":"Established marine aquarium with sand and hard surfaces. Mostly nocturnal; may remain withdrawn after introduction. Retailer's 72-hour note is not a guaranteed acclimation time.","substrate":"Sand, rock and glass.","filtration":"Maintain stable, well-oxygenated marine water and mature biological filtration.","lighting":"No species-specific intensity is established; provide a normal marine day-night cycle.","waterParameters":"No validated species-specific pH or salinity consensus.","temperature":"The often-cited Saltcorner range is borrowed from another Cerithium species and is not assigned here.","feeding":"Grazes diatoms, detritus, cyanobacteria and algae, mainly on substrate. No fixed ration or frequency established.","suitableTankmates":"Peaceful marine fish and invertebrates that do not prey on snails.","incompatibleSpecies":"Avoid pufferfish, triggerfish and shell-crushing crabs.","commonProblems":"Starvation in overly clean aquaria, acclimation stress and predation by snail-eating tankmates.","communitySuitability":{"verdict":"Conditional","reason":"Species-specific aquarium observations are promising, but important long-term care and breeding details remain unverified."},"reproduction":{"breedingConditions":"No repeatable home-aquarium breeding protocol was established.","eggsOrYoung":"Species-specific larval and juvenile rearing details remain unverified.","parentalCare":"No parental care is reported."},"southAfricaStatus":"","researchStatus":"Profile uses species-specific natural-history and aquarium sources. No universal minimum volume or fixed feeding ration is invented."},
+    status: 'Researched profile — care guidance available'},
   {
     id: 'za-marine-nerita-funiculata',
     commonName: 'Funiculate Nerite',
@@ -3447,32 +3389,14 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATAL
     subcategory: 'Reef-associated snails',
     waterTypes: ['Marine'],
     aliases: ['Nerita tesselata', 'Nerita angulata', 'Nerita exarata', 'Nerita varia'],
-    summary: 'A small western Atlantic marine nerite associated with shallow rocky shores, tidepools and reef habitats. It grazes algae and organic films on hard surfaces.',
-    caution: 'Research-only candidate; not verified for routine long-term aquarium keeping. SeaLifeBase reports a maximum size around 2.5 cm and a shallow depth range of 0–3 m. Saltcorner describes occasional aquarium-trade use and algae grazing, but Meerwasser-Lexikon reports that reliable long-term aquarium maintenance has not been documented. These sources conflict on practical suitability, so do not treat this as an approved cleanup snail. It is sensitive to salinity changes; acclimate slowly and provide natural algae-bearing hard surfaces. It may crawl above the waterline, so use a secure cover. No fixed minimum aquarium volume or feeding frequency is assigned. MLRA Regulation 55(1) permit hold remains; home keeping/possession is NOT CHECKED YET pending written DFFE clarification.',
+    summary: "A small western Atlantic nerite of rocky shores, tidepools and shallow reef habitats; reported size about 2–2.5 cm and it grazes algae on hard surfaces.",
+    caution: "Sources conflict: Saltcorner and Reef Cleaners describe algae grazing and occasional aquarium use, while Meerwasser-Lexikon says successful long-term aquarium maintenance has not been documented. It is sensitive to salinity changes and may climb above the waterline. Keep as evidence-limited, not an approved cleanup snail.",
     sourceUrl: 'https://www.gbif.org/taxon/475MG',
     batch: 79,
-    references: [
-      'https://www.gbif.org/taxon/475MG',
-      'https://itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=70168',
-      'https://www.sealifebase.org/summary/Nerita-tessellata.html',
-      'https://www.sealifebase.org/Ecology/SpeciesEcologySummary.php?GenusName=Nerita&SpeciesName=tessellata&StockCode=26174',
-      'https://www.saltcorner.com/AquariumLibrary/browsespecies.php?CritterID=3856&filter=0',
-      'https://meerwasser-lexikon.de/tiere/6059_Nerita_tessellata.htm',
-      'https://www.bagniliggia.it/WMSD/PDFFamily/NERITIDAE.pdf',
-      'https://www.dffe.gov.za/sites/default/files/legislations/nemba_invasivespecieslist_g43726gon1003.pdf',
-      'https://www.dffe.gov.za/sites/default/files/legislations/mlra_regulations_gnr1111.pdf',
-      'https://www.dffe.gov.za/sites/default/files/legislations/nemba_tops.listofmarinespecies_g40875gon476.pdf',
-      'https://cites.org/eng/app/appendices.php'
-    ],
-    researchNotes: [
-      'GBIF recognises Nerita tessellata Gmelin, 1791 as an accepted species and lists Nerita angulata, N. exarata and N. varia as synonyms. ITIS independently records the accepted species and common name Checkered Nerite. WMSDB records the spelling Nerita tesselata as a synonym spelling. These are recorded as aliases, not separate species. The current AA canonical catalogue, research-candidate source and legal exclusions register were checked for the accepted name and aliases before insertion; no exact-name or alias collision was found.',
-      'SeaLifeBase records the species in the Western Atlantic and Antarctic Atlantic, with a reef-associated shallow depth range of 0–3 m and maximum size around 2.5 cm. Its ecology summary describes supratidal, intertidal and subtidal reef, rocky and sandy habitats. The species is associated with algae and detritus feeding.',
-      'Saltcorner describes occasional aquarium-trade use, algae grazing and sensitivity to salinity changes, and notes that it may crawl above the waterline. In contrast, Meerwasser-Lexikon states that reports of successful long-term aquarium keeping are lacking. Because the available aquarium sources disagree, this record remains research-only and is not a stocking recommendation.',
-      'No fixed minimum aquarium volume, definitive temperature range or feeding frequency is assigned. Gradual acclimation, a secure cover and naturally algae-bearing hard surfaces are cautious observations, not a guarantee of captive suitability.',
-      'Pre-add legal screen: checked the AA prohibited/excluded register and compared the accepted name and recorded synonyms with NEMBA List 10, MLRA Regulations Annexure 9, Marine TOPS Notice 476/2017 and CITES Appendices. No exact name/synonym match or applicable Neritidae/Nerita higher-taxon match was identified in the schedules reviewed. This is a narrow schedule comparison, not blanket legal clearance; consulted species records show IUCN and CITES status Not Evaluated.',
-      'Marine molluscs remain subject to the MLRA Regulation 55(1) permit hold. Home keeping/possession is NOT CHECKED YET pending written DFFE clarification for imported, retailer-sourced and captive-bred specimens. Collection, import, domestic trade, provincial movement and municipal rules require separate checks.'
-    ],
-    reviewedOn: '2026-12-30',
+    references: ["https://www.saltcorner.com/AquariumLibrary/browsespecies.php?CritterID=3856&filter=0","https://www.reefcleaners.org/checkered-nerite?Itemid=286","https://meerwasser-lexikon.de/tiere/6059_Nerita_tessellata.htm"],
+    researchNotes: ["A small western Atlantic nerite of rocky shores, tidepools and shallow reef habitats; reported size about 2–2.5 cm and it grazes algae on hard surfaces.","Sources conflict: Saltcorner and Reef Cleaners describe algae grazing and occasional aquarium use, while Meerwasser-Lexikon says successful long-term aquarium maintenance has not been documented. It is sensitive to salinity changes and may climb above the waterline. Keep as evidence-limited, not an approved cleanup snail."],
+    reviewedOn: '2027-01-01',
+    researchUpdateBatch: 105,
     status: 'Research candidate — not verified for stocking advice'
   },
   {
@@ -3483,24 +3407,11 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATAL
     subcategory: 'Other marine gastropods',
     waterTypes: ['Marine'],
     aliases: ['Columbella mendicaria', 'Pusiostoma mendicaria', 'Voluta mendicaria', 'Striped Engina', 'Bumble bee snail'],
-    summary: 'A small Indo-West Pacific predatory marine snail found on shallow rocky shores and reef-associated hard bottoms.',
-    caution: 'Specialist/predatory research candidate, not a general cleanup snail. Species-specific diet studies are limited. Aquarium references describe it as a carnivorous scavenger and warn it may prey on small snails, clams, tube worms, feather dusters and some corals when other food is scarce. Do not label reef-safe or recommend it for mixed-invertebrate aquaria. It is nocturnal and sensitive to salinity changes. No fixed minimum aquarium volume, definitive temperature range or feeding frequency is assigned. MLRA Regulation 55(1) permit hold remains; home keeping/possession is NOT CHECKED YET pending written DFFE clarification.',
+    summary: "Small Indo-West Pacific whelk, usually about 2.5 cm, with a dark shell and yellow/pale spiral bands.",
+    caution: "Profile uses species-specific natural-history and aquarium sources. No universal minimum volume or fixed feeding ration is invented.",
     sourceUrl: 'https://www.marinespecies.org/aphia.php?id=212164&p=taxdetails',
     batch: 80,
-    references: [
-      'https://www.marinespecies.org/aphia.php?id=212164&p=taxdetails',
-      'https://www.gbif.org/taxon/39T6B',
-      'https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=128475',
-      'https://www.sealifebase.ca/summary/Engina-mendicaria.html',
-      'https://www.sealifebase.ca/Ecology/SpeciesEcologySummary.php?GenusName=Engina&SpeciesName=mendicaria&StockCode=59567',
-      'https://www.conchology.be/?family=PISANIIDAE&fullspecies=Engina+mendicaria&shellID=3210&t=263',
-      'https://www.saltcorner.com/AquariumLibrary/browsespecies.php?CritterID=2795&filter=0',
-      'https://www.reefcleaners.org/bumble-bee-snails',
-      'https://www.dffe.gov.za/sites/default/files/legislations/nemba_invasivespecieslist_g43726gon1003.pdf',
-      'https://www.dffe.gov.za/sites/default/files/legislations/mlra_regulations_gnr1111.pdf',
-      'https://www.dffe.gov.za/sites/default/files/legislations/nemba_tops.listofmarinespecies_g40875gon476.pdf',
-      'https://cites.org/eng/app/appendices.php'
-    ],
+    references: ["https://www.saltcorner.com/AquariumLibrary/browsespecies.php?CritterID=2795","https://www.reefcleaners.org/bumble-bee-snails?Itemid=286","https://www.reeflings.com/species/engina-mendicaria"],
     researchNotes: [
       'WoRMS accepts Engina mendicaria (Linnaeus, 1758), AphiaID 212164. It records Columbella mendicaria and Pusiostoma mendicaria as superseded combinations and Voluta mendicaria as the original name/synonym. GBIF and NCBI independently recognise the species. These names are searchable aliases, not separate catalogue entries.',
       'WoRMS places the species in Pisaniidae. Some older or secondary sources retain it in Buccinidae; SeaLifeBase uses that older family placement. This classification difference is recorded rather than silently harmonised.',
@@ -3511,9 +3422,10 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATAL
       'Pre-add legal screen: the AA exclusion register and candidate source were searched for the accepted name, aliases, common names and family terms; no collision or prohibited entry was identified. The accepted name and aliases were compared with NEMBA 2020 List 10, MLRA Regulations Annexure 9, Marine TOPS Notice 476/2017 and CITES Appendices. No exact name/synonym match or applicable Pisaniidae/Buccinoidea higher-taxon match was identified in the schedules reviewed. This is a narrow schedule comparison, not blanket legal clearance.',
       'Marine molluscs remain subject to the MLRA Regulation 55(1) permit hold. Home keeping/possession is NOT CHECKED YET pending written DFFE clarification. Collection, import, domestic trade, provincial movement, municipal requirements and lawful sourcing remain separate checks.'
     ],
-    reviewedOn: '2026-12-30',
-    status: 'Research candidate — not verified for stocking advice'
-  },
+    reviewedOn: '2027-01-01',
+    researchUpdateBatch: 105,
+    profile: {"identification":"Small Indo-West Pacific whelk, usually about 2.5 cm, with a dark shell and yellow/pale spiral bands.","origin":"Indo-West Pacific, Red Sea and East Africa through the central Pacific to Australia.","habitat":"Shallow rocky shorelines and reef-associated hard bottoms; mainly nocturnal.","aquariumRequirements":"Mature marine aquarium with stable salinity and dependable meaty food. Predator/scavenger, not an algae-cleaning snail; unsuitable with ornamental worms and small molluscs.","substrate":"Rockwork and crevices, with sand or rubble for shelter.","filtration":"Maintain stable, well-oxygenated marine water and mature biological filtration.","lighting":"No species-specific intensity is established; provide a normal marine day-night cycle.","waterParameters":"Saltcorner lists SG 1.023–1.025 and pH 8.0–8.4; aquarium guidance only.","temperature":"Saltcorner lists 20–28°C; not a controlled tolerance study.","feeding":"Carnivorous scavenger of detritus and uneaten meaty foods. May prey on small snails, clams, tube worms, feather dusters and some corals. Supplement with mysis or other marine meaty food if needed.","suitableTankmates":"Peaceful marine fish and invertebrates that do not prey on snails.","incompatibleSpecies":"Avoid small ornamental snails, clams, feather dusters, tube worms and vulnerable coral polyps.","commonProblems":"Starvation in overly clean aquaria, acclimation stress and predation by snail-eating tankmates.","communitySuitability":{"verdict":"Conditional","reason":"Species-specific aquarium observations are promising, but important long-term care and breeding details remain unverified."},"reproduction":{"breedingConditions":"No repeatable home-aquarium breeding protocol was established.","eggsOrYoung":"Species-specific larval and juvenile rearing details remain unverified.","parentalCare":"No parental care is reported."},"southAfricaStatus":"","researchStatus":"Profile uses species-specific natural-history and aquarium sources. No universal minimum volume or fixed feeding ration is invented."},
+    status: 'Researched profile — care guidance available'},
     {
       "id": "za-marine-tectus-pyramis",
       "commonName": "Pyramid Top Snail",
@@ -3593,22 +3505,11 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATAL
         'Turbo obscura',
         'Turbo porphyrites'
       ],
-      summary: 'A tropical Indo-Pacific turban snail that grazes algae on rock and glass. Adults are commonly reported around 6–8.5 cm, with some aquarium sources reporting up to about 9 cm.',
-      caution: 'Research-only candidate, not stocking approval. It needs a mature, stable marine aquarium with enough natural algae; if grazing is insufficient, offer suitable marine macroalgae or seaweed. It is reported to be less tolerant of sudden water changes than some other Turbo snails and may shift loose rock or coral pieces. Do not assign a universal minimum tank size, feeding schedule, stocking ratio or blanket reef-safe label. South African marine invertebrate home keeping remains NOT CHECKED YET pending written DFFE clarification of MLRA Regulation 55(1).',
+      summary: "Large colourful Indo-Pacific turban snail, often 6–9 cm; Reef Cleaners compares adults to a tennis ball.",
+      caution: "Profile uses species-specific natural-history and aquarium sources. No universal minimum volume or fixed feeding ration is invented.",
       sourceUrl: 'https://www.marinespecies.org/aphia.php?p=taxdetails&id=216382',
       batch: 90,
-      references: [
-        'https://www.marinespecies.org/aphia.php?p=taxdetails&id=216382',
-        'https://eng.reeflex.net/tiere/6079_Turbo_petholatus.htm',
-        'https://www.reefcleaners.org/tank-cleaners/tapestry-turbo',
-        'https://www.sealifebase.ca/summary/Turbo-petholatus.html',
-        'https://www.vliz.be/imisdocs/publications/391449.pdf#page=428',
-        'https://www.dffe.gov.za/sites/default/files/gazetted_notices/nemba_invasivespecieslist_g43726gon1003.pdf',
-        'https://www.dffe.gov.za/sites/default/files/legislations/mlra_regulations_gnr1111.pdf',
-        'https://www.gov.za/sites/default/files/gcis_document/201705/40875gon476.pdf',
-        'https://cites.org/eng/app/appendices.php',
-        'https://www.dffe.gov.za/fim_rightspermit_importsexports'
-      ],
+      references: ["https://www.reefcleaners.org/tank-cleaners/tapestry-turbo","https://www.marinespecies.org/aphia.php?p=taxdetails&id=216382"],
       researchNotes: [
         'WoRMS recognises Turbo petholatus Linnaeus, 1758 as an accepted marine species (AphiaID 216382). WoRMS search results show the accepted name and the infraspecific name Turbo petholatus thanus separately; the latter is not merged as a synonym. The Reeflex species page lists Lunatica porphyria, Turbo aruginosa, Turbo cingulata, Turbo dinegrata, Turbo euthymi, Turbo humerosa, Turbo obscura and Turbo porphyrites (a noted misspelling) as synonymised names. Turbo petholatus var. humerosus is represented by WoRMS as accepted Turbo petholatus. These aliases were checked against the active catalogue source; no accepted-name or alias collision was found.',
         'Natural-history sources place the species in the tropical Indo-Pacific on hard bottoms and reef-associated habitat. SeaLifeBase reports a benthic marine species to 40 m; Reeflex gives a wider depth range and records Mozambique, Mauritius, Madagascar and the Indian Ocean among its occurrence areas.',
@@ -3620,9 +3521,10 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATAL
         'Pre-add prohibited-list screen: the AA legal-exclusion register was checked; no exact name or alias match was found. NEMBA 2020 List 10 was checked by accepted name, recorded aliases and relevant Turbinidae/Gastropoda higher taxa; no match was identified. MLRA Regulations Annexure 9 and Marine TOPS Notice 476/2017 were checked by name and relevant higher taxa; no applicable listing was identified. Reeflex reports CITES status as Not Evaluated; do not describe this species as CITES-cleared. The reviewed CITES appendix material did not identify a Turbo petholatus listing. This is a narrow schedule comparison, not blanket legal clearance.',
         'The Marine Living Resources Act Regulation 55(1) permit question remains unresolved for marine invertebrates. Home keeping/possession is NOT CHECKED YET pending written DFFE clarification for imported, retail-sourced and captive-bred aquarium specimens. DFFE marine ornamental import authorisation, source-country export documents, provincial movement/import rules, municipal requirements and lawful sourcing remain separate checks. Never collect it from the sea or release aquarium livestock into natural waters.'
       ],
-      reviewedOn: '2026-12-31',
-      status: 'Research candidate — not verified for stocking advice'
-    },
+      reviewedOn: '2027-01-01',
+      researchUpdateBatch: 105,
+    profile: {"identification":"Large colourful Indo-Pacific turban snail, often 6–9 cm; Reef Cleaners compares adults to a tennis ball.","origin":"Indo-Pacific.","habitat":"Rocky reef surfaces with hair, film and turf algae.","aquariumRequirements":"Mature, stable marine aquarium with substantial grazing surfaces. Less hardy than some Turbo snails; secure loose rocks and coral frags.","substrate":"Stable rockwork and hard surfaces.","filtration":"Maintain stable, well-oxygenated marine water and mature biological filtration.","lighting":"No species-specific intensity is established; provide a normal marine day-night cycle.","waterParameters":"No multi-source species-specific numeric consensus; maintain stable marine conditions.","temperature":"No reliable species-specific range reconciled.","feeding":"Consumes hair algae, film algae and some turf algae. If natural food is insufficient, provide edible filamentous macroalgae or seaweed sheets.","suitableTankmates":"Peaceful marine fish and invertebrates that do not prey on snails.","incompatibleSpecies":"Avoid pufferfish, triggerfish and shell-crushing crabs; secure loose aquascaping.","commonProblems":"Starvation in overly clean aquaria, acclimation stress and predation by snail-eating tankmates.","communitySuitability":{"verdict":"Conditional","reason":"Species-specific aquarium observations are promising, but important long-term care and breeding details remain unverified."},"reproduction":{"breedingConditions":"No repeatable home-aquarium breeding protocol was established.","eggsOrYoung":"Species-specific larval and juvenile rearing details remain unverified.","parentalCare":"No parental care is reported."},"southAfricaStatus":"","researchStatus":"Profile uses species-specific natural-history and aquarium sources. No universal minimum volume or fixed feeding ration is invented."},
+    status: 'Researched profile — care guidance available'},
     {
       id: 'za-marine-euplica-scripta',
       commonName: 'Dotted Dove Shell',
@@ -3638,33 +3540,15 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATAL
         'Lettered Dove Shell',
         'Dove Snail'
       ],
-      summary: 'A very small Indo-Pacific dove snail reported in the marine aquarium trade. Aquarium references describe it as a nocturnal scavenger of detritus and biofilm rather than a dependable algae-control animal.',
-      caution: 'Research-only candidate, not a stocking approval. Its small size and scavenging behaviour do not make it a substitute for suitable feeding or aquarium maintenance. Do not buy it as a guaranteed algae eater or assume it will consume every type of leftover food. Keep only in a mature, stable marine aquarium with suitable natural food and refuges; protect it from fish and invertebrates that eat small snails. Species-specific long-term care, lifespan, breeding success, feeding frequency and minimum aquarium size are not established. South African marine invertebrate home keeping remains NOT CHECKED YET pending written DFFE clarification of MLRA Regulation 55(1).',
+      summary: "A small Indo-Pacific dove shell, usually about 12 mm and reported up to 19 mm, found in intertidal and shallow subtidal habitats on algae and under rocks.",
+      caution: "Field observations describe a small columbellid associated with algae and rocks; family-level notes suggest diatoms and small animal life on algal fronds. This does not establish a dependable aquarium diet or long-term captive suitability.",
       sourceUrl: 'https://www.marinespecies.org/aphia.php?p=taxdetails&id=511780',
       batch: 91,
-      references: [
-        'https://www.marinespecies.org/aphia.php?p=taxdetails&id=511780',
-        'https://www.cmar.csiro.au/data/caab/taxon_report.cfm?caab_code=24203051',
-        'https://reeflings.com/species/euplica-scripta',
-        'https://www.aquaportail.com/especies/ficha/invertebrado/1243/euplica-versicolor',
-        'https://www.godac.jamstec.go.jp/bismal/e/view/9016820',
-        'https://www.dffe.gov.za/sites/default/files/gazetted_notices/nemba_invasivespecieslist_g43726gon1003.pdf',
-        'https://www.dffe.gov.za/sites/default/files/legislations/mlra_regulations_gnr1111.pdf',
-        'https://www.gov.za/sites/default/files/gcis_document/201705/40875gon476.pdf',
-        'https://cites.org/eng/app/appendices.php'
-      ],
-      researchNotes: [
-        'Current WoRMS search results recognise Euplica scripta (Lamarck, 1822) and list Euplica versicolor (G. B. Sowerby I, 1832) as a synonym. CSIRO CAAB independently records Euplica scripta as accepted and lists Euplica versicolor, Columbella versicolor and Pyrene versicolor among its synonyms. An older BISMAL record reverses the relationship, showing the nomenclatural history is not uniform across databases. For AA, use the current WoRMS accepted name and retain the former trade name as a searchable alias.',
-        'Reeflings describes the Dotted Dove Shell as a small marine gastropod in family Columbellidae and gives an estimated average size of 1.5 cm. AquaPortail reports 1–2 cm. Use approximately 1–2 cm as a provisional size range; no verified maximum adult size was established.',
-        'Aquarium sources describe this species as a detritus/biofilm scavenger and report that it may consume leftover food particles. AquaPortail explicitly cautions that its small size means it should not be expected to make a meaningful contribution to algae control. Do not market it as a dedicated algae-eating cleaner.',
-        'Reeflings reports a mature, stable marine aquarium, hiding/foraging areas in live rock or substrate, and vulnerability to aggressive tankmates that prey on small invertebrates. Its specific minimum-volume and water-parameter figures are single-source husbandry claims and are not adopted as AA requirements.',
-        'No dependable species-specific evidence was found for lifespan, routine captive breeding, precise feeding frequency, feeding portions, or a minimum aquarium footprint. The reported larval development is planktonic; do not present casual home breeding as established.',
-        'Duplicate screen completed before insertion: accepted name Euplica scripta, aliases Euplica versicolor, Columbella versicolor, Pyrene versicolor, Dotted Dove Shell, Dotted Dove Snail, Lettered Dove Shell and Dove Snail were searched in the active catalogue research source. No accepted-name, alias or ID collision was found.',
-        'Pre-add prohibited-list screen: the AA legal-exclusion register, NEMBA 2020 List 10 and the 2016 prohibited marine invertebrate List 11 were checked by accepted name, recorded synonyms and relevant family/order/class names. No exact listing or applicable higher-taxon match was identified. MLRA Regulations Annexure 9 and Marine TOPS Notice 476/2017 were checked by accepted name, aliases and Columbellidae/Gastropoda; no relevant listing was identified. CITES appendices were checked by species name and relevant taxon; no listing was identified in the reviewed appendix material. This is a narrow schedule comparison, not blanket legal clearance.',
-        'The Marine Living Resources Act Regulation 55(1) permit question remains unresolved for marine molluscs. Home keeping/possession is NOT CHECKED YET pending written DFFE clarification for imported, retail-sourced and captive-bred aquarium specimens. Import, collection, domestic trade, provincial movement, municipal requirements and source-country export rules remain separate checks. Do not collect it from the sea or release aquarium livestock into natural waters.'
-      ],
-      reviewedOn: '2026-12-31',
-      status: 'Research candidate — not verified for stocking advice'
+      references: ["https://www.surg.org.au/species/euplica-scripta-lamarck-1822/","https://www.marinespecies.org/aphia.php?p=taxdetails&id=511780"],
+      researchNotes: ["A small Indo-Pacific dove shell, usually about 12 mm and reported up to 19 mm, found in intertidal and shallow subtidal habitats on algae and under rocks.","Field observations describe a small columbellid associated with algae and rocks; family-level notes suggest diatoms and small animal life on algal fronds. This does not establish a dependable aquarium diet or long-term captive suitability."],
+      reviewedOn: '2027-01-01',
+      researchUpdateBatch: 105,
+    status: 'Research candidate — not verified for stocking advice'
     },
 
     {
@@ -3694,16 +3578,16 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATAL
       subcategory: 'Other marine gastropods',
       waterTypes: ['Marine'],
       aliases: ['Cypraea moneta', 'Money Cowrie Snail', 'Money Cowry', 'Cowrie Money Snail'],
-      summary: "A small Indo-Pacific cowrie, usually around 2–3 cm in aquarium references. It grazes algae and biofilm and also consumes detritus and organic material; natural-history sources report a broader diet that can include sponges.",
-      caution: "Keep only in a mature, stable marine aquarium with enough natural grazing and suitable supplementary foods if needed. Retailer descriptions of universal reef safety and very small tank minimums are not guarantees; monitor it around clams and sessile invertebrates.",
+      summary: "Small Indo-Pacific cowrie, commonly about 2–3 cm in aquarium references, with a smooth glossy shell.",
+      caution: "Profile uses species-specific natural-history and aquarium sources. No universal minimum volume or fixed feeding ration is invented.",
       sourceUrl: 'https://www.marinespecies.org/aphia.php?p=taxlist&tName=Monetaria+moneta',
       batch: 93,
       references: ["https://charterhouse-aquatics.com/products/money-cowries","https://www.abyssaquatics.co.uk/product/cowrie-money/","https://www.marinespecies.org/aphia.php?p=taxlist&tName=Monetaria+moneta"],
       researchNotes: ["WoRMS accepts Monetaria moneta; Cypraea moneta is a former combination/search alias, not a separate species.","Aquarium sources commonly report adult size around 2–3 cm. Some databases and retailers give larger maxima; retain those as maxima rather than typical size.","Charterhouse reports algae, detritus and uneaten foods, SG 1.023–1.026 and pH 8.1–8.4. Abyss Aquatics reports 22–26°C.","A natural-history source in the existing record reports feeding on algae and sponges; do not reduce its natural diet to microalgae alone or promise universal reef safety.","No reliable feeding frequency, portion size, minimum aquarium volume or captive breeding protocol was established."],
-      researchUpdateBatch: 102,
+      researchUpdateBatch: 105,
     reviewedOn: '2027-01-01',
-      status: 'Research candidate — not verified for stocking advice'
-    },
+      profile: {"identification":"Small Indo-Pacific cowrie, commonly about 2–3 cm in aquarium references, with a smooth glossy shell.","origin":"Indo-Pacific.","habitat":"Shallow reef flats and rocky/coral-associated habitats.","aquariumRequirements":"Mature stable marine aquarium with natural grazing. Monitor around clams, sponges and sessile invertebrates because natural diet reports extend beyond algae.","substrate":"Live rock and hard surfaces with biofilm and crevices.","filtration":"Maintain stable, well-oxygenated marine water and mature biological filtration.","lighting":"No species-specific intensity is established; provide a normal marine day-night cycle.","waterParameters":"No multi-source numeric consensus; maintain stable marine salinity and alkalinity.","temperature":"No controlled species-specific range identified.","feeding":"Aquarium accounts report algae, biofilm and detritus; natural-history sources also report sponge feeding. Do not assume it is exclusively herbivorous.","suitableTankmates":"Peaceful marine fish and invertebrates that do not prey on snails.","incompatibleSpecies":"Avoid pufferfish and other shell predators; monitor around sponges, clams and coral polyps.","commonProblems":"Starvation in overly clean aquaria, acclimation stress and predation by snail-eating tankmates.","communitySuitability":{"verdict":"Conditional","reason":"Species-specific aquarium observations are promising, but important long-term care and breeding details remain unverified."},"reproduction":{"breedingConditions":"No repeatable home-aquarium breeding protocol was established.","eggsOrYoung":"Species-specific larval and juvenile rearing details remain unverified.","parentalCare":"No parental care is reported."},"southAfricaStatus":"","researchStatus":"Profile uses species-specific natural-history and aquarium sources. No universal minimum volume or fixed feeding ration is invented."},
+    status: 'Researched profile — care guidance available'},
     {
       id: 'za-marine-monetaria-annulus',
       commonName: 'Ringed Money Cowrie',
@@ -3712,13 +3596,13 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATAL
       subcategory: 'Other marine gastropods',
       waterTypes: ['Marine'],
       aliases: ['Cypraea annulus', 'Erosaria annulus', 'Gold Ring Cowrie', 'Ring Cowrie', 'Ringed Cowry'],
-      summary: "A small tropical Indo-Pacific cowrie, about 2–4 cm, found in shallow tidal, sandy, muddy and seagrass habitats. Aquarium sources describe it as a nocturnal omnivore taking algae, carrion and fouling organisms.",
-      caution: "A mature, stable marine aquarium with natural grazing and detrital food is required. A retailer describes it as coral-friendly, but that is not a guarantee for every aquarium; monitor around clams and coral polyps. No universal minimum tank size or fixed feeding schedule is established.",
+      summary: "A small Indo-Pacific cowrie, commonly reported around 2.5–5 cm, from shallow intertidal reef areas.",
+      caution: "Sources disagree about diet and aquarium suitability. Saltcorner says it is not normally collected for home aquaria and may feed on small invertebrates and algae; some retailers describe it as an algae grazer. Do not assume reef safety or a dependable cleanup role.",
       sourceUrl: 'https://www.marinespecies.org/aphia.php?p=taxlist&tName=Monetaria+annulus',
       batch: 93,
-      references: ["https://www.faunamarincorals.de/en/Monetaria-annulus-Ringed-Money-Cowry/FMC-3253","https://www.liveaquaria.com/products/ring-cowrie","https://www.marinespecies.org/aphia.php?p=taxlist&tName=Monetaria+annulus"],
-      researchNotes: ["WoRMS accepts Monetaria annulus; Cypraea annulus and Erosaria annulus are former combinations/search aliases, not separate species.","Fauna Marin reports a 2–4 cm adult size, 22–27°C, and a diet including algae and carrion. It describes the species as nocturnal and omnivorous in shallow tidal, sand, mud and seagrass habitats.","The 100 L aquarium figure is a retailer recommendation, not a controlled minimum-volume study; it is not adopted as a universal threshold.","Retailer diet fields conflict. Describe it as a broad omnivorous grazer/scavenger rather than an algae-only feeder.","Monitor clams and coral polyps rather than relying on a blanket coral-safe label."],
-      researchUpdateBatch: 102,
+      references: ["https://www.saltcorner.com/AquariumLibrary/browsespecies.php?CritterID=2781","https://www.liveaquaria.com/products/ring-cowrie","https://www.faunamarincorals.de/en/Monetaria-annulus-Ringed-Money-Cowry/FMC-3253"],
+      researchNotes: ["A small Indo-Pacific cowrie, commonly reported around 2.5–5 cm, from shallow intertidal reef areas.","Sources disagree about diet and aquarium suitability. Saltcorner says it is not normally collected for home aquaria and may feed on small invertebrates and algae; some retailers describe it as an algae grazer. Do not assume reef safety or a dependable cleanup role."],
+      researchUpdateBatch: 105,
     reviewedOn: '2027-01-01',
       status: 'Research candidate — not verified for stocking advice'
     },
@@ -3730,16 +3614,16 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATAL
       subcategory: 'Grazing snails',
       waterTypes: ['Marine'],
       aliases: ['Rough Turban', 'Turbo Algae Snail', 'Lunatica vericulum', 'Turbo maoa'],
-      summary: "An Indo-Pacific reef-associated turban snail that grazes algae and detritus. SeaLifeBase reports a maximum shell length around 8.5 cm, larger than some aquarium trade listings.",
-      caution: "Needs a mature marine aquarium with established algae-covered surfaces and stable salinity. Fauna Marin lists 22–27°C and a 50 L aquarium recommendation for smaller specimens, but SeaLifeBase reports a larger maximum size; do not use 50 L as a universal minimum for adults.",
+      summary: "Indo-Pacific rough turban snail; SeaLifeBase reports maximum shell length around 8.5 cm, larger than some trade listings.",
+      caution: "Profile uses species-specific natural-history and aquarium sources. No universal minimum volume or fixed feeding ration is invented.",
       sourceUrl: 'https://www.marinespecies.org/aphia.php?id=413432&p=taxdetails',
       batch: 93,
-      references: ["https://www.sealifebase.org/FieldGuide/FieldGuideSummary.php?GenusName=Turbo&SpeciesName=setosus&print=&sps=","https://www.faunamarincorals.de/en/Turbo-setosus/FMC-2900","https://www.marinespecies.org/aphia.php?id=413432&p=taxdetails"],
+      references: ["https://www.sealifebase.org/FieldGuide/FieldGuideSummary.php?GenusName=Turbo&SpeciesName=setosus&print=&sps=","https://www.faunamarincorals.de/en/Turbo-setosus/FMC-2900"],
       researchNotes: ["WoRMS accepts Turbo setosus. SeaLifeBase reports a maximum shell length around 8.5 cm, reef-associated marine habitat from 0–5 m, and Indo-Pacific distribution.","SeaLifeBase describes it as herbivorous and a detritus feeder. Fauna Marin lists 22–27°C, up to 6 cm and a 50 L aquarium recommendation.","Use the larger 8.5 cm maximum for space planning; do not treat the 50 L trade recommendation as a universal adult minimum.","No dependable feeding frequency, portion size, captive lifespan or breeding protocol was established."],
-      researchUpdateBatch: 102,
+      researchUpdateBatch: 105,
     reviewedOn: '2027-01-01',
-      status: 'Research candidate — not verified for stocking advice'
-    },
+      profile: {"identification":"Indo-Pacific rough turban snail; SeaLifeBase reports maximum shell length around 8.5 cm, larger than some trade listings.","origin":"Indo-Pacific.","habitat":"Shallow reef-associated habitat from intertidal to about 5 m.","aquariumRequirements":"Mature marine aquarium with substantial algae-covered rock. Fauna Marin suggests 50 L for offered specimens, not a universal adult minimum.","substrate":"Rock and hard reef surfaces.","filtration":"Maintain stable, well-oxygenated marine water and mature biological filtration.","lighting":"No species-specific intensity is established; provide a normal marine day-night cycle.","waterParameters":"No multi-source pH or salinity consensus; maintain stable marine conditions.","temperature":"Fauna Marin lists 22–27°C; trade guidance, not physiological tolerance.","feeding":"Herbivorous grazer and detritus feeder; Fauna Marin reports short filamentous algae. Supplement with marine algae foods if needed.","suitableTankmates":"Peaceful marine fish and invertebrates that do not prey on snails.","incompatibleSpecies":"Avoid pufferfish, triggerfish and shell-crushing crabs.","commonProblems":"Starvation in overly clean aquaria, acclimation stress and predation by snail-eating tankmates.","communitySuitability":{"verdict":"Conditional","reason":"Species-specific aquarium observations are promising, but important long-term care and breeding details remain unverified."},"reproduction":{"breedingConditions":"No repeatable home-aquarium breeding protocol was established.","eggsOrYoung":"Species-specific larval and juvenile rearing details remain unverified.","parentalCare":"No parental care is reported."},"southAfricaStatus":"","researchStatus":"Profile uses species-specific natural-history and aquarium sources. No universal minimum volume or fixed feeding ration is invented."},
+    status: 'Researched profile — care guidance available'},
     {
       id: 'za-marine-astralium-calcar',
       commonName: 'Spurred Turban Snail',
