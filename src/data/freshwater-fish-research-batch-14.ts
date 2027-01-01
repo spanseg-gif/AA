@@ -34,6 +34,18 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
         "url": "https://en.wikipedia.org/wiki/L-number"
       },
       {
+        "label": "Aquarist Atlas — L-number index (L350 association, genus and river listing)",
+        "url": "https://www.aquaristatlas.com/plecos/l-numbers/"
+      },
+      {
+        "label": "Tropical Fish & Aquariums — L-number meaning and numbering-system overview",
+        "url": "https://tropicalfishandaquariums.com/glossary/l-number/"
+      },
+      {
+        "label": "AquariumDomain — L001–L100 reference list (general numbering context; does not cover L350)",
+        "url": "https://www.aquariumdomain.com/blogs/UnderstandingPlecoLNumbersReferenceListPart1.shtml"
+      },
+      {
         "label": "ScotCat",
         "url": "https://www.scotcat.com/factsheets/ancistrus_claro.htm"
       },
