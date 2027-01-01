@@ -4516,5 +4516,14 @@
     "imageMatchType": "exact",
     "imageReviewedAt": "2027-01-01",
     "imageNotes": "Exact species match confirmed by the Aquarium Adventures project owner. GitHub file: /AA/images/catalogue/user-uploads/hemirhamphodon-tengah-main-20270101131403-230a765acb.webp"
+  },
+  "percnon-gibbesi": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/772252624/medium.jpg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/419083471",
+    "imageCredit": "(c) Lawrence Troup, some rights reserved (CC BY-SA)",
+    "imageLicense": "CC BY-SA (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2027-01-01",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Percnon gibbesi. Photo licence code: cc-by-sa. Review the visible specimen against the species diagnosis before promoting to cleared."
   }
 }
