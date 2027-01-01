@@ -174,7 +174,7 @@ High-priority legal holds were added for `Cabomba caroliniana`, `Myriophyllum aq
 - Batch IDs are unique across the seven arrays; duplicate-ID validation returned none.
 - Records with a high-priority legal/biosecurity flag are assigned canonical status `legal-review`, exposed separately as `PLANT_LEGAL_REVIEW_RECORDS`, and excluded from `PLANT_PREVIEW_RECORDS`.
 - The count of 140 is the total research inventory, not the count of publicly selectable plants and not the count of completed profiles.
-- Four wetland taxa with documented slightly brackish habitat associations are tagged with both Freshwater and Brackish habitat labels. This is habitat metadata only; it does not imply suitability for brackish aquaria or marine salinity.
+- Four wetland taxa have documented slightly brackish natural-habitat associations, but their aquarium water-type tags are now Freshwater-only because brackish aquarium suitability has not been established. Keep the natural-habitat detail in each plant description; do not use it to cross-list them under Brackish.
 
 ### Combined batches 1–7 status
 
