@@ -340,7 +340,7 @@ A record with a URL is not automatically visually verified, identity-confirmed o
 - [ ] **Marañón Spotted Panaqolus** — `pleco-l426` — Panaqolus cf. albomaculatus
 - [ ] **Margarita Pleco** — `pleco-l404` — Hypancistrus margaritatus
 - [ ] **Mazaruni Stream Pleco** — `pleco-l376` — Hypostominae sp.
-- [ ] **Mazaruni Unplaced Hypostominae** — `pleco-lda50` — Hypostominae sp.
+- [ ] **Unplaced Hypostominae (LDA50)** — `pleco-lda50` — Hypostominae sp.
 - [ ] **Mazaruni-Rio Branco Paralithoxus** — `pleco-l435` — Paralithoxus cf. raso
 - [ ] **Maze Pleco** — `pleco-l164` — Pterygoplichthys sp.
 - [ ] **Medusa Pleco** — `pleco-l034` — Ancistrus ranunculus
