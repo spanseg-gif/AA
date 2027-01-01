@@ -665,23 +665,23 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Anapu Panaqolus** — *Panaqolus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l403`
 - **Anapu Tiger Pleco** — *Panaqolus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l374`
 - **Lujan's Peckoltia (L127 / L207)** — *Peckoltia lujani* · Plecos & suckermouth catfish · Freshwater · `pleco-l127`
-- **Ancistrini Pleco (L208)** — *Ancistrini sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l208`
-- **Ancistrini Pleco (L210)** — *Ancistrini sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l210`
+- **Orange-fin Pleco (L208)** — *Ancistrini sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l208`
+- **L210 Ancistomus** — *Ancistrini sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l210`
 - **Ancistrus Aguaboensis** — *Ancistrus aguaboensis* · Plecos & suckermouth catfish · Freshwater · `pleco-l032`
 - **Mana Bristlenose (L043)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l043`
 - **Cacao Bristlenose (L045)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l045`
 - **Amapá Grande Whiptail** — *Loricaria sp.* · Whiptails & twig catfish · Freshwater · `pleco-l062`
 - **Peppermint Bristlenose (L071 / L181 / L249)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l071`
-- **Ancistrus Pleco (L088)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l088`
-- **Ancistrus Pleco (L089)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l089`
-- **Ancistrus Pleco (L100)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l100`
-- **Ancistrus Pleco (L111)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l111`
-- **Ancistrus Pleco (L125)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l125`
-- **Ancistrus Pleco (L148)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l148`
-- **Ancistrus Pleco (L149)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l149`
-- **Ancistrus Pleco (L156)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l156`
-- **Ancistrus Pleco (L159)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l159`
-- **Ancistrus Pleco (L180)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l180`
+- **L088 Ancistrus** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l088`
+- **Honeycomb-patterned Ancistrus (L089)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l089`
+- **Powder-spot Bristlenose (L100)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l100`
+- **Mosaic Bristlenose (L111)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l111`
+- **Silver-spot Bristlenose (L125)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l125`
+- **Manacapuru Bristlenose (L148)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l148`
+- **Rusty-edged Bristlenose (L149)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l149`
+- **Cametá Bristlenose (L156)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l156`
+- **Altamira Ancistrus (L159)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l159`
+- **Flat white-spot Bristlenose (L180)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l180`
 - **Tapajós Ancistrus (L213 / L370)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l213`
 - **Aripuaña White-spot Bristlenose** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l292`
 - **Aripuanã Bristlenose** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l293`
@@ -1421,6 +1421,26 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Bloodfin Tetra** — *Aphyocharax anisitsi* · Tetras · Freshwater · `aphyocharax-anisitsi`
 - **Red-eye Tetra** — *Bario sanctaefilomenae* · Tetras · Freshwater · `bario-sanctaefilomenae`
 
+
+## Pleco common-name correction — 1 January 2027
+
+The active fish inventory and image backlog now use source-supported names instead of repeating the generic labels “Ancistrus Pleco” and “Ancistrini Pleco” for every L-number. This is a naming correction only; it does not merge or remove any records.
+
+- L088 remains a distinct, undescribed *Ancistrus* entry; no sufficiently supported distinctive common name was established in this pass, so the identifier-led label “L088 Ancistrus” is retained.
+- L089 is labelled Honeycomb-patterned Ancistrus. Keep it separate from LDA093: specialist sources warn that LDA093/Purus bristlenose has sometimes been misidentified as L089.
+- L100 is Powder-spot Bristlenose; LDA075 is reported as a linked identifier by specialist Ancistrus references, but no identifier merge is made in this naming-only pass.
+- L111 is Mosaic Bristlenose.
+- L125 is Silver-spot Bristlenose. A secondary list links L150 to L125, but that allocation is not applied without stronger corroboration.
+- L148 is Manacapuru Bristlenose. The L148 number was mistakenly allocated once to a *Chaetostoma* representative and that earlier allocation was later invalidated; the current Ancistrus use is retained.
+- L149 is Rusty-edged Bristlenose.
+- L156 is Cametá Bristlenose.
+- L159 is *Ancistrus luzia*, commonly called Altamira Ancistrus; retain the accepted species identity in the scientific-name field/profile.
+- L180 is Flat white-spot Bristlenose; it remains separate from L100.
+- L208 is Orange-fin Pleco, *Ancistomus* sp.
+- L210 remains a separate *Ancistomus* sp. record and is labelled by its identifier because no reliable distinctive English common name was established here.
+
+Sources checked: Ancistrus.at species pages for L089, L100/LDA075, L111, L125, L148, L149, L156 and L180; Catfish Codex and the 2022 species description for L159; L-Welse and Welsfans for L208/L210; ScotCat and the L-number lists for cross-checks. This pass does not change taxonomy or alias allocations.
+
 ## Verification status
 
 - Source inventory and identity deduplication: Completed in GitHub source.
@@ -1580,7 +1600,7 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 
 ## Pleco research batch — L180–L196 — 27 December 2026
 
-- **Batch size:** ten existing catalogue records enriched in `src/data/fish-research-profiles.ts`: Ancistrus Pleco (L180), Starlight Bristlenose Catfish (L183), Blonde Rubbernose Bulldog Pleco (L187b/L444), Light Rubbernose Pleco (L188), Banded Pancake Pleco (L189), Royal Pleco (L190), Dull-eyed Royal Pleco (L191), Hypostomus Pleco (L192), Velour Pleco (L193), and Fatamorgana Pleco (L196).
+- **Batch size:** ten existing catalogue records enriched in `src/data/fish-research-profiles.ts`: Flat white-spot Bristlenose (L180), Starlight Bristlenose Catfish (L183), Blonde Rubbernose Bulldog Pleco (L187b/L444), Light Rubbernose Pleco (L188), Banded Pancake Pleco (L189), Royal Pleco (L190), Dull-eyed Royal Pleco (L191), Hypostomus Pleco (L192), Velour Pleco (L193), and Fatamorgana Pleco (L196).
 - No new catalogue rows, aliases, image assignments or inventory-count changes were made. All ten entries received the ten distinct feeding fields; where no species-specific schedule or ration was verified, the profile labels the daily schedule as a practical starting point and leaves fry schedules unresolved.
 - L180 remains undescribed `Ancistrus` sp.; locality and lookalike-form uncertainty are retained.
 - L183 is treated as `Ancistrus dolichopterus`; conflicting standard-length/total-length measurements and historical misidentification are retained.
@@ -1612,7 +1632,7 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 
 ## Pleco research batch — L197–L210 — 27 December 2026
 
-- **Batch size:** ten existing catalogue entries enriched in `src/data/fish-research-profiles.ts`: Non-spot Pleco (L197), Copper Pleco (L198), Hypancistrus Furunculus Pleco (L199), Short-lined Peckoltia (L202), Titanic Pleco (L203), Peckoltia Pleco (L205), Ucayali Tiger Panaque (L206), Ancistrini Pleco (L208), Peckoltia Pleco (L209) and Ancistrini Pleco (L210).
+- **Batch size:** ten existing catalogue entries enriched in `src/data/fish-research-profiles.ts`: Non-spot Pleco (L197), Copper Pleco (L198), Hypancistrus Furunculus Pleco (L199), Short-lined Peckoltia (L202), Titanic Pleco (L203), Peckoltia Pleco (L205), Ucayali Tiger Panaque (L206), Orange-fin Pleco (L208), Peckoltia Pleco (L209) and L210 Ancistomus.
 - L201 was excluded because it already has a research profile. No new catalogue rows, alias merges, image assignments or inventory-count changes were made.
 - Identity safeguards: L197 remains provisional and is not merged with L269; L198 retains the unresolved adult-size discrepancy; L199 is treated as *Hypancistrus furunculus*; L202 keeps LDA57/LDA79 as aliases of *Peckoltia lineola*; L203 is *Panaque schaeferi* with L90c assignment caveats; L205 remains separate from *P. brevis*; L206 retains LDA26 and *Panaqolus* placement; L208 and L210 retain provisional genus-level identities; L209 remains *Peckoltia* sp.
 - All ten profiles include the ten distinct Feeding fields, keep source references at the bottom, and flag unresolved husbandry, breeding, lifespan and South African legal details.
