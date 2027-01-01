@@ -14,9 +14,9 @@ import { WATER_TYPE_CATEGORIES, WATER_TYPES, WATER_TYPE_LABELS, CHEMISTRY_TOPICS
 import { FISH_PREVIEW_RECORDS as SOURCE_FISH_PREVIEW_RECORDS, type FishPreviewRecord } from './fish-preview';
 import { CATALOGUE_RESEARCH_CANDIDATES as SOURCE_RESEARCH_CANDIDATES, type CatalogueResearchCandidate } from './catalogue-research';
 import { TANGANYIKA_FISH_RESEARCH_CANDIDATES_01 } from './tanganyika-fish-research-candidates-01';
-import { MARINE_CRUSTACEAN_RESEARCH_CANDIDATES_111 } from './marine-crustacean-research-candidates-111';
+import { MARINE_CRUSTACEAN_RESEARCH_CANDIDATES_110 } from './marine-crustacean-research-candidates-110';
 
-const ALL_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = [...SOURCE_RESEARCH_CANDIDATES, ...TANGANYIKA_FISH_RESEARCH_CANDIDATES_01, ...MARINE_CRUSTACEAN_RESEARCH_CANDIDATES_111];
+const ALL_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = [...SOURCE_RESEARCH_CANDIDATES, ...TANGANYIKA_FISH_RESEARCH_CANDIDATES_01, ...MARINE_CRUSTACEAN_RESEARCH_CANDIDATES_110];
 import { FOOD_PRODUCT_PREVIEW as SOURCE_FOOD_PRODUCTS, CHEMISTRY_PRODUCT_PREVIEW as SOURCE_CHEMISTRY_PRODUCTS, type AquariumProductPreview } from './aquarium-products';
 import { TREATMENT_GUIDES as SOURCE_TREATMENT_GUIDES, FOOD_GUIDES as SOURCE_FOOD_GUIDES, FEEDING_GUILDS as SOURCE_FEEDING_GUILDS, LEARNING_SOURCES as SOURCE_LEARNING_SOURCES, type TreatmentGuide, type FoodGuide } from './learning-guides';
 import researchImageCandidates from './research-image-candidates.json';
