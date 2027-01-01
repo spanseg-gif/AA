@@ -488,8 +488,6 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Filament barb** — *Dawkinsia filamentosa* · Barbs · Freshwater · `dawkinsia-filamentosa`
 - **Five-banded barb** — *Desmopuntius pentazona* · Barbs · Freshwater · `desmopuntius-pentazona`
 - **Arulius Barb** — *Dawkinsia arulius* · Barbs · Freshwater · `dawkinsia-arulius`
-- **Black Ruby Barb** — *Pethia nigrofasciata* · Barbs · Freshwater · `pethia-nigrofasciata`
-- **Denison Barb (Roseline Shark)** — *Dawkinsia denisonii* · Barbs · Freshwater · `dawkinsia-denisonii`
 - **Gold Barb** — *Barbodes semifasciolatus* · Barbs · Freshwater · `barbodes-semifasciolatus`
 - **Silver Barb** — *Barbonymus gonionotus* · Barbs · Freshwater · `barbonymus-gonionotus`
 - **Snakeskin Barb** — *Desmopuntius rhomboocellatus* · Barbs · Freshwater · `desmopuntius-rhomboocellatus`
