@@ -28,7 +28,7 @@ export const FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_97: CatalogueResearchCandidat
       'Feeds principally on periphyton scraped from aquatic plants and plant detritus, but also scavenges animal remains.',
       'Females carry eggs beneath the abdomen. The regional guide reports hatching to juvenile shrimps, with egg-development time varying with temperature; larval/juvenile stages differ among populations.',
       'A slight-salinity upper-estuary record is not enough to assign the species to the Brackish category for aquarium placement.',
-      'The Natural History Museum notes that African Caridina taxonomy is confused, with high intraspecific variation and several historical species assignments needing revision. Keep regional specimen identification provisional where no diagnostic characters or expert determination are available.'
+      'The Natural History Museum notes that African Caridina taxonomy is confused, with high intraspecific variation and several historical species assignments needing revision. Keep regional specimen identification provisional where no diagnostic characters or expert determination are available.',
       'Species-specific aquarium care, reliable local captive breeding and South African ornamental-trade availability remain unverified.'
     ]
   },
@@ -58,7 +58,7 @@ export const FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_97: CatalogueResearchCandidat
       'Recent taxonomic treatment records a wide Indo-West Pacific distribution including mainland South Africa, Madagascar, Seychelles, Japan, Malaysia, the Philippines and western Pacific islands.',
       'Recent records include estuaries and lowland coastal rivers; the Southern African regional guide also records it from east-coast rivers as far south as the Keiskamma River.',
       'A 2017 phylogeographic study recovered three deeply divergent lineages within the current broad C. typus morphospecies and suggested cryptic allopatric species may be present. Do not assume all geographically separated populations are identical or assign an aquarium specimen from appearance alone.',
-      'The 2026 southern Thailand taxonomic review still records C. typus from mainland South Africa and describes it from estuaries and lowland coastal rivers. Its regional habitat description supports freshwater adult placement but does not establish a full aquarium breeding protocol.'
+      'The 2026 southern Thailand taxonomic review still records C. typus from mainland South Africa and describes it from estuaries and lowland coastal rivers. Its regional habitat description supports freshwater adult placement but does not establish a full aquarium breeding protocol.',
       'The reviewed sources do not establish a complete aquarium life-cycle protocol, exact salinity needs for larvae, local captive-bred availability or practical husbandry.'
     ]
   },
