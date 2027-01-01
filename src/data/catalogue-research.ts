@@ -4984,36 +4984,6 @@ const MARINE_ANEMONE_RESEARCH_CANDIDATES_106: CatalogueResearchCandidate[] = [
     status: 'Research candidate — not verified for stocking advice'
   },
   {
-    id: 'red-claw-crab-parasesarma-bidens',
-    commonName: 'Red Claw Crab',
-    scientificName: 'Parasesarma bidens (De Haan, 1835)',
-    category: 'Crustaceans',
-    subcategory: 'Brackish-water crabs',
-    waterTypes: ['Brackish'],
-    aliases: ['Red-clawed Crab', 'Perisesarma bidens', 'Sesarma bidens', 'Red Crab', 'Thai Crab'],
-    summary: 'A mangrove-associated semi-terrestrial crab that requires access to land as well as brackish water. It is not a fully aquatic freshwater community crab.',
-    caution: 'Do not house permanently submerged without an accessible dry or humid land area. Provide a secure escape-proof lid, hiding places and a suitable shoreline. It is opportunistic and may catch small fish or other tank inhabitants; a species-focused paludarium is safer than a community aquarium. Older aquarium literature commonly uses Perisesarma bidens; current WoRMS and NCBI taxonomy use Parasesarma bidens.',
-    sourceUrl: 'https://tropicalfishandaquariums.com/crabs-crayfish/',
-    references: [
-      'https://tropicalfishandaquariums.com/crabs-crayfish/',
-      'https://www.marinespecies.org/aphia.php?id=1061901&p=taxdetails',
-      'https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=2675868',
-      'https://sufal.bforest.gov.bd/redlist/wp-content/uploads/2023/03/Volume-6-Crustaceans-Full-Book.pdf#page=153',
-      'https://www.aquariumsource.com/red-claw-crab/'
-    ],
-    researchNotes: [
-      'Tropical Fish & Aquariums lists Red Claw Crab under Parasesarma bidens and classifies it as brackish and semi-terrestrial, requiring a land area to climb out. Its care table gives 24–27°C and pH 7.5–8.5; these values are preliminary and require additional specialist comparison.',
-      'WoRMS and NCBI Taxonomy recognise Parasesarma bidens (De Haan, 1835) as the current name. Perisesarma bidens and Sesarma bidens are historical combinations/synonyms; retain these as searchable aliases, not separate catalogue entries.',
-      'The Bangladesh Red List crustacean account for the former combination Perisesarma bidens describes mangrove and coastal habitat, a requirement for access to land, preference for brackish conditions and opportunistic omnivory. It is not an entirely aquatic freshwater crab.',
-      'Aquarium specialist sources consistently warn that the crab needs land or an emergent platform, can climb and escape, and may prey on small fish. A tight lid, humid land section, hiding places and species-specific compatibility assessment are essential.',
-      'Assign only to Brackish Water in AA. Do not duplicate it in Fresh Water merely because some individuals may survive short-term in freshwater; survival is not evidence of suitable long-term husbandry.',
-      'Breeding and larval rearing in a home paludarium remain insufficiently established for a reliable step-by-step protocol. Do not invent an incubation period or fry schedule.'
-    ],
-    reviewedOn: '2027-01-01',
-    status: 'Research candidate — not verified for stocking advice'
-  },
-
-  {
     id: 'hyphessobrycon-flammeus',
     commonName: 'Flame Tetra',
     scientificName: 'Hyphessobrycon flammeus Myers, 1924',
