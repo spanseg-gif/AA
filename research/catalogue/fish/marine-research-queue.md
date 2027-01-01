@@ -271,3 +271,13 @@ Do not add a candidate first and check legal restrictions later. Each section re
 - Exact-species local South African availability remains unverified; generic Nassarius shop listings were not treated as proof of this species.
 - The candidate remains research-only; no exact live-animal image with verified reuse rights was cleared.
 - Full research: `research/catalogue/invertebrates/marine-mollusc-batch-95.md`.
+
+## Marine mollusc research batch 96 — 15-candidate review — 31 December 2026
+
+- Reviewed 15 marine gastropod identities for accepted names, duplicate records, aquarium relevance and species-specific husbandry evidence.
+- Added two research-only candidates: Spiny Star Snail (*Lithopoma phoebium*) and Orange Marble Snail (*Babylonia formosae*).
+- Reused seven existing AA identities without creating duplicates: *Nerita funiculata*, *Nerita tessellata*, *Nerita polita*, *Nerita albicilla*, *Engina mendicaria*, *Strombus alatus* and *Cerithium caeruleum*.
+- Held four candidates where long-term aquarium suitability or thermal fit remains unsupported: *Nerita chamaeleon*, *Nerita versicolor*, *Turbo cornutus* and *Megastraea undosa*.
+- Did not create species records from the genus-only labels *Collonista* sp. and *Monilea* sp.
+- No image was attached to either new record; image discovery and visual verification remain outstanding.
+- Full review: `research/catalogue/invertebrates/marine-mollusc-batch-96.md`.
