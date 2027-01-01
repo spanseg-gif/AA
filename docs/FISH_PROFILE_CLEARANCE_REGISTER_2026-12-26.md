@@ -1443,6 +1443,16 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Discus** — *Symphysodon aequifasciatus* · Cichlids · Freshwater · `symphysodon-aequifasciatus`
 - **Yellow Lab Cichlid** — *Labidochromis caeruleus* · Cichlids · Freshwater · `labidochromis-caeruleus`
 - **Electric Blue Hap** — *Sciaenochromis fryeri* · Cichlids · Freshwater · `sciaenochromis-fryeri`
+- **Kenyi Cichlid** — *Maylandia lombardoi* · Cichlids · Freshwater · `maylandia-lombardoi`
+- **Livingstoni Cichlid** — *Nimbochromis livingstonii* · Cichlids · Freshwater · `nimbochromis-livingstonii`
+- **Three-spot Jewel Cichlid** — *Rubricatochromis bimaculatus* · Cichlids · Freshwater · `rubricatochromis-bimaculatus`
+- **Auratus Cichlid** — *Melanochromis auratus* · Cichlids · Freshwater · `melanochromis-auratus`
+- **Cobalt Blue Zebra Cichlid** — *Maylandia callainos* · Cichlids · Freshwater · `maylandia-callainos`
+- **Pindani Cichlid** — *Chindongo socolofi* · Cichlids · Freshwater · `chindongo-socolofi`
+- **Red Empress Cichlid** — *Protomelas taeniolatus* · Cichlids · Freshwater · `protomelas-taeniolatus`
+- **Afra Cichlid** — *Cynotilapia afra* · Cichlids · Freshwater · `cynotilapia-afra`
+- **Johanni Cichlid** — *Pseudotropheus johannii* · Cichlids · Freshwater · `pseudotropheus-johannii`
+- **Blue Zebra Cichlid** — *Maylandia zebra* · Cichlids · Freshwater · `maylandia-zebra`
 - **Demasoni Cichlid** — *Chindongo demasoni* · Cichlids · Freshwater · `chindongo-demasoni`
 - **Red Zebra Cichlid** — *Maylandia estherae* · Cichlids · Freshwater · `maylandia-estherae`
 - **Masked Julie** — *Julidochromis transcriptus* · Cichlids · Freshwater · `julidochromis-transcriptus`
