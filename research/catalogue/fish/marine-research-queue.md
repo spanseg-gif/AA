@@ -320,3 +320,14 @@ Do not add a candidate first and check legal restrictions later. Each section re
 - Current accepted combinations were checked for Scutellastra and Cymbula species; historical Patella combinations are not separate entries.
 - No images attached; shell-only images were not treated as proof of live-animal identity or aquarium suitability.
 - Full review: research/catalogue/invertebrates/marine-mollusc-batch-100.md.
+
+
+## Marine mollusc research batch 101 — 1 January 2027
+
+- Screened 15 commonly traded marine top-shell/snail identities for taxonomy, duplicate status, aquarium relevance, adult size and species-specific husbandry.
+- Added one new research-only candidate: Nile topsnail / Commercial Trochus (*Rochia nilotica*), canonical ID `za-marine-rochia-nilotica`.
+- WoRMS accepts *Rochia nilotica*; *Trochus niloticus* and *Tectus niloticus* are former combinations and are searchable aliases under the one canonical record.
+- The species is a warm-water herbivore and can reach about 10–15 cm. Aquarium references warn that large adults can disturb rockwork and coral fragments. No universal minimum aquarium size, stocking ratio or feeding frequency is assigned.
+- Fourteen other reviewed identities were already present in AA and were reused without duplicate records.
+- No image was attached because an exact live-animal image with suitable reuse terms was not cleared.
+- Full review: `research/catalogue/invertebrates/marine-mollusc-batch-101.md`.
