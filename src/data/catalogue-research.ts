@@ -5499,7 +5499,7 @@ const MARINE_ANEMONE_RESEARCH_CANDIDATES_106: CatalogueResearchCandidate[] = [
 
 ];
 
-export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATALOGUE_RESEARCH_CANDIDATES_BASE.map<CatalogueResearchCandidate>(candidate => ({
+export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = (CATALOGUE_RESEARCH_CANDIDATES_BASE.map<CatalogueResearchCandidate>(candidate => ({
   ...candidate,
   ...(CATALOGUE_DETAILED_PROFILES[candidate.id] || {}),
   ...(!candidate.imageUrl ? ((researchImageCandidates as Record<string, Partial<CatalogueResearchCandidate>>)[candidate.id] || {}) : {}),
@@ -6199,7 +6199,7 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATAL
     },
     reviewedOn: '2027-01-01',
     status: 'Researched profile — care guidance available'
-  }) as CatalogueResearchCandidate[];
+  }) as CatalogueResearchCandidate[]).filter(candidate => !['hyphessobrycon-flammeus', 'hyphessobrycon-erythrostigma'].includes(candidate.id));
 
 // Promoted into the canonical fish register and full research profiles; do not show duplicate research-candidate cards.
 export const PROMOTED_FISH_CANDIDATE_IDS = ['hyphessobrycon-flammeus', 'hyphessobrycon-erythrostigma'] as const;
