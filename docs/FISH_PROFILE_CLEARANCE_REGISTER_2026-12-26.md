@@ -1642,6 +1642,12 @@ Sources: ScotCat — https://www.scotcat.com/loricariidae/aphanotorulus_emargina
 - **Pike Piranha** — *Serrasalmus elongatus* · Piranhas · Freshwater · `serrasalmus-elongatus`
 - **Red Pacu** — *Piaractus brachypomus* · Silver dollars & pacus · Freshwater · `piaractus-brachypomus`
 
+- **Amazon Puffer** — *Colomesus asellus* · Puffers · Freshwater · `colomesus-asellus`
+- **Leopard Puffer** — *Tetraodon schoutedeni* · Puffers · Freshwater · `tetraodon-schoutedeni`
+- **Congo Puffer** — *Tetraodon miurus* · Puffers · Freshwater · `tetraodon-miurus`
+- **Fahaka Puffer** — *Tetraodon lineatus* · Puffers · Freshwater · `tetraodon-lineatus`
+- **Mbu Puffer** — *Tetraodon mbu* · Puffers · Freshwater · `tetraodon-mbu`
+
 ## Verification status
 
 - Source inventory and identity deduplication: Completed in GitHub source.
