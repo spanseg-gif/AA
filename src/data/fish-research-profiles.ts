@@ -31,6 +31,7 @@ import { FRESHWATER_FISH_RESEARCH_BATCH_23 } from './freshwater-fish-research-ba
 import { FRESHWATER_FISH_RESEARCH_BATCH_24 } from './freshwater-fish-research-batch-24';
 import { FRESHWATER_FISH_RESEARCH_BATCH_25 } from './freshwater-fish-research-batch-25';
 import { FRESHWATER_FISH_RESEARCH_BATCH_26 } from './freshwater-fish-research-batch-26';
+import { FRESHWATER_FISH_RESEARCH_BATCH_27 } from './freshwater-fish-research-batch-27';
 export type FishResearchProfile = {
   id: string;
   status: 'researched-draft' | 'research-incomplete';
@@ -11627,6 +11628,7 @@ Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_23);
 Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_24);
 Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_25);
 Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_26);
+Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_27);
 
 // Apply the relevant TF&A catfish-guide research across all existing Corydoras/Aspidoras profiles.
 const TFA_CORYDORAS_CROSSCHECK_IDS = ["corydoras-adolfoi","hoplisoma-axelrodi","hoplisoma-metae","scleromystax-barbatus","osteogaster-aenea","aspidoras-raimundi","brochis-splendens","osteogaster-sp-cw010","hoplisoma-julii","corydoras-septentrionalis","hoplisoma-oiapoquense","osteogaster-cw023","hoplisoma-panda","hoplisoma-paleatum","gastrodermus-pygmaeus","osteogaster-rabauti","hoplisoma-simile","brochis-arcuata","hoplisoma-sterbai","gastrodermus-hastatus","hoplisoma-trilineatum","corydoras-elisae","corydoras-acutus","brochis-agassizii","hoplisoma-armatum","hoplisoma-cruziense","brochis-delphax","hoplisoma-duplicareum","gastrodermus-elegans","hoplisoma-griseum","hoplisoma-guianense","hoplisoma-habrosum","corydoras-ornatus","brochis-robineae","osteogaster-sp-cw009","brochis-haraldschultzi","brochis-imitator","hoplisoma-kanei","brochis-leopardus","hoplisoma-leucomelas","hoplisoma-loxozonum","osteogaster-melanotaenia","hoplisoma-melini","gastrodermus-napoensis","hoplisoma-nattereri","brochis-pantanalensis","hoplisoma-punctatum","brochis-reticulata","hoplisoma-schwartzi","brochis-seussi","corydoras-simulatus","gastrodermus-undulatus","osteogaster-zygata"];
@@ -11832,4 +11834,24 @@ applyTfaGroupCrossCheck(TFA_KILLIFISH_CROSSCHECK_IDS, "Tropical Fish & Aquariums
   "Males may spar, and large species can eat small fish or shrimp. Avoid mixing close relatives or Nothobranchius species/collection populations; use species-focused setups where breeding identity matters.",
   "TFA's Gardneri Killifish is AA's existing Steel-blue Killifish (*Fundulopanchax gardneri*); add the common-name synonym to its profile rather than creating another species record.",
   "Blue Gularis (*Fundulopanchax sjoestedti*) and Redtail Notho (*Nothobranchius guentheri*) are not promoted because earlier conservation review found them unsuitable for the active list."
+]);
+
+
+// TF&A dwarf cichlid comparison. This is a hobby grouping, not one uniform water
+// or breeding profile; keep each species' parameters and reproductive behaviour.
+const TFA_DWARF_CICHLID_CROSSCHECK_IDS = [
+  "mikrogeophagus-ramirezi", "mikrogeophagus-altispinosus", "apistogramma-agassizii",
+  "apistogramma-panduro-trade-pandurini", "apistogramma-cacatuoides",
+  "apistogramma-viejita", "pelvicachromis-pulcher", "laetacara-curviceps"
+];
+applyTfaGroupCrossCheck(TFA_DWARF_CICHLID_CROSSCHECK_IDS, "Tropical Fish & Aquariums — Dwarf Cichlid comparison", "https://tropicalfishandaquariums.com/dwarf-cichlids/", [
+  "Dwarf cichlid is a hobby grouping, not a single care type. German Blue Rams need very warm, pristine water; Bolivian Rams tolerate cooler conditions; many Apistogramma prefer soft acidic water; Kribensis can adapt to a wider hardness range. Keep the individual species range.",
+  "For most pairs, use a mature aquarium with a fine sand substrate, caves, leaf litter, driftwood, plants and visual breaks. A 20 US gallon footprint is a starting point for many pairs; 30 gallons or more is more comfortable for a community or multiple territories.",
+  "Social structure varies: many species are best as a pair or one male with multiple females; males can spar and pairs become territorial when breeding. Do not assume a group of several males will coexist in a small tank.",
+  "Feeding: most are benthic micro-predators or omnivores. Use small sinking pellets/granules and varied live/frozen foods such as Daphnia, Artemia, bloodworms and insect larvae. Feed small portions once or twice daily and ensure subordinate fish receive food.",
+  "Breeding differs by genus: Apistogramma, Mikrogeophagus and Laetacara are substrate/cave spawners with parental care; Kribensis are cave spawners and defend fry. Keep exact egg placement, incubation and fry-first-food details species-specific.",
+  "Shrimp are not reliably breeding-safe with dwarf cichlids. Adults may survive in dense cover, but shrimplets are vulnerable; avoid promising a shrimp-safe community.",
+  "Compatibility: avoid mixing multiple territorial dwarf cichlid pairs in a small footprint, and avoid aggressive tankmates, fin-nippers or large predators. Provide sightline breaks and more than one retreat.",
+  "The TFA Apistogramma genus guide is not a species record. Do not create a generic Apistogramma entry; keep individual species such as A. agassizii, A. panduro, A. cacatuoides and A. viejita separate.",
+  "German Blue Ram ornamental strains (German Blue, Gold, Electric Blue, long-fin and Balloon) remain one M. ramirezi species record; note that heavily selected forms may have poorer health."
 ]);
