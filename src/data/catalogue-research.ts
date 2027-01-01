@@ -2231,7 +2231,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = ([
     researchUpdateBatch: 109,
     researchNotes: ["Saltcorner reports about 2.5 cm size, shallow reef/lagoon habitat and association with echinoderms where it feeds on their legs or tube feet.","Unlike Hymenocera, Saltcorner reports G. americanum also accepts ordinary meaty aquarium foods and adult brine shrimp once or twice daily.","Avoid keeping with sea stars, urchins or sea cucumbers that must remain undamaged."],
     
-    reviewedOn: "2027-01-01",,
+    reviewedOn: "2027-01-01",
     references: ["https://www.saltcorner.com/AquariumLibrary/browsespecies.php?CritterID=2610&filter=0"],
     status: 'Research candidate — not verified for stocking advice'
   },
@@ -2244,7 +2244,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = ([
     researchUpdateBatch: 109,
     researchNotes: ["ITIS accepts Urocaridella antonbruunii and lists U. antonbrunii and Periclimenes antonbruunii as synonyms/variants; retain one record.","DORIS reports small groups at cave cleaning stations, cleaning morays and other fish, and feeding on ectoparasites, food scraps and mucus.","Saltcorner says it is not collected for home aquariums and warns survival with fish may be poor; DORIS reports occasional aquarium marketing, so captive suitability evidence conflicts."],
     
-    reviewedOn: "2027-01-01",,
+    reviewedOn: "2027-01-01",
     references: ["https://doris.ffessm.fr/Especes/Urocaridella-antonbruunii-Crevette-nettoyeuse-de-Bruun-2857","https://www.saltcorner.com/AquariumLibrary/browsespecies.php?CritterID=2651&filter=0","https://itis.gov/servlet/SingleRpt/SingleRpt?print_version=PRT&search_topic=TSN&search_value=659894"],
     status: 'Research candidate — not verified for stocking advice'
   },
@@ -2257,7 +2257,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = ([
     researchUpdateBatch: 109,
     researchNotes: ["DORIS reports 2–5 cm Caribbean snapping shrimp associated with Bartholomea annulata at about 3–20 m.","Research on anemone associations reports A. armatus helps defend B. annulata from fireworm predators; it is not a generic goby-pairing species.","Saltcorner recommends evening meaty feeds near the burrow and reports rare trade availability."],
     
-    reviewedOn: "2027-01-01",,
+    reviewedOn: "2027-01-01",
     references: ["https://www.saltcorner.com/AquariumLibrary/browsespecies.php?CritterID=2597&filter=0","https://doris.ffessm.fr/Especes/Alpheus-armatus-Crevette-clap-pistolero-419","https://www.liveaquaria.com/blogs/stocking-your-aquarium/marine-shrimps-an-introduction","https://www.bios.asu.edu/currents/understanding-unique-relationship-between-crustaceans-and-sea-anemones"],
     status: 'Research candidate — not verified for stocking advice'
   },
@@ -2270,7 +2270,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = ([
     researchUpdateBatch: 109,
     researchNotes: ["Saltcorner reports small Indo-West Pacific shrimp around 2.5 cm in rubble-bottom caves/burrows, meaty evening foods and possible predation on small shrimp, snails and tube worms.","LiveAquaria says it is usually free-living rather than a standard goby partner; Practical Fishkeeping reports occasional goby associations, so pairing is facultative, not guaranteed.","Use exact-species pairing evidence rather than generalising from A. randalli or A. bellulus."],
     
-    reviewedOn: "2027-01-01",,
+    reviewedOn: "2027-01-01",
     references: ["https://www.saltcorner.com/AquariumLibrary/browsespecies.php?CritterID=2606","https://www.liveaquaria.com/products/bullseye-snapping-shrimp","https://www.practicalfishkeeping.co.uk/features/articles/special-relationships-keeping-pistol-shrimps-and-gobies"],
     status: 'Research candidate — not verified for stocking advice'
   },
