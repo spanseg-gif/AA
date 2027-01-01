@@ -1282,7 +1282,16 @@ const CATALOGUE_DETAILED_PROFILES_SOURCE: Record<string, CatalogueDetailedProfil
     imageNotes: 'An exact Border barb photograph is listed on FishBase and credited to J.A. Cambray. FishBase explicitly states that copyright remains with the photographer/institute and reuse requires permission. Do not display or download the image until permission is granted. No sufficiently close reusable lookalike was approved.',
     imageStatus: 'permission_required',
     profile: { ...blankDetailedProfile, southAfricaStatus: "EASTERN CAPE — POSSESSION PERMIT REQUIRED: Amatolacypris trevelyani is listed in Schedule 1 of the Eastern Cape Environmental Conservation Act 13 of 2003 under the former name Barbus trevelyani. Section 103 requires a permit to catch or possess this listed fish; sections 108 and 109 control sale/buying and import/transport/export of live indigenous fish. WESTERN CAPE — POSSESSION AND TRADE PERMIT REQUIRED: it is listed in Schedule 1 of the Western Cape Nature Conservation Ordinance 19 of 1974 under Barbus trevelyani; sections 52(a), 57(a) and 58(b) require permits for possession/capture, sale/purchase and import/export/transport. NORTHERN CAPE — LIVE FISH POSSESSION PERMIT: section 43(1) of the Northern Cape Nature Conservation Act 9 of 2009 requires a permit to possess, import, export or transport live fish; this taxon is not a Schedule 6 exemption. Check the province where the aquarium is kept." }},
-
+,
+  'poeciliopsis-gracilis': {
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Poeciliopsis_gracilis.png',
+    imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Poeciliopsis_gracilis.png',
+    imageCredit: 'Andrewbogott',
+    imageLicense: 'CC BY-SA 4.0',
+    imageReviewedAt: '2027-01-02',
+    imageNotes: 'Exact-species Wikimedia Commons file; the caption identifies Poeciliopsis gracilis and the page records Andrewbogott as the author under CC BY-SA 4.0. Visual inspection shows two fish with the characteristic rounded flank spots. The photograph is slightly soft and low-contrast, so retain as a provisional exact match pending final quality review.',
+    imageStatus: 'needs_review'
+  }
 
 };
 
