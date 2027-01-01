@@ -5013,6 +5013,67 @@ const MARINE_ANEMONE_RESEARCH_CANDIDATES_106: CatalogueResearchCandidate[] = [
     status: 'Research candidate — not verified for stocking advice'
   },
 
+  {
+    id: 'hyphessobrycon-flammeus',
+    commonName: 'Flame Tetra',
+    scientificName: 'Hyphessobrycon flammeus Myers, 1924',
+    category: 'Fish',
+    subcategory: 'Tetras and other characins',
+    waterTypes: ['Freshwater'],
+    aliases: ['Von Rio Tetra', 'Von Rio Flame Tetra', 'Fire Tetra', 'Red Tetra', 'Rio Tetra', 'Orange Von Rio Tetra'],
+    summary: 'A small, peaceful Brazilian characin with orange-red coloration. It is a schooling fish that needs stable, mature water and a planted aquarium with cover.',
+    caution: 'Do not confuse it with other red or flame-coloured tetras. It is sensitive to accumulated organic pollution and should not be added to an immature aquarium. Group size and adult footprint matter more than the small body length.',
+    sourceUrl: 'https://tropicalfishandaquariums.com/tetras/',
+    references: [
+      'https://tropicalfishandaquariums.com/tetras/',
+      'https://www.seriouslyfish.com/species/hyphessobrycon-flammeus/',
+      'https://www.aquariumdomain.com/SpeciesProfiles/FreshwaterCommunityFish/VonRioFlameTetra.shtml',
+      'https://www.fishbase.org/summary/Hyphessobrycon_flammeus.html'
+    ],
+    researchNotes: [
+      'Tropical Fish & Aquariums includes Flame Tetra in its 26-species characin comparison and identifies it as Hyphessobrycon flammeus. It describes small schooling characins as needing a group, and gives family-level guidance of 22–29°C and pH 5.0–7.5; those family ranges are not a species-specific profile.',
+      'Seriously Fish identifies the species as native to Rio de Janeiro and São Paulo states in Brazil. It reports up to 25 mm standard length, a minimum 60 × 30 cm aquarium base, 20–26°C, pH 5.5–7.5 and GH 1–12 dGH. AquariumDomain gives a broader temperature range while retaining pH 5.5–7.5. Treat 20–26°C and pH 5.5–7.5 as a provisional overlap pending more sources.',
+      'Habitat: shallow, slowly flowing tributaries and marginal river zones with submerged vegetation, sandy substrate and clear to brownish water. Plants, floating cover, shaded areas and a mature filter are useful aquarium provisions.',
+      'Diet: omnivorous, taking small invertebrates, crustaceans, filamentous algae and detritus in nature. In aquaria offer quality small prepared foods with regular small live or frozen foods such as Daphnia and insect larvae. Do not rely on dry food alone for best condition.',
+      'Social behaviour: peaceful, group-living and best kept in a proper school. Seriously Fish recommends a mixed-sex group of 8–10 or more; do not reduce the social recommendation to a solitary or pair listing.',
+      'Breeding: an egg-scattering free spawner with no parental care. A separate dim spawning tank with fine-leaved plants or a mesh barrier protects eggs. Seriously Fish recommends microscopic first foods such as Paramecium or suitably fine prepared food, followed by Artemia nauplii and microworm when fry are large enough.',
+      'Seriously Fish reports that the species is commercially bred and that wild populations are uncommon or possibly absent from parts of its native range. Keep captive-bred availability distinct from the conservation status of wild populations.'
+    ],
+    reviewedOn: '2027-01-01',
+    status: 'Research candidate — not verified for stocking advice'
+  },
+  {
+    id: 'hyphessobrycon-erythrostigma',
+    commonName: 'Bleeding Heart Tetra',
+    scientificName: 'Hyphessobrycon erythrostigma (Fowler, 1943)',
+    category: 'Fish',
+    subcategory: 'Tetras and other characins',
+    waterTypes: ['Freshwater'],
+    aliases: ['Bleeding-heart Tetra', 'Tetra Perez'],
+    summary: 'A larger, peaceful Amazonian tetra recognised by the red heart-shaped mark near the pectoral region. It prefers a planted, shaded aquarium and a group of its own species.',
+    caution: 'Some specialist sources use the combination Megalamphodus erythrostigma while others retain Hyphessobrycon erythrostigma. Keep both names searchable if needed, but do not create separate fish entries. Published water ranges vary; use the overlapping range rather than the broadest reported extremes.',
+    sourceUrl: 'https://tropicalfishandaquariums.com/tetras/',
+    references: [
+      'https://tropicalfishandaquariums.com/tetras/',
+      'https://www.seriouslyfish.com/species/megalamphodus-erythrostigma/',
+      'https://www.aquariumdomain.com/SpeciesProfiles/FreshwaterCommunityFish/BleedingHeartTetra.shtml',
+      'https://aqua.org/explore/animals/bleeding-heart-tetra',
+      'https://www.fws.gov/sites/default/files/documents/Ecological-Risk-Screening-Summary-Bleeding-heart-Tetra.pdf'
+    ],
+    researchNotes: [
+      'Tropical Fish & Aquariums includes Bleeding Heart Tetra in its characin comparison, reporting 5–7 cm adult size, 22–27°C, pH 5.5–7.0 and a 30-gallon group aquarium. These are useful comparison values but should be checked against specialist species sources.',
+      'The National Aquarium and AquariumDomain identify the fish as Hyphessobrycon erythrostigma, native to the western/upper Amazon basin, including Brazil and Peru. The National Aquarium reports a typical size of about 5–6.4 cm and a lifespan around 3–5 years.',
+      'Seriously Fish uses Megalamphodus erythrostigma as the page heading but explains the ongoing generic reclassification and records Hyphessobrycon erythrostigma in its taxonomic discussion. Retain Hyphessobrycon erythrostigma as the current AA working name and make Megalamphodus searchable as an alternate combination, not a duplicate species.',
+      'Water comparison: Seriously Fish reports 21–28°C, pH 4.0–7.5 and GH 1–12 dGH; AquariumDomain reports approximately 23–27°C and pH 5.5–7.0; Tropical Fish & Aquariums gives 22–27°C and pH 5.5–7.0. The practical overlap is approximately 23–27°C and pH 5.5–7.0. GH needs further corroboration.',
+      'Habitat includes sluggish tributaries, side arms and forest lakes, often with submerged wood, roots and aquatic vegetation. Shaded planting, leaf litter and gentle flow are suitable environmental features; avoid treating extremely low wild dissolved oxygen readings as aquarium targets.',
+      'Diet: opportunistic omnivore. Specialist sources describe aquatic insects and larvae, crustaceans and plant matter; Aquarium feeding should combine a suitable quality staple with small live or frozen invertebrate foods. Do not assume a purely carnivorous diet.',
+      'Social and compatibility: a peaceful schooling fish that needs a proper group and a sufficiently long aquarium. Its larger adult size means tiny fish and shrimp fry may be vulnerable; assess tankmates by adult mouth size and temperament.',
+      'Breeding: egg scatterer; females release eggs among plants and the eggs settle and adhere to surfaces. Adults do not provide parental care. National Aquarium reports eggs hatch within a few days and juveniles develop over about a month, but a complete home fry-feeding schedule still needs specialist verification.'
+    ],
+    reviewedOn: '2027-01-01',
+    status: 'Research candidate — not verified for stocking advice'
+  },
+
 ];
 
 export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATALOGUE_RESEARCH_CANDIDATES_BASE.map<CatalogueResearchCandidate>(candidate => ({
