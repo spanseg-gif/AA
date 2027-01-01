@@ -76,19 +76,19 @@ A record with a URL is not automatically visually verified, identity-confirmed o
 - [ ] **Anapu Oligancistrus** — `pleco-l373` — Oligancistrus sp.
 - [ ] **Anapu Panaqolus** — `pleco-l403` — Panaqolus sp.
 - [ ] **Anapu Tiger Panaque** — `pleco-l374` — Panaqolus sp.
-- [ ] **Ancistrini Pleco (L208)** — `pleco-l208` — Ancistrini sp.
-- [ ] **Ancistrini Pleco (L210)** — `pleco-l210` — Ancistrini sp.
+- [ ] **Orange-fin Pleco (L208)** — `pleco-l208` — Ancistrini sp.
+- [ ] **L210 Ancistomus** — `pleco-l210` — Ancistrini sp.
 - [ ] **Ancistrus Aguaboensis** — `pleco-l032` — Ancistrus aguaboensis
-- [ ] **Ancistrus Pleco (L088)** — `pleco-l088` — Ancistrus sp.
-- [ ] **Ancistrus Pleco (L089)** — `pleco-l089` — Ancistrus sp.
-- [ ] **Ancistrus Pleco (L100)** — `pleco-l100` — Ancistrus sp.
-- [ ] **Ancistrus Pleco (L111)** — `pleco-l111` — Ancistrus sp.
-- [ ] **Ancistrus Pleco (L125)** — `pleco-l125` — Ancistrus sp.
-- [ ] **Ancistrus Pleco (L148)** — `pleco-l148` — Ancistrus sp.
-- [ ] **Ancistrus Pleco (L149)** — `pleco-l149` — Ancistrus sp.
-- [ ] **Ancistrus Pleco (L156)** — `pleco-l156` — Ancistrus sp.
-- [ ] **Ancistrus Pleco (L159)** — `pleco-l159` — Ancistrus sp.
-- [ ] **Ancistrus Pleco (L180)** — `pleco-l180` — Ancistrus sp.
+- [ ] **L088 Ancistrus** — `pleco-l088` — Ancistrus sp.
+- [ ] **Honeycomb-patterned Ancistrus (L089)** — `pleco-l089` — Ancistrus sp.
+- [ ] **Powder-spot Bristlenose (L100)** — `pleco-l100` — Ancistrus sp.
+- [ ] **Mosaic Bristlenose (L111)** — `pleco-l111` — Ancistrus sp.
+- [ ] **Silver-spot Bristlenose (L125)** — `pleco-l125` — Ancistrus sp.
+- [ ] **Manacapuru Bristlenose (L148)** — `pleco-l148` — Ancistrus sp.
+- [ ] **Rusty-edged Bristlenose (L149)** — `pleco-l149` — Ancistrus sp.
+- [ ] **Cametá Bristlenose (L156)** — `pleco-l156` — Ancistrus sp.
+- [ ] **Altamira Ancistrus (L159)** — `pleco-l159` — Ancistrus sp.
+- [ ] **Flat white-spot Bristlenose (L180)** — `pleco-l180` — Ancistrus sp.
 - [ ] **Ancistrus Pleco (L213)** — `pleco-l213` — Ancistrus sp.
 - [ ] **Ancistrus Pleco (L292)** — `pleco-l292` — Ancistrus sp.
 - [ ] **Ancistrus Pleco (L293)** — `pleco-l293` — Ancistrus sp.
