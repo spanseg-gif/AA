@@ -30,6 +30,7 @@ import { FRESHWATER_FISH_RESEARCH_BATCH_22 } from './freshwater-fish-research-ba
 import { FRESHWATER_FISH_RESEARCH_BATCH_23 } from './freshwater-fish-research-batch-23';
 import { FRESHWATER_FISH_RESEARCH_BATCH_24 } from './freshwater-fish-research-batch-24';
 import { FRESHWATER_FISH_RESEARCH_BATCH_25 } from './freshwater-fish-research-batch-25';
+import { FRESHWATER_FISH_RESEARCH_BATCH_26 } from './freshwater-fish-research-batch-26';
 export type FishResearchProfile = {
   id: string;
   status: 'researched-draft' | 'research-incomplete';
@@ -11625,6 +11626,7 @@ Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_22);
 Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_23);
 Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_24);
 Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_25);
+Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_26);
 
 // Apply the relevant TF&A catfish-guide research across all existing Corydoras/Aspidoras profiles.
 const TFA_CORYDORAS_CROSSCHECK_IDS = ["corydoras-adolfoi","hoplisoma-axelrodi","hoplisoma-metae","scleromystax-barbatus","osteogaster-aenea","aspidoras-raimundi","brochis-splendens","osteogaster-sp-cw010","hoplisoma-julii","corydoras-septentrionalis","hoplisoma-oiapoquense","osteogaster-cw023","hoplisoma-panda","hoplisoma-paleatum","gastrodermus-pygmaeus","osteogaster-rabauti","hoplisoma-simile","brochis-arcuata","hoplisoma-sterbai","gastrodermus-hastatus","hoplisoma-trilineatum","corydoras-elisae","corydoras-acutus","brochis-agassizii","hoplisoma-armatum","hoplisoma-cruziense","brochis-delphax","hoplisoma-duplicareum","gastrodermus-elegans","hoplisoma-griseum","hoplisoma-guianense","hoplisoma-habrosum","corydoras-ornatus","brochis-robineae","osteogaster-sp-cw009","brochis-haraldschultzi","brochis-imitator","hoplisoma-kanei","brochis-leopardus","hoplisoma-leucomelas","hoplisoma-loxozonum","osteogaster-melanotaenia","hoplisoma-melini","gastrodermus-napoensis","hoplisoma-nattereri","brochis-pantanalensis","hoplisoma-punctatum","brochis-reticulata","hoplisoma-schwartzi","brochis-seussi","corydoras-simulatus","gastrodermus-undulatus","osteogaster-zygata"];
@@ -11810,4 +11812,24 @@ applyTfaGroupCrossCheck(TFA_RAINBOWFISH_CROSSCHECK_IDS, "Tropical Fish & Aquariu
   "Juveniles are often plain silver and may take many months to show adult colour. Do not mistake juvenile appearance for a different species or assume young fish can be sexed reliably.",
   "Melanotaenia and Glossolepis species can hybridise; keep one species per genus when breeding and do not mix distinct locality forms of M. trifasciata or M. splendida where line identity matters.",
   "Compatibility: larger rainbowfish may eat shrimplets and small fish. Blue-eyes and threadfins can be outcompeted by boisterous tankmates; choose calm companions and provide dense cover."
+]);
+
+
+// TF&A killifish and medaka comparison. Keep annual, plant-spawning and ricefish
+// breeding methods distinct; the family guide is not a single care template.
+const TFA_KILLIFISH_CROSSCHECK_IDS = [
+  "epiplatys-annulatus", "fundulopanchax-gardneri", "aplocheilus-lineatus",
+  "jordanella-floridae", "aphyosemion-australe", "procatopus-similis",
+  "nothobranchius-furzeri", "nothobranchius-rachovii", "oryzias-latipes"
+];
+applyTfaGroupCrossCheck(TFA_KILLIFISH_CROSSCHECK_IDS, "Tropical Fish & Aquariums — Killifish comparison", "https://tropicalfishandaquariums.com/killifish/", [
+  "The hobby term killifish covers several egg-laying toothcarp families, but the TF&A guide also includes Medaka (a ricefish) and lampeyes (Procatopodidae). Keep their taxonomic groups and species profiles separate.",
+  "Many killifish are best kept as one male with two or three females because males spar; clown killifish and lampeyes are shoaling exceptions that should be kept in groups of six or more. Retain species-specific social needs.",
+  "A tight lid with every gap closed is essential. Use gentle filtration, floating plants, stable water and low-to-moderate flow; many species jump and some are sensitive to warm or dirty water.",
+  "Most aquarium killifish are carnivores or micro-predators. Offer live/frozen insect larvae, worms, small crustaceans and suitable floating foods; use small measured portions and ensure slower fish receive food.",
+  "Breeding methods differ: Aphyosemion and Fundulopanchax plant/mop spawners leave eggs in water; annual Nothobranchius deposit eggs in substrate/peat for a dry incubation period; Medaka carry eggs briefly before attaching them to plants; American Flagfish males guard eggs.",
+  "Do not apply one lifespan range to the whole group. Annual Nothobranchius can live only a few months, while non-annual plant spawners commonly live several years. Record species-specific evidence and disagreements.",
+  "Males may spar, and large species can eat small fish or shrimp. Avoid mixing close relatives or Nothobranchius species/collection populations; use species-focused setups where breeding identity matters.",
+  "TFA's Gardneri Killifish is AA's existing Steel-blue Killifish (*Fundulopanchax gardneri*); add the common-name synonym to its profile rather than creating another species record.",
+  "Blue Gularis (*Fundulopanchax sjoestedti*) and Redtail Notho (*Nothobranchius guentheri*) are not promoted because earlier conservation review found them unsuitable for the active list."
 ]);
