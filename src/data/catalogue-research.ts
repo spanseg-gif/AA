@@ -2791,28 +2791,29 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = ([
     reviewedOn: '2027-01-01', batch: 107, status: 'Research candidate — identity unresolved; not verified for stocking advice'
   },
   {
-    id: 'caridina-orange-eye-devil',
-    commonName: 'Orange Eye Devil Shrimp',
-    scientificName: 'Caridina sp. (trade identity unresolved)',
+    id: 'caridina-orange-eye-orange-devil',
+    commonName: 'Orange Eye Orange Devil Shrimp',
+    scientificName: 'Caridina sp. (selectively bred trade line; species identity unresolved)',
     category: 'Crustaceans', subcategory: 'Caridina shrimp', waterTypes: ['Freshwater'],
-    aliases: ['Orange Eye Orange Devil Shrimp', 'Orange Eye Red Devil Shrimp', 'Orange Eye Yellow Devil Shrimp'],
-    summary: 'A group of orange-eyed Caridina trade forms listed in South Africa under Orange Eye Devil colour names. The seller listings do not establish a confirmed species or genetic relationship among the colour forms.',
-    caution: 'Do not merge these names into Caridina mariae Tiger Shrimp, Bee Shrimp or another species-level profile without breeder provenance or diagnostic evidence. No complete care profile is approved for these trade names.',
-    sourceUrl: 'https://saturnshrimp.co.za/product-category/livestock/freshwater-shrimp/caridina-shrimp/',
-    references: ['https://saturnshrimp.co.za/product-category/livestock/freshwater-shrimp/caridina-shrimp/'],
+    aliases: ['Orange Eye Orange King Kong', 'OEOD Shrimp'],
+    summary: 'An orange-bodied, orange-eyed Caridina trade line sold as Orange Eye Orange Devil or Orange Eye Orange King Kong. Its species and exact breeding ancestry are not independently established.',
+    caution: 'Keep separate from Orange Eye Red Devil and Orange Eye Yellow Devil. Similar trade names and eye colour do not prove shared ancestry or identical care requirements.',
+    sourceUrl: 'https://saturnshrimp.co.za/shop/livestock/freshwater-shrimp/caridina-shrimp/orange-eye-orange-devil/',
+    references: ['https://saturnshrimp.co.za/shop/livestock/freshwater-shrimp/caridina-shrimp/orange-eye-orange-devil/'],
     researchNotes: [
-      'Saturn Shrimp lists Orange Eye Orange Devil, Orange Eye Red Devil and Orange Eye Yellow Devil as separate Caridina category products. The category listing alone does not identify species or prove that the three forms share one lineage.',
-      'Keep the three commercial names searchable under this unresolved trade-form candidate only; do not invent a species assignment or transfer another Caridina group’s care values.',
-      'Further work requires a product-level breeder statement, diagnostic photographs or taxonomic evidence linking each form to an accepted species.'
+      'Saturn Shrimp describes Orange Eye Orange Devil as a line-bred Caridina variety and gives Orange Eye Orange King Kong as an alternative trade name.',
+      'The product description does not provide a species-level identification or a documented pedigree. Retain Caridina only as the seller’s genus-level trade classification.',
+      'Do not merge with Orange Eye Red Devil or Orange Eye Yellow Devil; separate product pages describe different colour lines and do not establish common ancestry.',
+      'No multi-source care consensus has been established for this exact line. Do not copy values from Bee, Tiger or Neocaridina profiles.'
     ],
-    reviewedOn: '2027-01-01', batch: 107, status: 'Research candidate — identity unresolved; not verified for stocking advice'
+    reviewedOn: '2027-01-01', batch: 109, status: 'Research candidate — identity unresolved; not verified for stocking advice'
   },
   {
     id: 'caridina-yellow-king-kong',
     commonName: 'Yellow King Kong Shrimp',
     scientificName: 'Caridina cf. cantonensis (selectively bred hybrid trade line; ancestry not independently verified)',
     category: 'Crustaceans', subcategory: 'Caridina shrimp', waterTypes: ['Freshwater'],
-    aliases: ['Yellow King Kong', 'YKK Shrimp'],
+    aliases: ['Yellow King Kong', 'YKK Shrimp', 'Orange Eye Yellow Devil Shrimp', 'Orange Eye Yellow King Kong Shrimp'],
     summary: 'A selectively bred yellow Caridina trade line sold as Yellow King Kong. The South African seller attributes it to Taiwan Bee × Tangerine Tiger breeding, but this lineage statement has not been independently verified.',
     caution: 'Keep this as a distinct commercial line, not as a Neocaridina yellow colour form and not as a confirmed pure species. Do not transfer the care range of ordinary Neocaridina or assume every Yellow King Kong line has identical ancestry.',
     sourceUrl: 'https://saturnshrimp.co.za/shop/livestock/freshwater-shrimp/caridina-shrimp/yellow-king-kong/',
@@ -2880,6 +2881,25 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = ([
     ],
     reviewedOn: '2027-01-01', batch: 108, status: 'Research candidate — identity unresolved; not verified for stocking advice'
   }
+  },
+  {
+    id: 'caridina-orange-eye-red-devil',
+    commonName: 'Orange Eye Red Devil Shrimp',
+    scientificName: 'Caridina cf. cantonensis (seller trade attribution; exact line identity to verify)',
+    category: 'Crustaceans', subcategory: 'Caridina shrimp', waterTypes: ['Freshwater'],
+    aliases: ['Orange Eye Red Devil', 'OERD Shrimp', 'Orange Eye Red King Kong'],
+    summary: 'A selectively bred red Caridina trade line with orange eyes. The seller says it is typically bred from the Extreme Red King Kong Taiwan Bee line.',
+    caution: 'The stated parent line is seller-reported and does not prove every stock has the same pedigree. Keep this separate from Orange Eye Orange Devil and Orange Eye Yellow Devil.',
+    sourceUrl: 'https://saturnshrimp.co.za/shop/livestock/freshwater-shrimp/caridina-shrimp/orange-eye-red-devils/',
+    references: ['https://saturnshrimp.co.za/shop/livestock/freshwater-shrimp/caridina-shrimp/orange-eye-red-devils/', 'https://saturnshrimp.co.za/shop/livestock/freshwater-shrimp/caridina-shrimp/extreme-red-king-kong/'],
+    researchNotes: [
+      'Saturn Shrimp describes Orange Eye Red Devil as a red, orange-eyed selectively bred shrimp typically bred from the Extreme Red King Kong Taiwan Bee line.',
+      'The seller does not supply a specimen-level identification or documented pedigree. Retain the cf. cantonensis attribution as provisional trade information only.',
+      'Do not merge it into the Orange Eye Orange Devil or Yellow King Kong records: the seller presents these as distinct colour lines and uses different breeding descriptions.',
+      'No independent multi-source care consensus was found for this exact Orange Eye Red Devil line. Do not treat the seller’s general Caridina advice as a verified species profile.'
+    ],
+    reviewedOn: '2027-01-01', batch: 109, status: 'Research candidate — identity unresolved; not verified for stocking advice'
+  },
 ] as unknown as CatalogueResearchCandidate[]).filter(Boolean);
 
 // Supplier lookup Batch 14 (20 reviewed labels): 17 unflagged candidates added as batch 52; 3 flagged labels intentionally excluded.
