@@ -4166,8 +4166,8 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATAL
     subcategory: 'Reef-associated snails',
     waterTypes: ['Marine'],
     aliases: ['Trochus niloticus', 'Tectus niloticus', 'Nile trochus', 'Commercial trochus', 'Pearly top shell', 'Trochus flammeus', 'Trochus montebelloensis', 'Trochus zebra'],
-    summary: 'A large Indo-Pacific top shell traded for marine aquariums. It grazes algal films, turf algae and diatoms on hard surfaces.',
-    caution: 'Research-only candidate; not a small clean-up snail. Reported adult shell size reaches about 10–15 cm. It can become heavy and dislodge unsecured rockwork or coral fragments, and needs a substantial, established grazing area. Do not apply small Trochus-snail stocking ratios or minimum-tank recommendations to this species. No fixed minimum volume or feeding frequency is assigned.',
+    summary: 'A large Indo-Pacific marine topshell that grazes algal films, turf algae and diatoms from rock and glass. Captive-raised specimens are produced commercially.',
+    caution: 'Plan for the adult, not the small shop size: the shell can reach about 10–15 cm. It needs a mature aquarium with ample natural grazing and securely fixed rockwork and coral frags. Avoid nano tanks and do not apply small Trochus-snail stocking ratios.',
     sourceUrl: 'https://www.marinespecies.org/aphia.php?id=1251282&p=taxdetails',
     batch: 101,
     references: [
@@ -4178,18 +4178,53 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATAL
       'https://www.reefcleaners.org/bad-snails',
       'https://www.aquariumarcanum.com/species/trochus-snail/',
       'https://www.fishi-pedia.com/molluscs/rochia-nilotica',
-      'https://www.fishi-pedia.com/molluscs'
+      'https://www.fishi-pedia.com/molluscs',
+      'https://www.orafarm.com/product/trochus-snail/',
+      'https://en.reeflex.net/tiere/13066_Rochia_nilotica.htm',
+      'https://www.sealifebase.org/summary/Rochia-nilotica',
+      'https://www.interaquaristik.de/Riesen-Kreiselschnecke-Rochia-nilotica/AKI02179',
+      'https://www.communitycorals.net/product/tectus-niloticus-rochia-nilotica-large-cone-snail/',
+      'https://lifg.australian.museum/Group.html?groupId=eRfbHYfn&hierarchyId=PVWrQCLG'
     ],
     researchNotes: [
-      'WoRMS accepts Rochia nilotica (Linnaeus, 1767), AphiaID 1251282. It lists Trochus niloticus and Tectus niloticus as former combinations; Rochia niloticus is an incorrect gender agreement. These names are searchable aliases under this one record, not separate species.',
-      'CSIRO CAAB also recognises Rochia nilotica and records Trochus niloticus and Tectus niloticus as synonyms. The species is marine and distributed through the Indo-West Pacific.',
-      'Saltcorner reports an adult size around 10 cm, a tropical temperature range of 22–28°C, herbivorous feeding and a 30 US gallon aquarium recommendation. The same source warns that it can become a bulldozer and disturb smaller invertebrates. Its tank-volume figure is a single-source trade recommendation, not a universal minimum.',
-      'The Living Marine Aquarium Manual describes the species as a warm-water grazer that needs a good supply of microalgae and may reach about 15 cm. Reef Cleaners independently warns that commercial Trochus (Rochia nilotica) becomes too large for many ordinary aquariums and can displace rockwork.',
-      'Aquarium Arcanum also distinguishes the large farmed commercial topshell from smaller banded Trochus sold under similar trade labels. Do not transfer small Trochus care values or stocking ratios to Rochia nilotica.',
-      'Fishipedia species sheet independently reports a saltwater mollusc with an adult size of 11–15 cm, a radula and algae-eating lifestyle. Its species page explicitly says the sheet is still being prepared and does not provide validated aquarium-care parameters; therefore it corroborates identity, marine habitat, size and broad diet but cannot substantiate temperature, pH, tank volume, feeding schedule, compatibility or captive breeding.',
-      'Fishipedia’s general mollusc index lists Rochia nilotica among its marine mollusc species. Its South Africa mollusc index is a regional discovery list, not proof of South African occurrence for every listed species.',
-      'No species-specific feeding frequency, reliable captive lifespan, or defensible universal minimum aquarium size was established. No image was attached because an exact live-animal image with suitable reuse terms was not cleared.'
+      'WoRMS accepts Rochia nilotica (Linnaeus, 1767), AphiaID 1251282. Trochus niloticus and Tectus niloticus are former combinations; Rochia niloticus is an incorrect gender agreement. These names are aliases under one record, not separate species.',
+      'CSIRO CAAB and SeaLifeBase support the Indo-West Pacific marine identity and report a large adult shell, with maximum size around 15 cm. Australian Museum field-guide material records specimens up to 15 cm and reef-crest habitat.',
+      'Fishipedia reports a saltwater mollusc, 11–15 cm, algae-eating, and occurring in shallow tropical waters. Its page states that the sheet is still being prepared, so it is supporting identity, habitat, size and broad diet rather than detailed aquarium parameters.',
+      'Natural habitat includes shallow reef flats, reef crests and slopes, rocky or coral-rubble surfaces and algal zones, generally from the intertidal to about 20 m. The animal grazes algal films, turf algae, diatoms and other surface growth; SeaLifeBase and Reeflex also mention detritus.',
+      'Aquarium temperature evidence is not identical across sources. Saltcorner gives 22–28°C, Interaquaristik gives about 24–27°C, Reeflex gives 26.3–29.3°C, and Fishipedia lists 26–29°C as natural habitat temperature. A practical 26–28°C range is the overlap of the warmer species-specific sources, not a measured physiological limit.',
+      'Saltcorner gives pH 8.0–8.4 and specific gravity 1.023–1.025. Interaquaristik independently gives pH 8.0–8.4 and specific gravity about 1.023–1.026. Keep salinity stable and acclimatise slowly because Saltcorner specifically warns that this shallow-water species is sensitive to salinity changes.',
+      'Saltcorner reports a 30 US gallon minimum, while CommunityCorals recommends about 500 L for a large adult. These are trade recommendations rather than a controlled minimum-volume study. The profile therefore does not publish a universal minimum: use a mature, spacious marine aquarium with abundant grazing surfaces and stable, secured rockwork.',
+      'Feeding: allow continuous access to natural film algae, diatoms and turf growth on hard surfaces. If grazing is insufficient, supplement with dried seaweed/nori or an algae-based vegetable tablet food. No reliable species-specific fixed feeding frequency or portion size was found; check body condition and grazing availability rather than adding food on an arbitrary schedule.',
+      'Saltcorner and Reef Cleaners warn that large adults can act as bulldozers and dislodge small coral frags or unsecured rockwork. Reef Cleaners describes adults as suitable only for very large aquariums with stable structures. It is a grazer, not a predator of healthy corals, but its size and weight create a physical disturbance risk.',
+      'Tankmates should be peaceful marine species that do not prey on snails. Avoid triggerfish, pufferfish, snail-eating wrasses and shell-crushing crabs; monitor hermit crabs because they may attack snails for shells. Its reef suitability is conditional on secure aquascaping and appropriate tankmates.',
+      'ORA directly confirms captive-raised Rochia nilotica at its Marshall Islands mariculture facility. Reeflex has conflicting wording: its summary says no successful captive-keeping reports, while its later breeding section says offspring are possible. The direct hatchery statement from ORA confirms commercial captive production; a detailed home-aquarium spawning and larval-rearing protocol remains unverified.',
+      'Aquarium Arcanum provides useful general trochus care, but its page combines several species and trade forms and gives a 38 L minimum that cannot safely be applied to the 10–15 cm commercial top shell. Its small-tank value and broad 22–26°C range are therefore not used as species-specific recommendations.',
+      'No exact live-animal photograph with independently cleared reuse rights was attached. Image discovery remains separate from the completed husbandry profile.'
     ],
+    profile: {
+      identification: 'A large, heavy, top-shaped marine snail with a thick conical shell, commonly marked with irregular reddish-brown bands or mottling. The shell can reach about 10–15 cm. It is sold under the trade name Commercial Trochus and older names including Trochus niloticus and Tectus niloticus.',
+      origin: 'Tropical Indo-West Pacific, from the western Indian Ocean through the tropical Pacific. It has also been introduced to some Pacific island locations for shell culture.',
+      habitat: 'Shallow tropical reef flats, exposed reef crests, reef slopes and rocky or coral-rubble surfaces with algal growth. Records are mainly from the intertidal and shallow subtidal to about 20 m.',
+      aquariumRequirements: 'Marine only. Keep in a mature, stable aquarium with abundant algae-covered rock and glass, open grazing surfaces and firmly secured rockwork and coral frags. Its adult size and weight make it unsuitable for nano aquariums. No universal minimum volume is published because trade recommendations differ substantially; choose a spacious system that can accommodate a 10–15 cm animal and its movement.',
+      substrate: 'Provide stable rock and hard surfaces for grazing. It occurs naturally on rocky reef and coral rubble and may also be found over sandy reef areas; a special sand depth is not required by the available aquarium sources.',
+      filtration: 'Maintain stable, well-filtered marine water with good circulation and mature biological filtration. No unique filtration specification for this species was established.',
+      lighting: 'No species-specific lighting requirement was verified. Provide normal lighting appropriate to the reef or marine system and maintain sufficient algal growth on grazing surfaces.',
+      waterParameters: 'Specific gravity about 1.023–1.025; pH 8.0–8.4. Keep salinity stable and avoid abrupt changes. No dependable species-specific GH or KH target was found.',
+      temperature: '26–28°C is a practical warm-water target based on the warmer overlapping species-specific habitat and aquarium references. Published values vary; do not treat this as a narrow physiological limit.',
+      feeding: 'A continuous grazer of film algae, diatoms and turf algae on rock and glass. If natural grazing is limited, offer dried seaweed/nori or an algae-based vegetable tablet. Keep grazing surfaces available; supplement when natural growth is insufficient and remove uneaten food. No fixed daily frequency or measured portion size is established for this species.',
+      suitableTankmates: 'Peaceful marine fish and reef invertebrates that do not eat snails. Other non-predatory grazing snails may coexist if the aquarium has enough food and space.',
+      incompatibleSpecies: 'Avoid triggerfish, pufferfish, snail-eating wrasses and shell-crushing crabs. Watch hermit crabs that may kill snails for their shells. Large individuals can knock over loose coral frags or disturb unsecured rockwork.',
+      commonProblems: 'Starvation in a new or overly clean aquarium with too little algae; stress from rapid salinity changes; injury or entrapment if heavy rockwork is unstable; and damage caused by overturning loose coral frags. Although it can right itself when overturned, do not rely on this to compensate for poor aquascaping.',
+      communitySuitability: { verdict: 'Conditional', reason: 'Suitable only for a mature, spacious marine aquarium with enough natural grazing, stable salinity, secure rockwork and non-predatory tankmates. Not suitable for nano tanks or unstable aquascapes. It is generally a grazer, but its large heavy shell can physically disturb corals and rockwork.' },
+      reproduction: {
+        breedingConditions: 'Separate sexes release eggs and sperm into the water during spawning. Commercial captive production is confirmed by ORA, but a complete, repeatable home-aquarium spawning and larval-rearing protocol was not verified.',
+        eggsOrYoung: 'Eggs develop into free-swimming marine larvae before settling and becoming small snails. Larval stages are planktonic and vulnerable to filtration and predation.',
+        parentalCare: 'No parental care is reported; development is external and planktonic.'
+      },
+      southAfricaStatus: '',
+      researchStatus: 'Husbandry profile completed from species-specific aquarium, hatchery and natural-history sources. Main unresolved points: no controlled universal minimum tank volume, no fixed feeding frequency/portion, and no complete home-breeding protocol. Do not apply small banded-Trochus care values to this large species.'
+    },
     reviewedOn: '2027-01-01',
     status: 'Research candidate — not verified for stocking advice'
+  }
   }) as CatalogueResearchCandidate[];
