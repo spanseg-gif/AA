@@ -2445,3 +2445,13 @@ Batch 91 contains 15 unique Freshwater-only fish: Glowlight Danio, Three-spot Go
 - Applied family-level findings to existing records, including pair aggression, substrate spawning, species-specific diets, large adult footprints, shrimp predation and hybrid identity cautions.
 - Cuban Cichlid and Green Guapote remain Freshwater-only catalogue assignments with brackish-compatible habitat notes; no overlapping water-type category was added.
 - Full comparison: `research/catalogue/fish/TFA_CENTRAL_AMERICAN_CICHLID_CROSSCHECK_2027-01-01.md`.
+
+
+## 2027-01-01 — Tropical Fish & Aquariums dwarf cichlid comparison batch 11
+
+- Compared TF&A's Dwarf Cichlid and Apistogramma guides with AA's current freshwater inventory and Seriously Fish species profiles.
+- Added six missing species: Borelli's Apisto (*Apistogramma borellii*), Macmaster's Dwarf Cichlid (*A. macmasteri*), Hongslo's Dwarf Cichlid (*A. hongsloi*), Inca Dwarf Cichlid (*A. baenschi*), Panda Apisto (*A. nijsseni*) and Three-striped Apisto (*A. trifasciata*).
+- Existing German Blue Ram, Bolivian Ram, Cockatoo, Agassiz's, Panduro, Viejita, Kribensis and Curviceps records were retained; no duplicates were created.
+- Applied species-specific temperature, pH and hardness ranges, A-number/locality identity cautions, cave-spawning behaviour, female brood defence, fine-sand/leaf-litter layouts, feeding competition and shrimp predation notes to the relevant existing profiles.
+- Generic Apistogramma spp. and Dwarf Cichlid pages remain group guides, not additional species records.
+- Full comparison: `research/catalogue/fish/TFA_DWARF_CICHLID_CROSSCHECK_2027-01-01.md`.
