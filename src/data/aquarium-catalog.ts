@@ -44,6 +44,7 @@ import { FRESHWATER_FISH_RESEARCH_BATCH_33 } from './freshwater-fish-research-ba
 import { FRESHWATER_FISH_RESEARCH_BATCH_35 } from './freshwater-fish-research-batch-35';
 import { FRESHWATER_FISH_RESEARCH_BATCH_36 } from './freshwater-fish-research-batch-36';
 import { FRESHWATER_FISH_RESEARCH_BATCH_37 } from './freshwater-fish-research-batch-37';
+import { FRESHWATER_FISH_RESEARCH_BATCH_38 } from './freshwater-fish-research-batch-38';
 
 // Batch 15 enriches existing rows; Batches 17 and 18 add new canonical fish profiles.
 // Marine fish Batches 01 and 02 add 30 research-incomplete profiles; legal holds remain active.
@@ -66,6 +67,7 @@ Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_33);
 Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_35);
 Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_36);
 Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_37);
+Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_38);
 
 export { WATER_TYPE_CATEGORIES, WATER_TYPES, WATER_TYPE_LABELS, CHEMISTRY_DIRECTORY };
 export type { WaterType } from '../domain/taxonomy';
@@ -831,6 +833,9 @@ const registeredFishAliasOverrides: Record<string, string[]> = {
   'tetraodon-miurus': ["Congo Puffer","Potato Puffer"],
   'tetraodon-lineatus': ["Fahaka Puffer","Nile Puffer"],
   'tetraodon-mbu': ["Mbu Puffer","Giant Freshwater Puffer"],
+  'balantiocheilos-melanopterus': ["Bala Shark","Silver Shark","Tricolor Shark"],
+  'myxocyprinus-asiaticus': ["Chinese High-fin Banded Shark","Chinese High Fin Banded Shark"],
+  'carassius-auratus': ["Common Goldfish","Comet Goldfish","Wakin Goldfish","Shubunkin Goldfish","Tamasaba Goldfish","Fantail Goldfish","Ryukin Goldfish","Oranda Goldfish","Lionhead Goldfish","Ranchu Goldfish","Pearlscale Goldfish","Veiltail Goldfish","Black Moor Goldfish","Telescope Eye Goldfish","Butterfly Tail Goldfish","Celestial Eye Goldfish","Bubble Eye Goldfish"],
 };
 
 // Secondary habitat compatibility is retained on sourceRecord for profile notes only;
