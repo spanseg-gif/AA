@@ -45,8 +45,8 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_22: Record<string, FishResearchProfi
     "id": "botia-almorhae",
     "status": "research-incomplete",
     "reviewedOn": "2027-01-01",
-    "identification": "Yoyo Loach — Botia almorhae (Gray, 1831); trade names may include Pakistani Loach.",
-    "adultSizeAndFootprint": "10–15 cm; TFA recommends at least 40 US gallons for six or more.",
+    "identification": "Almorha Loach — Botia almorhae Gray, 1831; distinguish from the separate Botia lohachata already listed in AA.",
+    "adultSizeAndFootprint": "10–15 cm; TFA recommends at least 40 US gallons for six or more. The site's Yoyo Loach trade label should not be assumed to identify true B. almorhae.",
     "originAndHabitat": "Upper Indus basin and Himalayan foothill rivers in India, Pakistan and Nepal; flowing, rocky freshwater streams.",
     "waterAndStability": "Freshwater. TFA gives 24–28°C, pH 6.0–7.5, GH 5–12 dGH and KH 2–8 dKH.",
     "flowOxygenSubstrate": "Long mature aquarium with smooth rocks, caves, driftwood, open swimming lanes and strong filtration. Moderate current and good oxygenation.",
@@ -61,7 +61,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_22: Record<string, FishResearchProfi
     "southAfricaLegal": "",
     "sources": [
       {
-        "label": "TFA Yoyo Loach",
+        "label": "TFA Almorha Loach",
         "url": "https://tropicalfishandaquariums.com/loaches/yoyo-loach/"
       },
       {
@@ -73,7 +73,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_22: Record<string, FishResearchProfi
       {
         "section": "Tropical Fish & Aquariums — Loach group comparison",
         "notes": [
-          "TFA recommends a group of six or more and a long, mature aquarium with multiple caves.",
+          "TFA recommends a group of six or more and a long, mature aquarium with multiple caves. Seriously Fish notes that true B. almorhae is rarely confirmed in the hobby and that B. lohachata is a separate related species often sold under similar trade names.",
           "Omnivorous snail-eater; shrimp fry and small snails may be consumed."
         ]
       }
