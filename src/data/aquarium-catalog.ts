@@ -145,6 +145,21 @@ const REGISTERED_FISH_PRIMARY_WATER_OVERRIDES: Record<string, 'Freshwater' | 'Br
   'gymnothorax-polyuranodon': 'Freshwater',
   // Specialist aquarium guidance prefers brackish water; freshwater entry is tidal.
   'butis-butis': 'Brackish',
+  // Previously researched multi-water fish: explicit Freshwater homes from water-type batches 01 and 02.
+  'giuris-margaritacea': 'Freshwater',
+  'cyprinus-carpio': 'Freshwater',
+  // Mixed-water research batch 06.
+  'polynemus-multifilis': 'Freshwater',
+  'eleotris-fusca': 'Freshwater',
+  'neovespicula-depressifrons': 'Brackish',
+  'butis-koilomatodon': 'Brackish',
+  'ambassis-gymnocephalus': 'Brackish',
+  'ambassis-nalua': 'Brackish',
+  'ambassis-macracanthus': 'Brackish',
+  'ambassis-ambassis': 'Brackish',
+  'lucania-parva': 'Brackish',
+  'trinectes-maculatus': 'Marine',
+  'cyprinodon-variegatus': 'Freshwater',
 };
 
 const REGISTERED_FISH_WATER_TYPE_PENDING = new Set([
@@ -172,6 +187,11 @@ const REGISTERED_FISH_WATER_TYPE_PENDING = new Set([
   'oryzias-javanicus',
   'fundulus-grandis',
   'zenarchopterus-dispar',
+  // Batch 06: no single dependable captive water target or population-specific evidence.
+  'ambassis-natalensis',
+  'gilchristella-aestuaria',
+  'atherina-breviceps',
+  'fundulus-heteroclitus',
 ]);
 function resolveOrganismPath(category: string, rawSubcategory: string, waterTypes: string[] = [], primaryWaterType?: string) {
   const categoryAliases: Record<string, string[]> = {

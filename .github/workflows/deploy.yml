@@ -481,6 +481,42 @@ jobs:
               console.log('PASS: Batch 05 water assignment verified for ' + check.query + '.');
             }
 
+            // Mixed-water primary-home batch 06: verify all 15 fish in the published global search.
+            const batch06WaterChecks = [
+              { query: 'Polynemus multifilis', water: 'Freshwater' },
+              { query: 'Eleotris fusca', water: 'Freshwater' },
+              { query: 'Neovespicula depressifrons', water: 'Brackish' },
+              { query: 'Butis koilomatodon', water: 'Brackish' },
+              { query: 'Ambassis gymnocephalus', water: 'Brackish' },
+              { query: 'Ambassis nalua', water: 'Brackish' },
+              { query: 'Ambassis macracanthus', water: 'Brackish' },
+              { query: 'Ambassis natalensis', pending: true },
+              { query: 'Gilchristella aestuaria', pending: true },
+              { query: 'Atherina breviceps', pending: true },
+              { query: 'Ambassis ambassis', water: 'Brackish' },
+              { query: 'Lucania parva', water: 'Brackish' },
+              { query: 'Fundulus heteroclitus', pending: true },
+              { query: 'Trinectes maculatus', water: 'Marine' },
+              { query: 'Cyprinodon variegatus', water: 'Freshwater' },
+            ];
+            await page.goto('https://spanseg-gif.github.io/AA/', { waitUntil: 'domcontentloaded', timeout: 60000 });
+            await page.locator('.topbar-search').click();
+            const batch06SearchInput = page.locator('.search-box input[placeholder^="Search all fish"]').last();
+            for (const check of batch06WaterChecks) {
+              await batch06SearchInput.fill(check.query);
+              const row = page.locator('.organism-list-row').filter({ hasText: check.query }).first();
+              await row.waitFor({ state: 'visible', timeout: 20000 });
+              if (check.pending) {
+                const pendingTag = row.locator('.water-type-pending');
+                await pendingTag.waitFor({ state: 'visible', timeout: 10000 });
+                if (!(await pendingTag.innerText()).includes('Water type to confirm')) throw new Error('Batch 06 unresolved fish must remain pending: ' + check.query);
+              } else {
+                const rowText = await row.innerText();
+                if (!rowText.includes('Browse under ' + check.water)) throw new Error('Batch 06 wrong primary water home for ' + check.query + ': expected ' + check.water + '; got ' + rowText);
+              }
+              console.log('PASS: Batch 06 water assignment verified for ' + check.query + '.');
+            }
+
             // Marine coral batch 107: verify all four researched species render in the correct Soft/LPS/SPS groups.
             const coralDirectoryChecks = [
               { group: 'Soft corals', name: 'Flexible Leather Coral', scientificName: 'Sinularia flexibilis' },
