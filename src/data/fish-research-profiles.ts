@@ -6391,7 +6391,7 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
       "Signs of underfeeding: Progressive thinning, hollow abdomen, poor growth, reduced activity or repeated failure to reach food.",
       "Signs of overfeeding: Persistent leftovers, bloating, excess waste, fouled substrate or deteriorating water quality."
     ]
-  }),,
+  }),
 
   'sewellia-lineolata': {
     id: 'sewellia-lineolata', status: 'researched-draft', reviewedOn: '2027-01-01',
