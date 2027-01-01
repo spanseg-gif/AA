@@ -713,7 +713,7 @@ function App() {
       ? []
       : (currentCategory.id === 'fish' ? FISH_CATALOGUE_RECORDS : AQUARIUM_CATALOG).filter(record =>
           record.domain === 'Organisms' &&
-          (record.categoryId === currentCategory.id || (dynamicMainCategory === 'Snails and molluscs' && record.waterTypes.includes(currentWaterType))) &&
+          (record.categoryId === currentCategory.id || (dynamicMainCategory === 'Snails and molluscs' && !!currentWaterType && record.waterTypes.includes(currentWaterType))) &&
           (!dynamicMainCategory || record.mainCategory === dynamicMainCategory) &&
           record.status !== 'legal-review' &&
           isCatalogueRecordVisibleInWaterType(record, currentWaterType)
