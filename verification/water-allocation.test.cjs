@@ -43,7 +43,7 @@ test('all 929 canonical fish have one unique ID and a recorded water allocation'
   assert.equal(entries.filter(entry => entry.waterTypes.length === 0).length, 0);
   assert.equal(entries.filter(entry => entry.water === 'Water type to confirm').length, 0);
   assert.match(catalogue, /waterTypes: entry\.waterTypes/);
-  assert.match(catalogue, /waterTypeAssignmentPending: entry\.waterTypes\.length === 0/);
+  assert.match(catalogue, /waterTypeAssignmentPending = entry\.waterTypes\.length === 0 \|\| REGISTERED_FISH_WATER_TYPE_PENDING\.has\(entry\.id\)/);
 });
 
 test('current overlapping water-type totals reconcile to the 929-fish inventory', () => {
@@ -308,7 +308,7 @@ test('Least crayfish is classified as Fresh Water but held outside active candid
 });
 
 test('pending fish are not silently listed as confirmed freshwater', () => {
-  assert.match(app, /record\.mainCategory === 'Fish' && record\.waterTypeAssignmentPending === true && waterType === 'Freshwater'/);
+  assert.match(app, /if \(record\.mainCategory === 'Fish' && record\.waterTypeAssignmentPending === true\) return waterType === 'Freshwater'/);
   assert.match(app, /Freshwater entries awaiting water-type confirmation are shown separately and marked in each listing/);
   assert.equal(entries.filter(entry => entry.waterTypes.length === 0).length, 0);
 });
