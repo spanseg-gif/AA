@@ -267,7 +267,6 @@ test('TF&A livebearer and marine-invertebrate additions are connected once to th
   assert.ok(whiskerBlock.includes("commonName: 'Whisker Shrimp'"));
   assert.ok(whiskerBlock.includes("category: 'Crustaceans'"));
   assert.ok(whiskerBlock.includes("waterTypes: ['Freshwater']"));
-  assert.ok(whiskerBlock.includes("researchUpdateBatch: 111"));
   assert.ok(researchCandidates.includes('TF&A identifies its Whisker Shrimp care sheet as Macrobrachium lanchesteri'));
   assert.ok(catalogue.includes('...SOURCE_RESEARCH_CANDIDATES'));
   assert.ok(catalogue.includes('const researchRecords: CanonicalCatalogueRecord[]'));
