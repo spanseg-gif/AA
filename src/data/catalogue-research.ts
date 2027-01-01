@@ -52,7 +52,7 @@ export type CatalogueResearchCandidate = {
   waterTypeReferences?: string[];
   profile?: FishDetailedProfile;
   originalResearch?: string;
-  status: 'Research candidate — not verified for stocking advice';
+  status: 'Research candidate — not verified for stocking advice' | 'Researched profile — care guidance available';
 };
 
 /** Supplier discoveries surfaced in the preview as research candidates.
@@ -4225,6 +4225,6 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATAL
       researchStatus: 'Husbandry profile completed from species-specific aquarium, hatchery and natural-history sources. Main unresolved points: no controlled universal minimum tank volume, no fixed feeding frequency/portion, and no complete home-breeding protocol. Do not apply small banded-Trochus care values to this large species.'
     },
     reviewedOn: '2027-01-01',
-    status: 'Research candidate — not verified for stocking advice'
+    status: 'Researched profile — care guidance available'
   }
   }) as CatalogueResearchCandidate[];
