@@ -2693,7 +2693,11 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = ([
       'Red Wine Taiwan Bee', 'Red Galaxy Pinto Shrimp', 'Red Galaxy Shrimp',
       'Red Galaxy Fishbone Pinto', 'Red Panda Shrimp', 'Wine Red Panda', 'Black Pinto Shrimp', 'Black Galaxy Pinto',
       'Black Fishbone Pinto', 'Taiwan Bee Shrimp',
-      'Red Stardust Shrimp', 'Red Stardust BOA', 'Red King Kong Shrimp'
+      'Red Stardust Shrimp', 'Red Stardust BOA', 'Red King Kong Shrimp',
+      'Black Galaxy Zebra Pinto', 'Black Stardust Shrimp', 'Deep Blue Bolt Shrimp',
+      'Extreme Black King Kong Shrimp', 'Extreme Red King Kong Shrimp',
+      'Pure Black Line Shrimp', 'PBL Shrimp', 'Pure Red Line Shrimp', 'PRL Shrimp',
+      'Red Bolt Shrimp', 'Red Steel Shrimp'
     ],
     summary: 'A group of selectively bred freshwater bee-shrimp lines. Crystal Red, Crystal Black, Blue Bolt, King Kong, Panda, Wine Red and Pinto/Galaxy names describe colour, pattern or breeder lines rather than separate catalogue species.',
     caution: 'Commercial bee-shrimp stock is taxonomically inconsistent. Research has linked ornamental lines with Caridina cantonensis, while Caridina logemanni is a separately described species and some aquarium sources assign Crystal Red/Black lines to it. Captive lines may have mixed ancestry. Do not assign a definitive species to an individual colony without breeder provenance or diagnostic evidence. These lines need soft, stable water and should not be given Neocaridina care values. Colour grades do not establish separate care requirements; mixed lines can produce variable offspring.',
@@ -2725,7 +2729,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = ([
       'Red Panda / Wine Red Panda is a red-and-white Caridina bee-line trade form, not a separate species. Keep it under this existing bee-shrimp trade-complex record and do not create a duplicate.',
       'South African trade check (1 January 2027): Red King Kong, Red Stardust and Red Stardust BOA appear in the Caridina trade listings. These are commercial line names only; the listings do not establish exact species identity or a shared genetic lineage. Keep them as searchable provisional aliases in this existing bee-shrimp trade-complex record, not as new species entries.',
       'South African trade check, 1 January 2027: Shrimp Nation also lists Red King Kong, Red Stardust and Red Stardust BOA in its Caridina category. These are searchable commercial line names only. The category listing does not establish a species-level identification or prove that all three share one exact genetic lineage; retain them as provisional aliases in this trade-complex record rather than creating extra species entries.',
-      'Shrimp Nation also lists Red Stardust / Red Stardust BOA and a Mixed Caridina Pack. The product pages/category identify these only as Caridina trade stock and do not establish an accepted species or exact lineage. Do not assign them to C. cantonensis, C. logemanni or a new species record without breeder or specimen evidence.'
+      'South African Caridina trade check (1 January 2027): Saturn Shrimp lists Black Galaxy Zebra Pinto, Black Stardust, Deep Blue Bolt, Extreme Black King Kong, Extreme Red King Kong, Pure Black Line, Pure Red Line and Red Bolt/Red Steel within its Caridina category. Added these names only as provisional search aliases in the existing Bee Shrimp trade-complex record where their names indicate bee/Taiwan-Bee-style pattern or breeder lines. The category placement does not establish exact species identity, shared ancestry or a common care profile; do not infer C. cantonensis or C. logemanni for individual stock without breeder or specimen evidence. Orange Eye Devil variants and Racoon Tiger are not assigned here because their lineage is not established by the category listing.'
     ],
     reviewedOn: '2027-01-01',
     batch: 100,
