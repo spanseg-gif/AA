@@ -12,7 +12,7 @@ Scope: compare the TF&A barb family guide and its species care sheets with the c
 | Checker Barb | Already listed; profile enriched | *Oliotius oligolepis* |
 | Five-banded Barb | Already listed | *Desmopuntius pentazona* |
 | Snakeskin Barb | Added | *Desmopuntius rhomboocellatus* |
-| Black Ruby Barb | Added | *Pethia nigrofasciata* |
+| Black Ruby Barb | Held out | *Pethia nigrofasciata*; previous AA conservation review kept it out of the active catalogue |
 | Melon Barb | Already listed | *Haludaria fasciata* |
 | Odessa Barb | Already listed | *Pethia padamya* |
 | Tiger Barb | Already listed | *Puntigrus tetrazona* |
@@ -22,7 +22,7 @@ Scope: compare the TF&A barb family guide and its species care sheets with the c
 | Clown Barb | Already listed | *Barbodes everetti* |
 | Arulius Barb | Added with identity warning | TF&A labels its guide *Dawkinsia arulius*. Seriously Fish says many fish traded as “Arulius Barb” are actually *D. tambraparniei*. AA keeps the two species separate. |
 | Filament Barb | Already listed | *Dawkinsia filamentosa* |
-| Denison Barb / Roseline Shark | Added | Current specialist profile uses *Dawkinsia denisonii*; TF&A uses *Sahyadria denisonii*. Retain the alternate combination as a synonym/reference, not a second fish. |
+| Denison Barb / Roseline Shark | Held out | *Dawkinsia denisonii* / *Sahyadria denisonii*; previous AA conservation review kept it out of the active catalogue |
 | Spanner Barb / T Barb | Added | Current specialist profile uses *Striuntius lateristriga*; TF&A uses the older *Barbodes lateristriga*. |
 | Tinfoil Barb | Added | *Barbonymus schwanenfeldii* |
 | Silver Barb | Added | *Barbonymus gonionotus* |
@@ -31,10 +31,10 @@ A separate **Tambraparnie Barb** record (*Dawkinsia tambraparniei*) was added so
 
 ## Research applied
 
-- Created research profiles for the nine added inventory entries, and enriched the existing Checkered Barb and Rosy Barb profiles.
-- Applied the family-level TF&A findings to all 17 distinct barb species represented in the comparison and currently listed in AA. The Green Tiger form is included under the Tiger Barb identity, not as an eighteenth species.
+- Created research profiles for the seven newly added inventory entries, and enriched the existing Checkered Barb and Rosy Barb profiles. Black Ruby and Denison Barbs remain held out under AA's earlier conservation review.
+- Applied the family-level TF&A findings to the 15 distinct barb species from the comparison that remain active in AA. The Green Tiger form is included under the Tiger Barb identity, not as an eighteenth species.
 - Kept species-specific temperature, pH, hardness, adult size, group size and footprint separate. Family averages are not care targets.
-- The true Arulius Barb and Tambraparnie Barb remain separate because the trade name is unreliable without diagnostic identity evidence.
+- The true Arulius Barb and Tambraparnie Barb remain separate because the trade name is unreliable without diagnostic identity evidence. Black Ruby and Denison Barbs were not promoted because earlier AA research had held them out.
 - For Denison Barb, the current specialist generic placement (*Dawkinsia*) is used as the primary name while TF&A's *Sahyadria* combination is retained as a reference synonym.
 - For Spanner Barb, the current specialist placement (*Striuntius*) is used as the primary name while TF&A's *Barbodes* combination is retained as a reference synonym.
 - The Silver and Tinfoil Barb profiles use the conservative 210 × 60 cm adult footprint from Seriously Fish rather than treating TF&A's 125 US gallon editorial minimum as a universal adult stocking rule.
