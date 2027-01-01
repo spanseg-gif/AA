@@ -654,13 +654,13 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Johnston's topminnow** — *Micropanchax johnstoni* · Killifish · Freshwater · `micropanchax-johnstoni`
 - **Natal topminnow** — *Lacustricola myaposae* · Killifish · Freshwater · `lacustricola-myaposae`
 - **Glass knifefish** — *Eigenmannia virescens* · Knifefish · Freshwater · `eigenmannia-virescens`
-- **Common molly** — *Poecilia sphenops* · Livebearers · Freshwater · `poecilia-sphenops`
-- **Platy** — *Xiphophorus maculatus* · Livebearers · Freshwater · `xiphophorus-maculatus`
-- **Swordtail** — *Xiphophorus hellerii* · Livebearers · Freshwater · `xiphophorus-hellerii`
-- **Least Killifish** — *Heterandria formosa* · Livebearers · Freshwater · `heterandria-formosa`
-- **Endler's Livebearer** — *Poecilia wingei* · Livebearers · Freshwater · `poecilia-wingei`
-- **Western Mosquitofish** — *Gambusia affinis* · Livebearers · Freshwater · `gambusia-affinis`
-- **Black-bellied Limia** — *Limia melanogaster* · Livebearers · Freshwater · `limia-melanogaster`
+- **Common molly** — *Poecilia sphenops* · Other livebearers · Freshwater · `poecilia-sphenops`
+- **Platy** — *Xiphophorus maculatus* · Other livebearers · Freshwater · `xiphophorus-maculatus`
+- **Swordtail** — *Xiphophorus hellerii* · Other livebearers · Freshwater · `xiphophorus-hellerii`
+- **Least Killifish** — *Heterandria formosa* · Other livebearers · Freshwater · `heterandria-formosa`
+- **Endler's Livebearer** — *Poecilia wingei* · Endler Guppy · Freshwater · `poecilia-wingei`
+- **Western Mosquitofish** — *Gambusia affinis* · Other livebearers · Freshwater · `gambusia-affinis`
+- **Black-bellied Limia** — *Limia melanogaster* · Other livebearers · Freshwater · `limia-melanogaster`
 - **Giant kuhli loach / Myer's loach** — *Pangio myersi* · Loaches · Freshwater · `pangio-myersi`
 - **Green tiger loach** — *Syncrossus hymenophysa* · Loaches · Freshwater · `syncrossus-hymenophysa`
 - **Horseface loach (supplier identity unresolved)** — *Acantopsis dialuzona (provisional; supplier label “Acanthopsis choirorhynchus”)* · Loaches · Freshwater · `acantopsis-dialuzona-trade-choirorhynchos`
