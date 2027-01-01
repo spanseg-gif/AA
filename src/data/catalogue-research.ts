@@ -3384,7 +3384,7 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATAL
       'https://www.cmar.csiro.au/data/caab/taxon_report.cfm?caab_code=24203049',
       'https://marinebiodiversity.org.bd/species/pictocolumbella-ocellata/',
       'https://www.conchology.be/?family=COLUMBELLIDAE+PYRENINAE&fullspecies=Pictocolumbella+ocellata&shellID=199&t=263',
-      'https://www.singapore.biodiversity.online/mollusca-gastropoda-neogastropoda-columbellidae-pictocolumbella-ocellata',
+      'https://singapore.biodiversity.online/mollusca-gastropoda-neogastropoda-columbellidae-pictocolumbella-ocellata',
       'https://www.liveaquaria.com/products/dove-snail',
       'https://www.liverocknreef.com/catalog/snails-and-conchs/lightning-dove-snail-pictocolumbella-ocellata-11433.html',
       'https://www.sealifebase.se/identification/SpeciesList.php?genus=Pictocolumbella'
