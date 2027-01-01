@@ -1180,7 +1180,7 @@ export const AQUARIUM_CATALOG: CanonicalCatalogueRecord[] = [
   ...chemistryTopicRecords,
   ...feedingGuildRecords,
   ...learningSourceRecords,
-.map(record => {
+].map(record => {
   if (record.domain !== 'Organisms' || !record.waterTypes.length) return record;
   const waterType = selectExclusiveWaterType(record.waterTypes, record.primaryWaterType);
   if (!waterType) return record;
