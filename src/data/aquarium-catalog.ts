@@ -355,7 +355,7 @@ const researchRecords: CanonicalCatalogueRecord[] = mergeResearchCandidatesByIde
       imageNotes: resolvedRecord.imageNotes,
       evidenceUrl: resolvedRecord.sourceUrl,
       status: 'research-candidate',
-      sourceRecord: { ...resolvedRecord, waterTypes: assignedWaterTypes, primaryWaterType: assignedWaterType },
+      sourceRecord: { ...resolvedRecord, primaryWaterType: assignedWaterType },
     };
   });
 
@@ -812,7 +812,6 @@ const registeredFishRecords: CanonicalCatalogueRecord[] = fishRegisterEntries.ma
     category: 'Fish',
     group: typeof source.group === 'string' ? source.group : placement.parentSubcategory || entry.subcategory,
     subcategory: placement.subcategory,
-    waterTypes: assignedWaterTypes,
     primaryWaterType,
     summary: '',
     caution: '',
@@ -1186,7 +1185,7 @@ export const AQUARIUM_CATALOG: CanonicalCatalogueRecord[] = [
   if (!waterType) return record;
   const waterTypes = [waterType];
   const sourceRecord = record.sourceRecord && typeof record.sourceRecord === 'object'
-    ? { ...(record.sourceRecord as Record<string, unknown>), waterTypes, primaryWaterType: waterType }
+    ? { ...(record.sourceRecord as Record<string, unknown>), primaryWaterType: waterType }
     : record.sourceRecord;
   return { ...record, waterTypes, primaryWaterType: waterType, sourceRecord };
 });
