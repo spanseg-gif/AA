@@ -622,3 +622,15 @@ Sources:
 - L-Welse — L388, identity with *H. latirostris*: https://www.l-welse.com/reviewpost/showproduct.php/product/404
 - Welsfans — *Hypostomus latirostris*: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=1541
 - Welsfans — L389, possible *H. renestoi* similarity: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=480
+
+
+## 2027-01-01 — L152 common-name disambiguation
+
+- Rename L152 from the generic **Pineapple Pleco** to **Orinoco Pinecone Pleco (L152)**. Welsfans records L152 as *Pseudorinelepis* sp. from the Río Apure in Venezuela and lists “Orinoco Pinecone Pleco” as its synonym/common name. Aquarium Glaser distinguishes the Orinoco L152 form from the Demini L095 form by locality and colour; do not merge them.
+- Keep L152 separate from L197/L269. Those are *Spectracanthicus* trade forms that also circulate under “Pineapple Pleco”; shared hobby wording is not species identity.
+- Keep the scientific label *Pseudorinelepis* sp. until a species-level identification is supported. Add “Pineapple Pleco” as a searchable trade alias, not the primary public title.
+
+Sources:
+- Welsfans — *Pseudorinelepis* sp. L152 / Orinoco Pinecone Pleco: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=242
+- Aquarium Glaser — L095 and L152 are distinct locality forms: https://www.aquariumglaser.de/fischarchiv/pseudorinelepis-sp-l95a/
+- Catfish Codex — L197/L269 Pineapple Pleco trade-name overlap: https://catfishcodex.com/page-one/spectracanthicus/spectracanthicus-immaculatus-l269/
