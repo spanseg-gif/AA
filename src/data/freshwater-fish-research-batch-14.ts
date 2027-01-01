@@ -758,7 +758,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
     "id": "pleco-lda59",
     "status": "research-incomplete",
     "reviewedOn": "2027-01-01",
-    "identification": "Colombian Lasiancistrus (LDA59) — retain provisionally as Lasiancistrus sp., consistent with the existing AA identity register and an older LDA list. Important conflict: Welsfans and L-Welse currently cross-list LDA59 as Baryancistrus xanthellus (L177), while older LDA listings identify LDA59 as Lasiancistrus sp. and AA's prior identity register explicitly kept it separate from Gold Nugget. The original LDA designation must decide this; do not merge with B. xanthellus on a secondary cross-reference alone.",
+    "identification": "Colombian Lasiancistrus (LDA59) — retain provisionally as Lasiancistrus sp. The older LDA-number register lists LDA59 as Colombian Lasiancistrus sp. and only tentatively appends “L177?”; this is not enough to establish L177 as its standard L-number. Modern L-number databases cross-list LDA59 with Baryancistrus xanthellus (L177) from the Rio Iriri, Brazil, but that conflicts with the older Colombian Lasiancistrus record. Do not display L177 as this fish’s primary number or searchable alias until the original LDA article or specimen/locality evidence resolves the conflict. Keep the Colombian Lasiancistrus entry separate from the Brazilian Golden Nugget.",
     "adultSizeAndFootprint": "Adult length and footprint are not reliably documented for this L-number.",
     "originAndHabitat": "Colombian origin is attached to the Lasiancistrus sp. LDA59 listing, but the exact river/locality has not been verified. The competing Baryancistrus xanthellus/L177 assignment is associated with the Rio Iriri, Pará, Brazil; this locality must not be transferred to the Colombian Lasiancistrus record.",
     "waterAndStability": "Freshwater. Species-specific numerical targets not verified. Maintain stable, clean, well-oxygenated water.",
@@ -773,40 +773,36 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
     },
     "southAfricaLegal": "",
     "unresolved": [
-      "Resolve the conflicting original LDA59 designation: Lasiancistrus sp. versus Baryancistrus xanthellus/L177. Obtain the original Das Aquarium/DATZ LDA record or diagnostic specimen evidence before changing the established AA separation.",
+      "Resolve the original LDA59 designation: older register = Colombian Lasiancistrus sp. with tentative “L177?”; modern databases = Baryancistrus xanthellus/L177 from Rio Iriri. The original Das Aquarium LDA59 presentation or diagnostic specimen/locality evidence is still needed.",
       "Confirm LDA59-specific adult size, water conditions, diet, behaviour and captive breeding."
     ],
     "sources": [
       {
-        "label": "Welsfans L-number database",
-        "url": "https://www.welse.net/seiten/l_nummern_liste301bis400.htm"
+        "label": "Older LDA-number register (LDA59 listed as Colombian Lasiancistrus sp.; L177 uncertain)",
+        "url": "https://www.welse.net/seiten/ldanumrn.htm"
       },
       {
-        "label": "AquaInfo LDA-number list",
-        "url": "https://aquainfo.nl/en/l-numbers-and-lda-numbers-the-explanation/"
+        "label": "Welsfans L-number database (cross-lists L177/LDA59 as Baryancistrus xanthellus)",
+        "url": "https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art_lnr=177"
       },
       {
-        "label": "Welsfans L-number database (conflicting L177/LDA59 cross-listing)",
-        "url": "https://www.suedamerikafans.de/en/wels-datenbank/l-nummern/"
-      },
-      {
-        "label": "L-Welse.com Baryancistrus xanthellus profile",
+        "label": "L-Welse.com L177 profile (records LDA59 synonym and DATZ 08/1994 presentation)",
         "url": "https://www.l-welse.com/reviewpost/showproduct.php?cat=all&product=191"
       },
       {
-        "label": "Welsfans LDA-number register (conflicting LDA59 = Baryancistrus xanthellus)",
+        "label": "LDA-number register (current Baryancistrus xanthellus/LDA59 cross-list)",
         "url": "https://www.suedamerikafans.de/en/wels-datenbank/lda-nummern/"
       },
       {
-        "label": "AquaTab Lasiancistrus list (older LDA59 assignment)",
-        "url": "https://www.aquatab.net/download/nazvoslovi-4.pdf#page=101"
+        "label": "Aquarium Glaser (distinguishes L177 as Rio Iriri Baryancistrus xanthellus)",
+        "url": "https://www.aquariumglaser.de/en/10-catfishes/baryancistrus-xanthellus-l18-l81-l81n-l177-2/"
       }
     ],
     "appliedResearchNotes": [
       {
         "section": "1. Fish identification",
         "notes": [
-          "Colombian Lasiancistrus (LDA59) — retain provisionally as Lasiancistrus sp., consistent with the existing AA identity register and an older LDA list. Important conflict: Welsfans and L-Welse currently cross-list LDA59 as Baryancistrus xanthellus (L177), while older LDA listings identify LDA59 as Lasiancistrus sp. and AA's prior identity register explicitly kept it separate from Gold Nugget. The original LDA designation must decide this; do not merge with B. xanthellus on a secondary cross-reference alone.",
+          "Colombian Lasiancistrus (LDA59) — retain provisionally as Lasiancistrus sp. The older LDA-number register lists LDA59 as Colombian Lasiancistrus sp. and only tentatively appends “L177?”; this is not enough to establish L177 as its standard L-number. Modern L-number databases cross-list LDA59 with Baryancistrus xanthellus (L177) from the Rio Iriri, Brazil, but that conflicts with the older Colombian Lasiancistrus record. Do not display L177 as this fish’s primary number or searchable alias until the original LDA article or specimen/locality evidence resolves the conflict. Keep the Colombian Lasiancistrus entry separate from the Brazilian Golden Nugget.",
           "Colombian origin is attached to the Lasiancistrus sp. LDA59 listing, but the exact river/locality has not been verified. The competing Baryancistrus xanthellus/L177 assignment is associated with the Rio Iriri, Pará, Brazil; this locality must not be transferred to the Colombian Lasiancistrus record."
         ]
       },
@@ -876,7 +872,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "11. Special considerations",
         "notes": [
-          "Colombian Lasiancistrus (LDA59) — retain provisionally as Lasiancistrus sp., consistent with the existing AA identity register and an older LDA list. Important conflict: Welsfans and L-Welse currently cross-list LDA59 as Baryancistrus xanthellus (L177), while older LDA listings identify LDA59 as Lasiancistrus sp. and AA's prior identity register explicitly kept it separate from Gold Nugget. The original LDA designation must decide this; do not merge with B. xanthellus on a secondary cross-reference alone.",
+          "Colombian Lasiancistrus (LDA59) — retain provisionally as Lasiancistrus sp. The older LDA-number register lists LDA59 as Colombian Lasiancistrus sp. and only tentatively appends “L177?”; this is not enough to establish L177 as its standard L-number. Modern L-number databases cross-list LDA59 with Baryancistrus xanthellus (L177) from the Rio Iriri, Brazil, but that conflicts with the older Colombian Lasiancistrus record. Do not display L177 as this fish’s primary number or searchable alias until the original LDA article or specimen/locality evidence resolves the conflict. Keep the Colombian Lasiancistrus entry separate from the Brazilian Golden Nugget.",
           "Resolve the conflicting original LDA59 designation: Lasiancistrus sp. versus Baryancistrus xanthellus/L177. Obtain the original Das Aquarium/DATZ LDA record or diagnostic specimen evidence before changing the established AA separation.",
           "Confirm LDA59-specific adult size, water conditions, diet, behaviour and captive breeding."
         ]
