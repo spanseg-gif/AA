@@ -4176,7 +4176,9 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATAL
       'https://www.saltcorner.com/AquariumLibrary/browsespecies.php?CritterID=2766',
       'https://www.saltcorner.com/LMAM/ShowChapter.php?ChapterID=23',
       'https://www.reefcleaners.org/bad-snails',
-      'https://www.aquariumarcanum.com/species/trochus-snail/'
+      'https://www.aquariumarcanum.com/species/trochus-snail/',
+      'https://www.fishi-pedia.com/molluscs/rochia-nilotica',
+      'https://www.fishi-pedia.com/molluscs'
     ],
     researchNotes: [
       'WoRMS accepts Rochia nilotica (Linnaeus, 1767), AphiaID 1251282. It lists Trochus niloticus and Tectus niloticus as former combinations; Rochia niloticus is an incorrect gender agreement. These names are searchable aliases under this one record, not separate species.',
@@ -4184,6 +4186,8 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATAL
       'Saltcorner reports an adult size around 10 cm, a tropical temperature range of 22–28°C, herbivorous feeding and a 30 US gallon aquarium recommendation. The same source warns that it can become a bulldozer and disturb smaller invertebrates. Its tank-volume figure is a single-source trade recommendation, not a universal minimum.',
       'The Living Marine Aquarium Manual describes the species as a warm-water grazer that needs a good supply of microalgae and may reach about 15 cm. Reef Cleaners independently warns that commercial Trochus (Rochia nilotica) becomes too large for many ordinary aquariums and can displace rockwork.',
       'Aquarium Arcanum also distinguishes the large farmed commercial topshell from smaller banded Trochus sold under similar trade labels. Do not transfer small Trochus care values or stocking ratios to Rochia nilotica.',
+      'Fishipedia species sheet independently reports a saltwater mollusc with an adult size of 11–15 cm, a radula and algae-eating lifestyle. Its species page explicitly says the sheet is still being prepared and does not provide validated aquarium-care parameters; therefore it corroborates identity, marine habitat, size and broad diet but cannot substantiate temperature, pH, tank volume, feeding schedule, compatibility or captive breeding.',
+      'Fishipedia’s general mollusc index lists Rochia nilotica among its marine mollusc species. Its South Africa mollusc index is a regional discovery list, not proof of South African occurrence for every listed species.',
       'No species-specific feeding frequency, reliable captive lifespan, or defensible universal minimum aquarium size was established. No image was attached because an exact live-animal image with suitable reuse terms was not cleared.'
     ],
     reviewedOn: '2027-01-01',
