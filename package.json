@@ -7,7 +7,7 @@
     "dev": "vite",
     "build": "tsc -b && vite build",
     "preview": "vite preview",
-    "test": "node --test verification/fault-finding.test.cjs verification/fault-finding-regressions.test.cjs verification/catalogue-photo-sync.test.cjs verification/water-allocation.test.cjs verification/fish-appearance-variety.test.cjs verification/photo-slot-actions.test.cjs verification/additional-fish-photos.test.cjs verification/additional-photo-sync.test.cjs verification/fish-photo-collage.test.cjs verification/legal-summary-ui.test.cjs"
+    "test": "node --test verification/fault-finding.test.cjs verification/fault-finding-regressions.test.cjs verification/catalogue-photo-sync.test.cjs verification/water-allocation.test.cjs verification/fish-appearance-variety.test.cjs verification/photo-slot-actions.test.cjs verification/additional-fish-photos.test.cjs verification/additional-photo-sync.test.cjs verification/fish-photo-collage.test.cjs verification/legal-summary-ui.test.cjs verification/catalogue-placement-regressions.test.cjs"
   },
   "dependencies": {
     "lucide-react": "^0.468.0",
