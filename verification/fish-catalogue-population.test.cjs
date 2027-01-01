@@ -1043,6 +1043,8 @@ test('Pleco duplicate identity audit: confirmed aliases resolve to one canonical
   assert.ok(catalogue.includes("'pleco-l071': ['Peppermint Bristlenose', 'Dotted Bristlenose', 'White-spotted Bristlenose', 'L071', 'L181', 'L249']"));
   assert.ok(entries.some(entry => entry.id === 'pleco-l088' && entry.name === 'Black Rio Negro Ancistrus (L088)'));
   assert.ok(entries.some(entry => entry.id === 'pleco-l089' && entry.name === 'Honeycomb-patterned Ancistrus (L089)'));
+  assert.ok(entries.some(entry => entry.id === 'pleco-l152' && entry.name === 'Orinoco Pinecone Pleco (L152)'));
+  assert.ok(catalogue.includes("'pleco-l152': ['Orinoco Pinecone Pleco', 'Pineapple Pleco', 'Orinoco Pinecone', 'L152']"), 'L152 must use its Orinoco locality name and retain Pineapple Pleco as a searchable alias');
   assert.ok(entries.some(entry => entry.id === 'pleco-lda93' && entry.name === 'Purus Bristlenose (LDA93)'));
   assert.ok(entries.some(entry => entry.id === 'pleco-lda50' && entry.name === 'Unplaced Hypostominae (LDA50)'));
   assert.ok(entries.some(entry => entry.id === 'pleco-l100' && entry.name === 'Powder-spot Bristlenose (L100)'));
