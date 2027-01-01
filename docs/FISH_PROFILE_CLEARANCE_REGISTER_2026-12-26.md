@@ -649,6 +649,12 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Beckford's pencilfish** — *Nannostomus beckfordi* · Pencilfish · Freshwater · `nannostomus-beckfordi`
 - **Black ghost knifefish** — *Apteronotus albifrons* · Knifefish · Freshwater · `apteronotus-albifrons`
 - **Boeseman's rainbowfish** — *Melanotaenia boesemani* · Rainbowfish · Freshwater · `melanotaenia-boesemani`
+- **Forktail Blue-eye** — *Pseudomugil furcatus* · Rainbowfish · Freshwater · `pseudomugil-furcatus`
+- **Kamaka Rainbowfish** — *Melanotaenia kamaka* · Rainbowfish · Freshwater · `melanotaenia-kamaka`
+- **Australian Rainbowfish** — *Melanotaenia fluviatilis* · Rainbowfish · Freshwater · `melanotaenia-fluviatilis`
+- **Emerald Rainbowfish** — *Melanotaenia splendida* · Rainbowfish · Freshwater · `melanotaenia-splendida`
+- **Banded Rainbowfish** — *Melanotaenia trifasciata* · Rainbowfish · Freshwater · `melanotaenia-trifasciata`
+- **Parkinsoni Rainbowfish** — *Melanotaenia parkinsoni* · Rainbowfish · Freshwater · `melanotaenia-parkinsoni`
 - **Brown's betta** — *Betta brownorum* · Bettas · Freshwater · `betta-brownorum`
 - **Cape galaxias** — *Galaxias zebratus* · Other freshwater fish · Freshwater · `galaxias-zebratus`
 - **Eastern Cape rocky** — *Sandelia bainsii* · Other freshwater fish · Freshwater · `sandelia-bainsii`
