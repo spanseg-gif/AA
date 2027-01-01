@@ -1426,6 +1426,21 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Rosy Barb** — *Pethia conchonius* · Barbs · Freshwater · `pethia-conchonius`
 - **Clown Loach** — *Chromobotia macracanthus* · Loaches · Freshwater · `chromobotia-macracanthus`
 - **Kuhli Loach** — *Pangio semicincta* · Loaches · Freshwater · `pangio-semicincta`
+- **Rosy Loach** — *Petruichthys* sp. 'rosy' · Loaches · Freshwater · `petruichthys-rosy`
+- **Dwarf Chain Loach** — *Ambastaia sidthimunki* · Loaches · Freshwater · `ambastaia-sidthimunki`
+- **True Kuhli Loach** — *Pangio kuhlii* · Loaches · Freshwater · `pangio-kuhlii`
+- **Serpent Loach** — *Lepidocephalichthys guntea* · Loaches · Freshwater · `lepidocephalichthys-guntea`
+- **Skunk Loach** — *Yasuhikotakia morleti* · Loaches · Freshwater · `yasuhikotakia-morleti`
+- **Almorha Loach** — *Botia almorhae* · Loaches · Freshwater · `botia-almorhae`
+- **Burmese Border Loach** — *Botia kubotai* · Loaches · Freshwater · `botia-kubotai`
+- **Dojo Loach** — *Misgurnus anguillicaudatus* · Loaches · Freshwater · `misgurnus-anguillicaudatus`
+- **Spined Loach** — *Cobitis taenia* · Loaches · Freshwater · `cobitis-taenia`
+- **Hillstream Loach** — *Sewellia lineolata* · Hillstream and river loaches · Freshwater · `sewellia-lineolata`
+- **Panda Loach** — *Yaoshania pachychilus* · Hillstream and river loaches · Freshwater · `yaoshania-pachychilus`
+- **Sumo Loach** — *Schistura balteata* · Hillstream and river loaches · Freshwater · `schistura-balteata`
+- **Zodiac Loach** — *Mesonoemacheilus triangularis* · Hillstream and river loaches · Freshwater · `mesonoemacheilus-triangularis`
+- **Crimson Loach** — *Schistura* sp. 'Crimson' · Hillstream and river loaches · Freshwater · `schistura-crimson`
+- **Stone Loach** — *Barbatula barbatula* · Hillstream and river loaches · Freshwater · `barbatula-barbatula`
 - **Kribensis** — *Pelvicachromis pulcher* · Cichlids · Freshwater · `pelvicachromis-pulcher`
 - **Neon Dwarf Rainbowfish** — *Melanotaenia praecox* · Rainbowfish · Freshwater · `melanotaenia-praecox`
 - **Zebra Loach** — *Botia striata* · Loaches · Freshwater · `botia-striata`
