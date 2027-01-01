@@ -2187,7 +2187,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = ([
   {
     id: 'neocaridina-davidi',
     commonName: 'Cherry Shrimp',
-    scientificName: 'Neocaridina davidi (ornamental trade identification; species-complex taxonomy disputed)',
+    scientificName: 'Neocaridina davidi',
     category: 'Crustaceans',
     subcategory: 'Neocaridina shrimp',
     waterTypes: ['Freshwater'],
