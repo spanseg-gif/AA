@@ -24,6 +24,9 @@ import { FRESHWATER_FISH_RESEARCH_BATCH_16 } from './freshwater-fish-research-ba
 import { FRESHWATER_FISH_RESEARCH_BATCH_17 } from './freshwater-fish-research-batch-17';
 import { FRESHWATER_FISH_RESEARCH_BATCH_18 } from './freshwater-fish-research-batch-18';
 import { FRESHWATER_FISH_RESEARCH_BATCH_19 } from './freshwater-fish-research-batch-19';
+import { FRESHWATER_FISH_RESEARCH_BATCH_20 } from './freshwater-fish-research-batch-20';
+import { FRESHWATER_FISH_RESEARCH_BATCH_21 } from './freshwater-fish-research-batch-21';
+import { FRESHWATER_FISH_RESEARCH_BATCH_22 } from './freshwater-fish-research-batch-22';
 export type FishResearchProfile = {
   id: string;
   status: 'researched-draft' | 'research-incomplete';
@@ -11613,6 +11616,9 @@ Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_16);
 Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_17);
 Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_18);
 Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_19);
+Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_20);
+Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_21);
+Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_22);
 
 // Apply the relevant TF&A catfish-guide research across all existing Corydoras/Aspidoras profiles.
 const TFA_CORYDORAS_CROSSCHECK_IDS = ["corydoras-adolfoi","hoplisoma-axelrodi","hoplisoma-metae","scleromystax-barbatus","osteogaster-aenea","aspidoras-raimundi","brochis-splendens","osteogaster-sp-cw010","hoplisoma-julii","corydoras-septentrionalis","hoplisoma-oiapoquense","osteogaster-cw023","hoplisoma-panda","hoplisoma-paleatum","gastrodermus-pygmaeus","osteogaster-rabauti","hoplisoma-simile","brochis-arcuata","hoplisoma-sterbai","gastrodermus-hastatus","hoplisoma-trilineatum","corydoras-elisae","corydoras-acutus","brochis-agassizii","hoplisoma-armatum","hoplisoma-cruziense","brochis-delphax","hoplisoma-duplicareum","gastrodermus-elegans","hoplisoma-griseum","hoplisoma-guianense","hoplisoma-habrosum","corydoras-ornatus","brochis-robineae","osteogaster-sp-cw009","brochis-haraldschultzi","brochis-imitator","hoplisoma-kanei","brochis-leopardus","hoplisoma-leucomelas","hoplisoma-loxozonum","osteogaster-melanotaenia","hoplisoma-melini","gastrodermus-napoensis","hoplisoma-nattereri","brochis-pantanalensis","hoplisoma-punctatum","brochis-reticulata","hoplisoma-schwartzi","brochis-seussi","corydoras-simulatus","gastrodermus-undulatus","osteogaster-zygata"];
