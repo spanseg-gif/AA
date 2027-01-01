@@ -534,6 +534,12 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Sveni eartheater** — *Geophagus sveni* · Cichlids · Freshwater · `geophagus-sveni`
 - **Threadfin acara** — *Acarichthys heckelii* · Cichlids · Freshwater · `geophagus-heckelii`
 - **Viejita dwarf cichlid** — *Apistogramma viejita* · Cichlids · Freshwater · `apistogramma-viejita`
+- **Borelli's Apisto** — *Apistogramma borellii* · Cichlids · Freshwater · `apistogramma-borellii`
+- **Macmaster's Dwarf Cichlid** — *Apistogramma macmasteri* · Cichlids · Freshwater · `apistogramma-macmasteri`
+- **Hongslo's Dwarf Cichlid** — *Apistogramma hongsloi* · Cichlids · Freshwater · `apistogramma-hongsloi`
+- **Inca Dwarf Cichlid** — *Apistogramma baenschi* · Cichlids · Freshwater · `apistogramma-baenschi`
+- **Panda Apisto** — *Apistogramma nijsseni* · Cichlids · Freshwater · `apistogramma-nijsseni`
+- **Three-striped Apisto** — *Apistogramma trifasciata* · Cichlids · Freshwater · `apistogramma-trifasciata`
 - **Convict Cichlid** — *Amatitlania nigrofasciata* · Cichlids · Freshwater · `amatitlania-nigrofasciata`
 - **Firemouth Cichlid** — *Thorichthys meeki* · Cichlids · Freshwater · `thorichthys-meeki`
 - **Salvini Cichlid** — *Trichromis salvini* · Cichlids · Freshwater · `trichromis-salvini`
