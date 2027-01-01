@@ -635,7 +635,7 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Flame red betta** — *Betta rutilans* · Bettas · Freshwater · `betta-rutilans`
 - **Flying fox** — *Epalzeorhynchos kalopterum (supplier label: Epalzeorhynchos kalopterus)* · Other freshwater fish · Freshwater · `epalzeorhynchos-kalopterum`
 - **Foersch's betta** — *Betta foerschi* · Bettas · Freshwater · `betta-foerschi`
-- **Indonesian tiger datnoid** — *Datnioides microlepis* · Other freshwater fish · Freshwater · `datnioides-microlepis`
+- **Indonesian tiger datnoid** — *Datnioides microlepis* · Tigerfish & datnoids · Freshwater · `datnioides-microlepis`
 - **Leopard bushfish** — *Ctenopoma acutirostre* · Other freshwater fish · Freshwater · `ctenopoma-acutirostre`
 - **Panda garra** — *Garra flavatra* · Other freshwater fish · Freshwater · `garra-flavatra`
 - **Peacock eel** — *Macrognathus siamensis* · Other freshwater fish · Freshwater · `macrognathus-siamensis`
@@ -1237,7 +1237,7 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Gulf killifish** — *Fundulus grandis* · Killifish · Freshwater, Brackish · `fundulus-grandis`
 - **Feathered river garfish** — *Zenarchopterus dispar* · Halfbeaks · Freshwater, Brackish · `zenarchopterus-dispar`
 - **Jarbua terapon** — *Terapon jarbua* · Grunters · Freshwater, Brackish, Marine · `terapon-jarbua`
-- **New Guinea tiger perch** — *Datnioides campbelli* · Other freshwater fish · Freshwater, Brackish · `datnioides-campbelli`
+- **New Guinea tiger perch** — *Datnioides campbelli* · Tigerfish & datnoids · Freshwater, Brackish · `datnioides-campbelli`
 - **Paradise threadfin** — *Polynemus paradiseus* · Other freshwater fish · Freshwater, Brackish, Marine · `polynemus-paradiseus`
 - **Indian ricefish** — *Oryzias dancena* · Ricefish · Freshwater, Brackish · `oryzias-dancena`
 - **Banded Banjo Catfish** — *Platystacus cotylephorus* · Banjo catfish · Freshwater, Brackish · `platystacus-cotylephorus`
@@ -1305,9 +1305,9 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Indian Tongue Sole** — *Brachirus panoides* · Flatheads and flounders · Freshwater, Brackish · `brachirus-panoides`
 - **Four-barred Tigerfish** — *Datnioides polota* · Tigerfish & datnoids · Freshwater, Brackish · `datnioides-polota`
 
-- **Paraná Freshwater Sole** — *Catathyridium jenynsii* · Other freshwater fish · Freshwater · `catathyridium-jenynsii`
+- **Paraná Freshwater Sole** — *Catathyridium jenynsii* · Flatheads and flounders · Freshwater · `catathyridium-jenynsii`
 - **Colombian Toothed Flounder (trade form)** — *Cyclopsetta sp. "Colombia"* · Flatheads and flounders · Brackish · `cyclopsetta-sp-colombia`
-- **Mekong Tiger Perch** — *Datnioides undecimradiatus* · Other freshwater fish · Freshwater · `datnioides-undecimradiatus`
+- **Mekong Tiger Perch** — *Datnioides undecimradiatus* · Tigerfish & datnoids · Freshwater · `datnioides-undecimradiatus`
 - **Atlantic Tarpon** — *Megalops atlanticus* · Other marine fish · Freshwater, Brackish, Marine · `megalops-atlanticus`
 - **Bartail Flathead** — *Platycephalus indicus* · Flatheads and flounders · Brackish, Marine · `platycephalus-indicus`
 
@@ -1335,8 +1335,8 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Pacific Blue-eye** — *Pseudomugil signifer* · Rainbowfish · Freshwater, Brackish, Marine · `pseudomugil-signifer`
 - **Ocellated River Goby** — *Awaous ocellaris* · Gobies · Freshwater, Brackish, Marine · `awaous-ocellaris`
 - **Freshwater Mangrove Goby** — *Mugilogobius notospilus* · Gobies · Freshwater, Brackish, Marine · `mugilogobius-notospilus`
-- **Spangled Perch** — *Leiopotherapon unicolor* · Other freshwater fish · Freshwater, Brackish · `leiopotherapon-unicolor`
-- **Congolli** — *Pseudaphritis urvillii* · Other freshwater fish · Freshwater, Brackish · `pseudaphritis-urvillii`
+- **Spangled Perch** — *Leiopotherapon unicolor* · Grunters · Freshwater, Brackish · `leiopotherapon-unicolor`
+- **Congolli** — *Pseudaphritis urvillii* · Flatheads and flounders · Freshwater, Brackish · `pseudaphritis-urvillii`
 - **Australian Bass** — *Percalates novemaculeatus* · Other freshwater fish · Freshwater, Brackish · `percalates-novemaculeatus`
 - **Bullrout** — *Notesthes robusta* · Other freshwater fish · Freshwater, Brackish · `notesthes-robusta`
 - **Flathead Gudgeon** — *Philypnodon grandiceps* · Gudgeons · Freshwater, Brackish · `philypnodon-grandiceps`
