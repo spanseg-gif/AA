@@ -33,6 +33,27 @@ test('canonical fish inventory has one row per fish identity and searchable titl
   assert.equal(new Set(rows.map(row => row.commonName.toLowerCase())).size, rows.length);
 });
 
+test('livebearer fish are assigned to visible nested groups exactly once', () => {
+  const expected = {
+    'poecilia-reticulata': 'Common Guppy',
+    'poecilia-sphenops': 'Other livebearers',
+    'xiphophorus-maculatus': 'Other livebearers',
+    'xiphophorus-hellerii': 'Other livebearers',
+    'heterandria-formosa': 'Other livebearers',
+    'poecilia-wingei': 'Endler Guppy',
+    'gambusia-affinis': 'Other livebearers',
+    'limia-melanogaster': 'Other livebearers',
+  };
+  for (const [id, subgroup] of Object.entries(expected)) {
+    const row = byId.get(id);
+    assert.ok(row, id + ' must exist in the active canonical fish inventory');
+    assert.equal(row.group, subgroup, id + ' must appear in ' + subgroup);
+  }
+  assert.match(taxonomy, /'Livebearers': \\['Common Guppy'.*'Endler Guppy'.*'Other livebearers'\\]/);
+  assert.ok(catalogue.includes("const registeredFishRecords: CanonicalCatalogueRecord[] = fishRegisterEntries.map"));
+  assert.ok(app.includes("record.parentSubcategory === item"));
+});
+
 test('fish families are assigned to their correct freshwater groups', () => {
   const expected = {
     'betta-mulyadii': 'Bettas',
