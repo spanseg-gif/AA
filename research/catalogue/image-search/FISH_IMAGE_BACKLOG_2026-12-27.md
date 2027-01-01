@@ -79,7 +79,7 @@ A record with a URL is not automatically visually verified, identity-confirmed o
 - [ ] **Orange-fin Pleco (L208)** — `pleco-l208` — Ancistomus sp.
 - [ ] **L210 Ancistomus** — `pleco-l210` — Ancistomus sp.
 - [ ] **Ancistrus Aguaboensis** — `pleco-l032` — Ancistrus aguaboensis
-- [ ] **L088 Ancistrus** — `pleco-l088` — Ancistrus sp.
+- [ ] **Black Rio Negro Ancistrus (L088)** — `pleco-l088` — Ancistrus sp.
 - [ ] **Honeycomb-patterned Ancistrus (L089)** — `pleco-l089` — Ancistrus sp.
 - [ ] **Powder-spot Bristlenose (L100)** — `pleco-l100` — Ancistrus sp.
 - [ ] **Mosaic Bristlenose (L111)** — `pleco-l111` — Ancistrus sp.
