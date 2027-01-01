@@ -541,6 +541,9 @@ const existingFishRecordById = new Map(
     .map(record => [record.id, record] as const),
 );
 const registeredFishAliasOverrides: Record<string, string[]> = {
+  'hoplisoma-habrosum': ['Habrosus Cory', 'Salt and Pepper Cory'],
+  'brochis-splendens': ['Emerald Green Cory'],
+  'osteogaster-sp-cw009': ['Green Laser Cory', 'Green Laser Cory CW009'],
   'ambassis-ambassis': ['Longspine Glassy', 'Ambassis productus'],
   'giuris-margaritacea': ['Giuris margaritacea'],
   'catathyridium-jenynsii': ['Common Freshwater Sole', 'Bearded Paraná Sole', 'Lenguado de Río'],
