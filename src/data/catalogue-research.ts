@@ -12,6 +12,7 @@ import { FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_103 } from './freshwater-shrimp-r
 import { FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_105 } from './freshwater-shrimp-research-candidates-105';
 import { FRESHWATER_MOLLUSC_RESEARCH_CANDIDATES_104 } from './freshwater-mollusc-research-candidates-104';
 import { FRESHWATER_MOLLUSC_RESEARCH_CANDIDATES_106 } from './freshwater-mollusc-research-candidates-106';
+import { FRESHWATER_MOLLUSC_RESEARCH_CANDIDATES_107 } from './freshwater-mollusc-research-candidates-107';
 import { CATALOGUE_DETAILED_PROFILES } from './catalogue-profiles';
 import batch001Markdown from '../../research/catalogue/master-intake/batch-001-organism-information.md?raw';
 import batch002Markdown from '../../research/catalogue/master-intake/batch-002-organism-information.md?raw';
@@ -2607,7 +2608,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = ([
   },
 
   // Freshwater Neocaridina commercial colour/pattern lines — separate catalogue listings,
-  // linked to the same species-level husbandry identity. Legal home-keeping status remains unchecked.
+  // linked to the same species-level husbandry identity.
   {
     id: 'neocaridina-davidi',
     commonName: 'Cherry Shrimp',
@@ -2618,12 +2619,13 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = ([
     aliases: [
       'Neocaridina Shrimp', 'Red Cherry Shrimp', 'Cherry Neocaridina',
       'Blue Dream Shrimp', 'Dream Blue Shrimp', 'Blue Neocaridina',
-      'Yellow Neocaridina Shrimp', 'Yellow Shrimp', 'Yellow Sakura', 'Yellow Golden Back',
+      'Yellow Neocaridina Shrimp', 'Yellow Shrimp', 'Yellow Sakura', 'Yellow Golden Back', 'Yellow Goldenback', '24k Yellow', '24K Yellow',
+      'Sakura Red', 'Sakura Shrimp', 'Fire Reds', 'Deep Red Shrimp', 'Mixed Neo Cull Pack',
       'Black Neocaridina Shrimp', 'Black Shrimp', 'Black Sakura',
       'Bloody Mary Shrimp', 'Bloody Mary Neocaridina',
       'Red Rili Shrimp', 'Rili Red Shrimp', 'Red Rili Neocaridina'
     ],
-    summary: 'A small, selectively bred freshwater shrimp widely sold in many colour and pattern lines. Red Cherry, Blue Dream, Yellow, Black, Bloody Mary and Red Rili are commercial colour or pattern selections of the same ornamental species, not separate species.',
+    summary: 'A small, selectively bred freshwater shrimp widely sold in many colour and pattern lines. Red Cherry, Sakura Red, Blue Dream, 24K Yellow, Black, Bloody Mary and Red Rili are commercial colour or pattern selections of the same ornamental species, not separate species.',
     caution: 'Keep this as one species-level catalogue profile. Colour and pattern names describe breeder lines or grades, not different species or separate water requirements. Different lines can interbreed, and mixed-line offspring may show less predictable colours or patterns. If the aim is to maintain a particular colour line, keep breeding groups separate. The exact ancestry and stability of commercial strains varies by breeder; do not infer a specific grade from colour alone. Complete species-wide care values still require a multi-source review before this candidate is promoted to a finished stocking profile.',
     sourceUrl: 'https://nas.er.usgs.gov/queries/factsheet.aspx?SpeciesID=2257',
     batch: 99,
@@ -2636,6 +2638,10 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = ([
       'https://ornamentalfish.org/wp-content/uploads/Freshwater-shrimp-and-snails.pdf',
       'https://www.glassandgill.co.za/collections/neocaridina-shrimp',
       'https://shrimpnation.co.za/product/blue-dream/',
+      'https://shrimpnation.co.za/product/sakura-red/',
+      'https://shrimpnation.co.za/product/yellow-goldenback/',
+      'https://shrimpnation.co.za/product/bloody-mary/',
+      'https://shrimpnation.co.za/shrimp/',
       'https://aquamarket.co.za/freshwater-shrimp/',
       'https://www.glassandgill.co.za/products/rili-red-shrimp'
     ],
@@ -2643,7 +2649,9 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = ([
       'ITIS currently lists Neocaridina davidi (Bouvier, 1904) as a valid species and gives Caridina davidi, Neocaridina heteropoda and Neocaridina denticulata davidi among its synonyms.',
       'A 2024 integrative-taxonomy paper argues that N. davidi, N. denticulata, N. denticulata sinensis and N. heteropoda should be treated within a single species and proposes retaining the name N. denticulata. This conflicts with ITIS and the prevailing aquarium-trade usage of N. davidi. Preserve the disagreement; use N. davidi as the familiar aquarium-trade identification and flag the species-complex taxonomy as disputed.',
       'USGS describes Neocaridina davidi as a small freshwater shrimp and documents numerous captive-bred colour morphs, including blue, red, yellow, green and orange. It also describes direct development, with females carrying eggs and releasing developed juveniles rather than a free-swimming planktonic larval stage.',
-      'South African retailers and breeders list Red Cherry, Blue Dream, Yellow, Black, Bloody Mary and Red Rili under Neocaridina or Neocaridina davidi. These are selectable colour or pattern lines; the supplier name does not establish a separate biological species.',
+      'South African retailers and breeders list Red Cherry, Blue Dream, Sakura Red, 24K Yellow, Black, Bloody Mary and Red Rili under Neocaridina or Neocaridina davidi. Shrimp Nation explicitly identifies Sakura Red, 24K Yellow, Blue Dream and Bloody Mary as Neocaridina davidi; these are selectable colour or pattern lines, not separate species.',
+      'Shrimp Nation lists a Mixed Neo Cull Pack under Neocaridina. It is a mixed-colour selection of the existing Neocaridina stock, not a new taxon or separate catalogue entry. Its product page gives 19–28°C, pH 6.2–8.0, GH 4–8 and KH 3–10 as its own suggested range; treat these as retailer guidance, not a multi-source AA consensus. Its displayed tank values are acclimation context, not mandatory targets.',
+      'Shrimp Nation describes Neocaridina as grazing biofilm and algae as well as accepting prepared foods, and warns against overfeeding. No measured species-specific daily portion or fixed feeding frequency was established from the supplier pages; keep grazing available, offer small controlled portions and remove leftovers.',
       'Red Rili is a pattern selection with red and translucent body sections. Yellow Golden Back is a selected dorsal-stripe form. Bloody Mary and Blue Dream are breeder colour lines; exact genetic origins should not be inferred from trade names alone.',
       'OATA describes general tropical freshwater shrimp care and warns that small shrimp may be eaten by common aquarium fish. Use this as broad group guidance only; complete species-specific compatibility and care values remain to be reconciled.',
       'The same iNaturalist observation had been assigned to all six colour-line records. It confirms the observation taxon Neocaridina davidi but does not verify any of the named captive colour grades. Retain it only as a provisional species-level image candidate, not as a photograph of every morph.'
@@ -2679,7 +2687,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = ([
       'Panda Shrimp', 'Black Panda Shrimp', 'Panda Taiwan Bee', 'Golden Bee Shrimp',
       'Golden Bee', 'White Bee Shrimp', 'Wine Red Taiwan Bee Shrimp', 'Wine Red Shrimp',
       'Red Wine Taiwan Bee', 'Red Galaxy Pinto Shrimp', 'Red Galaxy Shrimp',
-      'Red Galaxy Fishbone Pinto', 'Black Pinto Shrimp', 'Black Galaxy Pinto',
+      'Red Galaxy Fishbone Pinto', 'Red Panda Shrimp', 'Wine Red Panda', 'Black Pinto Shrimp', 'Black Galaxy Pinto',
       'Black Fishbone Pinto', 'Taiwan Bee Shrimp'
     ],
     summary: 'A group of selectively bred freshwater bee-shrimp lines. Crystal Red, Crystal Black, Blue Bolt, King Kong, Panda, Wine Red and Pinto/Galaxy names describe colour, pattern or breeder lines rather than separate catalogue species.',
@@ -2691,6 +2699,11 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = ([
       'https://www.marinespecies.org/aphia.php?id=877335&p=taxdetails',
       'https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=382063',
       'https://www.ecaac.co.za/freshwater-shrimp-keeping',
+      'https://shrimpnation.co.za/product/crystal-red-shrimp/',
+      'https://shrimpnation.co.za/product/pure-red-line-crystal/',
+      'https://shrimpnation.co.za/product/blue-bolt-shrimp-mixed-grade/',
+      'https://shrimpnation.co.za/product/red-panda-shrimp/',
+      'https://shrimpnation.co.za/shrimp/caridina/',
       'https://shrimphub.com.sg/2026/10/20/taiwan-bee-shrimp-guide/',
       'https://www.theshrimpfarm.com/posts/dwarf-shrimp-scientific-names/',
       'https://niade.com/critters/tangerine-tiger-shrimp-are-caridina-cantonensis/'
@@ -2701,7 +2714,10 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = ([
       'Crystal Red, Crystal Black and Taiwan Bee names cover selectively bred colour and pattern forms. Blue Bolt, King Kong, Panda, Wine Red, Golden Bee and Pinto/Galaxy are trade lines or pattern grades, not independently established species records.',
       'Taiwan Bee lines can produce offspring with Crystal-like patterns and may carry mixed breeder ancestry. Preserve the seller or breeder line as an alias/search term, but do not split colour grades into separate species profiles.',
       'Bee shrimp are more sensitive to water instability than Neocaridina. Specialist sources broadly recommend soft, stable water and cooler conditions; a final numeric care range still needs a multi-source species/line review.',
-      'Keep Tangerine Tiger as a separate candidate for now: specialist sources treat it as a C. cantonensis-associated tiger-patterned form, while its trade identity has its own unresolved taxonomic discussion.'
+      'Keep Tangerine Tiger as a separate candidate for now: specialist sources treat it as a C. cantonensis-associated tiger-patterned form, while its trade identity has its own unresolved taxonomic discussion.',
+      'South African local-trade evidence: Shrimp Nation lists Crystal Red, Pure Red Line Crystal, Blue Bolt and Red Panda under Caridina and gives Caridina cantonensis as the supplier identity for these lines. Its retailer ranges are pH 5.8–6.8, 18–24°C, GH 4–7 and KH 0–3; these are one supplier’s husbandry values, not a multi-source consensus. The seller also notes that TDS is an RO-mineral mixing indicator, not a direct measure of aquarium water quality.',
+      'Red Panda / Wine Red Panda is a red-and-white Caridina bee-line trade form, not a separate species. Keep it under this existing bee-shrimp trade-complex record and do not create a duplicate.',
+      'Shrimp Nation also lists Red Stardust / Red Stardust BOA and a Mixed Caridina Pack. The product pages/category identify these only as Caridina trade stock and do not establish an accepted species or exact lineage. Do not assign them to C. cantonensis, C. logemanni or a new species record without breeder or specimen evidence.'
     ],
     reviewedOn: '2027-01-01',
     batch: 100,
@@ -4062,6 +4078,7 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATAL
     references: [
       'https://www.wrc.org.za/wp-content/uploads/mdocs/TT-182-02.pdf#page=79',
       'https://www.fishi-pedia.com/molluscs/neritina-pulligera',
+      'https://www.fishi-pedia.com/molluscs/type/escargot',
       'https://commons.wikimedia.org/wiki/File:Neritina_pulligera.jpg',
       'https://www.dffe.gov.za/sites/default/files/gazetted_notices/nemba_invasivespecieslist_g43726gon1003.pdf#page=43',
       'https://cites.org/eng/app/appendices.php',
@@ -4069,6 +4086,7 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATAL
     ],
     researchNotes: [
       'The species is recorded from shallow coastal streams along Mozambique and KwaZulu-Natal as far south as Durban. Its shell is dark with a usually orange inner aperture band; reported size reaches about 22.5 × 29.9 mm.',
+      'Fishipedia lists N. pulligera at about 2.3 cm and describes it as a freshwater grazer living alone or in groups. Its habitat page gives natural-environment values of 18–30°C and pH 7–8.5; these are habitat context, not a validated captive-care consensus. The page also describes vegetation, roots, rocks and shallow water.',
       'A secondary aquarium account describes a peaceful algae-grazing nerite and gives broad captive ranges of 18–30°C and pH 6.8–7.2. These values are single-source guidance, not a multi-source consensus.',
       'A South African retailer lists Military Helmet Nerite Snail under the exact scientific name Neritina pulligera and showed it as available during this review. This supports local trade availability, not captive breeding or legal permission.',
       'The 2020 NEMBA List 9 of invasive freshwater invertebrates was checked by accepted scientific name; Neritina pulligera is not one of the 12 listed taxa. Absence from this list is not blanket legal clearance.',
@@ -4268,7 +4286,7 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATAL
     status: 'Research candidate — not verified for stocking advice'
   },
 
-  ).map(candidate => candidate).filter(candidate => candidate.id !== 'cambarellus-diminutus').concat(FRESHWATER_FISH_RESEARCH_CANDIDATES_84, FRESHWATER_FISH_RESEARCH_CANDIDATES_90, FRESHWATER_FISH_RESEARCH_CANDIDATES_91, FRESHWATER_FISH_RESEARCH_CANDIDATES_92, FRESHWATER_FISH_RESEARCH_CANDIDATES_93, FRESHWATER_FISH_RESEARCH_CANDIDATES_95, FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_97, FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_101, FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_102, FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_103, FRESHWATER_MOLLUSC_RESEARCH_CANDIDATES_104, FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_105, FRESHWATER_MOLLUSC_RESEARCH_CANDIDATES_106, ...MARINE_MOLLUSC_RESEARCH_CANDIDATES_94, ...MARINE_ANEMONE_RESEARCH_CANDIDATES_106, ...MARINE_CORAL_RESEARCH_CANDIDATES_107,
+  ).map(candidate => candidate).filter(candidate => candidate.id !== 'cambarellus-diminutus').concat(FRESHWATER_FISH_RESEARCH_CANDIDATES_84, FRESHWATER_FISH_RESEARCH_CANDIDATES_90, FRESHWATER_FISH_RESEARCH_CANDIDATES_91, FRESHWATER_FISH_RESEARCH_CANDIDATES_92, FRESHWATER_FISH_RESEARCH_CANDIDATES_93, FRESHWATER_FISH_RESEARCH_CANDIDATES_95, FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_97, FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_101, FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_102, FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_103, FRESHWATER_MOLLUSC_RESEARCH_CANDIDATES_104, FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_105, FRESHWATER_MOLLUSC_RESEARCH_CANDIDATES_106, FRESHWATER_MOLLUSC_RESEARCH_CANDIDATES_107, ...MARINE_MOLLUSC_RESEARCH_CANDIDATES_94, ...MARINE_ANEMONE_RESEARCH_CANDIDATES_106, ...MARINE_CORAL_RESEARCH_CANDIDATES_107,
   {
     id: 'za-marine-rochia-nilotica',
     commonName: 'Nile topsnail (Commercial Trochus)',
