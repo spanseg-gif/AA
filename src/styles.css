@@ -1587,3 +1587,57 @@ figure.fish-additional-photo-tile { cursor: default; }
 .chemistry-hub-card:hover{border-color:#78a99a;background:#f4faf7}
 .chemistry-hub-back{margin-bottom:14px}
 @media(max-width:640px){.chemistry-hub-grid{grid-template-columns:1fr;gap:9px}.chemistry-hub-card{padding:15px}.chemistry-hub-card strong{font-size:15px}.chemistry-hub-card small{font-size:13px}}
+
+
+/* Beginner Tank topic tabs: compact, touch-friendly navigation */
+.beginner-topic-tabs{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+  margin:18px 0 20px;
+  padding:10px;
+  border:1px solid #dce9e2;
+  border-radius:14px;
+  background:#f5f9f6;
+}
+.beginner-topic-tab{
+  appearance:none;
+  border:1px solid #d5e4dc;
+  border-radius:999px;
+  padding:10px 14px;
+  min-height:42px;
+  background:#fff;
+  color:#31564a;
+  font:700 13px Manrope,sans-serif;
+  cursor:pointer;
+  transition:background .16s ease,border-color .16s ease,color .16s ease;
+}
+.beginner-topic-tab:hover{border-color:#0b8990;color:#087d91}
+.beginner-topic-tab.active,
+.beginner-topic-tab[aria-selected="true"]{
+  border-color:#087d91;
+  background:#087d91;
+  color:#fff;
+  box-shadow:0 2px 7px #087d9126;
+}
+.beginner-topic-tab:focus-visible{outline:3px solid #f0b44c;outline-offset:2px}
+.beginner-topic-tabs+[class],
+.beginner-topic-tabs+section,
+.beginner-topic-tabs+article{margin-top:0}
+@media(max-width:640px){
+  .beginner-topic-tabs{
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:7px;
+    padding:9px;
+    margin:14px 0 16px;
+  }
+  .beginner-topic-tab{
+    width:100%;
+    min-height:44px;
+    padding:9px 8px;
+    border-radius:10px;
+    font-size:12px;
+    line-height:1.25;
+  }
+}
