@@ -559,6 +559,7 @@ test('Plants and molluscs use water-type arrays without duplicate canonical entr
     'melanoides-tuberculata': 'Freshwater',
     'za-marine-stomatella-auricula': 'Marine',
     'za-marine-trochus-maculatus': 'Marine',
+    'za-marine-pictocolumbella-ocellata': 'Marine',
     'za-marine-nerita-polita': 'Marine',
     'za-marine-nassarius-distortus': 'Marine',
   };
