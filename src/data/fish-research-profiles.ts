@@ -12099,3 +12099,27 @@ applyTfaGroupCrossCheck(
     "TF&A lists some entries only at genus level (Tropheus, Julidochromis, Xenotilapia, Ophthalmotilapia and Lepidiolamprologus). AA does not create generic species records from these pages; only individually identified species are listed."
   ]
 );
+
+
+const TFA_GOURAMI_CROSSCHECK_IDS = [
+  "trichopsis-pumila", "trichogaster-chuna", "trichogaster-lalius",
+  "trichogaster-labiosa", "trichogaster-fasciata", "trichopodus-leerii",
+  "trichopodus-trichopterus", "trichopodus-pectoralis", "trichopodus-microlepis",
+  "sphaerichthys-osphromenoides", "trichopsis-vittata", "helostoma-temminckii",
+  "macropodus-opercularis", "anabas-testudineus", "osphronemus-goramy"
+];
+applyTfaGroupCrossCheck(
+  TFA_GOURAMI_CROSSCHECK_IDS,
+  "Tropical Fish & Aquariums — Gouramis & Paradise Fish comparison",
+  "https://tropicalfishandaquariums.com/gouramis/",
+  [
+    "Keep species-specific water targets. Gouramis range from very soft acidic blackwater specialists such as Sphaerichthys osphromenoides to adaptable species that tolerate a wider freshwater range; do not use one family-wide pH or hardness range.",
+    "Provide calm water, dense planting and floating cover for shy small species. Leave surface access open and keep the air above the water warm; use a secure lid where jumping or surface-air breathing is relevant.",
+    "Feeding must match body size and feeding speed. Small species need fine foods and may be outcompeted; larger species need substantial vegetable matter as well as prepared foods and invertebrates.",
+    "Breeding is not uniform: many Osphronemidae build bubble nests, but Chocolate Gourami is a female mouthbrooder. Do not copy one species' breeding protocol to another.",
+    "Male territoriality varies. Small gouramis may spar but remain shy; larger gouramis can defend space or swallow smaller fish. Choose tankmates by adult size, feeding behaviour and water needs.",
+    "Trade colour forms are not separate species. Blue, gold, opaline, platinum and lavender forms belong to Three-spot Gourami; silver is a Moonlight Gourami colour name; sunset is a Thick-lipped Gourami form.",
+    "TF&A's Licorice Gourami entry is genus-level Parosphromenus, not one species. AA does not add a generic placeholder without a verified species identity.",
+    "Climbing Perch is Anabantidae, not a true gourami; it remains Freshwater with a brackish-tolerant note and is not duplicated in Brackish Water."
+  ]
+);
