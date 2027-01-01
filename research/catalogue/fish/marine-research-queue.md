@@ -331,3 +331,11 @@ Do not add a candidate first and check legal restrictions later. Each section re
 - Fourteen other reviewed identities were already present in AA and were reused without duplicate records.
 - No image was attached because an exact live-animal image with suitable reuse terms was not cleared.
 - Full review: `research/catalogue/invertebrates/marine-mollusc-batch-101.md`.
+
+
+## User-provided source integration — 1 January 2027
+
+- Fishipedia marine mollusc species index: https://www.fishi-pedia.com/molluscs — applied to Batch 101 discovery and *Rochia nilotica* record.
+- Fishipedia *Rochia nilotica*: https://www.fishi-pedia.com/molluscs/rochia-nilotica — species-level size (11–15 cm), saltwater identity and algae-eating lifestyle added to the record; page states it is still being prepared, so no unprovided care parameters are inferred.
+- Fishipedia freshwater snail index: https://www.fishi-pedia.com/molluscs/type/escargot — reserved for freshwater snail research; not misapplied to marine candidates.
+- Shrimp Nation: https://shrimpnation.co.za/ — South African shrimp retailer/knowledge source, to be used in crustacean/shrimp research, not as mollusc husbandry evidence.
