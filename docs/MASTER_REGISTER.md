@@ -2371,3 +2371,12 @@ Batch 91 contains 15 unique Freshwater-only fish: Glowlight Danio, Three-spot Go
 - Corrected the Giant Danio trade identity: the common aquarium Giant Danio is *Devario malabaricus*; true *D. aequipinnatus* is kept as a separate Striped Devario record. Leopard and Fluorescent Danio remain *Danio rerio* forms; Emerald Dwarf Rasbora remains *Danio erythromicron* under Danios.
 - Recorded the TF&A Exclamation Point Rasbora link mismatch and the ambiguous Glowlight Rasbora trade name; species-specific values are not copied across different species.
 - Full comparison notes: `research/catalogue/fish/TFA_DANIO_RASBORA_CROSSCHECK_2027-01-01.md`.
+
+
+## 2027-01-01 — Tropical Fish & Aquariums freshwater invertebrate comparison batch 04
+
+- Compared the 20-species TF&A invertebrate overview against AA's research-candidate catalogue. All 20 have matching AA entries; no duplicate records were created.
+- Extended the app's catalogue research mapping so the general invertebrate findings appear directly in every invertebrate research-candidate detail: stable cycled water, gradual acclimation, species-specific GH/KH and mineral needs, copper avoidance, feeding by guild, predation/compatibility and secure lids.
+- Retained species-level cross-checks for shrimp, snails, crabs, crayfish and clams. Important distinctions include Amano larval brackish development, nerite eggs not hatching in freshwater, filter-feeder food/current needs, semi-terrestrial vampire crabs, and the brackish/semi-land Red Claw Crab.
+- Preserved AA's Mystery Snail identification as *Pomacea diffusa* rather than copying TF&A's *P. bridgesii* label; kept Tylomelania and Geosesarma trade groups provisional where species identity varies.
+- Full comparison: `research/catalogue/invertebrates/TFA_INVERTEBRATE_CROSSCHECK_2027-01-01.md`.
