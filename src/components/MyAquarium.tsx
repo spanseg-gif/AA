@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import { AQUARIUM_CATALOG } from '../data/aquarium-catalog';
+import CompatibilityAssessment from './CompatibilityAssessment';
 import { AlertCircle, BookOpen, ChevronRight, Plus, Trash2, Pencil, Save, X, Waves, HeartPulse } from 'lucide-react';
 import { getArchivedFaultPlans, getTankIdentityIssues, loadFaultPlans, type FaultPlan } from '../domain/faultFinding';
 
@@ -10,7 +11,7 @@ export type TankRecord = {
   plantEntries?:{id:string;name:string;scientificName?:string;catalogueId?:string;catalogueStatus?:string;quantity?:number;notes?:string}[];
   journal?:{id:string;category:string;title:string;body:string;createdAt:string;updatedAt?:string}[];
 };
-type Props={onTanksChange?:(t:TankRecord[])=>void;onSelectTank?:(id:string)=>void;onCheckAddition?:(id:string,candidate:string)=>void};
+type Props={onTanksChange?:(t:TankRecord[])=>void;onSelectTank?:(id:string)=>void};
 const KEY='aa-preview-tanks-v1';
 const fields=[
 ['waterType','Water type','','What kind of water is in the aquarium?','It determines which organisms can live safely in the system.','Identify freshwater, marine or brackish. Brackish is a range, not one fixed salinity.','Record measured salinity separately where relevant.'],
@@ -90,7 +91,7 @@ export default function MyAquarium({onTanksChange,onSelectTank,onCheckAddition}:
       </section>
       <section className="tank-dashboard-block">
        <button className="tank-dashboard-toggle" onClick={()=>toggle('inhabitants-'+t.id)}><span><strong>Inhabitants & plants</strong><small>{t.fish.length} animal entries · {(t.plantEntries||[]).length} plant entries</small></span><b>{expanded.includes('inhabitants-'+t.id)?'−':'+'}</b></button>
-       {expanded.includes('inhabitants-'+t.id)&&<div className="tank-dashboard-content"><div className="inhabitants-heading-row"><h3>Inhabitants</h3></div><Inhabitants tank={t} onSave={p=>patch(t.id,p)}/><ProposedInhabitantCheck tankId={t.id} onCheck={onCheckAddition}/><h3>Plants & aquascape</h3><p className="tank-learning-intro">Search the plant catalogue by typing a name. If it is not listed, add it as a personal tank note; unlisted names are not treated as verified compatibility records.</p><PlantEditor entries={t.plantEntries||[]} onSave={plantEntries=>patch(t.id,{plantEntries})}/><label className="tank-notes-label">Aquascape notes<textarea className="tank-notes" value={t.plants||''} onChange={e=>patch(t.id,{plants:e.target.value})} placeholder="Plant placement and observations — optional"/></label></div>}
+       {expanded.includes('inhabitants-'+t.id)&&<div className="tank-dashboard-content"><div className="inhabitants-heading-row"><h3>Inhabitants</h3></div><Inhabitants tank={t} onSave={p=>patch(t.id,p)}/><ProposedInhabitantCheck tank={t} onSave={p=>patch(t.id,p)}/><h3>Plants & aquascape</h3><p className="tank-learning-intro">Search the plant catalogue by typing a name. If it is not listed, add it as a personal tank note; unlisted names are not treated as verified compatibility records.</p><PlantEditor entries={t.plantEntries||[]} onSave={plantEntries=>patch(t.id,{plantEntries})}/><label className="tank-notes-label">Aquascape notes<textarea className="tank-notes" value={t.plants||''} onChange={e=>patch(t.id,{plants:e.target.value})} placeholder="Plant placement and observations — optional"/></label></div>}
       </section>
       <section className="tank-dashboard-block">
        <button className="tank-dashboard-toggle" onClick={()=>toggle('notes-'+t.id)}><span><strong>Tank notes & journal</strong><small>{(t.journal||[]).length} dated journal entries · private notes</small></span><b>{expanded.includes('notes-'+t.id)?'−':'+'}</b></button>
@@ -148,15 +149,35 @@ function Inhabitants({tank,onSave}:{tank:TankRecord;onSave:(p:Partial<TankRecord
   {list.map(f=><div className="inhabitant-row" key={f.id}><span><strong>{f.quantity} × {f.name}</strong><small>{f.group||'Fish'}{f.catalogueStatus==='research-candidate'?' · Research candidate':''}</small></span><button type="button" className="text-button danger-text" onClick={()=>{if(confirm('Remove '+f.name+' from this tank record?'))onSave({fish:list.filter(x=>x.id!==f.id)});}}><Trash2 size={13}/> Remove</button></div>)}
  </div>;
 }
-function ProposedInhabitantCheck({tankId,onCheck}:{tankId:string;onCheck?:Props['onCheckAddition']}){
- const [query,setQuery]=useState(''),[selectedId,setSelectedId]=useState('');
- const options=AQUARIUM_CATALOG.filter(record=>(record.kind==='species'||record.kind==='research-candidate'||record.kind==='plant')&&record.status!=='legal-review').filter((record,index,all)=>all.findIndex(item=>item.id===record.id)===index).sort((a,b)=>String(a.commonName||a.scientificName||a.id).localeCompare(String(b.commonName||b.scientificName||b.id)));
+function ProposedInhabitantCheck({tank,onSave}:{tank:TankRecord;onSave:(p:Partial<TankRecord>)=>void}){
+ const [query,setQuery]=useState(''),[selectedId,setSelectedId]=useState(''),[quantity,setQuantity]=useState('1'),[checked,setChecked]=useState(false);
+ const options=AQUARIUM_CATALOG.filter(record=>(record.kind==='species'||record.kind==='research-candidate')&&record.status!=='legal-review').filter((record,index,all)=>all.findIndex(item=>item.id===record.id)===index).sort((a,b)=>String(a.commonName||a.scientificName||a.id).localeCompare(String(b.commonName||b.scientificName||b.id)));
  const normalise=(value:string)=>value.toLocaleLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim();
  const needle=normalise(query);
  const results=needle?options.filter(record=>[record.commonName||'',record.scientificName||'',...(record.aliases||[])].some(value=>normalise(value).includes(needle))).slice(0,30):[];
  const selected=options.find(record=>record.id===selectedId);
- const choose=(record:typeof options[number])=>{setSelectedId(record.id);setQuery(record.commonName||record.scientificName||record.id);};
- return <div className="add-inhabitant-check"><h3>Thinking of adding another inhabitant?</h3><p>Search by common name, scientific name or alias to check a fish, shrimp, snail, plant or other catalogue item against this tank.</p><label>Search the catalogue<input type="search" value={query} onChange={event=>{setQuery(event.target.value);setSelectedId('');}} placeholder="Type an organism or plant name…" autoComplete="off"/></label>{query.trim()&&<div className="inhabitant-search-results" role="listbox" aria-label="Matching proposed additions">{results.length?results.map(record=><button type="button" className={selectedId===record.id?'inhabitant-search-result selected':'inhabitant-search-result'} key={record.id} onClick={()=>choose(record)} role="option" aria-selected={selectedId===record.id}><span><strong>{record.commonName||record.scientificName||record.id}</strong>{record.scientificName&&record.commonName&&<small>{record.scientificName}</small>}</span><small>{record.kind==='plant'?'Plant':record.status==='research-candidate'?'Research candidate':'Catalogue preview'}</small></button>):<p className="inhabitant-no-results">No matching catalogue entries. Try a scientific name or alias.</p>}</div>}{selected&&<div className="selected-organism-note"><strong>{selected.commonName||selected.scientificName||selected.id}</strong> selected. This check is a comparison prompt, not automatic approval to add it.</div>}<button type="button" className="secondary-button" disabled={!selected||!onCheck} onClick={()=>{if(selected)onCheck?.(tankId,selected.id);}}><HeartPulse size={16} aria-hidden="true"/><span>Check against this tank</span></button></div>;
+ const choose=(record:typeof options[number])=>{setSelectedId(record.id);setQuery(record.commonName||record.scientificName||record.id);setChecked(false);};
+ const tankSubjects=tank.fish.map(item=>({name:item.name,group:item.group,quantity:item.quantity,catalogueId:item.catalogueId}));
+ const candidateSubjects=selected?[{name:selected.commonName||selected.scientificName||selected.id,group:selected.mainCategory,quantity:Math.max(1,Number(quantity)||1),catalogueId:selected.id,isProposedAddition:true},...tankSubjects]:[];
+ const addSelected=()=>{
+  if(!selected)return;
+  const amount=Math.max(1,Number(quantity)||1);
+  const existing=(tank.fish||[]).find(item=>item.catalogueId===selected.id);
+  const name=selected.commonName||selected.scientificName||selected.id;
+  const group=selected.mainCategory==='Fish'?'Fish':selected.mainCategory==='Snails and molluscs'?'Snail / mollusc':selected.mainCategory==='Crustaceans'?'Shrimp / crustacean':selected.mainCategory;
+  const next=existing?(tank.fish||[]).map(item=>item.id===existing.id?{...item,quantity:item.quantity+amount}:item):[...(tank.fish||[]),{id:uid(),catalogueId:selected.id,name,scientificName:selected.scientificName,group,catalogueStatus:selected.status,quantity:amount}];
+  onSave({fish:next});setQuery('');setSelectedId('');setQuantity('1');setChecked(false);
+ };
+ return <div className="add-inhabitant-check">
+  <h3>Check a new inhabitant against this tank</h3>
+  <p>Search for one fish or other animal. Aquarium Adventures compares that selection with every animal already recorded in this tank — you do not need to enter the existing inhabitants again.</p>
+  <label>Search the catalogue<input type="search" value={query} onChange={event=>{setQuery(event.target.value);setSelectedId('');setChecked(false);}} placeholder="e.g. Molly, Bristlenose Pleco, Shrimp…" autoComplete="off"/></label>
+  {query.trim()&&<div className="inhabitant-search-results" role="listbox" aria-label="Matching proposed additions">{results.length?results.map(record=><button type="button" className={selectedId===record.id?'inhabitant-search-result selected':'inhabitant-search-result'} key={record.id} onClick={()=>choose(record)} role="option" aria-selected={selectedId===record.id}><span><strong>{record.commonName||record.scientificName||record.id}</strong>{record.scientificName&&record.commonName&&<small>{record.scientificName}</small>}</span><small>{record.status==='research-candidate'?'Research candidate':'Catalogue item'}</small></button>):<p className="inhabitant-no-results">No matching catalogue entries. Try a scientific name or alias.</p>}</div>}
+  {selected&&<><div className="tank-form inhabitant-search-form"><label>How many are you considering?<input type="number" min="1" step="1" value={quantity} onChange={event=>{setQuantity(event.target.value);setChecked(false);}}/></label><div className="selected-organism-note"><strong>{selected.commonName||selected.scientificName||selected.id}</strong> · {Math.max(1,Number(quantity)||1)} proposed</div></div>
+   <button type="button" className="secondary-button" onClick={()=>setChecked(true)}><HeartPulse size={16}/> Check against this tank</button>
+  </>}
+  {checked&&selected&&<div className="tank-compatibility-result"><CompatibilityAssessment subjects={candidateSubjects} tank={{name:tank.name,waterType:tank.waterType,volume:tank.volume,length:tank.length,width:tank.width,height:tank.height,parameters:tank.parameters}} title="Proposed addition vs this entire tank"/><button type="button" className="primary-button" onClick={addSelected}><Plus size={15}/> Add to My Aquarium</button></div>}
+ </div>;
 }
 function PlantEditor({entries,onSave}:{entries:{id:string;name:string;scientificName?:string;catalogueId?:string;catalogueStatus?:string;quantity?:number;notes?:string}[];onSave:(entries:{id:string;name:string;scientificName?:string;catalogueId?:string;catalogueStatus?:string;quantity?:number;notes?:string}[])=>void}){
  const [catalogueId,setCatalogueId]=useState(''),[query,setQuery]=useState(''),[name,setName]=useState(''),[quantity,setQuantity]=useState('1'),[notes,setNotes]=useState(''),[isAdding,setIsAdding]=useState(false);
