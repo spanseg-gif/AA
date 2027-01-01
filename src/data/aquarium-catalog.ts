@@ -48,6 +48,7 @@ import { FRESHWATER_FISH_RESEARCH_BATCH_36 } from './freshwater-fish-research-ba
 import { FRESHWATER_FISH_RESEARCH_BATCH_37 } from './freshwater-fish-research-batch-37';
 import { FRESHWATER_FISH_RESEARCH_BATCH_38 } from './freshwater-fish-research-batch-38';
 import { FRESHWATER_FISH_RESEARCH_BATCH_39 } from './freshwater-fish-research-batch-39';
+import { FRESHWATER_FISH_RESEARCH_BATCH_40 } from './freshwater-fish-research-batch-40';
 
 // Batch 15 enriches existing rows; Batches 17 and 18 add new canonical fish profiles.
 // Marine fish Batches 01 and 02 add 30 research-incomplete profiles; legal holds remain active.
@@ -73,6 +74,7 @@ Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_36);
 Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_37);
 Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_38);
 Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_39);
+Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_40);
 
 export { WATER_TYPE_CATEGORIES, WATER_TYPES, WATER_TYPE_LABELS, CHEMISTRY_DIRECTORY };
 export type { WaterType } from '../domain/taxonomy';
