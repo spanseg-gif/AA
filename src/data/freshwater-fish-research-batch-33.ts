@@ -305,3 +305,19 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_33: Record<string, FishResearchProfi
     ]
   }
 };
+
+
+const TFA_TANGANYIKA_APPLIED_NOTES = [
+  "Lake Tanganyika cichlids need stable, hard, alkaline freshwater, but retain each species' own temperature, pH and hardness range rather than substituting a family-wide range.",
+  "Build the aquarium around habitat zones: shell beds for shell dwellers, narrow caves and rock piles for lamprologines, open sand for sand sifters, and open swimming lanes for mouthbrooders. Secure heavy rocks before adding substrate.",
+  "Use strong biological filtration, high oxygenation and low nitrate. These fish are sensitive to deteriorating water quality and abrupt chemistry changes; match replacement water carefully.",
+  "Feeding is guild-specific: Eretmodus is a specialised algae/biofilm grazer; shell dwellers and many cave species take small crustaceans and insect larvae; Altolamprologus are crevice predators; sand sifters take small invertebrates from fine sand.",
+  "Breeding methods differ. Lamprologines commonly spawn in caves or shells with parental care, while Callochromis and Cyathopharynx are mouthbrooders. Do not apply one breeding method to every Tanganyika cichlid.",
+  "Compatibility depends on territory and feeding zone, not just shared water. Predatory species can eat small fish and fry; shell dwellers defend their shell patch; sand sifters compete for floor space; territorial cave species may hybridise with close relatives."
+];
+for (const profile of Object.values(FRESHWATER_FISH_RESEARCH_BATCH_33)) {
+  profile.appliedResearchNotes = [{
+    section: "Tropical Fish & Aquariums — Lake Tanganyika comparison",
+    notes: TFA_TANGANYIKA_APPLIED_NOTES
+  }];
+}
