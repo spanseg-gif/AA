@@ -3647,7 +3647,7 @@ const MARINE_MOLLUSC_RESEARCH_CANDIDATES_94: CatalogueResearchCandidate[] = [
     status: 'Research candidate — not verified for stocking advice'}
 ];
 
-const MARINE_ANEMONE_RESEARCH_CANDIDATES_106: CatalogueResearchCandidate[] = [
+const MARINE_ANEMONE_RESEARCH_CANDIDATES_106 = ([
   {
     id: 'entacmaea-quadricolor', commonName: 'Bubble-tip anemone', scientificName: 'Entacmaea quadricolor',
     category: 'Anemones', subcategory: 'Clownfish-hosting anemones', waterTypes: ['Marine'],
@@ -5497,7 +5497,7 @@ const MARINE_ANEMONE_RESEARCH_CANDIDATES_106: CatalogueResearchCandidate[] = [
     status: 'Research candidate — not verified for stocking advice'
   },
 
-];
+] as (CatalogueResearchCandidate | undefined)[]).filter((candidate): candidate is CatalogueResearchCandidate => candidate !== undefined);
 
 export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = (CATALOGUE_RESEARCH_CANDIDATES_BASE.map<CatalogueResearchCandidate>(candidate => ({
   ...candidate,
