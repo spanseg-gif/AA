@@ -5123,7 +5123,8 @@ const MARINE_ANEMONE_RESEARCH_CANDIDATES_106: CatalogueResearchCandidate[] = [
       'https://www.seriouslyfish.com/species/limia-melanogaster/',
       'https://www.fishbase.org/summary/10998',
       'https://www.britishlivebearerassociation.co.uk/site/2019/08/06/limia-melanogaster-gunther-1866/'
-    ],
+    ,
+      'https://tropicalfishandaquariums.com/assets/pdf/livebearers--limia/livebearers--limia-care-sheet-letter.pdf'],
     researchNotes: [
       'Tropical Fish & Aquariums lists Black-bellied Limia as Limia melanogaster and reports 22–28°C and pH 7.5–8.5. Seriously Fish independently gives 22–28°C, pH 7.5–8.5 and GH 20–30 dGH, with an adult maximum of 40 mm standard length and a 60 × 30 cm aquarium base.',
       'The species is endemic to Jamaica and usually inhabits small streams. It was formerly placed in Poecilia, and older literature may still use Poecilia melanogaster; current aquarium and specialist sources use Limia melanogaster.',
@@ -5131,6 +5132,7 @@ const MARINE_ANEMONE_RESEARCH_CANDIDATES_106: CatalogueResearchCandidate[] = [
       'Diet is described as unfussy; use a varied omnivorous livebearer diet with suitable prepared foods and small animal/plant components.',
       'Males are smaller and develop a gonopodium. Breeding is straightforward livebearing; Seriously Fish reports broods of roughly 20–50 fry and gestation around 4–6 weeks. Provide dense cover for females; newborn fry can accept newly hatched Artemia or powdered prepared food.',
       'The species is uncommon in the hobby, so availability should not be implied by its inclusion in the guide.'
+      "The individual Tropical Fish & Aquariums Limia care sheet is genus-level rather than specific to L. melanogaster. It reports 22–28°C, pH 7.0–8.2, GH 10–25 dGH, a group of six or more and a 20 US gallon starting size. Seriously Fish gives a 60 × 30 cm base for L. melanogaster and pH 7.5–8.5/GH 20–30 dGH. Keep the species-specific specialist figures as the primary guide; use the genus sheet as a broader comparison, not a replacement.",
     ],
     reviewedOn: '2027-01-01',
     status: 'Research candidate — not verified for stocking advice'
