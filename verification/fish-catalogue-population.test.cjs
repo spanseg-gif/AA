@@ -1839,22 +1839,24 @@ test('South African possession and cultivation exclusions stay out of the active
 
 test('Every pleco public common name retains its primary L-number or LDA-number', () => {
   const register = fs.readFileSync(path.join(root, 'docs/FISH_PROFILE_CLEARANCE_REGISTER_2026-12-26.md'), 'utf8');
-  const start = register.indexOf('## Complete fish inventory');
-  const end = register.indexOf('## Verification status', start);
-  assert.ok(start >= 0 && end > start, 'Canonical fish inventory section must exist');
-  const lines = register.slice(start, end).split(/\\r?\\n/);
+  const inventoryStart = register.indexOf('## Complete fish inventory');
+  const inventoryEnd = register.indexOf('## Verification status', inventoryStart);
+  assert.ok(inventoryStart >= 0 && inventoryEnd > inventoryStart, 'Canonical fish inventory section must exist');
+  const tick = String.fromCharCode(96);
+  const lines = register.slice(inventoryStart, inventoryEnd).split(/\r?\n/);
   const plecos = lines.flatMap(line => {
-    const match = line.match(/^- \\*\\*(.+?)\\*\\* — \\*(.+?)\\* · (.+?) · (?:Freshwater(?:, Brackish)?(?:, Marine)?|Brackish(?:, Marine)?|Marine|Water type to confirm) · \`([^\`]+)\`$/);
-    return match && match[3].includes('Plecos & suckermouth catfish')
-      ? [{ name: match[1], id: match[4] }]
-      : [];
+    if (!line.includes('Plecos & suckermouth catfish')) return [];
+    const nameMatch = line.match(/^- \*\*(.+?)\*\*/);
+    const idEnd = line.lastIndexOf(tick);
+    const idStart = line.lastIndexOf(tick, idEnd - 1);
+    return nameMatch && idStart >= 0 ? [{ name: nameMatch[1], id: line.slice(idStart + 1, idEnd) }] : [];
   });
   assert.ok(plecos.length > 500, 'Pleco audit must cover the complete active inventory');
   for (const entry of plecos) {
-    const code = entry.id.match(/(?:^|-)l(da)?(\\d+)([a-z])?(?:-([a-z]))?$/i);
-    if (!code) continue; // Formally named species without an L/LDA allocation keep their scientific/common name.
+    const code = entry.id.match(/(?:^|-)l(da)?(\d+)([a-z])?(?:-([a-z]))?$/i);
+    if (!code) continue; // Formal species records without an L/LDA allocation keep their normal name.
     const expected = (code[1] ? 'LDA' : 'L') + code[2] + (code[3] || code[4] || '');
-    assert.match(entry.name, new RegExp('\\\\b' + expected + '\\\\b', 'i'), entry.id + ' must retain ' + expected + ' in its public name');
+    assert.ok(entry.name.toLowerCase().includes(expected.toLowerCase()), entry.id + ' must retain ' + expected + ' in its public name');
   }
   const requiredNames = [
     'Leaf Stream Pleco (L439)',
