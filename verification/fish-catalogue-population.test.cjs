@@ -413,6 +413,38 @@ test('confirmed duplicate allocations remain searchable aliases on canonical rec
     "'pleco-l211': ['Rondônia Tiger Peckoltia', 'Tiger Rondonia', 'L211', 'L295']",
     "'pleco-l221': ['Paru Flathead Pleco', 'L221', 'L223']",
     "'pleco-l140': ['White Tiger Peckoltia', 'L140', 'LDA61', 'LDA62']",
+    "'pleco-l057': ['Araguari Baryancistrus', 'L057']",
+    "'pleco-l084': ['Nova Marabá Baryancistrus', 'L084']",
+    "'pleco-l297': ['Aripuanã Hypancistrus', 'L297']",
+    "'pleco-l054': ['Araguari Hypostomus', 'L054']",
+    "'pleco-l060': ['Filament Pleco', 'Filament Hypostomus', 'L060']",
+    "'pleco-l078': ['Parnaíba Hypostomus', 'L078']",
+    "'pleco-l117': ['Guyana Hypostomus', 'L117']",
+    "'pleco-l118': ['Guyana Hypostomus', 'L118']",
+    "'pleco-l119': ['Guyana Hypostomus', 'L119']",
+    "'pleco-l130': ['Itaituba Pleco', 'Itaituba Hypostomus', 'L130']",
+    "'pleco-l132': ['Cupari Pleco', 'Cupari Hypostomus', 'L132']",
+    "'pleco-l139': ['Itaituba Cochliodon', 'L139']",
+    "'pleco-l192': ['Guárico Hypostomus', 'L192']",
+    "'pleco-l298': ['Aripuanã Hypostomus', 'L298']",
+    "'pleco-l331': ['Magdalena Hypostomus', 'L331']",
+    "'pleco-l356': ['Marajó Hypostomus', 'L356']",
+    "'pleco-l033': ['White-spotted Delta-tail Catfish', 'White-spotted Delta-tail Lasiancistrus', 'L033']",
+    "'pleco-l143': ['Altamira Pseudancistrus', 'L143']",
+    "'pleco-l337': ['Lajeado Lasiancistrus', 'L337']",
+    "'pleco-l105': ['Orinoco Clown Pleco', 'Orinoco Clown Panaqolus', 'L105']",
+    "'pleco-l296': ['Aripuanã Panaqolus', 'L296']",
+    "'pleco-l341': ['Tarapoto Panaqolus', 'L341']",
+    "'pleco-l332': ['White-rimmed Broadhead Pleco', 'Xingu Broadhead Pleco', 'L332']",
+    "'pleco-l055': ['Araguari Peckoltia', 'L055']",
+    "'pleco-l061': ['Pantanari Peckoltia', 'L061']",
+    "'pleco-l080': ['Tiger Dwarf Pleco', 'Tiger Peckoltia', 'L080']",
+    "'pleco-l099': ['Anapu Peckoltia', 'L099']",
+    "'pleco-l170': ['Abacaxis Peckoltia', 'L170']",
+    "'pleco-l205': ['Ucayali Peckoltia', 'L205']",
+    "'pleco-l079': ['Tocantins Cactus Pleco', 'L079']",
+    "'pleco-l179': ['Tocantins Cactus Pleco', 'L179']",
+    "'pleco-l175': ['Xingu Oligancistrus', 'L175']",
     "'pleco-l110': ['Red-spotted Bristlenose', 'Red spot bristlenose', 'Ancistrus maximus', 'L110', 'L157']",
     "'pleco-l121': ['Worm-line Dwarf Pleco', 'Worm-line Peckoltia', 'Wormline Dwarf Pleco', 'L121']",
     "'pleco-l208': ['Orange-fin False Shield Pleco', 'Orange-fin Pleco', 'L208']",
@@ -424,6 +456,16 @@ test('confirmed duplicate allocations remain searchable aliases on canonical rec
   assert.ok(entries.some(entry => entry.id === 'pleco-l121' && entry.name === 'Worm-line Dwarf Pleco (L121)' && entry.scientificName === 'Peckoltia sp.'));
   assert.ok(entries.some(entry => entry.id === 'pleco-l208' && entry.name === 'Orange-fin False Shield Pleco (L208)'));
   assert.ok(entries.some(entry => entry.id === 'pleco-l210' && entry.name === 'Rondônia False Shield Pleco (L210)'));
+  assert.ok(entries.some(entry => entry.id === 'pleco-l060' && entry.name === 'Filament Pleco' && entry.scientificName === 'Hypostomus cf. nematopterus'));
+  assert.ok(entries.some(entry => entry.id === 'pleco-l130' && entry.name === 'Itaituba Pleco'));
+  assert.ok(entries.some(entry => entry.id === 'pleco-l132' && entry.name === 'Cupari Pleco'));
+  assert.ok(entries.some(entry => entry.id === 'pleco-l139' && entry.name === 'Itaituba Cochliodon' && entry.scientificName === 'Cochliodon sp.'));
+  assert.ok(entries.some(entry => entry.id === 'pleco-l143' && entry.name === 'Altamira Pseudancistrus' && entry.scientificName === 'Pseudancistrus sp.'));
+  assert.ok(entries.some(entry => entry.id === 'pleco-l175' && entry.name === 'Xingu Oligancistrus' && entry.scientificName === 'Oligancistrus sp.'));
+  assert.ok(entries.some(entry => entry.id === 'pleco-l105' && entry.name === 'Orinoco Clown Pleco' && entry.scientificName === 'Panaqolus cf. maccus'));
+  assert.ok(entries.some(entry => entry.id === 'pleco-l332' && entry.name === 'White-rimmed Broadhead Pleco'));
+  assert.ok(entries.some(entry => entry.id === 'pleco-l358' && entry.name === 'L358 Peckoltia'), 'L358 stays code-led until a verified common name is found.');
+
   assert.ok(!catalogue.includes("'pleco-l121': ['Worm-line Dwarf Pleco', 'Worm-line Peckoltia', 'Wormline Dwarf Pleco', 'L121', 'L135', 'L305']"), 'L121 must not absorb the distinct L135/L305 locality/species records');
   assert.ok(!entries.some(entry => entry.id === 'pleco-l131'), 'L131 must be an alias of the Red-fin Thresher locality-form record');
   for (const removedId of ['pleco-l172', 'pleco-l370', 'pleco-l485', 'pleco-l291', 'pleco-l161', 'pleco-l444', 'pleco-l456', 'pleco-l457', 'pleco-l492', 'pleco-l029', 'pleco-l416', 'pleco-l241', 'pleco-l247', 'pleco-l295', 'pleco-l223', 'pleco-lda61', 'pleco-lda62']) {
