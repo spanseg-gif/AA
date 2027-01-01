@@ -89,7 +89,33 @@ export interface CanonicalCatalogueRecord {
 }
 
 const slug = (value: string) => value.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
+
 const sameLabel = (left: string, right: string) => slug(left) === slug(right);
+
+/**
+ * Primary browse home for researched multi-water gobies.
+ * Secondary natural habitats remain in each record's waterTypes array.
+ * Freshwater assignments are used where river/stream/lake use is central;
+ * brackish assignments are used for mangrove, tidal-creek and estuary-centred species.
+ */
+const REGISTERED_FISH_PRIMARY_WATER_OVERRIDES: Record<string, 'Freshwater' | 'Brackish' | 'Marine'> = {
+  'glossogobius-callidus': 'Freshwater',
+  'croilia-mossambica': 'Freshwater',
+  'pseudogobius-olorum': 'Freshwater',
+  'stenogobius-genivittatus': 'Freshwater',
+  'psammogobius-biocellatus': 'Freshwater',
+  'awaous-ocellaris': 'Freshwater',
+  'mugilogobius-notospilus': 'Freshwater',
+  'stigmatogobius-sadanundio': 'Freshwater',
+  'mangarinus-waterousi': 'Brackish',
+  'acentrogobius-viridipunctatus': 'Brackish',
+  'mugilogobius-wilsoni': 'Brackish',
+  'mugilogobius-rivulus': 'Brackish',
+  'redigobius-bikolanus': 'Brackish',
+  'redigobius-balteatus': 'Brackish',
+  'redigobius-chrysosoma': 'Brackish',
+  'brachygobius-doriae': 'Brackish',
+};
 function resolveOrganismPath(category: string, rawSubcategory: string, waterTypes: string[] = [], primaryWaterType?: string) {
   const categoryAliases: Record<string, string[]> = {
     'Fish': ['fish'],
@@ -614,7 +640,8 @@ const registeredFishAliasOverrides: Record<string, string[]> = {
 
 const registeredFishRecords: CanonicalCatalogueRecord[] = fishRegisterEntries.map(entry => {
   const existing = existingFishRecordById.get(entry.id);
-  const placement = resolveOrganismPath('Fish', entry.subcategory, entry.waterTypes);
+  const primaryWaterType = REGISTERED_FISH_PRIMARY_WATER_OVERRIDES[entry.id] || (entry.waterTypes.includes('Freshwater') ? 'Freshwater' : entry.waterTypes.includes('Brackish') ? 'Brackish' : entry.waterTypes.includes('Marine') ? 'Marine' : undefined);
+  const placement = resolveOrganismPath('Fish', entry.subcategory, entry.waterTypes, primaryWaterType);
   const source = existing?.sourceRecord && typeof existing.sourceRecord === 'object'
     ? existing.sourceRecord as Record<string, unknown>
     : {};
@@ -670,6 +697,7 @@ const registeredFishRecords: CanonicalCatalogueRecord[] = fishRegisterEntries.ma
     group: typeof source.group === 'string' ? source.group : placement.parentSubcategory || entry.subcategory,
     subcategory: placement.subcategory,
     waterTypes: entry.waterTypes,
+    primaryWaterType,
     summary: '',
     caution: '',
     sourceUrl: '',
@@ -754,9 +782,8 @@ const registeredFishRecords: CanonicalCatalogueRecord[] = fishRegisterEntries.ma
     scientificName: entry.scientificName,
     aliases,
     waterTypes: entry.waterTypes,
-    // Freshwater is the default browsing home whenever the authoritative register
-    // supports freshwater suitability. Retain all secondary habitats in waterTypes.
-    primaryWaterType: entry.waterTypes.includes('Freshwater') ? 'Freshwater' : entry.waterTypes.includes('Brackish') ? 'Brackish' : entry.waterTypes.includes('Marine') ? 'Marine' : undefined,
+    // Species-specific overrides take precedence; secondary habitats remain in waterTypes.
+    primaryWaterType,
     waterTypeAssignmentPending: entry.waterTypes.length === 0,
     summary: '',
     imageUrl: selectedImage?.imageUrl,
