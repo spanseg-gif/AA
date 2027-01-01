@@ -198,7 +198,7 @@ jobs:
               const imageStatus = check.lookalike ? 'lookalike clearly labelled' : check.illustration ? 'AI illustration clearly disclosed' : 'exact-taxon candidate';
               console.log('PASS: ' + check.name + ' detail page rendered its attributed image (' + imageStatus + ').');
             }
-            const batch17Details = [{"name":"Wilson's Mangrovegoby","scientificName":"Mugilogobius wilsoni"},{"name":"Drain Mangrovegoby","scientificName":"Mugilogobius rivulus"},{"name":"Beachrock Mangrovegoby","scientificName":"Mugilogobius littoralis"},{"name":"Blackspot Mangrovegoby","scientificName":"Mugilogobius stigmaticus"},{"name":"Bluespot Goby","scientificName":"Pseudogobius olorum"},{"name":"Northern Snubnose Goby","scientificName":"Pseudogobius aquilonius"},{"name":"Chinstripe Goby","scientificName":"Stenogobius genivittatus"},{"name":"Speckled Goby","scientificName":"Redigobius bikolanus"},{"name":"Rhinohorn Goby","scientificName":"Redigobius balteatus"},{"name":"Spotfin Goby","scientificName":"Redigobius chrysosoma"},{"name":"Buru Glass Perchlet","scientificName":"Ambassis buruensis"},{"name":"Banded-tail Glassy Perchlet","scientificName":"Ambassis urotaenia"},{"name":"Flag-tailed Glass Perchlet","scientificName":"Ambassis miops"},{"name":"Puntang Goby","scientificName":"Exyrias puntang"},{"name":"Long-spined Glass Perchlet","scientificName":"Ambassis interrupta"}];
+            const batch17Details = [{"name":"Wilson's Mangrovegoby","scientificName":"Mugilogobius wilsoni","waterTypePending":true},{"name":"Drain Mangrovegoby","scientificName":"Mugilogobius rivulus","waterTypePending":true},{"name":"Beachrock Mangrovegoby","scientificName":"Mugilogobius littoralis"},{"name":"Blackspot Mangrovegoby","scientificName":"Mugilogobius stigmaticus"},{"name":"Bluespot Goby","scientificName":"Pseudogobius olorum","waterTypePending":true},{"name":"Northern Snubnose Goby","scientificName":"Pseudogobius aquilonius"},{"name":"Chinstripe Goby","scientificName":"Stenogobius genivittatus","waterTypePending":true},{"name":"Speckled Goby","scientificName":"Redigobius bikolanus","waterTypePending":true},{"name":"Rhinohorn Goby","scientificName":"Redigobius balteatus","waterTypePending":true},{"name":"Spotfin Goby","scientificName":"Redigobius chrysosoma","waterTypePending":true},{"name":"Buru Glass Perchlet","scientificName":"Ambassis buruensis"},{"name":"Banded-tail Glassy Perchlet","scientificName":"Ambassis urotaenia"},{"name":"Flag-tailed Glass Perchlet","scientificName":"Ambassis miops"},{"name":"Puntang Goby","scientificName":"Exyrias puntang"},{"name":"Long-spined Glass Perchlet","scientificName":"Ambassis interrupta"}];
             for (const check of batch17Details) {
               await page.goto('https://spanseg-gif.github.io/AA/', { waitUntil: 'domcontentloaded', timeout: 60000 });
               await page.locator('.nav-item').filter({ hasText: 'Brackish Water' }).first().click();
@@ -207,6 +207,11 @@ jobs:
               await search.fill(check.scientificName);
               const row = page.locator('.organism-list-row').filter({ hasText: check.name }).first();
               await row.waitFor({ state: 'visible', timeout: 20000 });
+              if (check.waterTypePending) {
+                const pendingTag = row.locator('.water-type-pending');
+                await pendingTag.waitFor({ state: 'visible', timeout: 10000 });
+                if (!(await pendingTag.innerText()).includes('Water type to confirm')) throw new Error('Unresolved water type is not clearly labelled for ' + check.name);
+              }
               await row.click();
               const profile = page.locator('.fish-research-profile');
               await profile.waitFor({ state: 'visible', timeout: 20000 });
@@ -392,13 +397,13 @@ jobs:
 
 
             const batch18Details = [
-              { name: 'Sleepy Goby', scientificName: 'Psammogobius biocellatus', water: 'Fresh Water', brackishCompatible: true },
+              { name: 'Sleepy Goby', scientificName: 'Psammogobius biocellatus', water: 'Fresh Water', waterTypePending: true },
               { name: 'Banded Lampeye', scientificName: 'Aplocheilichthys spilauchen', water: 'Brackish Water', brackishCompatible: false },
               { name: 'Smallmouth Hardyhead', scientificName: 'Atherinosoma microstoma', water: 'Fresh Water', brackishCompatible: true },
               { name: 'Black Bream', scientificName: 'Acanthopagrus butcheri', water: 'Brackish Water', brackishCompatible: false },
               { name: 'Pacific Blue-eye', scientificName: 'Pseudomugil signifer', water: 'Fresh Water', brackishCompatible: true },
-              { name: 'Ocellated River Goby', scientificName: 'Awaous ocellaris', water: 'Fresh Water', brackishCompatible: true },
-              { name: 'Freshwater Mangrove Goby', scientificName: 'Mugilogobius notospilus', water: 'Fresh Water', brackishCompatible: true },
+              { name: 'Ocellated River Goby', scientificName: 'Awaous ocellaris', water: 'Fresh Water', waterTypePending: true },
+              { name: 'Freshwater Mangrove Goby', scientificName: 'Mugilogobius notospilus', water: 'Fresh Water', waterTypePending: true },
               { name: 'Spangled Perch', scientificName: 'Leiopotherapon unicolor', water: 'Fresh Water', brackishCompatible: true },
               { name: 'Congolli', scientificName: 'Pseudaphritis urvillii', water: 'Fresh Water', brackishCompatible: true },
               { name: 'Australian Bass', scientificName: 'Percalates novemaculeatus', water: 'Fresh Water', brackishCompatible: true },
@@ -415,6 +420,11 @@ jobs:
               await search.fill(check.scientificName);
               const row = page.locator('.organism-list-row').filter({ hasText: check.name }).first();
               await row.waitFor({ state: 'visible', timeout: 20000 });
+              if (check.waterTypePending) {
+                const pendingTag = row.locator('.water-type-pending');
+                await pendingTag.waitFor({ state: 'visible', timeout: 10000 });
+                if (!(await pendingTag.innerText()).includes('Water type to confirm')) throw new Error('Unresolved water type is not clearly labelled for ' + check.name);
+              }
               await row.click();
               const profile = page.locator('.fish-research-profile');
               await profile.waitFor({ state: 'visible', timeout: 20000 });
@@ -422,7 +432,9 @@ jobs:
               if (!profileText.includes(check.scientificName)) throw new Error('Batch 18 scientific identity missing from rendered profile: ' + check.name);
               if (!profileText.toLowerCase().includes('feeding')) throw new Error('Batch 18 Feeding section missing from rendered profile: ' + check.name);
               const compatibilityNote = page.locator('.fish-water-compatibility-note');
-              if (check.brackishCompatible) {
+              if (check.waterTypePending) {
+                if (await compatibilityNote.count()) throw new Error('Pending water-type fish must not show an unverified compatibility note: ' + check.name);
+              } else if (check.brackishCompatible) {
                 await compatibilityNote.waitFor({ state: 'visible', timeout: 10000 });
                 if (!(await compatibilityNote.innerText()).includes('Brackish-water compatible')) throw new Error('Brackish compatibility note missing for Freshwater-primary fish: ' + check.name);
               } else if (await compatibilityNote.count()) {
