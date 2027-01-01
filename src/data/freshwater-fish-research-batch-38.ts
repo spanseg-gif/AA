@@ -38,7 +38,6 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_38: Record<string, FishResearchProfi
       { label: 'Tropical Fish & Aquariums — Chinese High Fin Banded Shark', url: 'https://tropicalfishandaquariums.com/sharks/chinese-high-fin-banded-shark/' },
       { label: 'FishBase — Myxocyprinus asiaticus', url: 'https://www.fishbase.se/summary/Myxocyprinus-asiaticus.html' }
     ]
-  }
   },
   'carassius-auratus': {
     id: 'carassius-auratus', status: 'research-incomplete', reviewedOn: '2027-01-01',
