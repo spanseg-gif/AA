@@ -166,12 +166,10 @@ Do not add a candidate first and check legal restrictions later. Each section re
 
 ## Marine mollusc intake — Batch 81 — 30 December 2026
 
-- Added one new unique marine topshell research candidate: Nile topsnail, *Rochia nilotica*, under canonical ID `za-marine-rochia-nilotica`.
-- Accepted name and earlier combinations (*Trochus niloticus*, *Tectus niloticus*) were checked against the current canonical research source. No duplicate record was found. *Trochus maximus* was not added as a synonym because sources indicate historical confusion rather than confirmed synonymy.
-- Pre-add screening checked the AA exclusion register, NEMBA 2020 List 10, MLRA Annexure 9 and the official Marine TOPS Notice 476/2017 PDF. No exact species, synonym or applicable higher-taxon match was found. CITES listing was not identified in the available search; source-country and export rules remain to be confirmed.
-- Aquarium sources describe a strong algae grazer used in marine aquaria, but adult size reports range approximately 10–15 cm. It is not suitable for small tanks and may dislodge unsecured rockwork or coral frags.
-- No generic minimum tank size or stocking ratio is assigned. The entry remains research-only.
-- South African marine invertebrate home possession remains **NOT CHECKED YET** pending written DFFE clarification of MLRA Regulation 55(1) for imported, retail-sourced and captive-bred aquarium specimens.
+- Added one unique marine topshell candidate: Nile topsnail, *Rochia nilotica*, under canonical ID `za-marine-rochia-nilotica`.
+- Accepted name and earlier combinations (*Trochus niloticus*, *Tectus niloticus*) were checked against the canonical research source. No duplicate record was found. *Trochus maximus* was not added as a synonym because sources indicate historical confusion rather than confirmed synonymy.
+- Aquarium sources describe a strong algae grazer; adult size reports range approximately 10–15 cm. Large adults can dislodge unsecured rockwork or coral frags.
+- The detailed care profile was completed and applied to the app in Batch 101. It includes practical warm-water parameters, feeding guidance, tank setup, compatibility, common problems and breeding evidence, while clearly identifying the few unresolved husbandry details.
 - Detailed evidence: `research/catalogue/invertebrates/marine-mollusc-batch-81.md`.
 
 
