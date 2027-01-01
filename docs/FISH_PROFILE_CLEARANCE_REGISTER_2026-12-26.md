@@ -618,7 +618,7 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **African moony** — *Monodactylus sebae* · Scats and monos · Freshwater, Brackish, Marine · `monodactylus-sebae`
 - **Api-api betta** — *Betta mulyadii* · Bettas · Freshwater · `betta-mulyadii`
 - **Banded tetra (identity review)** — *Astyanax fasciatus / Psalidodon fasciatus complex (supplier label)* · Tetras · Freshwater · `astyanax-fasciatus`
-- **Beckford's pencilfish** — *Nannostomus beckfordi* · Other freshwater fish · Freshwater · `nannostomus-beckfordi`
+- **Beckford's pencilfish** — *Nannostomus beckfordi* · Pencilfish · Freshwater · `nannostomus-beckfordi`
 - **Black ghost knifefish** — *Apteronotus albifrons* · Knifefish · Freshwater · `apteronotus-albifrons`
 - **Boeseman's rainbowfish** — *Melanotaenia boesemani* · Rainbowfish · Freshwater · `melanotaenia-boesemani`
 - **Brown's betta** — *Betta brownorum* · Bettas · Freshwater · `betta-brownorum`
