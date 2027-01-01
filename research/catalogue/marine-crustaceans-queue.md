@@ -2,7 +2,7 @@
 
 **Updated:** 1 January 2027
 
-The current canonical research file contains **35 unique marine crustacean records**. Batches 108 and 109 have now received species-level profile updates for 30 records. Five existing records remain for the next review pass. No new identities or duplicates were created in Batch 109.
+The historical intake queue began with **42 unique active marine crustacean candidates**. After canonical inventory reconciliation, the current research file contains **35 unique marine crustacean records**. Batches 108 and 109 have now received species-level profile updates for 30 records. Five existing records remain for the next review pass. No new identities or duplicates were created in Batch 109.
 
 ## Completed review passes
 
