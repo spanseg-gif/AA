@@ -1251,13 +1251,13 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Dusky Sleeper** — *Eleotris fusca* · Other brackish fish · Freshwater, Brackish, Marine · `eleotris-fusca`
 - **Leaf Goblinfish** — *Neovespicula depressifrons* · Waspfish · Brackish, Marine · `neovespicula-depressifrons`
 - **Tiger Dwarf Goby** — *Mugilogobius tigrinus* · Gobies · Brackish · `mugilogobius-tigrinus`
-- **Chiseltooth Goby** — *Mangarinus waterousi* · Other brackish fish · Freshwater, Brackish, Marine · `mangarinus-waterousi`
+- **Chiseltooth Goby** — *Mangarinus waterousi* · Gobies · Freshwater, Brackish, Marine · `mangarinus-waterousi`
 - **Mud Sleeper** — *Butis koilomatodon* · Other brackish fish · Freshwater, Brackish, Marine · `butis-koilomatodon`
 - **Java Fat-nose Goby** — *Pseudogobius javanicus* · Gobies · Brackish · `pseudogobius-javanicus`
 - **Bald Glassy** — *Ambassis gymnocephalus* · Other brackish fish · Freshwater, Brackish, Marine · `ambassis-gymnocephalus`
 - **Scalloped Perchlet** — *Ambassis nalua* · Other brackish fish · Freshwater, Brackish, Marine · `ambassis-nalua`
 - **Estuarine Glass Perchlet** — *Ambassis macracanthus* · Other brackish fish · Freshwater, Brackish, Marine · `ambassis-macracanthus`
-- **Spotted Green Goby** — *Acentrogobius viridipunctatus* · Other brackish fish · Freshwater, Brackish, Marine · `acentrogobius-viridipunctatus`
+- **Spotted Green Goby** — *Acentrogobius viridipunctatus* · Gobies · Freshwater, Brackish, Marine · `acentrogobius-viridipunctatus`
 - **Slender Glassy** — *Ambassis natalensis* · Other brackish fish · Freshwater, Brackish, Marine · `ambassis-natalensis`
 - **Estuarine Roundherring** — *Gilchristella aestuaria* · Other brackish fish · Freshwater, Brackish · `gilchristella-aestuaria`
 - **Cape Silverside** — *Atherina breviceps* · Other brackish fish · Freshwater, Brackish, Marine · `atherina-breviceps`
@@ -1270,8 +1270,8 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Estuary Glassfish** — *Ambassis marianus* · Other brackish fish · Freshwater, Brackish · `ambassis-marianus`
 - **Kappie Blenny** — *Omobranchus woodi* · Blennies and klipfish · Brackish, Marine · `omobranchus-woodi`
 - **Super Klipfish** — *Clinus superciliosus* · Blennies and klipfish · Brackish, Marine · `clinus-superciliosus`
-- **River Goby** — *Glossogobius callidus* · Other brackish fish · Freshwater, Brackish · `glossogobius-callidus`
-- **Naked Goby** — *Croilia mossambica* · Other brackish fish · Freshwater, Brackish · `croilia-mossambica`
+- **River Goby** — *Glossogobius callidus* · Gobies · Freshwater, Brackish · `glossogobius-callidus`
+- **Naked Goby** — *Croilia mossambica* · Gobies · Freshwater, Brackish · `croilia-mossambica`
 - **Knysna Sandgoby** — *Psammogobius knysnaensis* · Gobies · Brackish · `psammogobius-knysnaensis`
 - **Cape Halfbeak** — *Hyporhamphus capensis* · Halfbeaks · Brackish, Marine · `hyporhamphus-capensis`
 - **Prison Goby** — *Caffrogobius gilchristi* · Gobies · Brackish, Marine · `caffrogobius-gilchristi`
@@ -1312,16 +1312,16 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Atlantic Tarpon** — *Megalops atlanticus* · Other brackish fish · Freshwater, Brackish, Marine · `megalops-atlanticus`
 - **Bartail Flathead** — *Platycephalus indicus* · Flatheads and flounders · Brackish, Marine · `platycephalus-indicus`
 
-- **Wilson's Mangrovegoby** — *Mugilogobius wilsoni* · Other brackish fish · Freshwater, Brackish · `mugilogobius-wilsoni`
-- **Drain Mangrovegoby** — *Mugilogobius rivulus* · Other brackish fish · Freshwater, Brackish · `mugilogobius-rivulus`
+- **Wilson's Mangrovegoby** — *Mugilogobius wilsoni* · Gobies · Freshwater, Brackish · `mugilogobius-wilsoni`
+- **Drain Mangrovegoby** — *Mugilogobius rivulus* · Gobies · Freshwater, Brackish · `mugilogobius-rivulus`
 - **Beachrock Mangrovegoby** — *Mugilogobius littoralis* · Gobies · Brackish, Marine · `mugilogobius-littoralis`
 - **Blackspot Mangrovegoby** — *Mugilogobius stigmaticus* · Gobies · Brackish · `mugilogobius-stigmaticus`
-- **Bluespot Goby** — *Pseudogobius olorum* · Other brackish fish · Freshwater, Brackish · `pseudogobius-olorum`
+- **Bluespot Goby** — *Pseudogobius olorum* · Gobies · Freshwater, Brackish · `pseudogobius-olorum`
 - **Northern Snubnose Goby** — *Pseudogobius aquilonius* · Gobies · Brackish, Marine · `pseudogobius-aquilonius`
-- **Chinstripe Goby** — *Stenogobius genivittatus* · Other brackish fish · Freshwater, Brackish, Marine · `stenogobius-genivittatus`
-- **Speckled Goby** — *Redigobius bikolanus* · Other brackish fish · Freshwater, Brackish, Marine · `redigobius-bikolanus`
-- **Rhinohorn Goby** — *Redigobius balteatus* · Other brackish fish · Freshwater, Brackish, Marine · `redigobius-balteatus`
-- **Spotfin Goby** — *Redigobius chrysosoma* · Other brackish fish · Freshwater, Brackish · `redigobius-chrysosoma`
+- **Chinstripe Goby** — *Stenogobius genivittatus* · Gobies · Freshwater, Brackish, Marine · `stenogobius-genivittatus`
+- **Speckled Goby** — *Redigobius bikolanus* · Gobies · Freshwater, Brackish, Marine · `redigobius-bikolanus`
+- **Rhinohorn Goby** — *Redigobius balteatus* · Gobies · Freshwater, Brackish, Marine · `redigobius-balteatus`
+- **Spotfin Goby** — *Redigobius chrysosoma* · Gobies · Freshwater, Brackish · `redigobius-chrysosoma`
 - **Buru Glass Perchlet** — *Ambassis buruensis* · Other brackish fish · Freshwater, Brackish · `ambassis-buruensis`
 - **Banded-tail Glassy Perchlet** — *Ambassis urotaenia* · Other brackish fish · Freshwater, Brackish, Marine · `ambassis-urotaenia`
 - **Flag-tailed Glass Perchlet** — *Ambassis miops* · Other brackish fish · Freshwater, Brackish, Marine · `ambassis-miops`
@@ -1713,13 +1713,13 @@ The profile includes all ten Feeding fields, bottom-only References and explicit
 
 
 - **Tiger Dwarf Goby** — *Mugilogobius tigrinus* · Other brackish fish · Brackish · `mugilogobius-tigrinus`
-- **Chiseltooth Goby** — *Mangarinus waterousi* · Other brackish fish · Freshwater, Brackish, Marine · `mangarinus-waterousi`
+- **Chiseltooth Goby** — *Mangarinus waterousi* · Gobies · Freshwater, Brackish, Marine · `mangarinus-waterousi`
 - **Mud Sleeper** — *Butis koilomatodon* · Other brackish fish · Freshwater, Brackish, Marine · `butis-koilomatodon`
 - **Java Fat-nose Goby** — *Pseudogobius javanicus* · Other brackish fish · Brackish · `pseudogobius-javanicus`
 - **Bald Glassy** — *Ambassis gymnocephalus* · Other brackish fish · Freshwater, Brackish, Marine · `ambassis-gymnocephalus`
 - **Scalloped Perchlet** — *Ambassis nalua* · Other brackish fish · Freshwater, Brackish, Marine · `ambassis-nalua`
 - **Estuarine Glass Perchlet** — *Ambassis macracanthus* · Other brackish fish · Freshwater, Brackish, Marine · `ambassis-macracanthus`
-- **Spotted Green Goby** — *Acentrogobius viridipunctatus* · Other brackish fish · Freshwater, Brackish, Marine · `acentrogobius-viridipunctatus`
+- **Spotted Green Goby** — *Acentrogobius viridipunctatus* · Gobies · Freshwater, Brackish, Marine · `acentrogobius-viridipunctatus`
 - **Slender Glassy** — *Ambassis natalensis* · Other brackish fish · Freshwater, Brackish, Marine · `ambassis-natalensis`
 
 
@@ -1736,8 +1736,8 @@ Ten new canonical records were checked against the GitHub-only register and allo
 
 - **Kappie Blenny** — *Omobranchus woodi* · Other brackish fish · Brackish, Marine · `omobranchus-woodi`
 - **Super Klipfish** — *Clinus superciliosus* · Other brackish fish · Brackish, Marine · `clinus-superciliosus`
-- **River Goby** — *Glossogobius callidus* · Other brackish fish · Freshwater, Brackish · `glossogobius-callidus`
-- **Naked Goby** — *Croilia mossambica* · Other brackish fish · Freshwater, Brackish · `croilia-mossambica`
+- **River Goby** — *Glossogobius callidus* · Gobies · Freshwater, Brackish · `glossogobius-callidus`
+- **Naked Goby** — *Croilia mossambica* · Gobies · Freshwater, Brackish · `croilia-mossambica`
 - **Knysna Sandgoby** — *Psammogobius knysnaensis* · Other brackish fish · Brackish · `psammogobius-knysnaensis`
 - **Cape Halfbeak** — *Hyporhamphus capensis* · Other brackish fish · Brackish, Marine · `hyporhamphus-capensis`
 - **Prison Goby** — *Caffrogobius gilchristi* · Other brackish fish · Brackish, Marine · `caffrogobius-gilchristi`
