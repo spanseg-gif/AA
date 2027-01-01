@@ -2351,7 +2351,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = ([
     caution: 'Some older trade references assign Tangerine Tiger to C. serrata, while expert commentary and more recent hobby taxonomy identify C. cantonensis. Do not silently substitute C. mariae or treat all Tiger names as one species. South African legal status remains unchecked.',
     sourceUrl: 'https://niade.com/critters/tangerine-tiger-shrimp-are-caridina-cantonensis/',
     references: ['https://niade.com/critters/tangerine-tiger-shrimp-are-caridina-cantonensis/', 'https://aquaticarts.com/collections/caridina', 'https://doi.org/10.11646/zootaxa.3889.2.1'],
-    researchNotes: ['Tangerine Tiger is a distinct commercial form, not automatically the same taxon as the dark-striped Tiger Shrimp.', 'Expert discussion citing the taxonomic authors assigns Tangerine Tiger to C. cantonensis; some aquarium retailers still use C. serrata, so the naming conflict must remain visible pending specimen/breeder confirmation.', 'Do not copy the C. mariae identity for this entry.', 'Legal status: South African ordinary home keeping has not been verified; leave legal field blank.'],
+    researchNotes: ['Tangerine Tiger is a distinct commercial form, not automatically the same taxon as the dark-striped Tiger Shrimp.', 'Expert discussion citing the taxonomic authors assigns Tangerine Tiger to C. cantonensis; some aquarium retailers still use C. serrata, so the naming conflict must remain visible pending specimen/breeder confirmation.', 'Do not copy the C. mariae identity for this entry.'],
     reviewedOn: '2026-12-31', batch: 100, status: 'Research candidate — not verified for stocking advice'
   },
 ] as unknown as CatalogueResearchCandidate[]).filter(Boolean);
