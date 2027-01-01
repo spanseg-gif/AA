@@ -4181,6 +4181,7 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATAL
     references: [
       'https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=129831',
       'https://www.wrc.org.za/wp-content/uploads/mdocs/TT-182-02.pdf#page=105',
+      'https://www.scielo.br/j/mioc/a/BWyvX7nGR8w8NZD8hfFhn6k/?lang=en',
       'https://bioone.org/journals/African-Invertebrates/volume-56/issue-1/afin.056.0102/Two-Asian-Freshwater-Snails-Newly-Introduced-into-South-Africa-and/10.5733/afin.056.0102.pdf',
       'https://onlinelibrary.wiley.com/doi/10.1111/aje.70146',
       'https://nathab.co.za/product/ramshorn-snail/',
@@ -4194,7 +4195,7 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATAL
       'A 2015 South African study of introduced freshwater snails classifies Helisoma duryi as established but not invasive in South Africa. A 2025 KwaZulu-Natal natural-history collections study also identifies Planorbella duryi as non-invasive in its KZN records. These findings do not remove the need to prevent escape or release.',
       'The IUCN Global Invasive Species Database records alien-range information for Planorbella duryi in southern Africa, while its entry does not provide a detailed risk assessment. This is treated as an additional alien-range signal, not proof that the species is invasive in South Africa.'
     ],
-    reviewedOn: '2026-12-31',
+    reviewedOn: '2027-01-01',
     status: 'Research candidate — not verified for stocking advice'
   },
 
