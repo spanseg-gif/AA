@@ -34,6 +34,9 @@ import { FRESHWATER_FISH_RESEARCH_BATCH_09 } from './freshwater-fish-research-ba
 import { FRESHWATER_FISH_RESEARCH_BATCH_12 } from './freshwater-fish-research-batch-12';
 import { FRESHWATER_FISH_RESEARCH_BATCH_13 } from './freshwater-fish-research-batch-13';
 import { FRESHWATER_FISH_RESEARCH_BATCH_14 } from './freshwater-fish-research-batch-14';
+import { FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_101 } from './freshwater-shrimp-research-candidates-101';
+import { FRESHWATER_MOLLUSC_RESEARCH_CANDIDATES_104 } from './freshwater-mollusc-research-candidates-104';
+import { FRESHWATER_MOLLUSC_RESEARCH_CANDIDATES_107 } from './freshwater-mollusc-research-candidates-107';
 import { FRESHWATER_FISH_RESEARCH_BATCH_33 } from './freshwater-fish-research-batch-33';
 import { FRESHWATER_FISH_RESEARCH_BATCH_33 } from './freshwater-fish-research-batch-33';
 
@@ -321,7 +324,12 @@ const aquariumScopeExcludedResearchIds = new Set([
   'za-marine-diloma-tabularis',
   'za-marine-nassarius-arcularius-plicatus',
 ]);
-const researchRecords: CanonicalCatalogueRecord[] = mergeResearchCandidatesByIdentity(SOURCE_RESEARCH_CANDIDATES)
+const researchRecords: CanonicalCatalogueRecord[] = mergeResearchCandidatesByIdentity([
+  ...SOURCE_RESEARCH_CANDIDATES,
+  ...FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_101,
+  ...FRESHWATER_MOLLUSC_RESEARCH_CANDIDATES_104,
+  ...FRESHWATER_MOLLUSC_RESEARCH_CANDIDATES_107,
+])
   .filter(record => !existingSpeciesIds.has(record.id) && !aquariumScopeExcludedResearchIds.has(record.id))
   .map(record => {
     const inferredPrimaryWaterType = (['Freshwater', 'Brackish', 'Marine'] as const).find(waterType => record.waterTypes?.includes(waterType));
