@@ -15,7 +15,7 @@ const start = register.indexOf('## Complete fish inventory');
 const end = register.indexOf('## Verification status', start);
 assert.ok(start >= 0 && end > start, 'Canonical fish inventory section must exist');
 const inventory = register.slice(start, end);
-const rowPattern = /^- \*\*(.+?)\*\* — \*(.+?)\* · (.+?) · (Freshwater(?:, Brackish)?(?:, Marine)?|Brackish(?:, Marine)?|Marine|Water type to confirm) · `([^`]+)`$/gm;
+const rowPattern = /^- \*\*(.+?)\*\* — \*(.+?)\*(?: sensu lato)? · (.+?) · (Freshwater(?:, Brackish)?(?:, Marine)?|Brackish(?:, Marine)?|Marine|Water type to confirm) · `([^`]+)`$/gm;
 const rows = [...inventory.matchAll(rowPattern)].map(match => ({
   commonName: match[1],
   scientificName: match[2],
