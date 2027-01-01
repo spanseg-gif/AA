@@ -1609,6 +1609,21 @@ All 41 generic genus-plus-“Pleco” placeholders identified in the first scan 
 
 Sources: ScotCat — https://www.scotcat.com/loricariidae/aphanotorulus_emarginatus.htm ; Welsfans — https://www.suedamerikafans.de/en/wels-datenbank/arten-gruppe/?artgruppe_name=Aphanotorulus+emarginatus ; L-Welse — https://www.l-welse.com/index.php?page=l2 ; Seriously Fish — https://www.seriouslyfish.com/species/aphanotorulus-emarginatus/ .
 
+- **Striped Lamprologus** — *Neolamprologus buescheri* · Cichlids · Freshwater · `neolamprologus-buescheri`
+- **Goby Cichlid** — *Eretmodus cyanostictus* · Cichlids · Freshwater · `eretmodus-cyanostictus`
+- **Brichardi Cichlid** — *Neolamprologus brichardi* · Cichlids · Freshwater · `neolamprologus-brichardi`
+- **Daffodil Cichlid** — *Neolamprologus pulcher* · Cichlids · Freshwater · `neolamprologus-pulcher`
+- **Lemon Cichlid** — *Neolamprologus leleupi* · Cichlids · Freshwater · `neolamprologus-leleupi`
+- **Five-bar Cichlid** — *Neolamprologus tretocephalus* · Cichlids · Freshwater · `neolamprologus-tretocephalus`
+- **Compressiceps Cichlid** — *Altolamprologus compressiceps* · Cichlids · Freshwater · `altolamprologus-compressiceps`
+- **Calvus Cichlid** — *Altolamprologus calvus* · Cichlids · Freshwater · `altolamprologus-calvus`
+- **Big-eyed Mouthbrooder** — *Callochromis macrops* · Cichlids · Freshwater · `callochromis-macrops`
+- **Pfeffer's Cichlid** — *Gnathochromis pfefferi* · Cichlids · Freshwater · `gnathochromis-pfefferi`
+- **Featherfin Cichlid** — *Cyathopharynx furcifer* · Cichlids · Freshwater · `cyathopharynx-furcifer`
+- **Similis Shell Dweller** — *Neolamprologus similis* · Cichlids · Freshwater · `neolamprologus-similis`
+- **Ocellatus Shell Dweller** — *Lamprologus ocellatus* · Cichlids · Freshwater · `lamprologus-ocellatus`
+- **Brevis Shell Dweller** — *Lamprologus brevis* · Cichlids · Freshwater · `lamprologus-brevis`
+
 ## Verification status
 
 - Source inventory and identity deduplication: Completed in GitHub source.
