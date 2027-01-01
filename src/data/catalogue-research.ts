@@ -2807,6 +2807,79 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = ([
     ],
     reviewedOn: '2027-01-01', batch: 107, status: 'Research candidate — identity unresolved; not verified for stocking advice'
   },
+  {
+    id: 'caridina-yellow-king-kong',
+    commonName: 'Yellow King Kong Shrimp',
+    scientificName: 'Caridina cf. cantonensis (selectively bred hybrid trade line; ancestry not independently verified)',
+    category: 'Crustaceans', subcategory: 'Caridina shrimp', waterTypes: ['Freshwater'],
+    aliases: ['Yellow King Kong', 'YKK Shrimp'],
+    summary: 'A selectively bred yellow Caridina trade line sold as Yellow King Kong. The South African seller attributes it to Taiwan Bee × Tangerine Tiger breeding, but this lineage statement has not been independently verified.',
+    caution: 'Keep this as a distinct commercial line, not as a Neocaridina yellow colour form and not as a confirmed pure species. Do not transfer the care range of ordinary Neocaridina or assume every Yellow King Kong line has identical ancestry.',
+    sourceUrl: 'https://saturnshrimp.co.za/shop/livestock/freshwater-shrimp/caridina-shrimp/yellow-king-kong/',
+    references: ['https://saturnshrimp.co.za/shop/livestock/freshwater-shrimp/caridina-shrimp/yellow-king-kong/', 'https://saturnshrimp.co.za/shop/livestock/freshwater-shrimp/caridina-shrimp/tangerine-tiger/', 'https://saturnshrimp.co.za/shop/livestock/freshwater-shrimp/caridina-shrimp/black-king-kong/'],
+    researchNotes: [
+      'Saturn Shrimp identifies Yellow King Kong as Caridina cf. cantonensis and describes it as a selectively bred hybrid derived from Taiwan Bee shrimp and Tangerine Tiger shrimp. This is the seller’s stated lineage, not an independently documented pedigree.',
+      'The seller’s own Tangerine Tiger page uses Caridina serrata, while other hobby references assign Tangerine Tiger to C. cantonensis. Retain the cf. cantonensis trade attribution and explicitly flag the parent-line taxonomy conflict.',
+      'Yellow King Kong is not the same as yellow Neocaridina. Do not merge it into Neocaridina davidi or the general Bee Shrimp entry without a breeder-level explanation of its line.',
+      'The seller publishes specialist Caridina water guidance, but no multi-source species-specific care consensus has been established for this hybrid trade line. Do not publish a definitive care profile or use it for compatibility/stocking verdicts.'
+    ],
+    reviewedOn: '2027-01-01', batch: 108, status: 'Research candidate — identity unresolved; not verified for stocking advice'
+  },
+  {
+    id: 'caridina-dragon-blood',
+    commonName: 'Dragon Blood Shrimp',
+    scientificName: 'Caridina hybrid (commercial line; parent species unresolved)',
+    category: 'Crustaceans', subcategory: 'Caridina shrimp', waterTypes: ['Freshwater'],
+    aliases: ['Blue Calceo Shrimp', 'Blue Dragon Shrimp', 'Dragon Blood (Blue Calceo)'],
+    summary: 'A blue-striped, selectively bred Caridina hybrid trade line sold as Dragon Blood or Blue Calceo. Its parent species and breeding pedigree are not identified.',
+    caution: 'Do not assign this hybrid to Caridina mariae, C. serrata or C. cantonensis as a pure species. Seller husbandry values are trade guidance only and are not approved as a species-level care range.',
+    sourceUrl: 'https://saturnshrimp.co.za/shop/livestock/freshwater-shrimp/caridina-shrimp/dragon-blood-blue-calceo/',
+    references: ['https://saturnshrimp.co.za/shop/livestock/freshwater-shrimp/caridina-shrimp/dragon-blood-blue-calceo/', 'https://saturnshrimp.co.za/product-category/livestock/freshwater-shrimp/caridina-shrimp/'],
+    researchNotes: [
+      'Saturn Shrimp describes Dragon Blood/Blue Calceo as a rare hybrid Caridina developed by breeders in Germany. The page does not name the parent species or provide a verifiable breeding pedigree.',
+      'The seller’s description of body colour and blue dragon-scale striping is useful for identifying the commercial form, but appearance alone cannot establish its species ancestry.',
+      'Keep Dragon Blood separate from Bee Shrimp and Tiger Shrimp until reliable breeder or taxonomic evidence establishes the parentage.',
+      'The seller recommends specialist soft-water conditions, but those values are not independently corroborated for a defined species. No definitive temperature, pH, GH, KH, TDS, tank-size or breeding profile is approved.'
+    ],
+    reviewedOn: '2027-01-01', batch: 108, status: 'Research candidate — identity unresolved; not verified for stocking advice'
+  },
+  {
+    id: 'caridina-blue-aura',
+    commonName: 'Blue Aura Shrimp',
+    scientificName: 'Caridina serrata (seller attribution; identity to verify)',
+    category: 'Crustaceans', subcategory: 'Caridina shrimp', waterTypes: ['Freshwater'],
+    aliases: ['Blue Aura Caridina'],
+    summary: 'A pale blue, finely speckled Caridina trade shrimp sold in South Africa as Blue Aura. The seller identifies it as Caridina serrata, but the stock identity has not been independently confirmed.',
+    caution: 'Do not merge Blue Aura with Aura Blue Tiger/Blue Tiger Shrimp or the Caridina mariae Tiger Shrimp entry on colour or similar names alone. Keep the seller’s C. serrata attribution provisional.',
+    sourceUrl: 'https://saturnshrimp.co.za/shop/livestock/freshwater-shrimp/caridina-shrimp/blue-aura/',
+    references: ['https://saturnshrimp.co.za/shop/livestock/freshwater-shrimp/caridina-shrimp/blue-aura/', 'https://doi.org/10.11646/zootaxa.3889.2.1'],
+    researchNotes: [
+      'Saturn Shrimp explicitly identifies Blue Aura as Caridina serrata and describes a translucent light-blue body with fine speckling.',
+      'The seller’s identification is a useful trade reference but does not include diagnostic characters, specimen provenance or a taxonomic determination. Retain the name as a provisional seller attribution.',
+      'Do not conflate Blue Aura with Aura Blue Tiger: the latter is already an alias in the Tiger Shrimp record and is marketed as a tiger-patterned form. Similar trade wording is not proof of the same animal.',
+      'Tangerine Tiger is also assigned to C. serrata by some retailers, while other hobby references identify it as C. cantonensis. This disagreement does not prove that Blue Aura and Tangerine Tiger are the same commercial line.',
+      'No multi-source Blue Aura care consensus was established; do not copy care values from Tiger, Tangerine Tiger or Bee Shrimp.'
+    ],
+    reviewedOn: '2027-01-01', batch: 108, status: 'Research candidate — identity unresolved; not verified for stocking advice'
+  },
+  {
+    id: 'caridina-orange-eye-royal-blue',
+    commonName: 'Orange Eye Royal Blue Tiger Shrimp',
+    scientificName: 'Caridina cf. cantonensis (seller attribution; trade line)',
+    category: 'Crustaceans', subcategory: 'Caridina shrimp', waterTypes: ['Freshwater'],
+    aliases: ['Orange Eye Royal Blue', 'OE Royal Blue Tiger', 'OERBT'],
+    summary: 'A selectively bred, solid dark-blue orange-eyed Caridina tiger trade line. The South African seller says it was developed by selecting Orange Eye Blue Tigers without stripes.',
+    caution: 'This is a breeder line, not a confirmed separate species. Do not merge it into Caridina mariae Tiger Shrimp simply because it contains “Tiger” in its trade name; the seller assigns it to C. cf. cantonensis.',
+    sourceUrl: 'https://saturnshrimp.co.za/shop/livestock/freshwater-shrimp/caridina-shrimp/orange-eye-royal-blue/',
+    references: ['https://saturnshrimp.co.za/shop/livestock/freshwater-shrimp/caridina-shrimp/orange-eye-royal-blue/', 'https://saturnshrimp.co.za/shop/livestock/freshwater-shrimp/caridina-shrimp/orange-eye-red-tiger/', 'https://www.aquariumcoop.com/blogs/aquarium/tiger-shrimp'],
+    researchNotes: [
+      'Saturn Shrimp identifies the line as Caridina cf. cantonensis and gives the trade names Orange Eye Royal Blue Tiger, OE Royal Blue Tiger and OERBT.',
+      'The seller states that the line was selectively bred from Orange Eye Blue Tigers by selecting individuals without stripes, resulting in a more solid dark-blue body. This is seller-reported breeding history, not an independently verified pedigree.',
+      'The seller’s C. cf. cantonensis attribution differs from the C. mariae assignment used for Orange Eye Red/Blonde Tiger in some current sources. Do not merge the Royal Blue line with the C. mariae Tiger Shrimp entry.',
+      'Treat it as a selectively bred trade line under provisional C. cf. cantonensis, not as a formally established species or subspecies. Do not transfer a complete care profile until independently corroborated.'
+    ],
+    reviewedOn: '2027-01-01', batch: 108, status: 'Research candidate — identity unresolved; not verified for stocking advice'
+  }
 ] as unknown as CatalogueResearchCandidate[]).filter(Boolean);
 
 // Supplier lookup Batch 14 (20 reviewed labels): 17 unflagged candidates added as batch 52; 3 flagged labels intentionally excluded.
