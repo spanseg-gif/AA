@@ -544,6 +544,7 @@ const registeredFishAliasOverrides: Record<string, string[]> = {
   'hoplisoma-habrosum': ['Habrosus Cory', 'Salt and Pepper Cory'],
   'brochis-splendens': ['Emerald Green Cory'],
   'osteogaster-sp-cw009': ['Green Laser Cory', 'Green Laser Cory CW009'],
+  'botia-lohachata': ['Yoyo Loach'],
   'ambassis-ambassis': ['Longspine Glassy', 'Ambassis productus'],
   'giuris-margaritacea': ['Giuris margaritacea'],
   'catathyridium-jenynsii': ['Common Freshwater Sole', 'Bearded Paraná Sole', 'Lenguado de Río'],
