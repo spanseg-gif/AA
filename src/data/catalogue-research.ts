@@ -2185,95 +2185,58 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = ([
   // Freshwater Neocaridina commercial colour/pattern lines — separate catalogue listings,
   // linked to the same species-level husbandry identity. Legal home-keeping status remains unchecked.
   {
-    id: 'neocaridina-red-cherry',
-    commonName: 'Red Cherry Shrimp',
-    scientificName: 'Neocaridina davidi (red colour line)',
-    category: 'Crustaceans',
-    subcategory: 'Cherry shrimp',
-    waterTypes: ['Freshwater'],
-    aliases: ['Cherry Shrimp', 'Red Neocaridina'],
-    summary: 'A selectively bred solid-red ornamental line of Neocaridina davidi. Listed separately from other colour and pattern lines because it is sold and selected as its own aquarium variety.',
-    caution: 'Colour-line entry, not a separate biological species. Keep the line separate from other Neocaridina varieties when breeding for consistent colour. South African home-keeping legal status remains unchecked; supplier availability is not legal clearance.',
-    sourceUrl: 'https://aquamarket.co.za/product/10-x-red-cherry-shrimp/',
-    references: ['https://www.glassandgill.co.za/products/red-shrimp', 'https://aquamarket.co.za/product/10-x-red-cherry-shrimp/', 'https://ask.ifas.ufl.edu/publication/in1301'],
-    researchNotes: ['Accepted species identity for the standard Cherry Shrimp line: Neocaridina davidi (Bouvier, 1904).', 'Solid red colour line; grades and colour intensity vary between breeders and suppliers.', 'Use the shared Neocaridina davidi care profile; no separate variety-specific water parameters are established.', 'Breeding different colour lines together can produce mixed or less predictable offspring.', 'Legal status: not yet checked for ordinary home keeping in every South African province.'],
-    reviewedOn: '2026-12-31', batch: 99, status: 'Research candidate — not verified for stocking advice'
-  },
-  {
-    id: 'neocaridina-blue-dream',
-    commonName: 'Blue Dream Shrimp',
-    scientificName: 'Neocaridina davidi (Blue Dream colour line)',
+    id: 'neocaridina-davidi',
+    commonName: 'Cherry Shrimp',
+    scientificName: 'Neocaridina davidi (ornamental trade identification; species-complex taxonomy disputed)',
     category: 'Crustaceans',
     subcategory: 'Neocaridina shrimp',
     waterTypes: ['Freshwater'],
-    aliases: ['Dream Blue Shrimp', 'Blue Neocaridina'],
-    summary: 'A selectively bred deep-blue Neocaridina davidi line sold as Blue Dream. It has its own commercial colour identity and should be separately searchable in the freshwater shrimp catalogue.',
-    caution: 'Colour-line entry, not a separate biological species. Do not merge with other blue trade strains without evidence that the breeder line is the same. South African home-keeping legal status remains unchecked.',
-    sourceUrl: 'https://shrimpnation.co.za/product/blue-dream/',
-    references: ['https://shrimpnation.co.za/product/blue-dream/', 'https://aquamarket.co.za/product/blue-dream-shrimp-mixed-grade/', 'https://www.glassandgill.co.za/collections/neocaridina-shrimp'],
-    researchNotes: ['Supplier identifies Blue Dream as Neocaridina davidi and describes it as a selectively bred blue line.', 'Blue Dream is a distinct commercial line from Red Cherry, Yellow, Black, Bloody Mary and Rili listings.', 'Use the shared Neocaridina davidi care profile; no separate variety-specific water parameters are established.', 'Maintain line separation when breeding for a stable blue colour; mixed-line offspring may vary.', 'Legal status: not yet checked for ordinary home keeping in every South African province.'],
-    reviewedOn: '2026-12-31', batch: 99, status: 'Research candidate — not verified for stocking advice'
+    aliases: [
+      'Neocaridina Shrimp', 'Red Cherry Shrimp', 'Cherry Neocaridina',
+      'Blue Dream Shrimp', 'Dream Blue Shrimp', 'Blue Neocaridina',
+      'Yellow Neocaridina Shrimp', 'Yellow Shrimp', 'Yellow Sakura', 'Yellow Golden Back',
+      'Black Neocaridina Shrimp', 'Black Shrimp', 'Black Sakura',
+      'Bloody Mary Shrimp', 'Bloody Mary Neocaridina',
+      'Red Rili Shrimp', 'Rili Red Shrimp', 'Red Rili Neocaridina'
+    ],
+    summary: 'A small, selectively bred freshwater shrimp widely sold in many colour and pattern lines. Red Cherry, Blue Dream, Yellow, Black, Bloody Mary and Red Rili are commercial colour or pattern selections of the same ornamental species, not separate species.',
+    caution: 'Keep this as one species-level catalogue profile. Colour and pattern names describe breeder lines or grades, not different species or separate water requirements. Different lines can interbreed, and mixed-line offspring may show less predictable colours or patterns. If the aim is to maintain a particular colour line, keep breeding groups separate. The exact ancestry and stability of commercial strains varies by breeder; do not infer a specific grade from colour alone. Complete species-wide care values still require a multi-source review before this candidate is promoted to a finished stocking profile.',
+    sourceUrl: 'https://nas.er.usgs.gov/queries/factsheet.aspx?SpeciesID=2257',
+    batch: 99,
+    reviewedOn: '2027-01-01',
+    status: 'Research candidate — not verified for stocking advice',
+    references: [
+      'https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=1174366',
+      'https://nas.er.usgs.gov/queries/factsheet.aspx?SpeciesID=2257',
+      'https://www.mdpi.com/1467-3045/46/11/729',
+      'https://ornamentalfish.org/wp-content/uploads/Freshwater-shrimp-and-snails.pdf',
+      'https://www.glassandgill.co.za/collections/neocaridina-shrimp',
+      'https://shrimpnation.co.za/product/blue-dream/',
+      'https://aquamarket.co.za/freshwater-shrimp/',
+      'https://www.glassandgill.co.za/products/rili-red-shrimp'
+    ],
+    researchNotes: [
+      'ITIS currently lists Neocaridina davidi (Bouvier, 1904) as a valid species and gives Caridina davidi, Neocaridina heteropoda and Neocaridina denticulata davidi among its synonyms.',
+      'A 2024 integrative-taxonomy paper argues that N. davidi, N. denticulata, N. denticulata sinensis and N. heteropoda should be treated within a single species and proposes retaining the name N. denticulata. This conflicts with ITIS and the prevailing aquarium-trade usage of N. davidi. Preserve the disagreement; use N. davidi as the familiar aquarium-trade identification and flag the species-complex taxonomy as disputed.',
+      'USGS describes Neocaridina davidi as a small freshwater shrimp and documents numerous captive-bred colour morphs, including blue, red, yellow, green and orange. It also describes direct development, with females carrying eggs and releasing developed juveniles rather than a free-swimming planktonic larval stage.',
+      'South African retailers and breeders list Red Cherry, Blue Dream, Yellow, Black, Bloody Mary and Red Rili under Neocaridina or Neocaridina davidi. These are selectable colour or pattern lines; the supplier name does not establish a separate biological species.',
+      'Red Rili is a pattern selection with red and translucent body sections. Yellow Golden Back is a selected dorsal-stripe form. Bloody Mary and Blue Dream are breeder colour lines; exact genetic origins should not be inferred from trade names alone.',
+      'OATA describes general tropical freshwater shrimp care and warns that small shrimp may be eaten by common aquarium fish. Use this as broad group guidance only; complete species-specific compatibility and care values remain to be reconciled.',
+      'The same iNaturalist observation had been assigned to all six colour-line records. It confirms the observation taxon Neocaridina davidi but does not verify any of the named captive colour grades. Retain it only as a provisional species-level image candidate, not as a photograph of every morph.'
+    ],
+    imageUrl: 'https://inaturalist-open-data.s3.amazonaws.com/photos/774522740/medium.jpg',
+    imageSourceUrl: 'https://www.inaturalist.org/observations/420190492',
+    imageCredit: '(c) underthesea, some rights reserved (CC BY)',
+    imageLicense: 'CC BY (version recorded by iNaturalist)',
+    imageStatus: 'needs_review',
+    imageReviewedAt: '2026-12-31',
+    imageNotes: 'One exact-taxon Neocaridina davidi observation reused by the previous six colour-line records. This is a species-level candidate only; it does not show or verify Red Cherry, Blue Dream, Yellow, Black, Bloody Mary or Red Rili grade. Visual review remains pending.',
   },
-  {
-    id: 'neocaridina-yellow',
-    commonName: 'Yellow Neocaridina Shrimp',
-    scientificName: 'Neocaridina davidi (yellow colour line)',
-    category: 'Crustaceans',
-    subcategory: 'Neocaridina shrimp',
-    waterTypes: ['Freshwater'],
-    aliases: ['Yellow Shrimp', 'Yellow Sakura', 'Yellow Golden Back'],
-    summary: 'A selectively bred yellow Neocaridina davidi line. Yellow and Yellow Golden Back are separately used supplier descriptions; retain Golden Back as a searchable pattern/grade label until the supplier line is confirmed.',
-    caution: 'Colour-line entry, not a separate biological species. Do not assume every yellow or golden-back shrimp belongs to one identical breeder strain. South African home-keeping legal status remains unchecked.',
-    sourceUrl: 'https://www.aquamarket.co.za/freshwater-shrimp/',
-    references: ['https://www.aquamarket.co.za/freshwater-shrimp/', 'https://www.glassandgill.co.za/collections/neocaridina-shrimp', 'https://ask.ifas.ufl.edu/publication/in1301'],
-    researchNotes: ['Accepted species identity for ordinary ornamental Yellow Neocaridina: Neocaridina davidi.', 'Yellow Golden Back describes a selected colour/pattern form and is not a separate species.', 'Use the shared Neocaridina davidi care profile; no separate variety-specific water parameters are established.', 'Keep breeding lines separate when selecting for a consistent yellow or dorsal-stripe appearance.', 'Legal status: not yet checked for ordinary home keeping in every South African province.'],
-    reviewedOn: '2026-12-31', batch: 99, status: 'Research candidate — not verified for stocking advice'
-  },
-  {
-    id: 'neocaridina-black',
-    commonName: 'Black Neocaridina Shrimp',
-    scientificName: 'Neocaridina davidi (black colour line; supplier strain to confirm)',
-    category: 'Crustaceans',
-    subcategory: 'Neocaridina shrimp',
-    waterTypes: ['Freshwater'],
-    aliases: ['Black Shrimp', 'Black Sakura'],
-    summary: 'A commercially sold black Neocaridina colour line. Listed separately from other Neocaridina varieties; exact breeder strain and grade are not specified consistently by suppliers.',
-    caution: 'Colour-line entry, not a separate biological species. “Black Shrimp” can cover different grades or breeder lines; do not silently equate all black strains. South African home-keeping legal status remains unchecked.',
-    sourceUrl: 'https://www.glassandgill.co.za/collections/freshwater-shrimp',
-    references: ['https://www.glassandgill.co.za/collections/freshwater-shrimp', 'https://www.aquamarket.co.za/freshwater-shrimp/', 'https://ask.ifas.ufl.edu/publication/in1301'],
-    researchNotes: ['Provisional species-level placement: Neocaridina davidi; supplier strain identity should be checked against specimen photographs or breeder information.', 'Black is a separate commercial colour listing, but the exact strain/grade is not established by the generic supplier label.', 'Use the shared Neocaridina davidi care profile; no separate variety-specific water parameters are established.', 'Maintain line separation when breeding for consistent black colour.', 'Legal status: not yet checked for ordinary home keeping in every South African province.'],
-    reviewedOn: '2026-12-31', batch: 99, status: 'Research candidate — not verified for stocking advice'
-  },
-  {
-    id: 'neocaridina-bloody-mary',
-    commonName: 'Bloody Mary Shrimp',
-    scientificName: 'Neocaridina davidi (Bloody Mary colour line)',
-    category: 'Crustaceans',
-    subcategory: 'Neocaridina shrimp',
-    waterTypes: ['Freshwater'],
-    aliases: ['Bloody Mary Neocaridina'],
-    summary: 'A premium deep-red Neocaridina trade line sold under the Bloody Mary name. It is separately searchable from standard Red Cherry shrimp because breeders and retailers distinguish the line and its colour/grade.',
-    caution: 'Colour-line entry, not a separate biological species. Do not claim a precise genetic origin or guaranteed grade from the trade name alone. South African home-keeping legal status remains unchecked.',
-    sourceUrl: 'https://aquamarket.co.za/freshwater-shrimp/',
-    references: ['https://aquamarket.co.za/freshwater-shrimp/', 'https://ask.ifas.ufl.edu/publication/in1301'],
-    researchNotes: ['Commercially sold as a distinct deep-red Neocaridina line; the exact genetic lineage should not be inferred from the trade name alone.', 'Keep separately listed from standard Red Cherry; the two names represent distinct commercial selection targets.', 'Use the shared Neocaridina davidi care profile; no separate variety-specific water parameters are established.', 'Breeding results and colour intensity depend on line quality and selection.', 'Legal status: not yet checked for ordinary home keeping in every South African province.'],
-    reviewedOn: '2026-12-31', batch: 99, status: 'Research candidate — not verified for stocking advice'
-  },
-  {
-    id: 'neocaridina-red-rili',
-    commonName: 'Red Rili Shrimp',
-    scientificName: 'Neocaridina davidi (red Rili pattern line)',
-    category: 'Crustaceans',
-    subcategory: 'Neocaridina shrimp',
-    waterTypes: ['Freshwater'],
-    aliases: ['Rili Red Shrimp', 'Red Rili Neocaridina'],
-    summary: 'A selectively bred Neocaridina davidi pattern line with red areas separated by clear or translucent sections. Listed independently from solid Red Cherry shrimp because its pattern is a distinct commercial selection and is sold separately.',
-    caution: 'Rili describes a pattern line, not a separate biological species. Pattern coverage and grade vary; do not treat every partially transparent red Neocaridina as a confirmed high-grade Red Rili. South African home-keeping legal status remains unchecked.',
-    sourceUrl: 'https://www.glassandgill.co.za/collections/neocaridina-shrimp',
-    references: ['https://www.glassandgill.co.za/products/rili-red-shrimp', 'https://www.glassandgill.co.za/collections/neocaridina-shrimp', 'https://ask.ifas.ufl.edu/publication/in1301'],
-    researchNotes: ['Red Rili is a pattern-selected Neocaridina davidi trade line with red and translucent body sections.', 'Rili is a pattern class; it is not a separate species and should not be used as a species-level taxonomic name.', 'Separate catalogue listing from solid Red Cherry because the appearance, grading and commercial selection are different.', 'Use the shared Neocaridina davidi care profile; no separate variety-specific water parameters are established.', 'Legal status: not yet checked for ordinary home keeping in every South African province.'],
-    reviewedOn: '2026-12-31', batch: 99, status: 'Research candidate — not verified for stocking advice'
-  },
+
+
+
+
+
 
   // Caridina trade varieties: separate searchable entries, but not separate species by default.
   // Bee/Taiwan Bee colour lines are grouped cautiously around the ornamental C. cantonensis lineage;
