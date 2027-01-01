@@ -1651,6 +1651,16 @@ Sources: ScotCat — https://www.scotcat.com/loricariidae/aphanotorulus_emargina
 - **Bala Shark** — *Balantiocheilos melanopterus* · Freshwater sharks · Freshwater · `balantiocheilos-melanopterus`
 - **Chinese High-fin Banded Shark** — *Myxocyprinus asiaticus* · Freshwater sharks · Freshwater · `myxocyprinus-asiaticus`
 
+- **Scarlet Badis** — *Dario dario* · Other freshwater fish · Freshwater · `dario-dario`
+- **Indian Glassfish** — *Parambassis ranga* · Other freshwater fish · Freshwater · `parambassis-ranga`
+- **Peacock Gudgeon** — *Tateurndina ocellicauda* · Gobies · Freshwater · `tateurndina-ocellicauda`
+- **Senegal Bichir** — *Polypterus senegalus* · Other freshwater fish · Freshwater · `polypterus-senegalus`
+- **Siamese Tiger Fish** — *Datnioides pulcher* · Other freshwater fish · Freshwater · `datnioides-pulcher`
+- **Fire Eel** — *Mastacembelus erythrotaenia* · Other freshwater fish · Freshwater · `mastacembelus-erythrotaenia`
+- **Tire Track Eel** — *Mastacembelus armatus* · Other freshwater fish · Freshwater · `mastacembelus-armatus`
+- **Clown Knifefish** — *Chitala ornata* · Knifefish · Freshwater · `chitala-ornata`
+- **Pumpkinseed Sunfish** — *Lepomis gibbosus* · Other freshwater fish · Freshwater · `lepomis-gibbosus`
+
 ## Verification status
 
 - Source inventory and identity deduplication: Completed in GitHub source.
