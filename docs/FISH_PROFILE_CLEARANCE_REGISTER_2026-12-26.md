@@ -750,8 +750,7 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Clown Pleco (L104 / L162 / LDA22)** — *Panaqolus maccus* · Plecos & suckermouth catfish · Freshwater · `pleco-l104`
 - **Coal Pleco (L350)** — *Peckoltia pankimpuju* · Plecos & suckermouth catfish · Freshwater · `pleco-l350`
 - **Coffee-and-cream Pleco (L096)** — *Pseudacanthicus spinosus* · Plecos & suckermouth catfish · Freshwater · `pleco-l096`
-- **Colombian Ancistrus (LDA72)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda72`
-- **Colombian Bristlenose (LDA94)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda94`
+- **Colombian Ancistrus (LDA72 / LDA94)** — *Ancistrus triradiatus* sensu lato · Plecos & suckermouth catfish · Freshwater · `pleco-lda72`
 - **Colombian Dolichancistrus (LDA88)** — *Dolichancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda88`
 - **Colombian Hypostomus (LDA95)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda95`
 - **Colombian Lasiancistrus (LDA59)** — *Lasiancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda59`
