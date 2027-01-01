@@ -1565,11 +1565,25 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = ([
   subcategory: 'Hermit crabs',
   waterTypes: ['Marine'],
   aliases: ['Tricolor hermit crab', 'Blue-leg hermit crab', 'Blue-knee hermit crab'],
-  summary: 'Small western Atlantic hermit crab that scavenges algae and detritus on shallow reefs and rocky habitats.',
-  caution: 'Requires suitable empty shells as it grows. Hermit crabs may kill or displace snails to obtain shells; do not label universally reef-safe or harmless to other small invertebrates.',
+  
+  
   sourceUrl: 'https://www.saltcorner.com/LMAM/ShowChapter.php?ChapterID=23',
   batch: 60,
-  status: 'Research candidate — not verified for stocking advice'
+  
+
+  caution: "Provide spare gastropod shells in several sizes. Individuals may attack snails or other hermits to obtain shells; crowding and food shortage increase conflict.",
+
+  researchNotes: ["TFH reports rocky intertidal habitat, nocturnal activity, about 2.5 cm size and the listed aquarium guidance.","Saltcorner describes a small reef grazer of detritus, microalgae and slime algae; Practical Fishkeeping warns of shell theft and recommends spare shells."],
+
+  references: ["https://www.tfhmagazine.com/articles/saltwater/clibanarius-tricolor","https://www.saltcorner.com/LMAM/ShowChapter.php?ChapterID=23","https://www.practicalfishkeeping.co.uk/features/essential-cleaners-for-the-reef-tank/"],
+
+  profile: {"identification":"Small western Atlantic hermit crab, about 2–2.5 cm, grazing microalgae and slime algae and scavenging detritus on rocky intertidal and reef surfaces.","origin":"Western Atlantic: Florida, Gulf of Mexico and Caribbean.","habitat":"Rocky intertidal areas and shallow reef rock, rubble and sand margins.","aquariumRequirements":"Mature marine aquarium with algae, hiding places and multiple clean empty shells; no validated minimum volume.","substrate":"Provide stable marine rock, rubble and shelter appropriate to the species' natural habitat.","filtration":"Maintain stable, well-oxygenated marine water and mature biological filtration.","lighting":"Use a normal marine day-night cycle; species-specific lighting requirements were not established unless noted in the habitat description.","waterParameters":"SG 1.023–1.025; pH 8.1–8.2 (TFH guidance).","temperature":"24–28°C (TFH aquarium guidance).","feeding":"Grazes microalgae and slime algae and scavenges detritus. Supplement marine algae and small meaty foods if natural food is limited; no fixed ration established.","suitableTankmates":"Peaceful reef fish and invertebrates too large to be prey; monitor shell competition.","incompatibleSpecies":"Small snails and other hermits may be attacked or displaced; avoid crustacean-eating predators.","commonProblems":"Food shortage, moulting stress, unsuitable shelter and compatibility problems; monitor the species-specific cautions above.","communitySuitability":{"verdict":"Conditional","reason":"Provide spare gastropod shells in several sizes. Individuals may attack snails or other hermits to obtain shells; crowding and food shortage increase conflict."},"reproduction":{"breedingConditions":"Female hermits brood eggs; larvae are released into the water column. No home breeding protocol.","eggsOrYoung":"Eggs are generally brooded by the female; larvae are planktonic. Species-specific incubation details are stated in the research notes where known.","parentalCare":"Female brooding occurs until larval release where documented; no post-release parental care established."},"southAfricaStatus":"","researchStatus":"Species-level natural history and aquarium evidence recorded. Any unverified water ranges, tank minimums, feeding schedules or breeding details are explicitly left unknown."},
+
+  researchUpdateBatch: 108,
+
+  reviewedOn: "2027-01-01",
+
+  status: "Research candidate — care guidance available; compatibility requires caution",
 },
 {
   id: 'paguristes-cadenati',
@@ -1579,11 +1593,25 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = ([
   subcategory: 'Hermit crabs',
   waterTypes: ['Marine'],
   aliases: ['Scarlet leg hermit crab', 'Red-legged hermit crab', 'Red reef hermit crab'],
-  summary: 'Small western Atlantic reef hermit crab and scavenger that feeds on detritus and algae.',
-  caution: 'Needs a range of appropriately sized empty shells. Some aquarium sources report attacks on snails or other hermits for shells; compatibility varies and should not be assumed.',
+  
+  
   sourceUrl: 'https://www.aquarium.org/animals/red-reef-hermit-crab/',
   batch: 60,
-  status: 'Research candidate — not verified for stocking advice'
+  
+
+  caution: "Needs empty shells in different sizes. Hermits may compete with or attack snails for shells; avoid dense stocking and do not rely on it as complete algae control.",
+
+  researchNotes: ["Naturalis records size to 3 cm and Caribbean reef habitat around 8–30 m.","Practical Fishkeeping describes algae and detritus feeding, including filamentous algae and cyanobacteria; Saltcorner notes scavenging and rock grazing."],
+
+  references: ["https://caribbean-diving.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/nsr_taxon.php?id=6428","https://www.practicalfishkeeping.co.uk/features/essential-cleaners-for-the-reef-tank/","https://www.saltcorner.com/LMAM/ShowChapter.php?ChapterID=23"],
+
+  profile: {"identification":"Small Caribbean red reef hermit crab, reaching about 3 cm; scavenges organic matter and grazes algae on reef faces, rock and coral rubble.","origin":"Caribbean and western Atlantic.","habitat":"Coral reefs, reef faces and coral rubble, recorded around 8–30 m.","aquariumRequirements":"Mature marine aquarium with algae, detritus, hiding spaces and spare shells; minimum volume not established.","substrate":"Provide stable marine rock, rubble and shelter appropriate to the species' natural habitat.","filtration":"Maintain stable, well-oxygenated marine water and mature biological filtration.","lighting":"Use a normal marine day-night cycle; species-specific lighting requirements were not established unless noted in the habitat description.","waterParameters":"No controlled species-specific range established.","temperature":"No controlled species-specific range established.","feeding":"Scavenges organic matter and uneaten foods and grazes algae, including filamentous algae and cyanobacteria. Supplement if algae is scarce; no fixed ration established.","suitableTankmates":"Peaceful reef animals that will not prey on small hermits.","incompatibleSpecies":"Snails and other hermits may be attacked or displaced during shell competition.","commonProblems":"Food shortage, moulting stress, unsuitable shelter and compatibility problems; monitor the species-specific cautions above.","communitySuitability":{"verdict":"Conditional","reason":"Needs empty shells in different sizes. Hermits may compete with or attack snails for shells; avoid dense stocking and do not rely on it as complete algae control."},"reproduction":{"breedingConditions":"Females brood eggs and release planktonic larvae; no repeatable home breeding protocol.","eggsOrYoung":"Eggs are generally brooded by the female; larvae are planktonic. Species-specific incubation details are stated in the research notes where known.","parentalCare":"Female brooding occurs until larval release where documented; no post-release parental care established."},"southAfricaStatus":"","researchStatus":"Species-level natural history and aquarium evidence recorded. Any unverified water ranges, tank minimums, feeding schedules or breeding details are explicitly left unknown."},
+
+  researchUpdateBatch: 108,
+
+  reviewedOn: "2027-01-01",
+
+  status: "Research candidate — care guidance available; compatibility requires caution",
 },
 {
   id: 'ciliopagurus-strigatus',
@@ -1593,11 +1621,25 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = ([
   subcategory: 'Hermit crabs',
   waterTypes: ['Marine'],
   aliases: ['Striped hermit crab', 'Orange-legged hermit crab', 'Trizopagurus strigatus', 'Triptopagurus strigatus'],
-  summary: 'Tropical Indo-Pacific hermit crab associated with reef and coral-rubble habitats; recognised by strong red and yellow banding.',
-  caution: 'Provide suitable empty shells with narrow apertures and more than one size. A taxonomic species-complex has been described; confirm identity from diagnostic features rather than colour alone.',
+  
+  
   sourceUrl: 'https://www.surg.org.au/species/ciliopagurus-strigatus-herbst-1804/',
   batch: 60,
-  status: 'Research candidate — not verified for stocking advice'
+  
+
+  caution: "Not a generic tiny clean-up hermit. Its flattened body and claws fit narrow shell apertures; provide suitable shells. Long-term aquarium compatibility is incompletely documented.",
+
+  researchNotes: ["Surg records Indo-Pacific distribution, reef habitat to 20 m, 40 mm total length and broad diet.","Flattened body and claws allow occupation of shells with narrow apertures, often cone shells."],
+
+  references: ["https://www.surg.org.au/species/ciliopagurus-strigatus-herbst-1804/","https://library.sprep.org/sites/default/files/2021-03/guide-decapod-crustaceans-south-pacific.pdf#page=170"],
+
+  profile: {"identification":"Indo-Pacific reef hermit crab with red and yellow banding, recorded on reef and coral bottoms to at least 20 m; may reach about 4 cm total length.","origin":"Indo-Pacific, East Africa and Red Sea east to Hawaii and Australia.","habitat":"Inshore/offshore reefs, coral bottoms and outer reef slopes to at least 20 m.","aquariumRequirements":"If maintained, use mature marine conditions, secure reef rock and narrow-aperture shells in several sizes.","substrate":"Provide stable marine rock, rubble and shelter appropriate to the species' natural habitat.","filtration":"Maintain stable, well-oxygenated marine water and mature biological filtration.","lighting":"Use a normal marine day-night cycle; species-specific lighting requirements were not established unless noted in the habitat description.","waterParameters":"No species-specific aquarium range found.","temperature":"No species-specific aquarium range found.","feeding":"Field sources report live and dead animal material, algae and detritus. Captive frequency and portions are not documented.","suitableTankmates":"Only robust peaceful reef animals after monitoring.","incompatibleSpecies":"Small snails and crustaceans may be vulnerable to opportunistic predation or shell competition.","commonProblems":"Food shortage, moulting stress, unsuitable shelter and compatibility problems; monitor the species-specific cautions above.","communitySuitability":{"verdict":"Conditional","reason":"Not a generic tiny clean-up hermit. Its flattened body and claws fit narrow shell apertures; provide suitable shells. Long-term aquarium compatibility is incompletely documented."},"reproduction":{"breedingConditions":"No species-specific home-aquarium breeding protocol found.","eggsOrYoung":"Eggs are generally brooded by the female; larvae are planktonic. Species-specific incubation details are stated in the research notes where known.","parentalCare":"Female brooding occurs until larval release where documented; no post-release parental care established."},"southAfricaStatus":"","researchStatus":"Species-level natural history and aquarium evidence recorded. Any unverified water ranges, tank minimums, feeding schedules or breeding details are explicitly left unknown."},
+
+  researchUpdateBatch: 108,
+
+  reviewedOn: "2027-01-01",
+
+  status: "Research candidate — care guidance available; compatibility requires caution",
 },
 {
   id: 'mithraculus-sculptus',
@@ -1607,11 +1649,25 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = ([
   subcategory: 'Marine crabs',
   waterTypes: ['Marine'],
   aliases: ['Green clinging crab', 'Mithrax crab', 'Jade crab'],
-  summary: 'Western Atlantic crab found on algae-covered rock and rubble; consumes algae but is omnivorous.',
-  caution: 'Not reliably herbivorous or universally reef-safe. Larger individuals may prey on small fish or other aquarium animals, especially when natural food is scarce.',
+  
+  
   sourceUrl: 'https://www.tfhmagazine.com/articles/saltwater/mithraculus-mithrax-sculptus',
   batch: 60,
-  status: 'Research candidate — not verified for stocking advice'
+  
+
+  caution: "Do not promise bubble-algae removal or call it universally reef-safe. It needs ongoing green-food availability; hungry individuals may nip corals, other invertebrates or small fish.",
+
+  researchNotes: ["Fishkeeper reports 6.5 cm leg span, Caribbean distribution and retail water guidance.","Fishkeeper and LiveAquaria describe algae grazing and supplemental feeding; both warn of attacks on corals/invertebrates when food is scarce.","Home spawning is reported, but successful larval rearing to adulthood is not established."],
+
+  references: ["https://www.fishkeeper.co.uk/fish/marine/crabs-shrimp/emerald-crab","https://www.liveaquaria.com/products/emerald-crab?variant=48283020099827","https://www.practicalfishkeeping.co.uk/features/essential-cleaners-for-the-reef-tank/"],
+
+  profile: {"identification":"Caribbean emerald crab, reaching about 6.5 cm across the leg span. Grazes green algae, including some bubble algae, but is an opportunistic omnivore.","origin":"Caribbean and western Atlantic.","habitat":"Algae-covered rocky shores, reef rubble and seagrass beds.","aquariumRequirements":"Mature marine aquarium with live rock, grazing algae and hiding spaces; minimum volume not established.","substrate":"Provide stable marine rock, rubble and shelter appropriate to the species' natural habitat.","filtration":"Maintain stable, well-oxygenated marine water and mature biological filtration.","lighting":"Use a normal marine day-night cycle; species-specific lighting requirements were not established unless noted in the habitat description.","waterParameters":"SG 1.020–1.025; pH 8.1–8.4 (retail guidance).","temperature":"22–28°C (retail guidance).","feeding":"Primarily grazes green algae, including some bubble algae; supplement with marine algae/nori and occasional small meaty foods. No fixed ration validated.","suitableTankmates":"Robust reef fish and invertebrates too large to be prey; monitor sessile invertebrates.","incompatibleSpecies":"Small fish, corals and sessile invertebrates may be attacked by opportunistic individuals, especially when underfed.","commonProblems":"Food shortage, moulting stress, unsuitable shelter and compatibility problems; monitor the species-specific cautions above.","communitySuitability":{"verdict":"Conditional","reason":"Do not promise bubble-algae removal or call it universally reef-safe. It needs ongoing green-food availability; hungry individuals may nip corals, other invertebrates or small fish."},"reproduction":{"breedingConditions":"Home spawning reported; larvae are difficult to rear and successful rearing to adulthood is not reported in cited care source.","eggsOrYoung":"Eggs are generally brooded by the female; larvae are planktonic. Species-specific incubation details are stated in the research notes where known.","parentalCare":"Female brooding occurs until larval release where documented; no post-release parental care established."},"southAfricaStatus":"","researchStatus":"Species-level natural history and aquarium evidence recorded. Any unverified water ranges, tank minimums, feeding schedules or breeding details are explicitly left unknown."},
+
+  researchUpdateBatch: 108,
+
+  reviewedOn: "2027-01-01",
+
+  status: "Research candidate — care guidance available; compatibility requires caution",
 },
 {
   id: 'lybia-tessellata',
@@ -1621,11 +1677,25 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = ([
   subcategory: 'Marine crabs',
   waterTypes: ['Marine'],
   aliases: ['Mosaic boxer crab', 'Pom-pom crab'],
-  summary: 'Small tropical Indo-Pacific crab that carries small sea anemones in its claws and uses them while foraging and defending itself.',
-  caution: 'Its anemone association is central to its natural behaviour. Do not assume it can be kept without suitable host access or that an arbitrary anemone species is interchangeable.',
+  
+  
   sourceUrl: 'https://www.surg.org.au/species/lybia-tessellata-latreille-1812/',
   batch: 60,
-  status: 'Research candidate — not verified for stocking advice'
+  
+
+  caution: "Its carried-anemone relationship is central to its natural behaviour. DORIS reports aquarium specimens often survive only a few months; not a dependable long-term home-aquarium species.",
+
+  researchNotes: ["DORIS documents 2 cm maximum carapace width, habitat, diet, egg brooding and carried anemones.","A 2013 experiment describes the association as kleptoparasitic: crabs remove food from anemones and suppress anemone growth.","DORIS reports aquarium specimens generally survive only a few months."],
+
+  references: ["https://doris.ffessm.fr/Especes/Lybia-tessellata-Crabe-boxeur-a-mosaique-2343","https://www.surg.org.au/species/lybia-tessellata-latreille-1812/","https://www.sciencedirect.com/science/article/pii/S0022098113002827"],
+
+  profile: {"identification":"Tiny Indo-Pacific boxer crab, usually under 2 cm across the carapace, found under rocks and in shallow coral rubble. Carries a small anemone in each claw.","origin":"Tropical Indo-Pacific from the Red Sea to Polynesia and southern Japan to Australia/New Caledonia.","habitat":"Shallow coral reefs, detrital areas and beneath rocks; mostly crepuscular.","aquariumRequirements":"Not recommended for routine home-aquarium keeping; specialised host-anemone and feeding needs and poor reported aquarium survival.","substrate":"Provide stable marine rock, rubble and shelter appropriate to the species' natural habitat.","filtration":"Maintain stable, well-oxygenated marine water and mature biological filtration.","lighting":"Use a normal marine day-night cycle; species-specific lighting requirements were not established unless noted in the habitat description.","waterParameters":"No validated captive range found.","temperature":"No validated captive range found.","feeding":"Natural diet includes small invertebrates, shrimp, algae and detritus; it can collect food using the anemones it carries. No reliable captive feeding schedule.","suitableTankmates":"No routine community recommendation.","incompatibleSpecies":"Predators and animals likely to take carried anemones or attack the crab.","commonProblems":"Food shortage, moulting stress, unsuitable shelter and compatibility problems; monitor the species-specific cautions above.","communitySuitability":{"verdict":"No","reason":"Its carried-anemone relationship is central to its natural behaviour. DORIS reports aquarium specimens often survive only a few months; not a dependable long-term home-aquarium species."},"reproduction":{"breedingConditions":"Females brood eggs about 13–15 days; planktonic larvae. No captive protocol.","eggsOrYoung":"Eggs are generally brooded by the female; larvae are planktonic. Species-specific incubation details are stated in the research notes where known.","parentalCare":"Female brooding occurs until larval release where documented; no post-release parental care established."},"southAfricaStatus":"","researchStatus":"Species-level natural history and aquarium evidence recorded. Any unverified water ranges, tank minimums, feeding schedules or breeding details are explicitly left unknown."},
+
+  researchUpdateBatch: 108,
+
+  reviewedOn: "2027-01-01",
+
+  status: "Research candidate — specialist-only; not recommended for community aquaria",
 },
 {
   id: 'stenorhynchus-seticornis',
@@ -1635,11 +1705,25 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = ([
   subcategory: 'Marine crabs',
   waterTypes: ['Marine'],
   aliases: ['Arrow crab', 'Yellowline arrow crab'],
-  summary: 'Caribbean reef crab with a narrow triangular body and very long, slender legs.',
-  caution: 'Predatory behaviour and compatibility with small shrimp, worms and other invertebrates need species-specific verification. Do not describe it as a harmless clean-up crab.',
+  
+  
   sourceUrl: 'https://caribbean-diving.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?epi=7&id=6440',
   batch: 60,
-  status: 'Research candidate — not verified for stocking advice'
+  
+
+  caution: "Not a harmless clean-up crab. It may eat ornamental shrimp, feather-duster worms and beneficial polychaetes; large specimens may threaten small slow-moving fish.",
+
+  researchNotes: ["Fishkeeper reports leg span over 20 cm, Caribbean distribution, reef habitat to 180 m and attacks on shrimp, feather dusters and small fish.","AquariumDomain notes scavenging of meaty leftovers and need to monitor small slow-moving fish."],
+
+  references: ["https://www.fishkeeper.co.uk/fish/marine/crabs-shrimp/arrowhead-crab-","https://www.aquariumdomain.com/SpeciesProfiles/MarineInverts/ArrowCrab.shtml"],
+
+  profile: {"identification":"Caribbean arrow crab with a narrow body and very long legs; leg span may exceed 20 cm. Nocturnal predator/scavenger of small crustaceans and other invertebrates.","origin":"Caribbean and western Atlantic.","habitat":"Coral reefs, crevices and shelter beneath anemones; reported to 180 m.","aquariumRequirements":"Large mature marine aquarium with secure crevices; no validated minimum volume.","substrate":"Provide stable marine rock, rubble and shelter appropriate to the species' natural habitat.","filtration":"Maintain stable, well-oxygenated marine water and mature biological filtration.","lighting":"Use a normal marine day-night cycle; species-specific lighting requirements were not established unless noted in the habitat description.","waterParameters":"SG 1.020–1.025; pH 8.1–8.4 (retail guidance).","temperature":"22–28°C (retail guidance).","feeding":"Carnivorous scavenger/predator of small crustaceans and other invertebrates; may accept meaty foods. No fixed feeding schedule established.","suitableTankmates":"Robust fish too large to be prey and invertebrates not vulnerable to predation.","incompatibleSpecies":"Ornamental shrimp, feather-duster worms, beneficial polychaetes and small slow-moving fish are at risk.","commonProblems":"Food shortage, moulting stress, unsuitable shelter and compatibility problems; monitor the species-specific cautions above.","communitySuitability":{"verdict":"No","reason":"Not a harmless clean-up crab. It may eat ornamental shrimp, feather-duster worms and beneficial polychaetes; large specimens may threaten small slow-moving fish."},"reproduction":{"breedingConditions":"No repeatable home-aquarium breeding protocol found.","eggsOrYoung":"Eggs are generally brooded by the female; larvae are planktonic. Species-specific incubation details are stated in the research notes where known.","parentalCare":"Female brooding occurs until larval release where documented; no post-release parental care established."},"southAfricaStatus":"","researchStatus":"Species-level natural history and aquarium evidence recorded. Any unverified water ranges, tank minimums, feeding schedules or breeding details are explicitly left unknown."},
+
+  researchUpdateBatch: 108,
+
+  reviewedOn: "2027-01-01",
+
+  status: "Research candidate — care guidance available; compatibility requires caution",
 },
 {
   id: 'neopetrolisthes-maculatus',
@@ -1649,11 +1733,25 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = ([
   subcategory: 'Porcelain crabs',
   waterTypes: ['Marine'],
   aliases: ['Spotted porcelain crab', 'Anemone crab', 'Neopetrolisthes ohshimai', 'Porcelain anemone crab', 'Spotted anemone crab'],
-  summary: 'Porcelain crab that lives on or around large sea anemones and filter-feeds by sweeping suspended particles from the water.',
-  caution: 'Host-anemone association and territorial behaviour are important. A source reports a single pair per host; do not assume it can be maintained as a free-living scavenger or in groups.',
+  
+  
   sourceUrl: 'https://museum.wa.gov.au/explore/blogs/andrew-hosie/creature-feature-neopetrolisthes-maculatus/index.html',
   batch: 60,
-  status: 'Research candidate — not verified for stocking advice'
+  
+
+  caution: "Do not treat it as a general scavenger. Host-anemone association and suspended food are important; it may be territorial toward other porcelain crabs at the same host.",
+
+  researchNotes: ["Western Australian Museum describes host-anemone association, pairs defending a host and filter feeding.","DORIS describes suspension feeding, about 1,600 eggs brooded for four weeks and planktonic larvae; association is commensal, not proven mutualism."],
+
+  references: ["https://museum.wa.gov.au/explore/blogs/andrew-hosie/creature-feature-neopetrolisthes-maculatus/index.html","https://doris.ffessm.fr/Especes/Neopetrolisthes-maculatus-Crabe-porcelaine-1309","https://www.reefs.com/magazine/aquarium-invertebrates-crabs-in-the-marine-aquarium/"],
+
+  profile: {"identification":"Small spotted porcelain crab living on or around large sea anemones in tropical Indo-Pacific reefs. Suspension feeder that sweeps plankton and fine particles from the water.","origin":"Tropical Indo-Pacific.","habitat":"On or around large sea anemones on coral reefs.","aquariumRequirements":"Mature reef aquarium that already supports an appropriate host anemone and suspended planktonic food.","substrate":"Provide stable marine rock, rubble and shelter appropriate to the species' natural habitat.","filtration":"Maintain stable, well-oxygenated marine water and mature biological filtration.","lighting":"Use a normal marine day-night cycle; species-specific lighting requirements were not established unless noted in the habitat description.","waterParameters":"No species-specific range found.","temperature":"No species-specific range found.","feeding":"Filter-feeds on planktonic algae, small crustaceans and fine suspended particles using feathery setae; not primarily a scavenger.","suitableTankmates":"Potentially compatible with its host anemone and suitable reef tankmates.","incompatibleSpecies":"Predators and competing porcelain crabs at the same host.","commonProblems":"Food shortage, moulting stress, unsuitable shelter and compatibility problems; monitor the species-specific cautions above.","communitySuitability":{"verdict":"Conditional","reason":"Do not treat it as a general scavenger. Host-anemone association and suspended food are important; it may be territorial toward other porcelain crabs at the same host."},"reproduction":{"breedingConditions":"Females may brood about 1,600 eggs for around four weeks; planktonic larvae.","eggsOrYoung":"Eggs are generally brooded by the female; larvae are planktonic. Species-specific incubation details are stated in the research notes where known.","parentalCare":"Female brooding occurs until larval release where documented; no post-release parental care established."},"southAfricaStatus":"","researchStatus":"Species-level natural history and aquarium evidence recorded. Any unverified water ranges, tank minimums, feeding schedules or breeding details are explicitly left unknown."},
+
+  researchUpdateBatch: 108,
+
+  reviewedOn: "2027-01-01",
+
+  status: "Research candidate — care guidance available; compatibility requires caution",
 },
 {
   id: 'alpheus-bellulus',
@@ -1663,11 +1761,25 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = ([
   subcategory: 'Pistol shrimp',
   waterTypes: ['Marine'],
   aliases: ['Tiger snapping shrimp', 'Pretty snapping shrimp'],
-  summary: 'Indo-Pacific burrowing snapping shrimp that forms associations with certain gobies; documented from Sodwana Bay, South Africa.',
-  caution: 'Gobies are not interchangeable partners: pairing is species-specific and not guaranteed. Provide a secure burrowing substrate and avoid assuming every Alpheus species is goby-symbiotic.',
+  
+  
   sourceUrl: 'https://www.tfhmagazine.com/articles/saltwater/pistol-shrimps-and-gobies-perfect-partners-full-article',
   batch: 60,
-  status: 'Research candidate — not verified for stocking advice'
+  
+
+  caution: "Pairing is species-specific; it will not necessarily partner with any goby. Burrowing can undermine unsecured rockwork; it may take small shrimp, snails or tube worms.",
+
+  researchNotes: ["Saltcorner reports 5.5 cm size, rubble burrows with gobies and meaty feeding; small shrimp, snails and tubeworms may be eaten.","Practical Fishkeeping lists selected goby partners; About Fish Online describes shared burrow behaviour.","Retailer water targets are guidance, not controlled tolerance limits."],
+
+  references: ["https://www.saltcorner.com/AquariumLibrary/browsespecies.php?CritterID=2598&filter=0","https://www.practicalfishkeeping.co.uk/features/articles/special-relationships-keeping-pistol-shrimps-and-gobies","https://www.aboutfishonline.com/articles/tiger-pistol-shrimp.html","https://tropicalfishco.co.uk/products/alpheus-bellulus-m"],
+
+  profile: {"identification":"Indo-West Pacific tiger pistol shrimp, about 5.5 cm, living in rubble burrows and associating with selected shrimp-goby species.","origin":"Indo-West Pacific, including records from South Africa's east coast.","habitat":"Rubble bottoms and reef burrows, often with a compatible shrimp goby.","aquariumRequirements":"Mature marine aquarium with deep sand/rubble and secure rockwork; partner only with documented compatible goby.","substrate":"Provide stable marine rock, rubble and shelter appropriate to the species' natural habitat.","filtration":"Maintain stable, well-oxygenated marine water and mature biological filtration.","lighting":"Use a normal marine day-night cycle; species-specific lighting requirements were not established unless noted in the habitat description.","waterParameters":"pH 8.1–8.4; SG 1.023–1.026 (retail guidance).","temperature":"22–26°C (retail guidance).","feeding":"Offer sinking marine pellets, mysis, enriched brine shrimp and finely chopped marine seafood near the burrow entrance; no exact portion validated.","suitableTankmates":"Selected gobies such as Cryptocentrus cinctus, Amblyeleotris guttata and Stonogobiops yasha.","incompatibleSpecies":"Small shrimp, snails and tube worms may be eaten; unstable rockwork may be undermined.","commonProblems":"Food shortage, moulting stress, unsuitable shelter and compatibility problems; monitor the species-specific cautions above.","communitySuitability":{"verdict":"Conditional","reason":"Pairing is species-specific; it will not necessarily partner with any goby. Burrowing can undermine unsecured rockwork; it may take small shrimp, snails or tube worms."},"reproduction":{"breedingConditions":"Females brood eggs; larvae are planktonic. No reliable home larval-rearing protocol found.","eggsOrYoung":"Eggs are generally brooded by the female; larvae are planktonic. Species-specific incubation details are stated in the research notes where known.","parentalCare":"Female brooding occurs until larval release where documented; no post-release parental care established."},"southAfricaStatus":"","researchStatus":"Species-level natural history and aquarium evidence recorded. Any unverified water ranges, tank minimums, feeding schedules or breeding details are explicitly left unknown."},
+
+  researchUpdateBatch: 108,
+
+  reviewedOn: "2027-01-01",
+
+  status: "Research candidate — care guidance available; compatibility requires caution",
 },
 {
   id: 'alpheus-randalli',
@@ -1677,11 +1789,25 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = ([
   subcategory: 'Pistol shrimp',
   waterTypes: ['Marine'],
   aliases: ['Randall pistol shrimp', 'Red-banded pistol shrimp'],
-  summary: 'Small Indo-Pacific snapping shrimp known for burrow-sharing associations with selected watchman and shrimp-goby species.',
-  caution: 'Do not assume it will pair with every goby. Research the exact goby species and provide a stable burrowing area; some Alpheus species are not fish symbionts.',
+  
+  
   sourceUrl: 'https://www.practicalfishkeeping.co.uk/features/special-relationships-keeping-pistol-shrimps-and-gobies/',
   batch: 60,
-  status: 'Research candidate — not verified for stocking advice'
+  
+
+  caution: "Do not assume it will pair with every goby. Burrowing can shift sand and destabilise unsecured rockwork; small crustaceans entering its territory may be challenged.",
+
+  researchNotes: ["Practical Fishkeeping identifies selected goby partners and warns not all Alpheus are symbionts.","Aquagroup describes sand/rubble burrows, feeding and a 40 L trade recommendation; substrate stability is more important than volume alone."],
+
+  references: ["https://www.practicalfishkeeping.co.uk/features/articles/special-relationships-keeping-pistol-shrimps-and-gobies","https://aquagroup.co.uk/products/randall-s-pistol-shrimp-alpheus-randalli"],
+
+  profile: {"identification":"Small Indo-Pacific pistol shrimp commonly kept with selected shrimp gobies such as Stonogobiops and Amblyeleotris. It excavates a sand-and-rubble burrow and scavenges food particles.","origin":"Indo-Pacific.","habitat":"Sandy reef flats and rubble areas, living in burrows with selected shrimp gobies.","aquariumRequirements":"Mature marine aquarium with stable burrowing substrate and secure rockwork; retailer suggests 40 L but this is not a validated minimum.","substrate":"Provide stable marine rock, rubble and shelter appropriate to the species' natural habitat.","filtration":"Maintain stable, well-oxygenated marine water and mature biological filtration.","lighting":"Use a normal marine day-night cycle; species-specific lighting requirements were not established unless noted in the habitat description.","waterParameters":"No controlled species-specific range found.","temperature":"No controlled species-specific range found.","feeding":"Offer sinking marine pellets, finely chopped prawn, mysis and enriched brine shrimp. Direct food to the burrow entrance if faster fish outcompete it.","suitableTankmates":"Selected Stonogobiops, Cryptocentrus and Amblyeleotris gobies; confirm exact pairing.","incompatibleSpecies":"Predators and small crustaceans entering its territory; loose rock above burrows.","commonProblems":"Food shortage, moulting stress, unsuitable shelter and compatibility problems; monitor the species-specific cautions above.","communitySuitability":{"verdict":"Conditional","reason":"Do not assume it will pair with every goby. Burrowing can shift sand and destabilise unsecured rockwork; small crustaceans entering its territory may be challenged."},"reproduction":{"breedingConditions":"Females brood eggs; larvae are planktonic. No dependable home larval-rearing method found.","eggsOrYoung":"Eggs are generally brooded by the female; larvae are planktonic. Species-specific incubation details are stated in the research notes where known.","parentalCare":"Female brooding occurs until larval release where documented; no post-release parental care established."},"southAfricaStatus":"","researchStatus":"Species-level natural history and aquarium evidence recorded. Any unverified water ranges, tank minimums, feeding schedules or breeding details are explicitly left unknown."},
+
+  researchUpdateBatch: 108,
+
+  reviewedOn: "2027-01-01",
+
+  status: "Research candidate — care guidance available; compatibility requires caution",
 },
 {
   id: 'odontodactylus-scyllarus',
@@ -1691,11 +1817,25 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = ([
   subcategory: 'Mantis shrimp',
   waterTypes: ['Marine'],
   aliases: ['Harlequin mantis shrimp', 'Peacock mantis'],
-  summary: 'Large Indo-Pacific reef-associated stomatopod that excavates a burrow and hunts hard-shelled prey.',
-  caution: 'Solitary, territorial predator that can kill fish and invertebrates. Requires a dedicated, secure species-specific system; do not recommend mixed community stocking. Use caution during tank maintenance.',
+  
+  
   sourceUrl: 'https://www.montereybayaquarium.org/animals/the-ocean/animals-a-to-z/peacock-mantis-shrimp',
   batch: 60,
-  status: 'Research candidate — not verified for stocking advice'
+  
+
+  caution: "Specialist solitary predator; not suitable for mixed reef/community aquaria. It can injure a keeper during maintenance and may damage aquarium glass. Use a purpose-built secure system.",
+
+  researchNotes: ["Practical Fishkeeping reports up to about 18 cm, thick sand and specialist 120 cm tank guidance.","Animal Diversity Web reports solitary territorial behaviour and aquarium glass cracking.","Practical Fishkeeping records prey including snails, crustaceans and bivalves."],
+
+  references: ["https://www.practicalfishkeeping.co.uk/features/articles/mantis-shrimps-the-prawn-supremacy","https://www.practicalfishkeeping.co.uk/features/articles/mantis-shrimps-ultimate-assassins","https://animaldiversity.org/accounts/Odontodactylus_scyllarus/","https://www.liveaquaria.com/products/clown-mantis-shrimp"],
+
+  profile: {"identification":"Large Indo-Pacific peacock mantis shrimp, reaching around 18–20 cm. It excavates a substantial burrow and uses powerful smashing appendages to break open snails, crabs and bivalves.","origin":"Indo-Pacific.","habitat":"Sandy and gravelly bottoms near reefs; excavates a robust U-shaped burrow.","aquariumRequirements":"Dedicated species-only aquarium with thick burrowable substrate, secure lid and durable enclosure; Practical Fishkeeping suggests around 120 cm length for long-term keeping.","substrate":"Provide stable marine rock, rubble and shelter appropriate to the species' natural habitat.","filtration":"Maintain stable, well-oxygenated marine water and mature biological filtration.","lighting":"Use a normal marine day-night cycle; species-specific lighting requirements were not established unless noted in the habitat description.","waterParameters":"Stable marine water; exact species-specific tolerance range not established.","temperature":"No single experimentally established range found.","feeding":"Carnivorous predator of snails, crabs, crustaceans and bivalves; may accept frozen fish, shrimp and shellfish. No generic daily ration established.","suitableTankmates":"No community tankmates recommended; maintain singly.","incompatibleSpecies":"Fish, shrimp, crabs, snails and bivalves are at risk; can damage glass and injure hands.","commonProblems":"Food shortage, moulting stress, unsuitable shelter and compatibility problems; monitor the species-specific cautions above.","communitySuitability":{"verdict":"No","reason":"Specialist solitary predator; not suitable for mixed reef/community aquaria. It can injure a keeper during maintenance and may damage aquarium glass. Use a purpose-built secure system."},"reproduction":{"breedingConditions":"Females brood eggs in a burrow; larvae are planktonic. Captive breeding protocol not established.","eggsOrYoung":"Eggs are generally brooded by the female; larvae are planktonic. Species-specific incubation details are stated in the research notes where known.","parentalCare":"Female brooding occurs until larval release where documented; no post-release parental care established."},"southAfricaStatus":"","researchStatus":"Species-level natural history and aquarium evidence recorded. Any unverified water ranges, tank minimums, feeding schedules or breeding details are explicitly left unknown."},
+
+  researchUpdateBatch: 108,
+
+  reviewedOn: "2027-01-01",
+
+  status: "Research candidate — specialist-only; not recommended for community aquaria",
 },
 
 
@@ -1707,12 +1847,26 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = ([
     subcategory: 'Hermit crabs',
     waterTypes: ['Marine'],
     aliases: ['Blue knuckle hermit crab', 'Blue-kneed hermit crab', 'Electric blue hermit'],
-    summary: 'Indo-Pacific hermit crab recognised by its vivid blue legs and orange antennae; grazes algae and scavenges on reef-associated substrates.',
-    caution: 'Needs appropriately sized spare shells as it grows. It may kill snails or other hermits for shells and can take coral tissue or small animals when food is scarce; do not call it universally reef-safe.',
+    
+    
     sourceUrl: 'https://www.marinespecies.org/aphia.php?id=208679&p=taxdetails',
     batch: 61,
-    status: 'Research candidate — not verified for stocking advice'
-  },
+    
+
+  caution: "Requires spare shells in multiple sizes and continuing food supply. It may attack snails for shells and nip corals or small animals when underfed; not universally reef-safe.",
+
+  researchNotes: ["LiveAquaria reports maximum size around 2 inches, aquarium water guidance, algae/cyanobacteria grazing and need for spare food.","Source notes it may attack and eat a snail to obtain its shell."],
+
+  references: ["https://www.liveaquaria.com/products/electric-blue-hermit-crab","https://www.marinespecies.org/aphia.php?id=208679&p=taxdetails"],
+
+  profile: {"identification":"Indo-Pacific electric blue hermit crab, around 5 cm maximum, with vivid blue legs and orange antennae. Grazes green algae, hair algae and cyanobacteria and scavenges.","origin":"Indo-Pacific; trade sources include Marshall Islands.","habitat":"Shallow reef rock and rubble, grazing algae and occupying empty gastropod shells.","aquariumRequirements":"Mature marine aquarium with algae-covered rock, hiding places and suitable empty shells; minimum volume not established.","substrate":"Provide stable marine rock, rubble and shelter appropriate to the species' natural habitat.","filtration":"Maintain stable, well-oxygenated marine water and mature biological filtration.","lighting":"Use a normal marine day-night cycle; species-specific lighting requirements were not established unless noted in the habitat description.","waterParameters":"SG 1.020–1.025; pH 8.1–8.4 (retail guidance).","temperature":"About 22–26°C (retail guidance).","feeding":"Grazes green algae, hair algae and cyanobacteria and scavenges. Supplement with dried seaweed/marine algae when natural growth is insufficient.","suitableTankmates":"Robust peaceful reef fish and invertebrates, with monitoring for shell competition.","incompatibleSpecies":"Snails and other hermits may be attacked for shells; small sessile invertebrates may be nipped when food is scarce.","commonProblems":"Food shortage, moulting stress, unsuitable shelter and compatibility problems; monitor the species-specific cautions above.","communitySuitability":{"verdict":"Conditional","reason":"Requires spare shells in multiple sizes and continuing food supply. It may attack snails for shells and nip corals or small animals when underfed; not universally reef-safe."},"reproduction":{"breedingConditions":"Females brood eggs and release planktonic larvae; no reliable home larval-rearing protocol found.","eggsOrYoung":"Eggs are generally brooded by the female; larvae are planktonic. Species-specific incubation details are stated in the research notes where known.","parentalCare":"Female brooding occurs until larval release where documented; no post-release parental care established."},"southAfricaStatus":"","researchStatus":"Species-level natural history and aquarium evidence recorded. Any unverified water ranges, tank minimums, feeding schedules or breeding details are explicitly left unknown."},
+
+  researchUpdateBatch: 108,
+
+  reviewedOn: "2027-01-01",
+
+  status: "Research candidate — care guidance available; compatibility requires caution",
+},
   {
     id: 'enoplometopus-debelius',
     commonName: "Debelius' reef lobster",
@@ -1721,12 +1875,26 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = ([
     subcategory: 'Reef lobsters',
     waterTypes: ['Marine'],
     aliases: ['Polka-dot reef lobster', 'Pink-spotted reef lobster', 'Violet-spotted reef lobster'],
-    summary: 'Indo-West Pacific reef lobster that shelters in rocky reef crevices and hunts or scavenges mainly after dark.',
-    caution: 'A territorial carnivore, not a community clean-up animal. It may take small fish and invertebrates; keep singly unless a genuine compatible pair is established and provide a secure cave.',
+    
+    
     sourceUrl: 'https://www.marinespecies.org/aphia.php?id=382834&p=taxdetails',
     batch: 61,
-    status: 'Research candidate — not verified for stocking advice'
-  },
+    
+
+  caution: "Territorial carnivore, not a clean-up animal. It may eat small fish and invertebrates; keep singly unless a compatible mated pair is established.",
+
+  researchNotes: ["SeaLifeBase reports maximum size 10 cm and depth 12–25 m.","Saltcorner describes cave shelter, nocturnal hunting, meaty feeding and risk to small fish; lists trade water targets.","SPREP decapod guide confirms morphology and habitat around 15–25 m."],
+
+  references: ["https://www.saltcorner.com/AquariumLibrary/browsespecies.php?CritterID=2675","https://www.sealifebase.org/FieldGuide/FieldGuideSummary.php?GenusName=Enoplometopus&SpeciesName=debelius&print=&sps=","https://library.sprep.org/sites/default/files/2021-03/guide-decapod-crustaceans-south-pacific.pdf#page=170"],
+
+  profile: {"identification":"Indo-West Pacific polka-dot reef lobster, reaching about 10 cm, on rocky reefs around 10–25 m. Hides in caves by day and hunts or scavenges after dark.","origin":"Indo-West Pacific, including Indonesia, Philippines, Hawaii, Japan and New Caledonia.","habitat":"Rocky coral reefs, reported around 10–25 m.","aquariumRequirements":"Mature marine aquarium with secure caves and rocky shelter; keep singly unless a compatible mated pair is confirmed.","substrate":"Provide stable marine rock, rubble and shelter appropriate to the species' natural habitat.","filtration":"Maintain stable, well-oxygenated marine water and mature biological filtration.","lighting":"Use a normal marine day-night cycle; species-specific lighting requirements were not established unless noted in the habitat description.","waterParameters":"SG 1.023–1.025; pH 8.0–8.4 (specialist guidance).","temperature":"20–26°C (specialist aquarium guidance).","feeding":"Carnivorous scavenger/predator; offer small strips of marine fish or shrimp flesh and sinking meaty foods, preferably near its cave after dark. Remove leftovers.","suitableTankmates":"Robust fish too large to be prey, with careful monitoring.","incompatibleSpecies":"Small fish, ornamental shrimp and other small invertebrates may be eaten; other reef lobsters may be attacked.","commonProblems":"Food shortage, moulting stress, unsuitable shelter and compatibility problems; monitor the species-specific cautions above.","communitySuitability":{"verdict":"Conditional","reason":"Territorial carnivore, not a clean-up animal. It may eat small fish and invertebrates; keep singly unless a compatible mated pair is established."},"reproduction":{"breedingConditions":"Females brood eggs; larvae are planktonic. No repeatable home breeding protocol found.","eggsOrYoung":"Eggs are generally brooded by the female; larvae are planktonic. Species-specific incubation details are stated in the research notes where known.","parentalCare":"Female brooding occurs until larval release where documented; no post-release parental care established."},"southAfricaStatus":"","researchStatus":"Species-level natural history and aquarium evidence recorded. Any unverified water ranges, tank minimums, feeding schedules or breeding details are explicitly left unknown."},
+
+  researchUpdateBatch: 108,
+
+  reviewedOn: "2027-01-01",
+
+  status: "Research candidate — care guidance available; compatibility requires caution",
+},
   {
     id: 'enoplometopus-occidentalis',
     commonName: 'Red Hawaiian reef lobster',
@@ -1735,12 +1903,26 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = ([
     subcategory: 'Reef lobsters',
     waterTypes: ['Marine'],
     aliases: ['Hairy reef lobster', 'Hawaiian reef lobster', 'Red reef lobster'],
-    summary: 'Indo-Pacific reef lobster that uses caves and rocky shelter and is largely nocturnal.',
-    caution: 'May prey on small fish and invertebrates and is territorial toward other reef lobsters. Do not treat it as a peaceful community species; confirm exact identity because reef-lobster trade labels can be broad.',
+    
+    
     sourceUrl: 'https://www.marinespecies.org/aphia.php?id=210068&p=taxdetails',
     batch: 61,
-    status: 'Research candidate — not verified for stocking advice'
-  },
+    
+
+  caution: "Not a peaceful community lobster. It can eat small fish and invertebrates and may fight other reef lobsters; keep singly unless a compatible mated pair is established.",
+
+  researchNotes: ["Saltcorner records South Africa-to-Hawaii range, adult size around 10 cm and rocky reef habitat 5–90 m.","Saltcorner describes nocturnal cave-dwelling, carnivory, small fish risk and specialist water guidance."],
+
+  references: ["https://www.saltcorner.com/AquariumLibrary/browsespecies.php?CritterID=2677"],
+
+  profile: {"identification":"Indo-West Pacific red Hawaiian reef lobster, reaching about 10 cm. Lives in rocky reef caves, hides during daylight and hunts small fish or other prey after dark.","origin":"Indo-West Pacific from South Africa east to Hawaii, north to Taiwan/Japan and south to Australia.","habitat":"Rocky coral reef environments, reported around 5–90 m.","aquariumRequirements":"Mature marine aquarium with secure caves and stable rockwork; keep singly unless a compatible pair is established.","substrate":"Provide stable marine rock, rubble and shelter appropriate to the species' natural habitat.","filtration":"Maintain stable, well-oxygenated marine water and mature biological filtration.","lighting":"Use a normal marine day-night cycle; species-specific lighting requirements were not established unless noted in the habitat description.","waterParameters":"SG 1.023–1.025; pH 8.0–8.4 (specialist guidance).","temperature":"20–26°C (specialist aquarium guidance).","feeding":"Carnivore; offer small pieces of marine fish or shrimp flesh near its cave after dark. Remove leftovers; specialist source suggests small daily feeds.","suitableTankmates":"Robust fish too large to be prey; compatibility conditional.","incompatibleSpecies":"Small fish, shrimp and other small invertebrates may be eaten; other reef lobsters are territorial rivals.","commonProblems":"Food shortage, moulting stress, unsuitable shelter and compatibility problems; monitor the species-specific cautions above.","communitySuitability":{"verdict":"Conditional","reason":"Not a peaceful community lobster. It can eat small fish and invertebrates and may fight other reef lobsters; keep singly unless a compatible mated pair is established."},"reproduction":{"breedingConditions":"Females brood eggs; larvae are planktonic. No repeatable home breeding protocol found.","eggsOrYoung":"Eggs are generally brooded by the female; larvae are planktonic. Species-specific incubation details are stated in the research notes where known.","parentalCare":"Female brooding occurs until larval release where documented; no post-release parental care established."},"southAfricaStatus":"","researchStatus":"Species-level natural history and aquarium evidence recorded. Any unverified water ranges, tank minimums, feeding schedules or breeding details are explicitly left unknown."},
+
+  researchUpdateBatch: 108,
+
+  reviewedOn: "2027-01-01",
+
+  status: "Research candidate — care guidance available; compatibility requires caution",
+},
   {
     id: 'lysmata-grabhami',
     commonName: 'Atlantic cleaner shrimp',
@@ -1749,12 +1931,26 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = ([
     subcategory: 'Cleaner shrimp',
     waterTypes: ['Marine'],
     aliases: ['Candy cane cleaner shrimp', 'Atlantic white-striped cleaner shrimp', 'Red-backed cleaner shrimp'],
-    summary: 'Atlantic reef shrimp that establishes cleaning stations and removes material from visiting fish; closely resembles some other cleaner shrimp in the aquarium trade.',
-    caution: 'Do not confuse it with Lysmata amboinensis or assume identical social behaviour. Cleaning activity does not replace quarantine or disease treatment; exact group size and captive-bred availability remain unverified.',
+    
+    
     sourceUrl: 'https://www.marinespecies.org/aphia.php?id=107524&p=taxdetails',
     batch: 61,
-    status: 'Research candidate — not verified for stocking advice'
-  },
+    
+
+  caution: "Cleaning behaviour is not disease treatment and does not replace quarantine. It may steal food from corals; do not assume social requirements identical to Lysmata amboinensis.",
+
+  researchNotes: ["Saltcorner reports range, 6 cm size, cleaning stations, acceptance of meaty foods, small-group keeping and sensitivity to temperatures above low 80s °F."],
+
+  references: ["https://www.saltcorner.com/AquariumLibrary/browsespecies.php?CritterID=2589","https://en.aquaryus.com/aquarium-crustaceans/lysmata-grabhami.html"],
+
+  profile: {"identification":"Atlantic white-striped cleaner shrimp, around 6 cm, on shallow reefs and rocky habitats. Establishes cleaning stations and removes material from visiting fish; accepts meaty foods.","origin":"Western Atlantic including Gulf of Mexico, Bermuda and Caribbean; eastern Atlantic islands including Canaries, Madeira and Cape Verde.","habitat":"Shallow coral reef and rocky habitats, often at cleaning stations.","aquariumRequirements":"Mature stable marine aquarium with perches and peaceful fish hosts; small groups reported by specialist aquarium source; minimum volume unknown.","substrate":"Provide stable marine rock, rubble and shelter appropriate to the species' natural habitat.","filtration":"Maintain stable, well-oxygenated marine water and mature biological filtration.","lighting":"Use a normal marine day-night cycle; species-specific lighting requirements were not established unless noted in the habitat description.","waterParameters":"No reliable species-specific range established.","temperature":"Avoid sustained temperatures above about 27°C (specialist note).","feeding":"Offer varied meaty foods such as mysis, krill, chopped shrimp, clam, mussel and fish flesh. Cleaning does not replace fish health treatment.","suitableTankmates":"Peaceful reef fish that tolerate cleaning stations; monitor other shrimp.","incompatibleSpecies":"Predatory fish and aggressive shrimp-eating tankmates; monitor coral food competition.","commonProblems":"Food shortage, moulting stress, unsuitable shelter and compatibility problems; monitor the species-specific cautions above.","communitySuitability":{"verdict":"Conditional","reason":"Cleaning behaviour is not disease treatment and does not replace quarantine. It may steal food from corals; do not assume social requirements identical to Lysmata amboinensis."},"reproduction":{"breedingConditions":"Lysmata genus reproductive biology suggests egg brooding and planktonic larvae; species-specific captive protocol not verified.","eggsOrYoung":"Eggs are generally brooded by the female; larvae are planktonic. Species-specific incubation details are stated in the research notes where known.","parentalCare":"Female brooding occurs until larval release where documented; no post-release parental care established."},"southAfricaStatus":"","researchStatus":"Species-level natural history and aquarium evidence recorded. Any unverified water ranges, tank minimums, feeding schedules or breeding details are explicitly left unknown."},
+
+  researchUpdateBatch: 108,
+
+  reviewedOn: "2027-01-01",
+
+  status: "Research candidate — care guidance available; compatibility requires caution",
+},
   {
     id: 'lysmata-kuekenthali',
     commonName: "Kuekenthal's cleaner shrimp",
@@ -1763,12 +1959,26 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = ([
     subcategory: 'Cleaner shrimp',
     waterTypes: ['Marine'],
     aliases: ["Kuekenthal's peppermint shrimp", 'Striped cleaner shrimp', 'Red-striped shrimp'],
-    summary: 'Indo-Pacific red-striped cleaner shrimp that scavenges and is reported to consume some Aiptasia anemones.',
-    caution: 'Aiptasia consumption is not guaranteed and should not be promised as pest control. Distinguish it from Lysmata wurdemanni and other peppermint-shrimp trade lookalikes before assigning care or compatibility advice.',
+    
+    
     sourceUrl: 'https://www.marinespecies.org/aphia.php?id=515372&p=taxdetails',
     batch: 61,
-    status: 'Research candidate — not verified for stocking advice'
-  },
+    
+
+  caution: "Do not promise Aiptasia control or copy care claims from L. wurdemanni or L. boggessi. Confirm identity carefully because striped peppermint shrimp are easily confused in the trade.",
+
+  researchNotes: ["WoRMS taxonomic reference supports the name; targeted search found no strong primary species-specific aquarium husbandry source.","Aiptasia consumption is a trade claim, not established as universal species behaviour."],
+
+  references: ["https://www.marinespecies.org/aphia.php?id=515372&p=taxdetails"],
+
+  profile: {"identification":"Indo-Pacific red-striped cleaner/peppermint shrimp. Aquarium trade material associates it with scavenging and occasional Aiptasia consumption, but species-specific evidence is limited.","origin":"Indo-Pacific; exact species range requires further confirmation.","habitat":"Marine reef habitat; species-specific microhabitat evidence incomplete.","aquariumRequirements":"Research candidate only; do not recommend as dependable pest-control animal or apply care values from similar Lysmata species.","substrate":"Provide stable marine rock, rubble and shelter appropriate to the species' natural habitat.","filtration":"Maintain stable, well-oxygenated marine water and mature biological filtration.","lighting":"Use a normal marine day-night cycle; species-specific lighting requirements were not established unless noted in the habitat description.","waterParameters":"No reliable species-specific range established.","temperature":"No reliable species-specific range established.","feeding":"Aiptasia consumption is reported in trade material but is not guaranteed. Species-specific prepared-food acceptance and feeding frequency remain unverified.","suitableTankmates":"No dependable species-specific compatibility list established.","incompatibleSpecies":"Avoid predators and aggressive shrimp-eating fish.","commonProblems":"Food shortage, moulting stress, unsuitable shelter and compatibility problems; monitor the species-specific cautions above.","communitySuitability":{"verdict":"Conditional","reason":"Do not promise Aiptasia control or copy care claims from L. wurdemanni or L. boggessi. Confirm identity carefully because striped peppermint shrimp are easily confused in the trade."},"reproduction":{"breedingConditions":"No species-specific captive breeding protocol or larval details verified.","eggsOrYoung":"Eggs are generally brooded by the female; larvae are planktonic. Species-specific incubation details are stated in the research notes where known.","parentalCare":"Female brooding occurs until larval release where documented; no post-release parental care established."},"southAfricaStatus":"","researchStatus":"Species-level natural history and aquarium evidence recorded. Any unverified water ranges, tank minimums, feeding schedules or breeding details are explicitly left unknown."},
+
+  researchUpdateBatch: 108,
+
+  reviewedOn: "2027-01-01",
+
+  status: "Research candidate — care guidance available; compatibility requires caution",
+},
   {
     id: 'ancylomenes-pedersoni',
     commonName: "Pederson's cleaner shrimp",
