@@ -4350,6 +4350,118 @@ const MARINE_ANEMONE_RESEARCH_CANDIDATES_106: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'
 }
 
+,
+{
+  id: 'parathelphusa-pantherina',
+  commonName: 'Panther Crab',
+  scientificName: 'Parathelphusa pantherina',
+  category: 'Crustaceans',
+  subcategory: 'Freshwater crabs',
+  waterTypes: ['Freshwater'],
+  primaryWaterType: 'Freshwater',
+  summary: 'A fully aquatic endemic freshwater crab from Lake Matano, Sulawesi. It is much larger and more predatory than the tiny Thai micro crab and is best treated as a specialist species-tank animal.',
+  caution: 'The website’s aquarium size and tank recommendations are not independently validated. A field study reports carapace widths around 4 cm, so do not rely on the small dimensions quoted in some trade summaries.',
+  sourceUrl: 'https://www.tropicalfishandaquariums.com/crabs-crayfish/',
+  references: [
+    'Tropical Fish & Aquariums — Crabs & Crayfish: https://tropicalfishandaquariums.com/crabs-crayfish/',
+    'Sentosa et al. 2017 — Biological aspects of endemic crabs in Lake Matano: https://karya.brin.go.id/25604/1/2549-8029_24-2_2017-5.pdf',
+    'Universitas Gadjah Mada — Identification of Parathelphusa sp. in Lake Matano using taxonomy and DNA barcoding: https://jurnal.ugm.ac.id/v3/jtbb/article/view/18022'
+  ],
+  researchNotes: [
+    'Identity: Parathelphusa pantherina, a freshwater crab in the family Gecarcinucidae. A 2025 Lake Matano study using morphology and DNA barcoding identified P. pantherina among the local forms and found another morphotype remained unresolved.',
+    'Range and habitat: endemic to Lake Matano, South Sulawesi, Indonesia. It is a true freshwater crab and fully aquatic; it does not require a terrestrial paludarium.',
+    'Size: a 2017 field study reported mean carapace width around 4 cm. This is a carapace measurement, not total leg span. The website’s 1.5–2 in estimate is not directly comparable.',
+    'Aquarium water: Tropical Fish & Aquariums gives 24–29°C and pH 7.5–8.5. These are provisional aquarium values; no independent controlled husbandry study was located.',
+    'Aquarium: fully aquatic, warm, hard-water species; provide stable filtration, rockwork, caves and a tight lid. Given its size and predatory potential, use a species-focused aquarium rather than assuming community safety.',
+    'Diet: likely opportunistic omnivore/scavenger based on the family and aquarium group guidance. Species-specific diet trials were not located; offer varied sinking foods and remove leftovers.',
+    'Compatibility: treat as predatory and potentially capable of catching small fish, shrimp and snails. Do not assume it is community-safe because the group page lists it as an aquarium crab.',
+    'Breeding: sex-specific reproductive biology and captive breeding schedule were not established in the sources reviewed.',
+    'This record is a research candidate, not a claim that a universal tank volume or complete captive care protocol is known.'
+  ],
+  profile: {
+    identification: 'Large, patterned freshwater crab commonly called the Panther Crab. It should be identified separately from other Parathelphusa species.',
+    origin: 'Lake Matano, South Sulawesi, Indonesia.',
+    habitat: 'Freshwater lake habitat in the Lake Matano system; fully aquatic.',
+    aquariumRequirements: 'A warm, stable, hard-water freshwater aquarium with secure rockwork, caves and a tight lid. Treat as a specialist species tank until compatibility is better documented.',
+    substrate: 'Sand or smooth gravel with stable rocks and caves; ensure hardscape cannot collapse when the crab digs or climbs.',
+    filtration: 'Efficient biological filtration and stable, clean water.',
+    lighting: 'Normal aquarium lighting with shaded caves and retreats.',
+    waterParameters: 'Provisional aquarium guide: pH 7.5–8.5. GH, KH and TDS are not independently established.',
+    temperature: '24–29°C provisional aquarium range from Tropical Fish & Aquariums.',
+    feeding: 'Treat as an opportunistic omnivore. Offer varied sinking foods and suitable vegetable and animal matter in controlled portions; remove leftovers and monitor actual intake.',
+    suitableTankmates: 'A species-focused setup is safest. Any tankmate would need to be too large or robust to be captured and should share the same water conditions.',
+    incompatibleSpecies: 'Avoid small fish, dwarf shrimp, snails and other slow or vulnerable invertebrates that may be caught and eaten.',
+    commonProblems: 'Predation on tankmates; escape; unstable water; injury from unstable hardscape; uncertain species-specific feeding and breeding requirements.',
+    communitySuitability: { verdict: 'No', reason: 'Predatory behaviour and limited species-specific compatibility evidence make a community aquarium an unsafe default recommendation.' },
+    reproduction: {
+      breedingConditions: 'Captive breeding requirements are not established. Avoid promising successful reproduction from general crab-care guidance.',
+      eggsOrYoung: 'Species-specific clutch size, incubation and larval development in aquaria remain unresolved.',
+      parentalCare: 'Not established from the sources reviewed.'
+    },
+    southAfricaStatus: '',
+    researchStatus: 'Taxonomy, endemic freshwater habitat and field size evidence located. Aquarium water and care details remain provisional; species-specific feeding, breeding and tank-size data are incomplete.'
+  },
+  researchUpdateBatch: 108,
+  reviewedOn: '2027-01-01',
+  status: 'Research candidate — not verified for stocking advice'
+},
+{
+  id: 'ptychognathus-pom-pom-trade',
+  commonName: 'Pom Pom Crab',
+  scientificName: 'Ptychognathus cf. barbatus (aquarium-trade identification provisional)',
+  category: 'Crustaceans',
+  subcategory: 'Brackish-water crabs',
+  waterTypes: ['Brackish'],
+  primaryWaterType: 'Brackish',
+  aliases: ['Freshwater Pom Pom Crab', 'Pom-Pom Crab'],
+  summary: 'A small, fully aquatic crab sold as the Pom Pom Crab. Aquarium-trade animals have historically been labelled Ptychognathus barbatus, but recent taxonomic work shows that this name has been applied to multiple similar species.',
+  caution: 'Species identity and optimal long-term salinity are unresolved. The trade name “Freshwater Pom Pom Crab” does not establish that every population thrives permanently in freshwater; this record is conservatively assigned to Brackish Water pending specimen-level identification.',
+  sourceUrl: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC12238988/',
+  references: [
+    'Tropical Fish & Aquariums — Crabs & Crayfish: https://tropicalfishandaquariums.com/crabs-crayfish/',
+    'ZooKeys 1243 (2025) — A new species of Ptychognathus previously identified as P. barbatus: https://pmc.ncbi.nlm.nih.gov/articles/PMC12238988/',
+    'Aquatic Arts — Pom Pom Crab: https://aquaticarts.com/products/pom-pom-crab',
+    'Aqua Imports — Freshwater Pom Pom Crab: https://www.aqua-imports.com/product/freshwater-pom-pom-crab/'
+  ],
+  researchNotes: [
+    'Identity: aquarium-trade Pom Pom Crabs have traditionally been sold as Ptychognathus barbatus. A 2025 taxonomic paper found that some East and Southeast Asian specimens historically identified as P. barbatus represent a newly described species. Use Ptychognathus cf. barbatus for trade animals unless exact identity is confirmed.',
+    'Habitat and water type: Ptychognathus species are associated with estuaries, coastal streams and freshwater-influenced brackish environments; freshwater occurrences are also reported. Some aquarium suppliers maintain trade animals fully submerged in freshwater, while another specialist source recommends low-end brackish water as the conservative long-term choice. Evidence conflicts.',
+    'Water-category decision: assigned to Brackish Water only, as the conservative default based on genus-level estuarine ecology and the specialist recommendation. Do not duplicate the same trade form under Freshwater.',
+    'Aquarium: fully aquatic; it does not require a land area. Provide a tight lid, submerged cover, rocks, wood and surfaces to forage on. It may climb and escape.',
+    'Size: trade references commonly give about 1–2.5 cm across the shell, but exact maximum size depends on the actual species.',
+    'Diet: omnivorous scavenger and particulate feeder; collects fine food particles with setae on its claws, grazes algae and detritus, and accepts small sinking foods.',
+    'Compatibility: may prey on tiny shrimp, very small snails and small bottom-dwelling fish. Do not assume it is shrimp-safe in every setup.',
+    'Breeding: aquarium reproduction is not established. Trade sources suggest a larval stage may require brackish conditions, but no repeatable captive breeding protocol was verified.',
+    'Do not publish species-specific care or breeding claims under the definitive name P. barbatus until the aquarium-trade population has been taxonomically resolved.'
+  ],
+  profile: {
+    identification: 'Small crab with conspicuous hair-like tufts on the claws, sold under the Pom Pom Crab trade name. Aquarium specimens may represent more than one Ptychognathus species.',
+    origin: 'Aquarium trade stock is reported from Taiwan and other Indo-Pacific localities; exact origin depends on the supplier and population.',
+    habitat: 'Ptychognathus species are associated with shallow coastal streams, estuaries and freshwater-influenced brackish habitats. Freshwater occurrence is also reported.',
+    aquariumRequirements: 'Fully aquatic aquarium with a tight lid, rocks, wood and submerged surfaces for foraging. Assigned to a low-end brackish setup as a conservative default pending better population-level evidence; freshwater maintenance is reported by some aquarists but should not be assumed optimal for all stock.',
+    substrate: 'Sand or smooth gravel with rocks, wood and crevices.',
+    filtration: 'Stable, mature filtration and good oxygenation. Avoid strong exposed intakes and secure the lid.',
+    lighting: 'Normal aquarium lighting with shaded retreats.',
+    waterParameters: 'Exact salinity requirement is unresolved. Low-end brackish water is the conservative provisional category; pH and hardness should be matched to the verified population rather than copied from a generic trade label.',
+    temperature: 'About 22–27°C is reported by the group website and trade references; confirm for identified stock.',
+    feeding: 'Omnivorous particulate feeder and scavenger. Offer fine sinking foods, biofilm and algae; use small portions and remove uneaten food.',
+    suitableTankmates: 'Robust, similarly sized brackish-compatible invertebrates and fish that will not prey on the crab or be captured by it. A species-focused setup is safest.',
+    incompatibleSpecies: 'Avoid tiny shrimp, very small snails, small bottom-dwelling fish and aggressive predators.',
+    commonProblems: 'Trade-name misidentification; uncertain salinity requirements; escape; predation on small tankmates; starvation where fine foods and biofilm are unavailable.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Fully aquatic but its identity, salinity preference and compatibility vary by trade population. Use a conservative setup and avoid vulnerable tankmates.' },
+    reproduction: {
+      breedingConditions: 'Captive breeding has not been established. Brackish larval development is suspected for some populations but remains unverified.',
+      eggsOrYoung: 'Exact egg and larval development depend on the species represented by the trade stock; no reliable aquarium protocol is available.',
+      parentalCare: 'No species-specific parental-care protocol was established.'
+    },
+    southAfricaStatus: '',
+    researchStatus: 'Added as a provisional trade-form record. The 2025 taxonomic revision undermines unqualified use of P. barbatus, and freshwater versus low-brackish husbandry remains disputed.'
+  },
+  researchUpdateBatch: 108,
+  reviewedOn: '2027-01-01',
+  status: 'Research candidate — not verified for stocking advice'
+}
+
 ];
 
 export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATALOGUE_RESEARCH_CANDIDATES_BASE.map<CatalogueResearchCandidate>(candidate => ({
