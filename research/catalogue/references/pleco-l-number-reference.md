@@ -524,6 +524,10 @@ A further scan found 32 active pleco records whose public labels were only an L-
 | L-number | Public catalogue name | Evidence / qualification |
 |---|---|---|
 | L033 | White-spotted Delta-tail Catfish | Translation of L-Welse's *Weißflecken-Deltaschwanzwels*. |
+| L052 | Atabapo Butterfly Pleco | Rio Atabapo/Orinoco locality form of *Dekeyseria picta*; use locality name. |
+| L154 | Orinoco Sailfin Pleco | *Pterygoplichthys multiradiatus*; Welsfans and Aquarist Atlas list Orinoco Sailfin Catfish/Pleco. |
+| L168 | Rio Negro Butterfly Pleco | Rio Negro locality form of *Dekeyseria picta*; historical name *D. brachyura* is synonymised under *D. picta*. |
+| L197 / L269 | Pineapple Pleco | Specialist hobby source uses Pineapple Pleco for both; L197 remains provisional Ancistrini sp., L269 is described as *Spectracanthicus immaculatus*. Do not merge until their relationship is established. |
 | L054 / L055 / L057 | Araguari Hypostomus / Araguari Peckoltia / Araguari Baryancistrus | Separate genera and records from the Rio Araguari; locality-based working names. |
 | L060 | Filament Pleco | Translation of L-Welse's *Filament-Schilderwels*; specialist profile identifies *Hypostomus nematopterus*. |
 | L061 | Pantanari Peckoltia | Rio Pantanari locality; working name. |
@@ -570,4 +574,10 @@ A further scan found 32 active pleco records whose public labels were only an L-
 - Welsfans — L337 *Lasiancistrus*: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=428
 - Welsfans — L179 *Pseudacanthicus*: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=269
 - AquaInfo — L358 *Peckoltia* sp. from Rio Jamanxim: https://aquainfo.nl/en/l-numbers-and-lda-numbers-the-explanation/
+- Seriously Fish — *Dekeyseria picta* including L052 and L168, 2026 revision: https://www.seriouslyfish.com/species/dekeyseria-picta/
+- ScotCat — 2018 redescription and synonymy of *Dekeyseria brachyura* under *D. picta*: https://www.scotcat.com/loricariidae/dekeyseria_picta.htm
+- Welsfans — *Pterygoplichthys multiradiatus* L154 / Orinoco Sailfin Catfish: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=241
+- Aquarist Atlas — Orinoco Sailfin Catfish L154: https://www.aquaristatlas.com/plecos/pterygoplichthys-multiradiatus/
+- Catfish Codex — Pineapple Pleco common name and L197/L269 comparison: https://catfishcodex.com/page-one/spectracanthicus/spectracanthicus-immaculatus-l269/
+- ScotCat — *Spectracanthicus immaculatus* L269: https://www.scotcat.com/loricariidae/spectracanthicus_immaculatus.htm
 - ScotCat — L079 *Pseudacanthicus*: https://www.scotcat.com/loricariidae/pseudacanthicus_sp_l79.htm
