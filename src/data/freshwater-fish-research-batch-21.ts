@@ -123,8 +123,8 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_21: Record<string, FishResearchProfi
     "id": "pangio-kuhlii",
     "status": "research-incomplete",
     "reviewedOn": "2027-01-01",
-    "identification": "Kuhli Loach — Pangio kuhlii (Valenciennes, 1846); aquarium trade stock may include other similar Pangio species.",
-    "adultSizeAndFootprint": "8–10 cm; TFA recommends 20 US gallons for six, with a longer footprint and fine sand.",
+    "identification": "True Kuhli Loach — Pangio kuhlii (Valenciennes, 1846); true P. kuhlii is distinct from the commonly traded P. semicincta.",
+    "adultSizeAndFootprint": "8–10 cm; TFA recommends 20 US gallons for six, with a longer footprint and fine sand. This is the true P. kuhlii identity, not the common aquarium Pangio trade form already listed in AA as P. semicincta.",
     "originAndHabitat": "Southeast Asian blackwater and forest streams, including the Sunda region; leaf litter, soft substrate and submerged roots.",
     "waterAndStability": "Freshwater. TFA gives 24–28°C, pH 5.5–7.0, GH 1–8 dGH and KH 0–4 dKH. Maintain soft, acidic to neutral water and stable conditions.",
     "flowOxygenSubstrate": "Fine sand, leaf litter, driftwood, dense plants and many narrow hiding places. Use a mature sponge-protected filter and secure lid; they can escape through small gaps.",
@@ -139,7 +139,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_21: Record<string, FishResearchProfi
     "southAfricaLegal": "",
     "sources": [
       {
-        "label": "TFA Kuhli Loach",
+        "label": "TFA True Kuhli Loach",
         "url": "https://tropicalfishandaquariums.com/loaches/kuhli-loach/"
       },
       {
@@ -151,7 +151,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_21: Record<string, FishResearchProfi
       {
         "section": "Tropical Fish & Aquariums — Loach group comparison",
         "notes": [
-          "TFA recommends six or more and fine sand with leaf litter and multiple hiding places.",
+          "TFA recommends six or more and fine sand with leaf litter and multiple hiding places. Seriously Fish notes that most aquarium fish sold as Kuhli Loaches are P. semicincta or unidentified relatives; true P. kuhlii is likely rarely seen in the trade.",
           "Pangio trade identity is often mixed among similar species; do not assume every striped kuhli is P. kuhlii without diagnostic confirmation."
         ]
       }
