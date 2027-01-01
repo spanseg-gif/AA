@@ -2304,7 +2304,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = ([
     researchNotes: ['The 2014 taxonomic revision describes Caridina mariae from southern China and Hong Kong within the C. serrata species group and distinguishes it from C. serrata.',
       'South African local-trade evidence: McMerwe identifies Orange Eye Red Tiger Shrimp as Caridina mariae; FishHub identifies Aura Blue Tiger as C. mariae var. Aura Blue; Saturn Shrimp lists Orange Eye Red Tiger and Orange Eye Blonde Tiger forms.',
       'Fishipedia uses separate Tiger, Blue Tiger, Super Tiger, Black Tiger and Royal Tiger OE pages for Caridina mariae. These are trade or selection forms, not separate species entries.', 'Tiger shrimp are not simply another colour grade of Crystal Red/Crystal Black; retain as a separate species-level candidate.', 'Trade labels can be outdated or applied loosely; species identity must be confirmed for individual stock.'],
-    reviewedOn: '2026-12-31', batch: 100, status: 'Research candidate — not verified for stocking advice'
+    reviewedOn: '2027-01-01', batch: 100, status: 'Research candidate — not verified for stocking advice'
   },
   {
     id: 'caridina-tangerine-tiger',
