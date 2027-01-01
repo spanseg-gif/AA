@@ -418,7 +418,7 @@ A record with a URL is not automatically visually verified, identity-confirmed o
 - [ ] **Peru Orange Lyretail Panaque** — `pleco-l329` — Panaque sp.
 - [ ] **Peruvian Hypostomus (L231)** — `pleco-l231` — Hypostomus sp.
 - [ ] **Peruvian Panaque (LDA29)** — `pleco-lda29` — Panaque sp.
-- [ ] **Pineapple Pleco** — `pleco-l152` — Pseudorinelepis sp.
+- [ ] **Orinoco Pinecone Pleco (L152)** — `pleco-l152` — Pseudorinelepis sp.
 - [ ] **Pirareta Bristlenose** — `pleco-lda53` — Ancistrus pirareta
 - [ ] **Plecostomoides Hypostomus** — `pleco-lda38` — Hypostomus plecostomoides
 - [ ] **Polka-dot Cactus Pleco** — `pleco-l097` — Pseudacanthicus sp.
