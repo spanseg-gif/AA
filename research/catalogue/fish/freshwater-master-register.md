@@ -98,6 +98,13 @@ These are candidate names to investigate. Scientific names are provisional ident
 - Chili rasbora — *Boraras brigittae*
 - Phoenix rasbora — *Boraras merah*
 - Kubotai / neon green rasbora — *Microdevario kubotai*
+- Hengeli rasbora — *Trigonostigma hengeli*
+- Strawberry rasbora — *Boraras naevus*
+- Exclamation point rasbora — *Boraras urophthalmoides*
+- Red-line rasbora — *Trigonopoma pauciperforatum*
+- Red-tail rasbora — *Rasbora borapetensis*
+- Brilliant rasbora — *Rasbora einthovenii*
+- Clown rasbora — *Rasbora kalochroma*
 - Scissortail rasbora — *Rasbora trilineata*
 - Galaxy rasbora / celestial pearl danio — *Danio margaritatus*
 
@@ -105,6 +112,10 @@ These are candidate names to investigate. Scientific names are provisional ident
 - Zebra danio — *Danio rerio* (existing preview)
 - Leopard danio — *Danio rerio* colour/pattern form; not a separate species without evidence
 - Pearl danio — *Danio albolineatus*
+- Giant danio — *Devario malabaricus* (commercial Giant Danio; older literature often mislabels it as D. aequipinnatus)
+- Striped Devario — *Devario aequipinnatus* (keep separate from D. malabaricus)
+- Kyathit danio — *Danio kyathit*
+- Fireline danio — *Devario sondhii*
 - Gold / long-fin danio — *Danio rerio* morph; record as variant
 - Cherry barb — *Puntius titteya* (existing preview; verify current taxonomy)
 - Tiger barb — *Puntigrus tetrazona*
@@ -113,6 +124,9 @@ These are candidate names to investigate. Scientific names are provisional ident
 - Rosy barb — *Pethia conchonius*
 - Denison barb — *Sahyadria denisonii*
 - Checker barb — *Oliotius oligolepis*
+
+### Minnows
+- Rosy red minnow — *Pimephales promelas* (pink-orange captive colour strain of the fathead minnow)
 
 ### Gouramis and other labyrinth fish
 - Betta / Siamese fighting fish — *Betta splendens* (existing preview)
