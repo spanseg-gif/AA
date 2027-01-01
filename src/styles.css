@@ -1678,3 +1678,49 @@ figure.fish-additional-photo-tile { cursor: default; }
     line-height:1.4;
   }
 }
+
+
+/* My Aquarium: prevent the compatibility-check action from being clipped or shifted on phones. */
+.add-inhabitant-check{
+  width:100%;
+  min-width:0;
+  box-sizing:border-box;
+}
+.add-inhabitant-check > button.secondary-button{
+  display:flex !important;
+  position:static !important;
+  float:none !important;
+  justify-self:stretch;
+  align-self:stretch;
+  width:100% !important;
+  min-width:0 !important;
+  max-width:100% !important;
+  margin:0 !important;
+  padding:13px 14px !important;
+  box-sizing:border-box !important;
+  align-items:center;
+  justify-content:center;
+  gap:9px;
+  white-space:normal !important;
+  overflow:visible !important;
+  text-overflow:clip !important;
+  text-align:center;
+  line-height:1.35;
+}
+.add-inhabitant-check > button.secondary-button > span{
+  display:block;
+  flex:0 1 auto;
+  min-width:0;
+  max-width:100%;
+  white-space:normal !important;
+  overflow:visible !important;
+  text-overflow:clip !important;
+  overflow-wrap:break-word;
+  word-break:normal;
+  text-align:center;
+}
+.add-inhabitant-check > button.secondary-button > svg{flex:0 0 auto;}
+@media(max-width:640px){
+  .add-inhabitant-check{display:flex !important;flex-direction:column !important;align-items:stretch !important;}
+  .add-inhabitant-check > button.secondary-button{flex:0 0 auto !important;min-height:48px;}
+}
