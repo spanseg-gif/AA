@@ -171,8 +171,7 @@ A record with a URL is not automatically visually verified, identity-confirmed o
 - [ ] **Columbia Brown Lasiancistrus** — `pleco-l312` — Lasiancistrus caucanus
 - [ ] **Copper Pleco** — `pleco-l198` — Ancistrini sp.
 - [ ] **Cotton-spotted Pleco** — `pleco-l068` — Baryancistrus sp.
-- [ ] **Cuiabá Hypostomus (L224)** — `pleco-l224` — Hypostomus sp.
-- [ ] **Cuiabá Hypostomus (L388)** — `pleco-l388` — Hypostomus sp.
+- [ ] **Cuiabá Hypostomus (L224 / L388)** — `pleco-l224` — Hypostomus latirostris
 - [ ] **Cuiabá Hypostomus (L389)** — `pleco-l389` — Hypostomus sp.
 - [ ] **Cumina Pseudancistrus** — `pleco-l251` — Pseudancistrus sp.
 - [ ] **Curuá Cactus Pleco** — `pleco-l520` — Pseudacanthicus sp.
