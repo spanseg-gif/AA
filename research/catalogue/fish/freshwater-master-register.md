@@ -177,10 +177,17 @@ These are candidate names to investigate. Scientific names are provisional ident
 - Upside-down catfish — *Synodontis nigriventris*
 
 ### Rainbowfish and killifish
+- TF&A comparison also includes Red Neon Blue-eye, Paskai, Yellow, Madagascar, Millennium and Red Rainbowfish; these remain held out following conservation review. The Iranian Red guide lacks a sufficiently clear species identity, and the generic Pseudomugil row is not a species record.
 - Boesemani rainbowfish — *Melanotaenia boesemani*
 - Turquoise rainbowfish — *Melanotaenia lacustris*
 - Threadfin rainbowfish — *Iriatherina werneri*
-- Celebes rainbowfish — *Marosatherina ladigesi*
+- Forktail blue-eye — *Pseudomugil furcatus*
+- Kamaka rainbowfish — *Melanotaenia kamaka*
+- Australian / Murray River rainbowfish — *Melanotaenia fluviatilis*
+- Emerald / Eastern rainbowfish — *Melanotaenia splendida* (former *M. splendida inornata* remains within this species)
+- Banded rainbowfish — *Melanotaenia trifasciata* (locality forms must remain distinct where known)
+- Parkinsoni rainbowfish — *Melanotaenia parkinsoni*
+- Celebes rainbowfish — *Marosatherina ladigesi* (held out after conservation review)
 - Clown killifish — *Epiplatys annulatus*
 - Gardner's killifish — *Fundulopanchax gardneri*
 - Golden wonder killifish — *Aplocheilus lineatus*
