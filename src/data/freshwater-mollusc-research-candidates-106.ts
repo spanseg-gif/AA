@@ -1,0 +1,39 @@
+import type { CatalogueResearchCandidate } from './catalogue-research';
+
+/**
+ * South African freshwater mollusc intake, batch 106.
+ * Batik Nerite is a local trade lead; the seller's taxon name is reconciled to the current accepted combination.
+ */
+export const FRESHWATER_MOLLUSC_RESEARCH_CANDIDATES_106: CatalogueResearchCandidate[] = [
+  {
+    id: 'vittina-variegata',
+    commonName: 'Batik Nerite Snail',
+    scientificName: 'Vittina variegata (Lesson, 1831) — aquarium trade identity provisional',
+    category: 'Snails and molluscs',
+    subcategory: 'Nerite-type snails',
+    waterTypes: ['Freshwater'],
+    aliases: ['Batik Racing Nerite', 'Batik Snail', 'Tattoo Racing Nerite', 'Neritina variegata'],
+    summary: 'A patterned Indo-Pacific nerite snail sold under the Batik or Tattoo trade names. A South African retailer identifies its Batik Racing Nerite as Neritina variegata; the accepted current combination is Vittina variegata.',
+    caution: 'Keep the record at the named species level with a trade-identity caveat: “Batik” is also used as a variable trade description for patterned nerites. Adult snails are kept in freshwater, but their planktonic larvae require a brackish-to-marine developmental phase, so successful reproduction should not be expected in an ordinary freshwater aquarium. Nerites need a reliable supply of natural algae/biofilm and supplemental food if grazing is insufficient. Avoid snail-eating tankmates.',
+    sourceUrl: 'https://www.heldereef.co.za/freshwater-livestock/shrimp/batik-racing-nerite-snail/',
+    batch: 106,
+    reviewedOn: '2027-01-01',
+    status: 'Research candidate — not verified for stocking advice',
+    references: [
+      'https://www.heldereef.co.za/freshwater-livestock/shrimp/batik-racing-nerite-snail/',
+      'https://www.marinespecies.org/aphia.php?p=taxlist&tName=Neritina+variegata',
+      'https://science.mnhn.fr/taxon/species/neritina/variegata',
+      'https://www.liveaquaria.com/products/batik-snail',
+      'https://ornamentalfish.org/what-we-do/advice-information/care-sheets/caresheets-tropical-freshwater-invertebrates/how-to-look-after-freshwater-shrimp-and-snails/'
+    ],
+    researchNotes: [
+      'South African trade evidence: HeldeReef Aquatics lists Batik Racing Nerite under Freshwater Livestock, with a displayed price of R45 and an out-of-stock status at the time checked. The product description explicitly gives Neritina variegata and describes the Batik/Tattoo Racing Nerite. This is a local trade record, not confirmation of current availability.',
+      'WoRMS resolves Neritina (Vittina) variegata and Neritina variegata to Vittina variegata (Lesson, 1831). Retain Neritina variegata as a searchable historical combination, not a second record.',
+      'The Muséum national d’Histoire naturelle taxon record independently recognises Neritina variegata Lesson, 1831 as a described species. The current accepted combination used here follows WoRMS.',
+      'LiveAquaria also sells a Batik Snail under Neritina variegata and gives freshwater aquarium use. Its husbandry values are a secondary trade source, not a South African care consensus.',
+      'HeldeReef describes adults from lower river reaches, separate sexes, egg capsules on hard surfaces and free-swimming larvae that are carried toward the sea before juveniles return to rivers. This supports freshwater adult placement while explaining why the species does not reproduce successfully in ordinary freshwater.',
+      'OATA advises that freshwater shrimp and snails need established aquaria and that invertebrates are sensitive to copper. Apply this as general nerite safety guidance, not as a substitute for a species-specific profile.',
+      'No complete species-level care profile, exact local supplier provenance, current stock confirmation or reusable image rights were established in this batch. Keep the candidate research-only.'
+    ]
+  }
+];
