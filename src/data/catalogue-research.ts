@@ -5629,12 +5629,12 @@ const TFA_INVERTEBRATE_CROSSCHECKS: Record<string, { url: string; notes: string[
     'Fiddler crab larvae are planktonic and require marine conditions; do not promise simple home breeding.'
   ]},
   'clibanarius-tricolor': { url: 'https://tropicalfishandaquariums.com/crabs-crayfish/', notes: [
-    'TFA gives 24–27°C and pH 8.1–8.4 and identifies this as a marine reef hermit only. Provide spare empty shells of suitable sizes and stable marine salinity.,'
+    'TFA gives 24–27°C and pH 8.1–8.4 and identifies this as a marine reef hermit only. Provide spare empty shells of suitable sizes and stable marine salinity.',
   
       "TF&A confirms Blue Leg Hermit Crab as a small scavenging hermit. Provide spare empty shells in several sizes, a mature algae/biofilm supply and stable full-strength seawater; it may attack snails for shells if suitable shells are unavailable.",
     ]},
   'mithraculus-sculptus': { url: 'https://tropicalfishandaquariums.com/crabs-crayfish/', notes: [
-    'TFA gives 24–27°C and pH 8.1–8.4 and notes bubble-algae grazing. Keep marine-only placement; it may become opportunistic and pick at corals or small invertebrates when food is scarce.,'
+    'TFA gives 24–27°C and pH 8.1–8.4 and notes bubble-algae grazing. Keep marine-only placement; it may become opportunistic and pick at corals or small invertebrates when food is scarce.',
   
       "TF&A confirms Emerald Crab as an algae-grazing crab, but it is opportunistic and may take coral polyps or small invertebrates if hungry. Do not treat it as guaranteed bubble-algae control; provide varied foods and monitor reef compatibility.",
     ]},
