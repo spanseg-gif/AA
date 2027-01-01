@@ -3369,6 +3369,37 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATAL
     status: 'Research candidate — not verified for stocking advice'
   },
   {
+    id: 'za-marine-pictocolumbella-ocellata',
+    commonName: 'Lightning Dove Snail',
+    scientificName: 'Pictocolumbella ocellata',
+    category: 'Snails and molluscs',
+    subcategory: 'Reef-associated snails',
+    waterTypes: ['Marine'],
+    aliases: ['Lightning dove-shell', 'Dove snail', 'Pictocollumbella ocellata'],
+    summary: 'A small Indo-Pacific marine dove shell reported from South African waters. Aquarium references describe grazing on film algae, diatoms and algal detritus on rock, glass and other hard surfaces.',
+    caution: 'Research-only candidate; not yet a completed stocking profile. Reported shell length is about 13–22 mm. Keep only in a mature marine aquarium with a suitable supply of natural biofilm and algae; do not assume it will control nuisance algae or cyanobacteria. Retailer care figures and reef-safe labels are not treated as universal guarantees. No fixed minimum tank size, feeding frequency or stocking ratio is assigned.',
+    sourceUrl: 'https://www.cmar.csiro.au/data/caab/taxon_report.cfm?caab_code=24203049',
+    batch: 98,
+    references: [
+      'https://www.cmar.csiro.au/data/caab/taxon_report.cfm?caab_code=24203049',
+      'https://marinebiodiversity.org.bd/species/pictocolumbella-ocellata/',
+      'https://www.conchology.be/?family=COLUMBELLIDAE+PYRENINAE&fullspecies=Pictocolumbella+ocellata&shellID=199&t=263',
+      'https://www.singapore.biodiversity.online/mollusca-gastropoda-neogastropoda-columbellidae-pictocolumbella-ocellata',
+      'https://www.liveaquaria.com/products/dove-snail',
+      'https://www.liverocknreef.com/catalog/snails-and-conchs/lightning-dove-snail-pictocolumbella-ocellata-11433.html',
+      'https://www.sealifebase.se/identification/SpeciesList.php?genus=Pictocolumbella'
+    ],
+    researchNotes: [
+      'CSIRO CAAB recognises Pictocolumbella ocellata (Link, 1807) as an accepted species in Columbellidae and records Pyrene ocellata as a synonym. The Bangladesh Marine Biodiversity Portal also identifies the accepted name and records a marine habitat. Singapore Biodiversity records a broad Indo-West Pacific distribution that includes South Africa.',
+      'Hardy’s Internet Guide reports a shell size of approximately 13–22 mm. SeaLifeBase gives a maximum length around 1.5 cm, so retain the larger 22 mm upper report as a cautious range rather than treating one source as definitive.',
+      'LiveAquaria and Live Rock n Reef describe aquarium specimens grazing film algae, diatoms, hair algae and algal detritus. These are retailer observations; no controlled species-specific feeding trial or reliable feeding frequency was established.',
+      'Retailers describe the species as peaceful and reef compatible, but these labels are not elevated to a universal compatibility guarantee. No species-specific minimum aquarium volume, stocking ratio or reliable captive-breeding protocol is assigned.',
+      'No exact-name or alias collision was found in the current AA catalogue research source before insertion. The common name and accepted scientific name are stored as one canonical species record; spelling variation Pictocollumbella is retained only as a searchable trade spelling.'
+    ],
+    reviewedOn: '2027-01-01',
+    status: 'Research candidate — not verified for stocking advice'
+  },
+  {
     id: 'za-marine-cerithium-egenum',
     commonName: 'Needle Snail',
     scientificName: 'Cerithium egenum',
