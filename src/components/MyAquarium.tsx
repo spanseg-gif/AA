@@ -125,32 +125,9 @@ export default function MyAquarium({onTanksChange,onSelectTank}:Props){
  </div>;
 }
 function Inhabitants({tank,onSave}:{tank:TankRecord;onSave:(p:Partial<TankRecord>)=>void}){
- const [catalogueId,setCatalogueId]=useState(''),[query,setQuery]=useState(''),[qty,setQty]=useState('1'),[isAdding,setIsAdding]=useState(false),list=tank.fish||[];
- const options=AQUARIUM_CATALOG.filter(record=>(record.kind==='species'||record.kind==='research-candidate')&&record.status!=='legal-review').filter((record,index,all)=>all.findIndex(item=>item.id===record.id)===index).sort((a,b)=>String(a.commonName||a.scientificName||a.id).localeCompare(String(b.commonName||b.scientificName||b.id)));
- const normalise=(value:string)=>value.toLocaleLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim();
- const needle=normalise(query);
- const results=needle?options.filter(record=>[record.commonName||'',record.scientificName||'',...(record.aliases||[])].some(value=>normalise(value).includes(needle))).slice(0,30):[];
- const selected=options.find(record=>record.id===catalogueId);
- const groupFor=(record:typeof options[number])=>record.mainCategory==='Fish'?'Fish':record.mainCategory==='Snails and molluscs'?'Snail / mollusc':record.mainCategory==='Crustaceans'?'Shrimp / crustacean':record.mainCategory;
- const choose=(record:typeof options[number])=>{setCatalogueId(record.id);setQuery(record.commonName||record.scientificName||record.id);};
- const add=()=>{if(!selected)return;const amount=Math.max(1,Number(qty)||1);const existing=list.find(item=>item.catalogueId===selected.id);const next=existing?list.map(item=>item.id===existing.id?{...item,quantity:item.quantity+amount}:item):[...list,{id:uid(),catalogueId:selected.id,name:selected.commonName||selected.scientificName||selected.id,scientificName:selected.scientificName,group:groupFor(selected),catalogueStatus:selected.status,quantity:amount}];onSave({fish:next});setCatalogueId('');setQuery('');setQty('1');setIsAdding(false);};
+ const list=tank.fish||[];
  return <div className="inhabitant-editor">
-  <button type="button" className="primary-button add-record-toggle" onClick={()=>setIsAdding(value=>!value)}><Plus size={14}/>{isAdding?'Cancel':'Add inhabitant'}</button>
-  {isAdding&&<><div className="tank-form inhabitant-search-form">
-   <label htmlFor={`inhabitant-search-${tank.id}`}>Find an inhabitant
-    <input id={`inhabitant-search-${tank.id}`} type="search" value={query} onChange={event=>{setQuery(event.target.value);setCatalogueId('');}} placeholder="Type a common or scientific name…" autoComplete="off"/>
-   </label>
-   <label>Quantity<input type="number" min="1" value={qty} onChange={event=>setQty(event.target.value)}/></label>
-   <button type="button" className="primary-button" disabled={!selected} onClick={add}><Plus size={14}/> Add selected inhabitant</button>
-  </div>
-  {query.trim()&&<div className="inhabitant-search-results" role="listbox" aria-label="Matching aquarium organisms">
-   {results.length?results.map(record=><button type="button" className={catalogueId===record.id?'inhabitant-search-result selected':'inhabitant-search-result'} key={record.id} onClick={()=>choose(record)} role="option" aria-selected={catalogueId===record.id}>
-    <span><strong>{record.commonName||record.scientificName||record.id}</strong>{record.scientificName&&record.commonName&&<small>{record.scientificName}</small>}</span><small>{record.status==='research-candidate'?'Research candidate':'Catalogue preview'}</small>
-   </button>):<p className="inhabitant-no-results">No matching catalogue entries. Try a scientific name or known synonym.</p>}
-  </div>}
-  {selected&&<p className="tank-learning-intro selected-organism-note"><strong>{selected.commonName||selected.scientificName||selected.id}</strong> selected. Research status and compatibility still need to be considered.</p>}</>}
-  {list.length===0&&<p className="tank-learning-intro">No inhabitants recorded yet.</p>}
-  {list.map(f=><div className="inhabitant-row" key={f.id}><span><strong>{f.quantity} × {f.name}</strong><small>{f.group||'Fish'}{f.catalogueStatus==='research-candidate'?' · Research candidate':''}</small></span><button type="button" className="text-button danger-text" onClick={()=>{if(confirm('Remove '+f.name+' from this tank record?'))onSave({fish:list.filter(x=>x.id!==f.id)});}}><Trash2 size={13}/> Remove</button></div>)}
+  {list.length===0?<p className="tank-learning-intro">No inhabitants recorded yet. To consider a new fish or other animal, open Tools below and check it against this tank before adding it.</p>:list.map(f=><div className="inhabitant-row" key={f.id}><span><strong>{f.quantity} × {f.name}</strong><small>{f.group||'Fish'}{f.catalogueStatus==='research-candidate'?' · Research candidate':''}</small></span><button type="button" className="text-button danger-text" onClick={()=>{if(confirm('Remove '+f.name+' from this tank record?'))onSave({fish:list.filter(x=>x.id!==f.id)});}}><Trash2 size={13}/> Remove</button></div>)}
  </div>;
 }
 function ProposedInhabitantCheck({tank,onSave}:{tank:TankRecord;onSave:(p:Partial<TankRecord>)=>void}){
