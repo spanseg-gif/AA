@@ -2354,9 +2354,9 @@ Batch 91 contains 15 unique Freshwater-only fish: Glowlight Danio, Three-spot Go
 ## 2027-01-01 — Tropical Fish & Aquariums barb comparison batch 02
 
 - Compared the TF&A barb-family guide and species sheets against the current AA fish inventory.
-- Added nine missing freshwater species: Arulius Barb (*Dawkinsia arulius*), Tambraparnie Barb (*D. tambraparniei*), Black Ruby Barb (*Pethia nigrofasciata*), Denison Barb (*Dawkinsia denisonii*), Gold Barb (*Barbodes semifasciolatus*), Silver Barb (*Barbonymus gonionotus*), Tinfoil Barb (*B. schwanenfeldii*), Snakeskin Barb (*Desmopuntius rhomboocellatus*) and Spanner Barb (*Striuntius lateristriga*).
+- Added seven missing freshwater species: Arulius Barb (*Dawkinsia arulius*), Tambraparnie Barb (*D. tambraparniei*), Gold Barb (*Barbodes semifasciolatus*), Silver Barb (*Barbonymus gonionotus*), Tinfoil Barb (*B. schwanenfeldii*), Snakeskin Barb (*Desmopuntius rhomboocellatus*) and Spanner Barb (*Striuntius lateristriga*). Black Ruby Barb and Denison Barb remain held out under AA's earlier conservation review.
 - Enriched the existing Checkered Barb and Rosy Barb research profiles with TF&A and specialist-source comparisons.
-- Applied TF&A's group-level feeding, shoaling, breeding, compatibility and setup findings to the 17 distinct barb species in the comparison already represented in AA.
+- Applied TF&A's group-level feeding, shoaling, breeding, compatibility and setup findings to the 15 distinct active barb species in the comparison.
 - Kept Green Tiger Barb as a colour form of the existing Tiger Barb entry. Kept true *Dawkinsia arulius* separate from *D. tambraparniei*, which is often traded under the same “Arulius Barb” name. Kept Denison and Spanner taxonomy aligned to the current specialist placements while retaining TF&A's alternative combinations as synonyms/references.
 - Used conservative adult aquarium footprints for the large Silver and Tinfoil Barbs; do not treat small juvenile trade sizes or volume-only estimates as adequate adult guidance.
 - Full comparison notes: `research/catalogue/fish/TFA_BARBS_CROSSCHECK_2027-01-01.md`.
