@@ -57,8 +57,6 @@ jobs:
 
   deploy:
     name: Publish to GitHub Pages
-    # TEMPORARY HARD STOP: keep Pages publishing disabled until the build/export failures are cleared and explicitly re-enabled.
-    if: ${{ false }}
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
