@@ -131,6 +131,6 @@ test('L020 and L354 resolve to one canonical Spectracanthicus zuanoni record', (
 
 test('directory counts and group visibility use the same visible-record exclusion', () => {
   assert.match(app, /getHomeKeepingLegalSummary\(record\.researchProfile\?\.southAfricaLegal\) !== 'No'/);
-  assert.match(app, /fish across \$\{childGroupCount\} groups/);
+  assert.match(app, /fish · \$\{childGroupCount\} \$\{childGroupCount === 1 \? 'subgroup' : 'subgroups'\}/);
   assert.match(app, /fishDirectoryCountLabel\(visibleFishGroupRecords\)/);
 });
