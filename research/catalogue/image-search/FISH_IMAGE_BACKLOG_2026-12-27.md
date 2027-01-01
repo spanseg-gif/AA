@@ -243,7 +243,7 @@ A record with a URL is not automatically visually verified, identity-confirmed o
 - [ ] **L119 Hypostomus** — `pleco-l119` — Hypostomus sp.
 - [ ] **L130 Hypostomus** — `pleco-l130` — Hypostomus sp.
 - [ ] **L131 Hypostomus** — `pleco-l131` — Hypostomus sp.
-- [ ] **Hypostomus Pleco (L132)** — `pleco-l132` — Hypostomus sp.
+- [ ] **L132 Hypostomus** — `pleco-l132` — Hypostomus sp.
 - [ ] **Red-eyed Cochliodon (L138)** — `pleco-l138` — Hypostomus sp.
 - [ ] **L139 Cochliodon** — `pleco-l139` — Hypostomus sp.
 - [ ] **Pará Cochliodon (L145)** — `pleco-l145` — Hypostomus sp.
@@ -405,13 +405,13 @@ A record with a URL is not automatically visually verified, identity-confirmed o
 - [ ] **L055 Peckoltia** — `pleco-l055` — Peckoltia sp.
 - [ ] **L080 Peckoltia** — `pleco-l080` — Peckoltia sp.
 - [ ] **L099 Peckoltia** — `pleco-l099` — Peckoltia sp.
-- [ ] **Peckoltia Pleco (L103)** — `pleco-l103` — Peckoltia sp.
-- [ ] **Peckoltia Pleco (L147)** — `pleco-l147` — Peckoltia sp.
-- [ ] **Peckoltia Pleco (L170)** — `pleco-l170` — Peckoltia sp.
-- [ ] **Peckoltia Pleco (L205)** — `pleco-l205` — Peckoltia sp.
-- [ ] **Peckoltia Pleco (L209)** — `pleco-l209` — Peckoltia sp.
-- [ ] **Peckoltia Pleco (L214)** — `pleco-l214` — Peckoltia sp.
-- [ ] **Peckoltia Pleco (L358)** — `pleco-l358` — Peckoltia sp.
+- [ ] **Giraffe Peckoltia (L103)** — `pleco-l103` — Peckoltia sp.
+- [ ] **Ancistomus L147** — `pleco-l147` — Peckoltia sp.
+- [ ] **L170 Peckoltia** — `pleco-l170` — Peckoltia sp.
+- [ ] **L205 Peckoltia** — `pleco-l205` — Peckoltia sp.
+- [ ] **Red Tiger Peckoltia (L209)** — `pleco-l209` — Peckoltia sp.
+- [ ] **Arapiuns Peckoltia (L214)** — `pleco-l214` — Peckoltia sp.
+- [ ] **L358 Peckoltia** — `pleco-l358` — Peckoltia sp.
 - [ ] **Peckoltoides Hypostomus** — `pleco-l390` — Hypostomus peckoltoides
 - [ ] **Penedo Bristlenose** — `pleco-l521` — Ancistrus sp.
 - [ ] **Peppermint Bristlenose** — `pleco-l071` — Ancistrus sp.
@@ -428,9 +428,9 @@ A record with a URL is not automatically visually verified, identity-confirmed o
 - [ ] **Portel Bristlenose (L423)** — `pleco-l423` — Ancistrus sp.
 - [ ] **Portel Peckoltia** — `pleco-l424` — Ancistomus cf. feldbergae
 - [ ] **Prince Tiger Pleco** — `pleco-l377` — Peckoltia sp.
-- [ ] **Pseudacanthicus Pleco (L079)** — `pleco-l079` — Pseudacanthicus sp.
-- [ ] **Pseudacanthicus Pleco (L179)** — `pleco-l179` — Pseudacanthicus sp.
-- [ ] **Pseudacanthicus Pleco (L186)** — `pleco-l186` — Pseudacanthicus sp.
+- [ ] **L079 Pseudacanthicus** — `pleco-l079` — Pseudacanthicus sp.
+- [ ] **L179 Pseudacanthicus** — `pleco-l179` — Pseudacanthicus sp.
+- [ ] **Black Scarlet Cactus Pleco (L186)** — `pleco-l186` — Pseudacanthicus sp.
 - [ ] **Pterygoplichthys Pleco (L154)** — `pleco-l154` — Pterygoplichthys sp.
 - [ ] **Pucallpa Cochliodon (L227)** — `pleco-l227` — Cochliodon sp.
 - [ ] **Purus Bristlenose (LDA93)** — `pleco-lda93` — Ancistrus sp.
