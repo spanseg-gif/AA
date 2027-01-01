@@ -76,8 +76,8 @@ A record with a URL is not automatically visually verified, identity-confirmed o
 - [ ] **Anapu Oligancistrus** — `pleco-l373` — Oligancistrus sp.
 - [ ] **Anapu Panaqolus** — `pleco-l403` — Panaqolus sp.
 - [ ] **Anapu Tiger Panaque** — `pleco-l374` — Panaqolus sp.
-- [ ] **Orange-fin Pleco (L208)** — `pleco-l208` — Ancistomus sp.
-- [ ] **L210 Ancistomus** — `pleco-l210` — Ancistomus sp.
+- [ ] **Orange-fin False Shield Pleco (L208)** — `pleco-l208` — Ancistomus sp.
+- [ ] **Rondônia False Shield Pleco (L210)** — `pleco-l210` — Ancistomus sp.
 - [ ] **Ancistrus Aguaboensis** — `pleco-l032` — Ancistrus aguaboensis
 - [ ] **Black Rio Negro Ancistrus (L088)** — `pleco-l088` — Ancistrus sp.
 - [ ] **Purus Bristlenose (L089)** — `pleco-l089` — Ancistrus sp.
@@ -443,7 +443,7 @@ A record with a URL is not automatically visually verified, identity-confirmed o
 - [ ] **Red-fin Cactus Pleco** — `pleco-l024` — Pseudacanthicus pitanga
 - [ ] **Red-fin Lasiancistrus** — `pleco-l178` — Lasiancistrus sp.
 - [ ] **Red-fin Thresher Pleco (L011 / L035 / L108 / L116 / L131)** — `pleco-l011` — Aphanotorulus cf. emarginatus
-- [ ] **Red-spot Bristlenose** — `pleco-l110` — Ancistrus sp.
+- [ ] **Red-spotted Bristlenose (L110 / L157)** — `pleco-l110` — Ancistrus maximus
 - [ ] **Requena Cochliodon (L229)** — `pleco-l229` — Cochliodon sp.
 - [ ] **Rio Branco Pseudancistrus** — `pleco-l438` — Pseudancistrus sp.
 - [ ] **Rio de Janeiro Aphanotorulus** — `pleco-lda100` — Aphanotorulus sp.
@@ -560,7 +560,7 @@ A record with a URL is not automatically visually verified, identity-confirmed o
 - [ ] **White-spot Rubbernose Pleco** — `pleco-l187-c` — Chaetostoma sp. 
 - [ ] **Wolverine Pleco** — `pleco-l017` — Hopliancistrus wolverine
 - [ ] **Woodeating Lasiancistrus** — `pleco-l092` — Lasiancistrus tentaculatus
-- [ ] **Worm-line Peckoltia** — `pleco-l121` — Peckoltia braueri
+- [ ] **Worm-line Dwarf Pleco (L121)** — `pleco-l121` — Peckoltia sp.
 - [ ] **Xavante Stream Pleco** — `pleco-l422` — Hopliancistrus xavante
 - [ ] **Xingu Ancistrini (LDA39)** — `pleco-lda39` — Ancistrini sp.
 - [ ] **Xingu Ancistrini Pleco** — `pleco-l252` — Ancistrini sp.
