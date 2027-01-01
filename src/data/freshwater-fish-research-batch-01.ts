@@ -14,7 +14,7 @@ const feeding = (foods: string, method: string, access: string, fry: string) => 
   'Signs of underfeeding: Progressive thinning, hollow abdomen, poor growth, reduced activity or repeated failure to reach food.',
   'Signs of overfeeding: Persistent leftovers, bloating, excess waste, fouled substrate or deteriorating water quality.'
 ];
-const applied = (identity: string, size: string, setup: string, water: string, layout: string, behaviour: string, compatibility: string, breeding: string, feed: string[]) => [
+const applied = (identity: string, size: string, setup: string, water: string, layout: string, behaviour: string, compatibility: string, breeding: string, feed: string[], sourceCrossCheck?: string) => [
   { section: '1. Fish identification', notes: [identity] },
   { section: '2. Physical characteristics', notes: [size, 'Do not show separate male/female adult-size lines unless a reliable species-specific difference is established.'] },
   { section: '3. Aquarium size and environment', notes: [setup, 'Choose dimensions for adult swimming space and social behaviour; volume alone does not establish suitability.'] },
@@ -26,7 +26,7 @@ const applied = (identity: string, size: string, setup: string, water: string, l
   { section: '9. Breeding and reproduction', notes: [breeding] },
   { section: '10. Health and common problems', notes: ['Select robust, well-conditioned stock; quarantine new arrivals and monitor appetite, respiration, body condition and fin condition. Avoid diagnosing or medicating from appearance alone.', 'Commercially mass-produced ornamental strains may have reduced robustness; supplier quality and quarantine matter. Species-specific medication sensitivities remain unresolved unless stated elsewhere.'] },
   { section: '11. Special considerations', notes: [legalPending, 'No exact-identity image with verified AA reuse rights is cleared by this research batch.'] },
-  { section: '12. Overall care assessment', notes: [compatibility, 'This is an evidence-backed research draft, not a guarantee that every trade strain or individual is equally hardy.'] }
+  { section: '12. Overall care assessment', notes: [compatibility, ...(sourceCrossCheck ? [sourceCrossCheck] : []), 'This is an evidence-backed research draft, not a guarantee that every trade strain or individual is equally hardy.'] }
 ];
 const profile = (id: string, data: Omit<Draft, 'id' | 'status'>): Draft => ({ id, status: 'researched-draft', ...data });
 
