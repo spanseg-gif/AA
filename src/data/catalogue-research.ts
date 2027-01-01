@@ -2621,9 +2621,12 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = ([
       'Blue Dream Shrimp', 'Dream Blue Shrimp', 'Blue Neocaridina',
       'Yellow Neocaridina Shrimp', 'Yellow Shrimp', 'Yellow Sakura', 'Yellow Golden Back', 'Yellow Goldenback', '24k Yellow', '24K Yellow',
       'Sakura Red', 'Sakura Shrimp', 'Fire Reds', 'Deep Red Shrimp', 'Mixed Neo Cull Pack',
-      'Black Neocaridina Shrimp', 'Black Shrimp', 'Black Sakura',
-      'Bloody Mary Shrimp', 'Bloody Mary Neocaridina',
-      'Red Rili Shrimp', 'Rili Red Shrimp', 'Red Rili Neocaridina'
+      'Black Neocaridina Shrimp', 'Black Shrimp', 'Black Sakura', 'Black Chocolate Shrimp', 'Black Diamond Shrimp',
+      'Bloody Mary Shrimp', 'Bloody Mary Neocaridina', 'Supreme Red Shrimp',
+      'Red Rili Shrimp', 'Rili Red Shrimp', 'Red Rili Neocaridina', 'Orange Rili Shrimp',
+      'Snowball Shrimp', 'Blue Jelly Shrimp', 'Blue Velvet Shrimp',
+      'Orange Pumpkin Shrimp', 'Sunkist Orange Shrimp', 'Orange Sunkist Shrimp', 'Orange Sakura Shrimp',
+      'Yellow Neon Shrimp', 'Golden Back Shrimp'
     ],
     summary: 'A small, selectively bred freshwater shrimp widely sold in many colour and pattern lines. Red Cherry, Sakura Red, Blue Dream, 24K Yellow, Black, Bloody Mary and Red Rili are commercial colour or pattern selections of the same ornamental species, not separate species.',
     caution: 'Keep this as one species-level catalogue profile. Colour and pattern names describe breeder lines or grades, not different species or separate water requirements. Different lines can interbreed, and mixed-line offspring may show less predictable colours or patterns. If the aim is to maintain a particular colour line, keep breeding groups separate. The exact ancestry and stability of commercial strains varies by breeder; do not infer a specific grade from colour alone. Complete species-wide care values still require a multi-source review before this candidate is promoted to a finished stocking profile.',
@@ -2653,6 +2656,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = ([
       'Shrimp Nation lists a Mixed Neo Cull Pack under Neocaridina. It is a mixed-colour selection of the existing Neocaridina stock, not a new taxon or separate catalogue entry. Its product page gives 19–28°C, pH 6.2–8.0, GH 4–8 and KH 3–10 as its own suggested range; treat these as retailer guidance, not a multi-source AA consensus. Its displayed tank values are acclimation context, not mandatory targets.',
       'Shrimp Nation describes Neocaridina as grazing biofilm and algae as well as accepting prepared foods, and warns against overfeeding. No measured species-specific daily portion or fixed feeding frequency was established from the supplier pages; keep grazing available, offer small controlled portions and remove leftovers.',
       'Red Rili is a pattern selection with red and translucent body sections. Yellow Golden Back is a selected dorsal-stripe form. Bloody Mary and Blue Dream are breeder colour lines; exact genetic origins should not be inferred from trade names alone.',
+      'South African trade check (1 January 2027): Art’s Fish Room lists Cherry/Sakura, Bloody Mary, Fire Red, Orange Rili, Yellow Neon/Golden Back, Blue Dream/Blue Velvet, Blue Jelly, Snowball, Orange Pumpkin and Orange Sunkist within its Neocaridina collection. Silverstream explicitly identifies its Red Cherry, Blue, Orange, Bloody Mary, 24K Yellow, Black Chocolate/Black Diamond, Orange Sakura and Red Rili products as Neocaridina davidi. Saturn Shrimp lists Bloody Mary, Blue Dream, Blue Jelly, High Grade Sakura Cherry, Orange Rili, Snowball, Sunkist Orange/Pumpkin and Yellow 24K/Fire Yellow in its Neocaridina category. Added these trade names as searchable aliases only; seller category labels do not prove that every individual animal has verified lineage or grade.',
       'OATA describes general tropical freshwater shrimp care and warns that small shrimp may be eaten by common aquarium fish. Use this as broad group guidance only; complete species-specific compatibility and care values remain to be reconciled.',
       'The same iNaturalist observation had been assigned to all six colour-line records. It confirms the observation taxon Neocaridina davidi but does not verify any of the named captive colour grades. Retain it only as a provisional species-level image candidate, not as a photograph of every morph.'
     ],
