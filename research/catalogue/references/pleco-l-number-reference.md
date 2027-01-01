@@ -519,7 +519,7 @@ The existing Tiger Pleco record now has a 12-section research draft. L002 and L0
 
 ## Common-name cleanup for remaining generic labels — 1 January 2027
 
-A further scan found 32 active pleco records whose public labels were only an L-number plus a genus. The catalogue now uses a source-backed English common name where one is available. For records without a published English common name, it uses a locality-based working name so the public label is distinguishable without pretending it is an established trade name. L358 remains code-led because the reviewed specialist sources did not establish a reliable common name or locality.
+A further scan found 32 active pleco records whose public labels were only an L-number plus a genus. The catalogue now uses a source-backed English common name where one is available. For records without a published English common name, it uses a locality-based working name so the public label is distinguishable without pretending it is an established trade name. L358 is Jamanxim Peckoltia (L358), a locality-based working name from the Rio Jamanxim; no established English trade name was found.
 
 | L-number | Public catalogue name | Evidence / qualification |
 |---|---|---|
@@ -547,6 +547,7 @@ A further scan found 32 active pleco records whose public labels were only an L-
 | L337 | Lajeado Lasiancistrus | Rio Lajeado locality; working name. |
 | L341 | Tarapoto Panaqolus | Tarapoto, San Martín, Peru locality; working name. |
 | L356 | Marajó Hypostomus | Ilha Marajó locality; working name. |
+| L358 | Jamanxim Peckoltia (L358) | Rio Jamanxim locality; working name. |
 
 ### Sources checked for these names and corrections
 
@@ -568,4 +569,5 @@ A further scan found 32 active pleco records whose public labels were only an L-
 - ScotCat — L297 common name is listed as L297: https://www.scotcat.com/loricariidae/hypancistrus_sp_l297.htm
 - Welsfans — L337 *Lasiancistrus*: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=428
 - Welsfans — L179 *Pseudacanthicus*: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=269
+- AquaInfo — L358 *Peckoltia* sp. from Rio Jamanxim: https://aquainfo.nl/en/l-numbers-and-lda-numbers-the-explanation/
 - ScotCat — L079 *Pseudacanthicus*: https://www.scotcat.com/loricariidae/pseudacanthicus_sp_l79.htm
