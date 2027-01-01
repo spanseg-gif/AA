@@ -63,57 +63,6 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_23: Record<string, FishResearchProfi
       ] }
     ]
   },
-  "pethia-nigrofasciata": {
-    id: "pethia-nigrofasciata",
-    status: "research-incomplete",
-    reviewedOn: "2027-01-01",
-    identification: "Black Ruby Barb — Pethia nigrofasciata (Günther, 1868). Also traded as Purple-headed Barb or Ruby Barb; do not merge with the Rosy Barb.",
-    adultSizeAndFootprint: "About 55 mm standard length. Seriously Fish recommends an aquarium base of at least 80 × 30 cm. TFA gives 5–6 cm total length and 30 US gallons as a starting estimate.",
-    originAndHabitat: "Endemic to forest streams in the wet zone of southwestern Sri Lanka, particularly the Kelani and Nilwala river basins. Clear, shaded streams with sand or gravel and marginal vegetation.",
-    waterAndStability: "Freshwater. Seriously Fish gives 20–27°C, pH 5.5–7.5 and GH 2–15 dGH. TFA's narrower care range is 22–26°C and pH 6.0–7.0. Keep the aquarium stable and well maintained; wild-origin fish may prefer the softer, slightly acidic end.",
-    flowOxygenSubstrate: "A planted aquarium with dark substrate, driftwood, leaf litter and some water movement suits the species. Strong flow is not essential, but maintain good oxygen and clean water.",
-    socialBehaviour: "Peaceful schooling barb. Keep at least 6, preferably 8–10. Males become darker and reddish-purple during spawning displays; small groups may redirect chasing toward tankmates.",
-    dietAndHealth: "Omnivorous grazer/forager: quality flakes or small pellets, algae/plant content, and suitably sized live or frozen foods such as bloodworms, Daphnia and Artemia. Feed measured portions once or twice daily and remove leftovers.",
-    lifespanGrowthSourcing: "TFA estimates 4–6 years; treat this as a guide rather than a verified lifespan ceiling. The species has a restricted native range, so favour traceable captive-bred fish.",
-    breeding: "Egg-scattering free spawner with no parental care. Adults may eat eggs. Seriously Fish reports eggs generally hatch in 24–48 hours and fry become free-swimming around a day later; first foods should be suitably fine.",
-    communitySuitability: { verdict: "Yes", reason: "Generally suitable for a peaceful community of similarly sized fish when kept in a proper group. Avoid slow, long-finned tankmates if persistent chasing or fin damage occurs." },
-    southAfricaLegal: "",
-    unresolved: [
-      "Confirm a species-specific lifespan beyond the TFA editorial estimate.",
-      "Confirm the exact local captive-bred sourcing pattern.",
-      "No species-specific KH/TDS consensus established."
-    ],
-    sources: [
-      { label: "Tropical Fish & Aquariums — Black Ruby Barb", url: "https://tropicalfishandaquariums.com/barbs/black-ruby-barb/" },
-      { label: "Seriously Fish — Pethia nigrofasciata", url: "https://www.seriouslyfish.com/species/pethia-nigrofasciata/" },
-      { label: "FishBase — Pethia nigrofasciata", url: "https://www.fishbase.org/summary/Puntius-nigrofasciatus.html" }
-    ]
-  },
-  "dawkinsia-denisonii": {
-    id: "dawkinsia-denisonii",
-    status: "research-incomplete",
-    reviewedOn: "2027-01-01",
-    identification: "Denison Barb (Roseline Shark) — Dawkinsia denisonii (Day, 1865). Sahyadria denisonii is a widely used alternative combination retained as a searchable taxonomic synonym.",
-    adultSizeAndFootprint: "About 110 mm standard length. Seriously Fish recommends a base of at least 120 × 45 cm. TFA gives 10–15 cm total length and a 55 US gallon starting estimate; retain the footprint rather than relying on volume alone.",
-    originAndHabitat: "Endemic to river systems in Kerala and Karnataka, southwestern India. Clear, flowing, oxygen-rich hill streams with rocky and gravelly substrates.",
-    waterAndStability: "Freshwater. Seriously Fish gives 15–25°C, pH 6.5–7.8 and GH 5–25 dGH; TFA gives 21–25°C and pH 6.5–7.5. A practical long-term target is approximately 20–25°C and pH 6.5–7.5, with good oxygen and stable chemistry.",
-    flowOxygenSubstrate: "Provide a long, mature, strongly filtered aquarium with high oxygen, moderate-to-strong current, smooth stones and open swimming space. Keep water quality excellent and fit a secure lid.",
-    socialBehaviour: "Fast, peaceful shoaling fish. Keep at least 6, preferably 8–10, with active tankmates of similar size. Avoid slow or timid fish that may be overwhelmed by its speed.",
-    dietAndHealth: "Omnivorous. Use a varied staple of quality pellets/flakes plus small live or frozen invertebrates and some vegetable/algal foods. Feed measured portions once or twice daily; remove leftovers and avoid overstocking.",
-    lifespanGrowthSourcing: "TFA estimates 5–8 years. The species is conservation-sensitive in its restricted native range; favour traceable captive-bred stock and avoid treating a common trade name as proof of provenance.",
-    breeding: "Captive spawning is not well established in ordinary home aquaria. Treat breeding conditions, egg counts and fry schedules as unresolved unless a species-specific source is available.",
-    communitySuitability: { verdict: "Conditional", reason: "Suitable only for a long, mature, high-oxygen aquarium with an adequate shoal and active, robust tankmates. Its speed and adult size make it unsuitable for small or quiet community setups." },
-    southAfricaLegal: "",
-    unresolved: [
-      "Confirm the current accepted generic placement across taxonomic databases; specialist aquarium sources use both Dawkinsia and Sahyadria.",
-      "Confirm lifespan and captive breeding details independently.",
-      "Confirm exact adult total length and the minimum group size for captive-bred fish."
-    ],
-    sources: [
-      { label: "Tropical Fish & Aquariums — Denison Barb", url: "https://tropicalfishandaquariums.com/barbs/denison-barb/" },
-      { label: "Seriously Fish — Dawkinsia denisonii", url: "https://www.seriouslyfish.com/species/dawkinsia-denisonii/" }
-    ]
-  },
   "barbodes-semifasciolatus": {
     id: "barbodes-semifasciolatus",
     status: "research-incomplete",
