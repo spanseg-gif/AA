@@ -255,5 +255,5 @@ test('TF&A livebearer and marine-invertebrate additions are connected once to th
   assert.ok(catalogue.includes('MARINE_CRUSTACEAN_RESEARCH_CANDIDATES_110'));
   assert.equal((marineCrustaceans.match(/id: 'percnon-gibbesi'/g) || []).length, 1);
   assert.ok(marineCrustaceans.includes("waterTypes: ['Marine']"));
-  assert.ok(marineCrustaceans.includes('reef compatibility is conditional'));
+  assert.ok(marineCrustaceans.includes('Reef compatibility is conditional'));
 });
