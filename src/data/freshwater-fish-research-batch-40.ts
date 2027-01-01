@@ -25,6 +25,18 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_40: Record<string, FishResearchProfi
       'Current South African captive-bred availability and trade identity were not verified.',
       'A dependable lifespan range and repeatable captive breeding schedule were not established.'
     ],
+    appliedResearchNotes: [
+      {
+        section: 'Tropical Fish & Aquariums — Livebearer group comparison',
+        notes: [
+          'Use the species-specific temperature, pH and hardness evidence rather than applying one broad livebearer range to every species. This record remains Freshwater-only; salt tolerance in other livebearers is not a reason to create a second water-category entry.',
+          'A female-biased group can reduce persistent courtship pressure, but the exact ratio should be adjusted to the species and observed behaviour. Provide dense plant cover and watch for females being harassed.',
+          'Livebearers are omnivorous. Combine quality prepared foods with plant/spirulina foods and appropriately sized live or frozen invertebrates; feed measured adult portions and give fry several small feeds with suitably tiny first foods.',
+          'Livebearers give birth to free-swimming young after internal fertilisation. Brood size and intervals vary by species, and adults may eat fry; plant cover improves survival but does not guarantee a self-sustaining colony.',
+          'Maintain species identity: Guppies and Endlers can hybridise, while platies and swordtails may also hybridise. Keep pure lines separate where identity matters.'
+        ]
+      }
+    ],
     sources: [
       { label: 'Tropical Fish & Aquariums — Livebearers', url: 'https://tropicalfishandaquariums.com/livebearers/' },
       { label: 'FishBase — Poeciliopsis gracilis', url: 'https://www.fishbase.org/summary/SpeciesSummary.php?id=3229&lang=English' },
