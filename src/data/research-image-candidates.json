@@ -4401,5 +4401,17 @@
     "imageMatchType": "exact",
     "imageReviewedAt": "2027-01-01",
     "imageNotes": "Exact species match confirmed by the Aquarium Adventures project owner. GitHub file: /AA/images/catalogue/user-uploads/hoplisoma-leucomelas-main-20270101062821-8b0085bf66.webp"
+  },
+  "tylomelania-patriarchalis": {
+    "imageUrl": "https://data.nhm.ac.uk/media/6aa58454-30f3-4f3a-803d-3990716dfcb5",
+    "imageSourceUrl": "https://www.gbif.org/occurrence/1055891747",
+    "imageCredit": "The Trustees of the Natural History Museum, London",
+    "imageLicense": "CC BY 4.0",
+    "imageStatus": "needs_review",
+    "imageMatchType": "exact",
+    "imageTargetId": "tylomelania-patriarchalis",
+    "imageTargetScientificName": "Tylomelania patriarchalis (Sarasin & Sarasin, 1897)",
+    "imageReviewedAt": "2027-01-01",
+    "imageNotes": "Retrieved from a GBIF occurrence whose accepted species key exactly matches the catalogue species. Media licence is recorded by GBIF as CC BY 4.0. Human visual identity review is still required before promotion to cleared."
   }
 }
