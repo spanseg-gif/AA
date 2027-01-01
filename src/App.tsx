@@ -1665,7 +1665,7 @@ function App() {
                     <div className="candidate-research-grid">
                       {catalogueSearchResults.map(record => <button type="button" className="organism-card-open organism-list-row" key={record.id} onClick={() => openCatalogueSearchResult(record)}>
                         <FishPhotoSlot record={record} compact />
-                        <span className="organism-list-copy"><strong>{record.commonName}</strong><small>{record.scientificName || 'Scientific name not recorded'} · Browse under {record.primaryWaterType || record.waterTypes[0] || 'Water type to confirm'}</small></span>
+                        <span className="organism-list-copy"><strong>{record.commonName}</strong><small>{record.scientificName || 'Scientific name not recorded'} · {record.waterTypeAssignmentPending ? <span className="water-type-pending">Water type to confirm</span> : `Browse under ${record.primaryWaterType || record.waterTypes[0]}`}</small></span>
                         <ChevronRight size={18}/>
                       </button>)}
                       {catalogueSearchResults.length === 0 && <div className="directory-next-level"><h3>No catalogue match</h3><p>Try a common name, scientific name, L-number or known synonym.</p></div>}
