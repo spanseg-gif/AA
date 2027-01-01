@@ -122,6 +122,7 @@ const REGISTERED_FISH_WATER_TYPE_PENDING = new Set([
   'psammogobius-biocellatus',
   'awaous-ocellaris',
   'mugilogobius-notospilus',
+  'brachygobius-sp',
 ]);
 function resolveOrganismPath(category: string, rawSubcategory: string, waterTypes: string[] = [], primaryWaterType?: string) {
   const categoryAliases: Record<string, string[]> = {
