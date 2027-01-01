@@ -3937,21 +3937,21 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
   }),
   'pleco-l089': createPlecoResearchDraft({
     id: "pleco-l089",
-    identification: "Purus Bristlenose — L089, an undescribed *Ancistrus* form associated with the Rio Purus region of Brazil. Its cream-coloured honeycomb pattern is reported to persist into adulthood, unlike some similar Ancistrus forms whose juvenile pattern darkens. Keep separate from L088 and L111.",
+    identification: "Honeycomb-patterned Ancistrus — L089, an undescribed *Ancistrus* form with large cream-coloured spots that create a honeycomb pattern, especially in young fish. Ancistrus.at distinguishes it from LDA93, the separate Purus Bristlenose, and warns that LDA93 has sometimes been misidentified as L089. Keep L089 separate from L088, L111 and LDA93.",
     adultSizeAndFootprint: "Approximately 10–12 cm total length is reported. A 60–80 cm tank length appears in specialist profiles, but a longer footprint is preferable for a group and to provide multiple caves.",
-    originAndHabitat: "Rio Purus region, Amazonas, Brazil; fish are reported as shipped through Manaus. Detailed natural habitat and flow measurements remain sparse.",
+    originAndHabitat: "Brazil; Welsfans records export via Manaus, Amazonas. The exact natural collection locality is uncertain. Older trade accounts associate L089 with the Purus, but this locality is not secure and must not be used to merge it with LDA93, the separately identified Purus Bristlenose.",
     waterAndStability: "Reported around 25–29°C and pH 6–8, with conductivity below 450 µS/cm in one specialist profile. Conductivity is not interchangeable with TDS. GH and KH are not established; prioritise stable, clean, oxygenated water.",
     flowOxygenSubstrate: "Provide good biological filtration, high oxygenation, wood, smooth grazing surfaces and caves. Keep the substrate clean and leave enough floor area for access to shelters.",
     socialBehaviour: "Typical Ancistrus cave-oriented behaviour is expected. Small groups may be kept where space and shelter permit, but adult male cave competition should be monitored.",
     dietAndHealth: "Ancistrus are primarily plant/aufwuchs grazers. Offer algae and biofilm, vegetables, wood-associated grazing surfaces and complete sinking herbivore foods. Ensure imported or newly acquired fish are visibly feeding and not hollow-bellied.",
-    lifespanGrowthSourcing: "The L-number remains an undescribed form; IUCN status is not evaluated. Captive lifespan and growth curve are not documented. Verify the persistent honeycomb pattern and Rio Purus provenance; South African legal/import status is unchecked.",
+    lifespanGrowthSourcing: "The L-number remains an undescribed form; IUCN status is not evaluated. Captive lifespan and growth curve are not documented. Confirm the honeycomb-patterned L089 identity and exact collection locality; do not assume the Purus attribution is secure.",
     breeding: "No reliable L089-specific captive breeding record was confirmed in the reviewed sources. Ancistrus generally spawn in caves and males guard the eggs; do not assign a species-specific clutch size or fry timetable.",
     communitySuitability: { verdict: "Conditional", reason: "May suit a peaceful community with compatible water needs and calm tankmates, provided several caves and feeding stations are available. Avoid large predatory or highly competitive bottom dwellers." },
     southAfricaLegal: "Current South African import, possession, transport and invasive-species status has not been verified.",
-    unresolved: ["Formal species identity.","Precise natural habitat and flow.","L089-specific breeding evidence and fry schedule.","Captive lifespan and growth curve.","GH, KH and TDS.","South African legal/import status."],
+    unresolved: ["Formal species identity.","Exact collection locality and natural habitat.","L089-specific breeding evidence and fry schedule.","Captive lifespan and growth curve.","GH, KH and TDS."],
     sources: [
       { label: "Ancistrus.at — Ancistrus sp. L089 profile", url: "https://www.ancistrus.at/en/ancistrus/ancistrus-sp-l089/" },
-      { label: "Aquarist Atlas — Purus Bristlenose L089", url: "https://www.aquaristatlas.com/plecos/ancistrus-sp-l089/" },
+      { label: "Ancistrus.at — LDA93 Purus Bristlenose and L089 misidentification warning", url: "https://www.ancistrus.at/en/ancistrus/ancistrus-sp-lda093/" },
       { label: "Welsfans — L-number database", url: "https://www.suedamerikafans.de/en/wels-datenbank/l-nummern/" }
     ],
     feedingNotes: [
