@@ -39,7 +39,7 @@ const entries = [...section.matchAll(pattern)].map(match => ({
 }));
 
 test('all 926 canonical fish have one unique ID and exactly one water-type allocation', () => {
-  assert.equal(entries.length, 926;
+  assert.equal(entries.length, 926);
   assert.equal(new Set(entries.map(entry => entry.id)).size, 926);
   assert.equal(entries.filter(entry => entry.waterTypes.length !== 1).length, 0);
   assert.match(catalogue, /waterTypes: assignedWaterTypes/);
