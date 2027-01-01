@@ -41,5 +41,4 @@ export const FRESHWATER_MOLLUSC_RESEARCH_CANDIDATES_106: CatalogueResearchCandid
       'No complete species-level care profile, exact local supplier provenance, current stock confirmation or reusable image rights were established in this batch. Keep the candidate research-only.'
     ]
   }
-  ,
 ];
