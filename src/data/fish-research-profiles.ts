@@ -33,6 +33,7 @@ import { FRESHWATER_FISH_RESEARCH_BATCH_25 } from './freshwater-fish-research-ba
 import { FRESHWATER_FISH_RESEARCH_BATCH_26 } from './freshwater-fish-research-batch-26';
 import { FRESHWATER_FISH_RESEARCH_BATCH_27 } from './freshwater-fish-research-batch-27';
 import { FRESHWATER_FISH_RESEARCH_BATCH_28 } from './freshwater-fish-research-batch-28';
+import { FRESHWATER_FISH_RESEARCH_BATCH_29 } from './freshwater-fish-research-batch-29';
 export type FishResearchProfile = {
   id: string;
   status: 'researched-draft' | 'research-incomplete';
@@ -11746,6 +11747,7 @@ Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_25);
 Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_26);
 Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_27);
 Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_28);
+Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_29);
 
 // Apply the relevant TF&A catfish-guide research across all existing Corydoras/Aspidoras profiles.
 const TFA_CORYDORAS_CROSSCHECK_IDS = ["corydoras-adolfoi","hoplisoma-axelrodi","hoplisoma-metae","scleromystax-barbatus","osteogaster-aenea","aspidoras-raimundi","brochis-splendens","osteogaster-sp-cw010","hoplisoma-julii","corydoras-septentrionalis","hoplisoma-oiapoquense","osteogaster-cw023","hoplisoma-panda","hoplisoma-paleatum","gastrodermus-pygmaeus","osteogaster-rabauti","hoplisoma-simile","brochis-arcuata","hoplisoma-sterbai","gastrodermus-hastatus","hoplisoma-trilineatum","corydoras-elisae","corydoras-acutus","brochis-agassizii","hoplisoma-armatum","hoplisoma-cruziense","brochis-delphax","hoplisoma-duplicareum","gastrodermus-elegans","hoplisoma-griseum","hoplisoma-guianense","hoplisoma-habrosum","corydoras-ornatus","brochis-robineae","osteogaster-sp-cw009","brochis-haraldschultzi","brochis-imitator","hoplisoma-kanei","brochis-leopardus","hoplisoma-leucomelas","hoplisoma-loxozonum","osteogaster-melanotaenia","hoplisoma-melini","gastrodermus-napoensis","hoplisoma-nattereri","brochis-pantanalensis","hoplisoma-punctatum","brochis-reticulata","hoplisoma-schwartzi","brochis-seussi","corydoras-simulatus","gastrodermus-undulatus","osteogaster-zygata"];
@@ -11995,4 +11997,27 @@ applyTfaGroupCrossCheck(TFA_AFRICAN_CICHLID_CROSSCHECK_IDS, "Tropical Fish & Aqu
   "Large predatory haps may eat small fish and shrimp; mbuna can injure or kill peaceful community fish. Do not promise shrimp safety and avoid mixing aggressive mbuna with gentle peacocks/haps.",
   "TF&A's Electric Blue Ahli is AA's Electric Blue Hap (*Sciaenochromis fryeri*); Electric Yellow Lab maps to AA's Yellow Lab Cichlid (*Labidochromis caeruleus*). These are common-name matches, not new species.",
   "The generic Peacock Cichlid and OB Peacock hybrid guides are not species records. Keep individual Aulonocara species separate and do not create a generic Aulonocara entry."
+]);
+
+
+// TF&A South American cichlid comparison. Keep species-specific temperature,
+// hardness and diet ranges; do not transfer one family-wide average to every fish.
+const TFA_SOUTH_AMERICAN_CICHLID_CROSSCHECK_IDS = [
+  "cleithracara-maronii", "andinoacara-pulcher", "astronotus-ocellatus",
+  "mesoheros-festae", "geophagus-sveni", "gymnogeophagus-caaguazuensis",
+  "biotodoma-cupido", "mesonauta-festivus", "heros-severus",
+  "heros-efasciatus", "uaru-amphiacanthoides", "hypselecara-temporalis",
+  "andinoacara-rivulatus", "dicrossus-filamentosus"
+];
+applyTfaGroupCrossCheck(TFA_SOUTH_AMERICAN_CICHLID_CROSSCHECK_IDS, "Tropical Fish & Aquariums — South American Cichlid comparison", "https://tropicalfishandaquariums.com/south-american-cichlids/", [
+  "South American cichlids are not a single care type. Keep species-specific water values: most tolerate soft-to-neutral water, but Cupid cichlids and checkerboard cichlids need much softer, more acidic conditions; Uaru and Chocolate Cichlids need warmer water than many other species.",
+  "Eartheaters including Biotodoma cupido and Geophagus species need broad areas of fine, rounded sand for natural sifting. Do not use sharp gravel; sand is part of their feeding behaviour and can injure the mouth or gills.",
+  "Large South American cichlids such as Oscars, Green Terrors, Uaru and Chocolate Cichlids require much larger adult footprints and strong filtration than their juvenile shop size suggests. Keep small fish and shrimp away from predatory species.",
+  "Diet varies within the group: most are omnivores, eartheaters sift small invertebrates from sand, Uaru and Severums need substantial vegetable matter, while Oscars and pike cichlids are more predatory. Avoid using one meat-heavy diet for all species.",
+  "Most species are substrate spawners with pair parental care, but some eartheaters may mouthbrood. Do not apply a generic substrate-spawning profile to every Geophagini species.",
+  "The TF&A Severum page labels Heros severus and Heros efasciatus as if interchangeable; current taxonomy recognises them as distinct species. Keep separate species profiles and use scientific identification rather than merging the trade names.",
+  "TF&A lists both Blue Acara and Electric Blue Acara as Andinoacara pulcher. Keep one AA species record and retain Electric Blue Acara as a colour-form alias, not a duplicate species.",
+  "Seriously Fish warns that fish sold as Festivum may be Mesonauta insignis rather than M. festivus. Preserve this trade-identification caveat.",
+  "Generic Pike Cichlid (Crenicichla spp.) and Geophagus spp. pages are genus-level guides, not species records. Add only individually identified species; do not create generic duplicate fish entries.",
+  "Peacock Bass (Cichla ocellaris) is described by TF&A as a 51–61 cm game fish for public aquariums or huge custom tanks, not a normal home-aquarium species; do not add it to the active home aquarium catalogue."
 ]);
