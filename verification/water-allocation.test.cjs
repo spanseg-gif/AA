@@ -549,4 +549,21 @@ test('Plants and molluscs use water-type arrays without duplicate canonical entr
     return water.split(',').length > 1;
   });
   assert.equal(multiWaterSnails.length, 0, 'current snail records must only be cross-listed where aquarium water compatibility is verified');
+  const snailWaterChecks = {
+    'faunus-ater': 'Freshwater',
+    'clithon-corona': 'Freshwater',
+    'pomacea-diffusa': 'Freshwater',
+    'melanoides-tuberculata': 'Freshwater',
+    'za-marine-stomatella-auricula': 'Marine',
+    'za-marine-trochus-maculatus': 'Marine',
+    'za-marine-nerita-polita': 'Marine',
+    'za-marine-nassarius-distortus': 'Marine',
+  };
+  for (const [id, waterType] of Object.entries(snailWaterChecks)) {
+    const start = catalogueResearch.indexOf("id: '" + id + "'");
+    assert.notEqual(start, -1, id + ' must exist in the canonical research source');
+    const block = catalogueResearch.slice(start, start + 1600);
+    assert.match(block, /category: 'Snails and molluscs'/, id + ' must use the mollusc category');
+    assert.match(block, new RegExp("waterTypes: \\[\\s*'" + waterType + "'\\s*\\]"), id + ' must have the correct aquarium water type');
+  }
 });
