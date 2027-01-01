@@ -54,13 +54,15 @@ export const FRESHWATER_MOLLUSC_RESEARCH_CANDIDATES_104: CatalogueResearchCandid
       'https://aqualibs.com/aquarium-snails/orange-rock-snail-orange-tylomelania/',
       'https://www.aqua-imports.com/product/orange-rabbit-snail/',
       'https://www.blackwaterbotanicalaquariums.co.uk/knowledge/rabbit-snail-tylomelania-gemmifera-habitat-and-care/',
-      'https://www.fishi-pedia.com/molluscs/tylomelania-patriarchalis'
+      'https://www.fishi-pedia.com/molluscs/tylomelania-patriarchalis',
+      'https://sulawesikeepers.org/do-you-know-sulawesi-snails/'
     ],
     researchNotes: [
       'South African trade evidence: Wazeers Aquariums lists “Orange Volcano Rabbit Snail” and labels it Sulawesi. This establishes a local trade lead, not a verified species or current stock status.',
       'Orange Rabbit Snail and Orange Tylomelania are trade names applied to orange-bodied Sulawesi Tylomelania. Sources use different species names for orange forms; the retailer listing does not supply a binomial.',
       'Some overseas sources identify particular orange forms as Tylomelania gemmifera, but that species-level identification cannot be transferred to the South African listing without specimen-level evidence.',
       'Use Tylomelania sp. for this research candidate. Do not create separate entries for Orange Rabbit, Orange Rock or Orange Volcano names unless evidence establishes distinct taxa.',
+      'Sulawesi Keepers describes the commonly traded orange form as Tylomelania sp. “Poso 1 – Orange”, associated with Lake Poso. The South African Wazeers listing does not state this locality or designation, so it remains a comparison lead rather than a confirmed identity.' ,
       'No South African species-specific care consensus, adult size, tank minimum, breeding details or captive-bred provenance is established in this intake.'
     ]
   }
