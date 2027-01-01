@@ -34,6 +34,7 @@ import { FRESHWATER_FISH_RESEARCH_BATCH_26 } from './freshwater-fish-research-ba
 import { FRESHWATER_FISH_RESEARCH_BATCH_27 } from './freshwater-fish-research-batch-27';
 import { FRESHWATER_FISH_RESEARCH_BATCH_28 } from './freshwater-fish-research-batch-28';
 import { FRESHWATER_FISH_RESEARCH_BATCH_29 } from './freshwater-fish-research-batch-29';
+import { FRESHWATER_FISH_RESEARCH_BATCH_30 } from './freshwater-fish-research-batch-30';
 export type FishResearchProfile = {
   id: string;
   status: 'researched-draft' | 'research-incomplete';
@@ -11748,6 +11749,7 @@ Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_26);
 Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_27);
 Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_28);
 Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_29);
+Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_30);
 
 // Apply the relevant TF&A catfish-guide research across all existing Corydoras/Aspidoras profiles.
 const TFA_CORYDORAS_CROSSCHECK_IDS = ["corydoras-adolfoi","hoplisoma-axelrodi","hoplisoma-metae","scleromystax-barbatus","osteogaster-aenea","aspidoras-raimundi","brochis-splendens","osteogaster-sp-cw010","hoplisoma-julii","corydoras-septentrionalis","hoplisoma-oiapoquense","osteogaster-cw023","hoplisoma-panda","hoplisoma-paleatum","gastrodermus-pygmaeus","osteogaster-rabauti","hoplisoma-simile","brochis-arcuata","hoplisoma-sterbai","gastrodermus-hastatus","hoplisoma-trilineatum","corydoras-elisae","corydoras-acutus","brochis-agassizii","hoplisoma-armatum","hoplisoma-cruziense","brochis-delphax","hoplisoma-duplicareum","gastrodermus-elegans","hoplisoma-griseum","hoplisoma-guianense","hoplisoma-habrosum","corydoras-ornatus","brochis-robineae","osteogaster-sp-cw009","brochis-haraldschultzi","brochis-imitator","hoplisoma-kanei","brochis-leopardus","hoplisoma-leucomelas","hoplisoma-loxozonum","osteogaster-melanotaenia","hoplisoma-melini","gastrodermus-napoensis","hoplisoma-nattereri","brochis-pantanalensis","hoplisoma-punctatum","brochis-reticulata","hoplisoma-schwartzi","brochis-seussi","corydoras-simulatus","gastrodermus-undulatus","osteogaster-zygata"];
@@ -12020,4 +12022,28 @@ applyTfaGroupCrossCheck(TFA_SOUTH_AMERICAN_CICHLID_CROSSCHECK_IDS, "Tropical Fis
   "Seriously Fish warns that fish sold as Festivum may be Mesonauta insignis rather than M. festivus. Preserve this trade-identification caveat.",
   "Generic Pike Cichlid (Crenicichla spp.) and Geophagus spp. pages are genus-level guides, not species records. Add only individually identified species; do not create generic duplicate fish entries.",
   "Peacock Bass (Cichla ocellaris) is described by TF&A as a 51–61 cm game fish for public aquariums or huge custom tanks, not a normal home-aquarium species; do not add it to the active home aquarium catalogue."
+]);
+
+
+// TF&A Central American cichlid comparison. Keep species and hybrid trade
+// forms distinct; do not merge similar-looking species or generic group pages.
+const TFA_CENTRAL_AMERICAN_CICHLID_CROSSCHECK_IDS = [
+  "amatitlania-nigrofasciata", "thorichthys-meeki", "trichromis-salvini",
+  "herichthys-cyanoguttatus", "vieja-melanurus", "amphilophus-citrinellus",
+  "parachromis-managuensis", "amatitlania-sajica", "parachromis-dovii",
+  "mayaheros-beani", "kronoheros-umbrifer", "nandopsis-tetracanthus",
+  "herotilapia-multispinosa", "rocio-octofasciata-trade-archocentrus",
+  "hypsophrys-nicaraguensis", "amphilophus-lyonsi", "mesoheros-festae"
+];
+applyTfaGroupCrossCheck(TFA_CENTRAL_AMERICAN_CICHLID_CROSSCHECK_IDS, "Tropical Fish & Aquariums — Central American Cichlid comparison", "https://tropicalfishandaquariums.com/central-american-cichlids/", [
+  "Central American cichlids are often more territorial than similarly sized South American species. Tank dimensions, broken sightlines, caves and secure rockwork are important; breeding pairs may attack tankmates much larger than themselves.",
+  "Most of the group prefers neutral to moderately hard water, but temperature varies by species. Keep the Texas Cichlid cooler than warm-water hybrids such as Flowerhorn; do not use a single group temperature as the exact target for every fish.",
+  "Diet varies: Convict and Firemouth cichlids take small invertebrates and plant matter; Vieja species and Redhead need a substantial vegetable component; large guapotes and Jaguar Cichlids are predators. Do not apply a meat-heavy diet to all Central American species.",
+  "Most species are substrate spawners with strong parental care. Pair aggression can become severe and hybridisation is possible between related species. Keep breeding pairs separated if needed and do not create hybrid species records from colour variants.",
+  "Electric Blue Jack Dempsey is a line-bred form of Rocio octofasciata, not a separate species. Keep one Jack Dempsey record and retain the form as a searchable alias.",
+  "Midas Cichlid Amphilophus citrinellus is distinct from Red Devil Cichlid A. labiatus. Do not merge their profiles or use lip shape alone to identify them.",
+  "Redhead Cichlid is currently Vieja melanurus; Vieja synspila/synspilum is a historical trade name. Do not create a duplicate Vieja synspila record.",
+  "The Green Guapote is Mayaheros beani, not Parachromis dovii. The Dovii/Wolf Cichlid is much larger and more predatory; keep two separate species records.",
+  "Cuban Cichlid Nandopsis tetracanthus and Green Guapote Mayaheros beani have records from brackish habitats, but this does not establish a routine salt requirement. Keep both under Freshwater with a brackish-compatible note, not overlapping categories.",
+  "Flowerhorn, Blood Parrot, Blood Dragon and Macaw cichlids are man-made hybrids without a stable species-level scientific name. Keep them in a separate hybrid/trade-form treatment if added; do not assign an invented binomial or merge them with parent species."
 ]);
