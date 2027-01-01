@@ -381,3 +381,14 @@ Do not add a candidate first and check legal restrictions later. Each section re
 - Key distinction: *Engina mendicaria* is a predatory carnivorous whelk, not an algae grazer. *Nerita tessellata* and the two cowries retain explicit evidence caveats because sources conflict about aquarium diet or long-term suitability.
 - No new identities, duplicates or images; all 15 records marked `researchUpdateBatch: 105`.
 - Full report: `research/catalogue/invertebrates/marine-mollusc-batch-105.md`.
+
+
+## Marine mollusc research batch 106 — South African intertidal and Indo-Pacific snails — 1 January 2027
+
+- Screened 15 existing candidate entries and reconciled 13 independent species records in `src/data/catalogue-research.ts`.
+- Added one full care profile for Crowned Turban Snail (*Lunella coronata*, previously *Turbo coronatus*). Aquarium water values and minimum length are labelled as retailer guidance, not physiological limits.
+- Updated 12 evidence-limited records with species-specific taxonomy, habitat, shell size, field feeding/reproduction observations and explicit aquarium evidence gaps: *Strombus mutabilis*, *Oxystele sinensis*, *Monodonta australis*, *Stomatella rosacea*, *Trochus nigropunctatus*, *Trochus cariniferus*, *Oxystele tabularis*, *Cerithium citrinum*, *Nassarius gaudiosus*, *Clanculus atricatena*, *Dactylastele burnupi* and *Nerita textilis*.
+- Corrected accepted names for *Oxystele sinensis*, *Oxystele tabularis* and *Lunella coronata*, preserving former combinations as searchable aliases. *Strombus mutabilis* taxonomy remains unsettled across sources, so its existing name remains while variants are recorded.
+- Merged *Nassarius arcularia plicatus* into the existing Mud Snail (*Nassarius arcularia*) record as a searchable subspecies alias; removed the separate duplicate entry. CIESM marks the subspecies' ecology as unknown, so family-level scavenging is not overstated as a species-specific captive diet.
+- No new identities, duplicate entries or images were created. No unsupported tank sizes, temperature ranges or feeding schedules were invented.
+- Full report: `research/catalogue/invertebrates/marine-mollusc-batch-106.md`.
