@@ -5101,6 +5101,119 @@ const MARINE_ANEMONE_RESEARCH_CANDIDATES_106: CatalogueResearchCandidate[] = [
     status: 'Research candidate — not verified for stocking advice'
   },
 
+  {
+    id: 'limia-melanogaster',
+    commonName: 'Black-bellied Limia',
+    scientificName: 'Limia melanogaster (Günther, 1866)',
+    category: 'Fish',
+    subcategory: 'Livebearers',
+    waterTypes: ['Freshwater'],
+    aliases: ['Blackbelly Limia', 'Poecilia melanogaster'],
+    summary: 'A small, peaceful Jamaican livebearer suited to stable, hard, alkaline freshwater. It is uncommon in the aquarium trade.',
+    caution: 'Do not confuse its older placement in Poecilia with a separate species. Some older literature uses Poecilia melanogaster; retain it as a searchable historical combination. This is a hard-water livebearer, not a soft-water community fish.',
+    sourceUrl: 'https://tropicalfishandaquariums.com/livebearers/',
+    references: [
+      'https://tropicalfishandaquariums.com/livebearers/',
+      'https://www.seriouslyfish.com/species/limia-melanogaster/',
+      'https://www.fishbase.org/summary/10998',
+      'https://www.britishlivebearerassociation.co.uk/site/2019/08/06/limia-melanogaster-gunther-1866/'
+    ],
+    researchNotes: [
+      'Tropical Fish & Aquariums lists Black-bellied Limia as Limia melanogaster and reports 22–28°C and pH 7.5–8.5. Seriously Fish independently gives 22–28°C, pH 7.5–8.5 and GH 20–30 dGH, with an adult maximum of 40 mm standard length and a 60 × 30 cm aquarium base.',
+      'The species is endemic to Jamaica and usually inhabits small streams. It was formerly placed in Poecilia, and older literature may still use Poecilia melanogaster; current aquarium and specialist sources use Limia melanogaster.',
+      'Provide densely planted areas, floating cover and open swimming space. It is peaceful and can be combined with other small fish that tolerate hard, alkaline water.',
+      'Diet is described as unfussy; use a varied omnivorous livebearer diet with suitable prepared foods and small animal/plant components.',
+      'Males are smaller and develop a gonopodium. Breeding is straightforward livebearing; Seriously Fish reports broods of roughly 20–50 fry and gestation around 4–6 weeks. Provide dense cover for females; newborn fry can accept newly hatched Artemia or powdered prepared food.',
+      'The species is uncommon in the hobby, so availability should not be implied by its inclusion in the guide.'
+    ],
+    reviewedOn: '2027-01-01',
+    status: 'Research candidate — not verified for stocking advice'
+  },
+  {
+    id: 'pareutropius-debauwi',
+    commonName: 'African Glass Catfish',
+    scientificName: 'Pareutropius debauwi (Boulenger, 1900)',
+    category: 'Fish',
+    subcategory: 'African catfish',
+    waterTypes: ['Freshwater'],
+    aliases: ['Debauwi Catfish', 'African Glass Catfish'],
+    summary: 'A transparent African schilbid catfish from central African river systems. Species identification in the aquarium trade requires care because the similar P. buffei is more commonly imported.',
+    caution: 'Important trade-identification warning: Seriously Fish reports that fish sold as “Debauwi catfish” are often Pareutropius buffei, while true P. debauwi is seldom imported. Do not treat a shop label or common name as proof of species identity; verify the single lateral stripe and pointed caudal-fin lobes against reliable diagnostic material.',
+    sourceUrl: 'https://tropicalfishandaquariums.com/catfish/',
+    references: [
+      'https://tropicalfishandaquariums.com/catfish/',
+      'https://faunafri.africamuseum.be/cloffa/table/taxon2/view/?idtaxon%3Aint=12668',
+      'https://www.fishbase.se/Fieldguide/FieldGuideSummary.php?c_code=024&genusname=Pareutropius&speciesname=debauwi',
+      'https://www.seriouslyfish.com/species/pareutropius-buffei'
+    ],
+    researchNotes: [
+      'Tropical Fish & Aquariums lists African Glass Catfish as Pareutropius debauwi, but this identification is not safe to accept uncritically. Seriously Fish states that P. buffei is commonly sold under the name “Debauwi catfish” and that true P. debauwi is seldom imported.',
+      'The African freshwater fish reference CLOFFA records P. debauwi across the Congo basin and several Lower Guinea river systems, including the Ogooué, Nyanga, Kouilou and Chiloango. FishBase records a maximum of about 12.6 cm standard length.',
+      'The most important identification difference described by Seriously Fish is that P. buffei has three lateral body stripes and black spots on the caudal lobes, while P. debauwi has one lateral stripe, lacks those caudal spots and has pointed caudal lobes. Juveniles can be difficult to distinguish.',
+      'Tropical Fish & Aquariums gives a 24–28°C range, pH 6.0–7.5, GH 5–15 dGH, a 30-gallon minimum and a group of 5–6. These are provisional aquarium values; species-specific specialist husbandry for true P. debauwi is sparse.',
+      'CLOFFA describes a riverine, gregarious fish with a likely preference for insects. Do not copy detailed P. buffei breeding instructions onto P. debauwi without confirming the identity.',
+      'Keep the record as a research candidate with a strong identity warning; if the available fish cannot be distinguished from P. buffei, it should not be promoted as a confirmed P. debauwi profile.'
+    ],
+    reviewedOn: '2027-01-01',
+    status: 'Research candidate — not verified for stocking advice'
+  },
+  {
+    id: 'bunocephalus-coracoideus',
+    commonName: 'Banjo Catfish',
+    scientificName: 'Bunocephalus coracoideus (Cope, 1874)',
+    category: 'Fish',
+    subcategory: 'Banjo catfish',
+    waterTypes: ['Freshwater'],
+    aliases: ['Guitarrita', 'Banjo Cat'],
+    summary: 'A flattened, leaf-mimicking South American catfish that rests on the bottom by day and is most active after dark. It needs soft substrate, leaf litter and shaded hiding places.',
+    caution: 'Do not judge it by daytime activity: it is naturally secretive and nocturnal. Published adult size and minimum footprint differ by source and measurement; plan for the larger reported adult size and provide a broad, soft bottom.',
+    sourceUrl: 'https://tropicalfishandaquariums.com/catfish/',
+    references: [
+      'https://tropicalfishandaquariums.com/catfish/',
+      'https://www.seriouslyfish.com/species/bunocephalus-coracoideus/',
+      'https://www.fishbase.se/Fieldguide/FieldGuideSummary.php?c_code=604&genusname=Bunocephalus&speciesname=coracoideus',
+      'https://fish.mongabay.com/species/Dysichthys_coracoideus.html'
+    ],
+    researchNotes: [
+      'Tropical Fish & Aquariums lists Bunocephalus coracoideus as Banjo Catfish. Seriously Fish reports up to 150 mm standard length and a 60 × 38 cm base, with 20–27°C, pH 5.8–7.8 and GH 2–20 dGH. FishBase reports a smaller maximum of about 11 cm standard length and a minimum aquarium length around 80 cm. Retain the size and footprint discrepancy rather than presenting one exact maximum.',
+      'Native range includes Bolivia, Peru and Brazil in the Amazon basin. Habitat includes forest streams, lakes and ponds with abundant leaf litter, fallen branches and organic debris.',
+      'Provide fine sand or soft substrate, leaf litter, bogwood, shaded areas and multiple hiding places. It is largely inactive during daylight and becomes more active after dark.',
+      'It accepts sinking foods and readily takes live or frozen bloodworm and earthworms. Feed after lights out so it can access food without competition; do not assume it will compete successfully with fast daytime feeders.',
+      'Compatibility sources differ slightly: Seriously Fish says it generally does not prey on smaller fish, while older aquarium references warn that small, slender fish may be consumed. Use caution with very small fish and fry rather than making an absolute community-safety claim.',
+      'Breeding is uncommon but documented. Seriously Fish describes night spawning directly onto the substrate, with adults eating eggs; eggs can hatch in about three days and fry accept microworm or brine shrimp nauplii after yolk-sac absorption. This is specialist-source guidance, not a guaranteed home-breeding result.'
+    ],
+    reviewedOn: '2027-01-01',
+    status: 'Research candidate — not verified for stocking advice'
+  },
+  {
+    id: 'pimelodus-pictus',
+    commonName: 'Pictus Catfish',
+    scientificName: 'Pimelodus pictus (Steindachner, 1876)',
+    category: 'Fish',
+    subcategory: 'Pimelodid catfish',
+    waterTypes: ['Freshwater'],
+    aliases: ['Pictus Cat', 'Pictus Catfish'],
+    summary: 'An active, spotted South American catfish from the Amazon and Orinoco basins. It is a predator of small fish and needs a large, well-filtered aquarium with open swimming space.',
+    caution: 'Often sold as a peaceful bottom-dweller, but it will eat small fish such as neons and guppies. It is active and should not be housed in a small community aquarium. Use a large adult footprint and robust, suitably sized tankmates.',
+    sourceUrl: 'https://tropicalfishandaquariums.com/catfish/',
+    references: [
+      'https://tropicalfishandaquariums.com/catfish/',
+      'https://www.seriouslyfish.com/species/pimelodus-pictus/',
+      'https://www.fishkeeper.co.uk/fish/freshwater/catfish/pictus-catfish-',
+      'https://www.aquariumfishparadise.com.au/pictus-catfish-pimelodus-pictus/'
+    ],
+    researchNotes: [
+      'Tropical Fish & Aquariums lists Pictus Catfish as Pimelodus pictus, around 10–13 cm, with a 55-gallon minimum and 24–27°C. Seriously Fish reports up to 120 mm standard length, a minimum 120 × 45 cm base, 22–25°C, pH 5.8–6.8 and GH 1–15 dGH. Fishkeeper gives 22–26°C and pH 6.0–7.5. The temperature overlap is approximately 22–25°C; pH varies between sources.',
+      'Native to the Amazon and Orinoco basins in Colombia, Venezuela, Peru and Brazil. It inhabits shallow flowing water over sandy or muddy substrates in main channels and tributaries.',
+      'It is an active, shoaling predator. Seriously Fish recommends a group of six or more for more natural behaviour and warns that small fish such as neons and guppies may be eaten. Use robust tankmates too large to swallow and leave generous swimming space.',
+      'Provide fine sand, dimmer lighting, a few secure hides, strong efficient filtration and regular partial water changes. Deteriorating water quality can damage the barbels.',
+      'Diet: opportunistic predator of aquatic invertebrates. It accepts live/frozen bloodworm, Tubifex, small earthworms and sinking prepared foods. Seriously Fish notes adults may only need feeding every few days; portion control is important because it can gorge itself.',
+      'Breeding in the aquarium is not thought to have been achieved reliably. Do not publish a captive breeding protocol or fry schedule.'
+    ],
+    reviewedOn: '2027-01-01',
+    status: 'Research candidate — not verified for stocking advice'
+  },
+
 ];
 
 export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATALOGUE_RESEARCH_CANDIDATES_BASE.map<CatalogueResearchCandidate>(candidate => ({
