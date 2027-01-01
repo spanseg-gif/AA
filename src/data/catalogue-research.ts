@@ -6200,3 +6200,6 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATAL
     reviewedOn: '2027-01-01',
     status: 'Researched profile — care guidance available'
   }) as CatalogueResearchCandidate[];
+
+// Promoted into the canonical fish register and full research profiles; do not show duplicate research-candidate cards.
+export const PROMOTED_FISH_CANDIDATE_IDS = ['hyphessobrycon-flammeus', 'hyphessobrycon-erythrostigma'] as const;
