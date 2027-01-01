@@ -309,6 +309,7 @@ test('Least crayfish is classified as Fresh Water but held outside active candid
 
 test('pending fish are not silently listed as confirmed freshwater', () => {
   assert.match(app, /if \(record\.mainCategory === 'Fish' && record\.waterTypeAssignmentPending === true\) return waterType === 'Freshwater'/);
+  assert.match(app, /record\.waterTypeAssignmentPending \? <span className="water-type-pending">Water type to confirm/);
   assert.match(app, /Freshwater entries awaiting water-type confirmation are shown separately and marked in each listing/);
   assert.equal(entries.filter(entry => entry.waterTypes.length === 0).length, 0);
 });
