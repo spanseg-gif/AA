@@ -492,14 +492,13 @@ test('Mixed-water gobies use evidence-led primary homes and leave unresolved aqu
     for (const row of rows) assert.ok(row.includes(' · Gobies · '), id + ' must use the Gobies subcategory');
   }
   for (const id of pending) {
-    assert.ok(catalogue.includes("'" + id + "'"), id + ' must be explicitly held for water-type confirmation');
-    assert.ok(catalogue.includes("waterTypeAssignmentPending: true") || catalogue.includes("REGISTERED_FISH_WATER_TYPE_PENDING"), id + ' must not be silently treated as freshwater or brackish');
+    assert.match(catalogue, new RegExp("REGISTERED_FISH_WATER_TYPE_PENDING = new Set\\([\\s\\S]*?'" + id + "'"), id + ' must be explicitly held for water-type confirmation');
     const rows = register.split('\n').filter(line => line.startsWith('- **') && line.includes(' · ') && line.includes('`' + id + '`'));
     assert.ok(rows.length > 0, id + ' must exist in the canonical fish register');
     for (const row of rows) assert.ok(row.includes(' · Gobies · '), id + ' must use the Gobies subcategory');
   }
-  assert.match(catalogue, /REGISTERED_FISH_WATER_TYPE_PENDING/);
   assert.match(catalogue, /waterTypeAssignmentPending = entry\.waterTypes\.length === 0 \|\| REGISTERED_FISH_WATER_TYPE_PENDING\.has\(entry\.id\)/);
+  assert.match(catalogue, /const primaryWaterType = waterTypeAssignmentPending \? undefined/);
   assert.match(app, /if \(record\.mainCategory === 'Fish' && record\.waterTypeAssignmentPending === true\) return waterType === 'Freshwater'/);
 });
 
