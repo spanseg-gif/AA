@@ -5281,6 +5281,66 @@ const MARINE_ANEMONE_RESEARCH_CANDIDATES_106: CatalogueResearchCandidate[] = [
     status: 'Research candidate — not verified for stocking advice'
   },
 
+,
+{
+  id: 'cambarellus-patzcuarensis',
+  commonName: 'Mexican Dwarf Crayfish',
+  scientificName: 'Cambarellus patzcuarensis',
+  category: 'Crustaceans',
+  subcategory: 'Freshwater crayfish',
+  waterTypes: ['Freshwater'],
+  primaryWaterType: 'Freshwater',
+  aliases: ['CPO Crayfish', 'Mexican Orange Dwarf Crayfish', 'Orange Dwarf Crayfish', 'Lake Pátzcuaro Dwarf Crayfish'],
+  summary: 'A small, fully aquatic Mexican dwarf crayfish, commonly sold in a selectively bred orange form. It is one of the smaller crayfish used in freshwater aquaria, but can still catch shrimplets and vulnerable bottom-dwelling tankmates.',
+  caution: 'Not completely harmless in a community tank. It may catch shrimplets, small snails and vulnerable bottom fish, especially during feeding or moulting. Provide multiple hides and avoid pairing with large predatory fish.',
+  sourceUrl: 'https://tropicalfishandaquariums.com/crabs-crayfish/',
+  references: [
+    'Tropical Fish & Aquariums — Crabs & Crayfish: https://tropicalfishandaquariums.com/crabs-crayfish/',
+    'US Fish & Wildlife Service — Ecological Risk Screening Summary: https://www.fws.gov/sites/default/files/documents/Ecological-Risk-Screening-Summary-Mexican-Dwarf-Crayfish.pdf',
+    'Tropical Aquariums South Africa — CPO care sheet: https://www.tropicalaquarium.co.za/threads/caresheet-cpo-crayfish-cambarellus-patzcuarensis.31234/',
+    'Aquatic Pets SA — Mexican Dwarf Crayfish: https://aquaticpetssa.com/products/mexican-dwarf-crayfish-cambarellus-patzcuarensis',
+    'Karadal & Türkmen 2017 — Growth performance and substrate preference: https://dergipark.org.tr/en/pub/limnofish/article/323764'
+  ],
+  researchNotes: [
+    'Identity: Cambarellus patzcuarensis Villalobos, 1943, Mexican Dwarf Crayfish. The orange aquarium form is selectively bred; the wild type is usually brown. Colour morphs remain one species record.',
+    'Range: native to Lake Pátzcuaro and nearby springs in Michoacán, Mexico. USFWS describes the species as freshwater and confirms aquarium trade use.',
+    'Adult size: Tropical Fish & Aquariums gives 3–5 cm; other aquarium sources report around 4–6 cm. These are total body-length estimates, not carapace width.',
+    'Water: Tropical Fish & Aquariums gives 18–24°C and pH 7.0–8.0. Tropical Aquariums SA gives 18–25.5°C and pH 6.5–8.0; Aquatic Pets SA gives 20–26°C and pH 6.5–7.5. A cautious shared starting range is 20–24°C and pH 7.0–8.0; GH/KH/TDS need further verification.',
+    'Aquarium: fully aquatic; no land area required. Provide a mature freshwater aquarium with caves, plants, wood and a tight lid. TFA gives 10 US gallons, while local trade guidance gives 20–30 L for one animal and more for groups. Do not treat a small-volume retailer recommendation as a group minimum.',
+    'Substrate: a 2017 experimental study found juvenile growth and substrate preference differed among treatments, with basalt performing well. Provide stable, smooth substrate and multiple hides; do not infer that basalt is mandatory.',
+    'Diet: omnivorous scavenger. Offer sinking pellets, algae wafers, blanched vegetables, leaf litter and small animal-protein foods. Remove leftovers and ensure the crayfish can reach food without competing with fish.',
+    'Compatibility: TFA describes it as the only crayfish in its comparison that may work in a community aquarium, but the same guide warns that shrimplets, snail eggs, Corydoras and slow bottom fish are at risk. Treat community compatibility as conditional, not guaranteed.',
+    'Breeding: females carry eggs beneath the abdomen; USFWS summarises reported capacity up to about 60 eggs. Young develop directly and remain close to the female after hatching; exact incubation and fry feeding schedule need further confirmation.',
+    'TFA comparison values are a useful cross-check but its 10-gallon recommendation is an editorial starting estimate. The species should not be described as completely shrimp-safe or universally peaceful.'
+  ],
+  profile: {
+    identification: 'Small dwarf crayfish with a compact body and relatively short claws. The orange CPO form is selectively bred; wild-type animals are brown.',
+    origin: 'Lake Pátzcuaro and nearby springs in Michoacán, Mexico.',
+    habitat: 'Freshwater lake and spring habitats; fully aquatic.',
+    aquariumRequirements: 'Mature freshwater aquarium with caves, plants, wood, stable water and a tight lid. A 30 L starting volume is commonly suggested for one animal; groups need more floor area and multiple hides.',
+    substrate: 'Smooth sand or fine gravel with stable rocks and caves. Experimental work found substrate can affect juvenile growth and preference; basalt performed well but is not a mandatory substrate.',
+    filtration: 'Mature biological filtration with gentle to moderate flow and good oxygenation. Protect small animals from exposed intakes.',
+    lighting: 'Moderate lighting with shaded retreats and dense plant cover.',
+    waterParameters: 'Practical starting range pH 7.0–8.0. GH, KH and TDS targets are not established.',
+    temperature: '20–24°C cautious shared starting range; published aquarium guidance spans about 18–26°C.',
+    feeding: 'Omnivorous scavenger. Offer sinking pellets, algae wafers, blanched vegetables, leaf litter and small animal-protein foods. Feed in a sheltered area, remove uneaten food and monitor body condition.',
+    suitableTankmates: 'Only carefully selected peaceful fish that swim in the middle or upper water and are too large or quick to be caught. Adult nerite snails may be safer than small soft-shelled snails; a species-focused tank is safest.',
+    incompatibleSpecies: 'Avoid large predatory fish, aggressive cichlids, puffers, crayfish and slow or bottom-dwelling fish that rest near the substrate. Shrimplets and snail eggs are vulnerable.',
+    commonProblems: 'Failed moults from poor mineral balance or unstable water; predation on small tankmates; escape through lid gaps; injury during conspecific conflict; starvation where food is monopolised.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Can work with selected midwater fish, but is not reliably shrimp-safe and may catch small bottom-dwelling tankmates.' },
+    reproduction: {
+      breedingConditions: 'Provide stable freshwater, multiple hides and adequate food. Keep young safe from fish and adult crayfish.',
+      eggsOrYoung: 'Females carry eggs beneath the abdomen. Reports indicate clutches can reach around 60 eggs; young hatch as miniature crayfish and remain close to the female initially.',
+      parentalCare: 'Female carries eggs and newly hatched young beneath the abdomen; extended parental care is limited.'
+    },
+    southAfricaStatus: '',
+    researchStatus: 'Identity, native range, adult size, aquarium trade use, temperature/pH overlap and substrate research located. GH/KH/TDS, precise adult group footprint and reliable fry schedule need further verification.'
+  },
+  researchUpdateBatch: 108,
+  reviewedOn: '2027-01-01',
+  status: 'Research candidate — not verified for stocking advice'
+}
+
 ];
 
 export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATALOGUE_RESEARCH_CANDIDATES_BASE.map<CatalogueResearchCandidate>(candidate => ({
