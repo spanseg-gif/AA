@@ -24,6 +24,9 @@ export const FRESHWATER_MOLLUSC_RESEARCH_CANDIDATES_106: CatalogueResearchCandid
       'https://www.marinespecies.org/aphia.php?p=taxlist&tName=Neritina+variegata',
       'https://science.mnhn.fr/taxon/species/neritina/variegata',
       'https://www.liveaquaria.com/products/batik-snail',
+      'https://www.fishi-pedia.com/molluscs/neritina-variegata',
+      'https://www.fishi-pedia.com/molluscs/neritodryas-sp-batik',
+      'https://www.fishi-pedia.com/molluscs/type/escargot',
       'https://ornamentalfish.org/what-we-do/advice-information/care-sheets/caresheets-tropical-freshwater-invertebrates/how-to-look-after-freshwater-shrimp-and-snails/'
     ],
     researchNotes: [
@@ -32,6 +35,8 @@ export const FRESHWATER_MOLLUSC_RESEARCH_CANDIDATES_106: CatalogueResearchCandid
       'The Muséum national d’Histoire naturelle taxon record independently recognises Neritina variegata Lesson, 1831 as a described species. The current accepted combination used here follows WoRMS.',
       'LiveAquaria also sells a Batik Snail under Neritina variegata and gives freshwater aquarium use. Its husbandry values are a secondary trade source, not a South African care consensus.',
       'HeldeReef describes adults from lower river reaches, separate sexes, egg capsules on hard surfaces and free-swimming larvae that are carried toward the sea before juveniles return to rivers. This supports freshwater adult placement while explaining why the species does not reproduce successfully in ordinary freshwater.',
+      'Fishipedia lists Vittina variegata at about 1.6–2.3 cm and describes it as a freshwater/brackish grazer. Its species sheet is still being prepared, so the size and habitat labels are supporting identification context, not a complete care profile.',
+      'Important trade-name ambiguity: Fishipedia separately lists Neritodryas sp. “Batik”, a different unresolved genus-level taxon, at about 2–3 cm and with a scavenger label. South African sellers also use Batik or Tattoo Racing Nerite as a variable trade name. The word “Batik” alone cannot distinguish Vittina variegata from Neritodryas sp. or another patterned nerite; retain the local seller’s V. variegata identification as provisional until the actual specimen is checked.',
       'OATA advises that freshwater shrimp and snails need established aquaria and that invertebrates are sensitive to copper. Apply this as general nerite safety guidance, not as a substitute for a species-specific profile.',
       'No complete species-level care profile, exact local supplier provenance, current stock confirmation or reusable image rights were established in this batch. Keep the candidate research-only.'
     ]
