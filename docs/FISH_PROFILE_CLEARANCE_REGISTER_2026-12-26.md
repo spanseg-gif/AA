@@ -1410,6 +1410,20 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Gold Ring Danio** — *Danio tinwini* · Danios · Freshwater · `danio-tinwini`
 
 - **Glowlight Danio** — *Danio choprae* · Danios · Freshwater · `danio-choprae`
+- **Giant Danio** — *Devario malabaricus* · Danios · Freshwater · `devario-malabaricus`
+- **Striped Devario** — *Devario aequipinnatus* · Danios · Freshwater · `devario-aequipinnatus`
+- **Kyathit Danio** — *Danio kyathit* · Danios · Freshwater · `danio-kyathit`
+- **Fireline Danio** — *Devario sondhii* · Danios · Freshwater · `devario-sondhii`
+- **Hengeli Rasbora** — *Trigonostigma hengeli* · Rasboras · Freshwater · `trigonostigma-hengeli`
+- **Strawberry Rasbora** — *Boraras naevus* · Rasboras · Freshwater · `boraras-naevus`
+- **Exclamation Point Rasbora** — *Boraras urophthalmoides* · Rasboras · Freshwater · `boraras-urophthalmoides`
+- **Kubotai Rasbora** — *Microdevario kubotai* · Rasboras · Freshwater · `microdevario-kubotai`
+- **Red-line Rasbora** — *Trigonopoma pauciperforatum* · Rasboras · Freshwater · `trigonopoma-pauciperforatum`
+- **Red-tail Rasbora** — *Rasbora borapetensis* · Rasboras · Freshwater · `rasbora-borapetensis`
+- **Brilliant Rasbora** — *Rasbora einthovenii* · Rasboras · Freshwater · `rasbora-einthovenii`
+- **Scissortail Rasbora** — *Rasbora trilineata* · Rasboras · Freshwater · `rasbora-trilineata`
+- **Clown Rasbora** — *Rasbora kalochroma* · Rasboras · Freshwater · `rasbora-kalochroma`
+- **Rosy Red Minnow** — *Pimephales promelas* · Minnows · Freshwater · `pimephales-promelas`
 - **Three-spot Gourami** — *Trichopodus trichopterus* · Gouramis · Freshwater · `trichopodus-trichopterus`
 - **Bolivian Ram** — *Mikrogeophagus altispinosus* · Cichlids · Freshwater · `mikrogeophagus-altispinosus`
 - **Cockatoo Cichlid** — *Apistogramma cacatuoides* · Cichlids · Freshwater · `apistogramma-cacatuoides`
