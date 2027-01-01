@@ -10318,9 +10318,9 @@ FISH_RESEARCH_PROFILES["pleco-l142"] = createPlecoResearchDraft({
   "id": "pleco-l142",
   "reviewedOn": "2026-12-28",
   "identification": "Big White-spot Pleco — undescribed Baryancistrus sp. L142, Loricariidae. L142 and LDA33/LDA033 are the same trade identity. Tapajós drainage; not the Snowball Hypancistrus forms L102/L201/L471.",
-  "adultSizeAndFootprint": "About 25 cm standard length in specialist account; other sources report around 25 cm total length. Seriously Fish recommends at least 120 × 45 cm base. Adult suitability must not be judged by juvenile import size.",
+  "adultSizeAndFootprint": "Specialist sources report about 25 cm standard length (some give about 25 cm total length), with a 120 × 45 cm base recommendation. Tropical Fish & Aquariums reports 15–18 cm total length, with exceptional fish to about 20 cm, and a 40 US gallon (151 L) minimum / 55 gallon (208 L) preferred. These size and footprint recommendations conflict materially; retain the larger specialist adult-size and footprint planning baseline until the discrepancy is resolved. Adult suitability must not be judged by juvenile import size.",
   "originAndHabitat": "Rio Tapajós, Pará, Brazil, apparently restricted to a short stretch between Itaituba and Pimental. Shallow, warm, fast-flowing rocky habitat.",
-  "waterAndStability": "Sources differ: about 25–30°C in some references and 27–32°C in Seriously Fish. pH 6.0–7.5; GH 2–12 dGH reported. KH/TDS unknown; keep warm, stable and oxygen-rich.",
+  "waterAndStability": "Sources differ: about 25–30°C in some references, 27–32°C in Seriously Fish, and 26–30°C in Tropical Fish & Aquariums. pH 6.0–7.5 in specialist records versus 6.5–7.5 in Tropical Fish & Aquariums; GH 2–12 dGH and KH 2–8 dKH are given by the latter, while TDS remains unverified. Keep warm, stable and oxygen-rich; do not treat the narrower site range as settled consensus.",
   "flowOxygenSubstrate": "Strong current, high oxygenation, robust filtration and smooth rocks for aufwuchs; open bottom and caves; careful waste management.",
   "socialBehaviour": "Mature males can be highly intolerant of conspecifics; territoriality toward other Baryancistrus reported. Individual housing safest unless a very large system supports separated territories.",
   "dietAndHealth": "Grazer preferring plant material, algae and diatoms, with some small invertebrates. Maintain biofilm/aufwuchs and supplement vegetable-rich sinking foods and suitable frozen invertebrates. Imported fish may arrive malnourished and refuse food.",
@@ -10332,7 +10332,7 @@ FISH_RESEARCH_PROFILES["pleco-l142"] = createPlecoResearchDraft({
   },
   "southAfricaLegal": "Current South African import, possession, transport and invasive-species status for pleco-l142 has not been verified. Check current national and provincial requirements before acquisition or movement; trade availability is not proof of legality.",
   "unresolved": [
-    "Resolve 25–30 vs 27–32°C temperature discrepancy.",
+    "Resolve 25–30 vs 27–32°C vs 26–30°C temperature discrepancy, including the Tropical Fish & Aquariums range.",
     "Verify adult size and growth.",
     "Establish GH/KH/TDS/nitrate limits.",
     "Find breeding/fry evidence.",
@@ -10350,6 +10350,10 @@ FISH_RESEARCH_PROFILES["pleco-l142"] = createPlecoResearchDraft({
     {
       "label": "Fauna Tropica — L142 habitat and diet",
       "url": "https://www.faunatropica.eu/animals/fish/loricariidae/baryancistrus-sp-l142-lda33/"
+    },
+    {
+      "label": "Tropical Fish & Aquariums — Snowball Pleco L142 care guide (comparison; smaller size and tank estimates)",
+      "url": "https://tropicalfishandaquariums.com/plecos/snowball-pleco/"
     }
   ],
   "feedingNotes": [
@@ -11487,9 +11491,9 @@ FISH_RESEARCH_PROFILES["pleco-l463"] = createPlecoResearchDraft({
 FISH_RESEARCH_PROFILES["pleco-l270"] = createPlecoResearchDraft({
   id: "pleco-l270", reviewedOn: "2026-12-28",
   identification: "Chocolate Zebra Pleco — undescribed *Hypancistrus* sp. L270 from the Rio Curuá Una in Pará, Brazil. L307 and LDA076/LDA76 are aliases for the same population; L307 arose after a separate L-number was mistakenly assigned to the same fish. It has cream or yellow bands on a dark brown body and is distinct from other Hypancistrus zebra-patterned species.",
-  adultSizeAndFootprint: "ScotCat reports 10–12 cm total length; L-Welse and other references give 10–14 cm. Aquarium references range from 80 to 100 cm long. Provide the larger footprint for a group and multiple appropriately sized caves.",
+  adultSizeAndFootprint: "ScotCat reports 10–12 cm total length; L-Welse and other references give 10–14 cm. Tropical Fish & Aquariums gives 9–10 cm, with hobby reports to about 11.5 cm. Its 20 US gallon (76 L) minimum / 40 gallon (151 L) for a small group is less specific than specialist aquarium-length references of 80–100 cm. Keep the larger 80–100 cm footprint as the conservative planning baseline, especially for groups, with one cave per fish.",
   originAndHabitat: "Native to the Rio Curuá Una in Pará, Brazil. Welse.net describes rocky rapids below a hydroelectric dam as a preferred habitat. Early shipments were incorrectly assumed to come from the Rio Tapajós because Itaituba was the export collection point.",
-  waterAndStability: "ScotCat reports 26–30°C and pH 6.0–7.2; L-Welse reports 26–30°C and pH 5.0–7.5. Maintain warm, soft-to-moderately soft, clean and highly oxygenated water. GH, KH and TDS targets are not consistently established.",
+  waterAndStability: "ScotCat reports 26–30°C and pH 6.0–7.2; L-Welse reports 26–30°C and pH 5.0–7.5; Tropical Fish & Aquariums gives 26–29°C and pH 6.0–7.5. Its GH 1–10 dGH and KH 0–6 dKH figures are additional secondary values, not a settled consensus. Maintain warm, soft-to-moderately soft, clean and highly oxygenated water; TDS remains unverified.",
   flowOxygenSubstrate: "Provide strong filtration, good current and high oxygen, with smooth rocks, wood and several caves. Keep water exceptionally clean and avoid stagnant waste pockets.",
   socialBehaviour: "L-Welse describes a calm, compatible species that can be kept in a small group from 80 cm. Males may quarrel over caves. ScotCat cautions against keeping multiple Hypancistrus species together because hybridisation has been reported; maintain one Hypancistrus species per tank if preserving lineage purity.",
   dietAndHealth: "Hypancistrus are mainly carnivorous/omnivorous. Offer quality sinking foods with crustaceans, insect larvae and suitable frozen foods, plus prepared foods containing some vegetable matter. Juveniles may accept more vegetable foods than adults.",
@@ -11497,12 +11501,13 @@ FISH_RESEARCH_PROFILES["pleco-l270"] = createPlecoResearchDraft({
   breeding: "Cave spawning is documented in captivity. The male guards and fans the clutch; provide caves matched to the fish's size. Females can be injured during cave entry if the cave is too small or the male is overly aggressive. Exact clutch size and incubation times vary and were not consistently verified.",
   communitySuitability: { verdict: "Conditional", reason: "A manageable-sized, generally peaceful pleco for a mature warm-water aquarium, but it needs high oxygen, current, multiple caves and carefully selected tankmates. Avoid mixing with other Hypancistrus species if hybridisation is a concern." },
   southAfricaLegal: legalPending,
-  unresolved: ["Resolve the 10–12 cm versus 10–14 cm adult-size reports.", "Confirm long-term captive lifespan from documented records.", "Verify L270-specific clutch and fry development data.", "Check current South African import and possession requirements."],
+  unresolved: ["Resolve the 9–10 cm Tropical Fish & Aquariums report versus specialist 10–14 cm adult-size estimates.", "Confirm long-term captive lifespan from documented records.", "Verify L270-specific clutch and fry development data.", "Check current South African import and possession requirements."],
   sources: [
     { label: "ScotCat — Hypancistrus sp. L270", url: "https://www.scotcat.com/loricariidae/hypancistrus_sp_l270.htm" },
     { label: "Catfish Codex — Hypancistrus sp. L270", url: "https://catfishcodex.com/page-one/hypancistrus/hypancistrus-sp-l270/" },
     { label: "L-Welse — L307 = L270 identity history", url: "https://www.l-welse.com/reviewpost/showproduct.php/product/322" },
-    { label: "Welse.net — L270 collection locality and L307 history", url: "https://www.welse.net/seiten/l_270.php" }
+    { label: "Welse.net — L270 collection locality and L307 history", url: "https://www.welse.net/seiten/l_270.php" },
+    { label: "Tropical Fish & Aquariums — Chocolate Zebra Pleco L270 care guide (comparison; size, diet and tank guidance)", url: "https://tropicalfishandaquariums.com/plecos/chocolate-zebra-pleco/" }
   ],
   feedingNotes: plecoBatchFeeding(
     "Mostly carnivorous sinking foods including crustaceans, insect larvae and suitable frozen foods, with prepared foods containing some vegetable matter.",
@@ -11687,4 +11692,19 @@ applyTfaGroupCrossCheck(["osteogaster-sp-cw010"], "Tropical Fish & Aquariums —
 applyTfaGroupCrossCheck(["farlowella-spp"], "Tropical Fish & Aquariums — Twig Catfish cross-check", "https://tropicalfishandaquariums.com/catfish/twig-catfish/", [
   "TFA's Twig Catfish guide identifies Farlowella vittata. AA currently retains a genus-level Farlowella trade group; do not assign every unidentified Farlowella specimen to F. vittata without diagnostic confirmation.",
   "Twig catfish need a mature, highly oxygenated aquarium with gentle flow, smooth surfaces and stable water. Feed biofilm and algae-based foods deliberately; do not assume they survive on algae alone."
+]);
+applyTfaGroupCrossCheck(["pleco-l142"], "Tropical Fish & Aquariums — Snowball Pleco L142 cross-check", "https://tropicalfishandaquariums.com/plecos/snowball-pleco/", [
+  "TFA identifies L142 as Baryancistrus sp. and links it with LDA33/LDA033; AA's existing identity is consistent. Keep it distinct from L201 Hypancistrus inspector and other small white-spotted Hypancistrus.",
+  "TFA reports 15–18 cm adult length (exceptional fish about 20 cm), 40 US gallons minimum / 55 gallons preferred, 26–30°C and pH 6.5–7.5. These are materially smaller than the 25 cm and 120 × 45 cm specialist planning references already in AA; retain the conflict and conservative larger footprint rather than replacing the existing guidance.",
+  "TFA describes a mixed biofilm/algae/vegetable/small-invertebrate diet and territoriality toward other plecos. This supports AA's mixed grazer profile, but does not establish a universal group size or breeding protocol."
+]);
+applyTfaGroupCrossCheck(["pleco-l270"], "Tropical Fish & Aquariums — Chocolate Zebra Pleco L270 cross-check", "https://tropicalfishandaquariums.com/plecos/chocolate-zebra-pleco/", [
+  "TFA's 9–10 cm adult estimate is smaller than specialist 10–14 cm reports; its 20 US gallon single-fish / 40 gallon small-group advice is less footprint-specific than AA's 80–100 cm aquarium-length references. Keep the larger footprint for groups and record the size conflict.",
+  "TFA supports 26–29°C and pH 6.0–7.5, consistent with the existing warm, clean, oxygen-rich Hypancistrus profile. Its GH 1–10 dGH and KH 0–6 dKH are secondary values, not independently established consensus.",
+  "TFA describes L270 as a meaty-food-preferring omnivore, not an algae-only grazer; it recommends one cave per fish and daily evening feeding. Retain AA's species-specific feeding and cave guidance; do not substitute a generic algae-wafer diet."
+]);
+applyTfaGroupCrossCheck(["pleco-l260"], "Tropical Fish & Aquariums — Queen Arabesque Pleco L260 cross-check", "https://tropicalfishandaquariums.com/plecos/queen-arabesque-pleco/", [
+  "TFA's current guide identifies L260 as an undescribed Hypancistrus, 8–10 cm adult size (large males reportedly about 11.5 cm), 20 US gallons minimum for one fish and 29 gallons for a small group; use one appropriately sized cave per fish and strong oxygenation.",
+  "The current TFA care sheet gives 26–30°C, pH 6.0–7.5, GH 1–10 dGH and KH 1–6 dKH. Its older 2024 Queen Arabesque page gives 24–27°C and pH 6.5–7.5, so the site's own temperature advice conflicts. Keep the temperature range provisional until specialist sources are reconciled.",
+  "TFA characterises L260 as an omnivore leaning carnivore, with frozen invertebrates and meaty sinking foods as the staple plus some vegetables; males defend caves and captive cave spawning is reported. Do not treat the site's group-size suggestion or 10–15 year lifespan as independently established without specialist corroboration."
 ]);
