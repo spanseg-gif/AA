@@ -8,6 +8,8 @@ const register = fs.readFileSync(path.join(root, 'docs/FISH_PROFILE_CLEARANCE_RE
 const catalogue = fs.readFileSync(path.join(root, 'src/data/aquarium-catalog.ts'), 'utf8');
 const taxonomy = fs.readFileSync(path.join(root, 'src/domain/taxonomy.ts'), 'utf8');
 const app = fs.readFileSync(path.join(root, 'src/App.tsx'), 'utf8');
+const catalogueProfiles = fs.readFileSync(path.join(root, 'src/data/catalogue-profiles.ts'), 'utf8');
+const imageCandidates = JSON.parse(fs.readFileSync(path.join(root, 'src/data/research-image-candidates.json'), 'utf8'));
 
 const start = register.indexOf('## Complete fish inventory');
 const end = register.indexOf('## Verification status', start);
@@ -144,6 +146,18 @@ test('L020 and L354 resolve to one canonical Spectracanthicus zuanoni record', (
   assert.ok(!catalogue.includes("'pleco-l354':"));
   assert.ok(catalogue.includes("'pleco-l379': ['Gurupi Hypostomus', 'Hypostomus sp. L379', 'L379']"));
   assert.ok(!catalogue.includes("'pleco-l381': ['Gurupi Cochliodon', 'Gurupi Hypostomus'"), 'Do not give L381 the duplicate Gurupi Hypostomus alias');
+});
+
+test('Inconspicuous Blue-eye uses a provisional exact-species fish image candidate, not a lookalike', () => {
+  const start = catalogueProfiles.indexOf("'pseudomugil-inconspicuus': {");
+  const end = catalogueProfiles.indexOf("\n  },", start);
+  assert.ok(start >= 0 && end > start, 'Inconspicuous Blue-eye image profile must exist');
+  const profile = catalogueProfiles.slice(start, end);
+  assert.ok(profile.includes("https://data.nhm.ac.uk/media/76619ff5-aa0a-4260-9d55-231e8377a350"));
+  assert.ok(profile.includes("imageStatus: 'needs_review'"));
+  assert.ok(!profile.includes('Pseudomugil_tenellus'));
+  assert.equal(imageCandidates['pseudomugil-inconspicuus'].imageMatchType, 'exact');
+  assert.equal(imageCandidates['pseudomugil-inconspicuus'].imageStatus, 'needs_review');
 });
 
 test('directory counts and group visibility use the same visible-record exclusion', () => {
