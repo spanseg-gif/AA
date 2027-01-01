@@ -545,6 +545,7 @@ function App() {
   const [tanks, setTanks] = useState<Tank[]>([]);
   const [selectedTankId, setSelectedTankId] = useState('');
   const [chemistryTreatmentTab, setChemistryTreatmentTab] = useState('Water');
+  const [chemistrySection, setChemistrySection] = useState('');
   const [chemistryDirectoryCategory, setChemistryDirectoryCategory] = useState('');
   const [chemistryDirectorySubcategory, setChemistryDirectorySubcategory] = useState('');
   const [chemistryDirectorySearch, setChemistryDirectorySearch] = useState('');
@@ -594,6 +595,10 @@ function App() {
     setCompatibilityCandidateId('');
     setCompatibilityWaterType('');
     setSelectedTankId('');
+    setChemistrySection('');
+    setChemistryDirectoryCategory('');
+    setChemistryDirectorySubcategory('');
+    setChemistryDirectorySearch('');
     setCompatibilitySpecies(['', '']);
     setCompatibilityMessage('');
     setSearch('');
@@ -1457,7 +1462,21 @@ function App() {
 
               {active === 'Chemistry' && (
                 <div className="chemistry-layout">
-                                    <section className="selection-block chemistry-topics-panel">
+                  {!chemistrySection ? (
+                    <section className="selection-block chemistry-hub">
+                      <span className="eyebrow">AQUARIUM WATER GUIDE</span>
+                      <h2>What would you like to explore?</h2>
+                      <p className="chemistry-readable">Choose one area at a time. Each opens on its own so water testing, water preparation and treatments are not mixed into one long page.</p>
+                      <div className="chemistry-hub-grid">
+                        <button className="chemistry-hub-card" onClick={() => setChemistrySection('parameters')}><FlaskConical size={22}/><span><strong>Water Parameters</strong><small>Testing, readings and what each result means.</small></span><ChevronRight size={18}/></button>
+                        <button className="chemistry-hub-card" onClick={() => { setChemistryDirectoryCategory(''); setChemistryDirectorySubcategory(''); setChemistryDirectorySearch(''); setChemistrySection('care'); }}><Droplets size={22}/><span><strong>Water Care and Preparation</strong><small>Conditioners, filtration support, minerals, buffers and water preparation.</small></span><ChevronRight size={18}/></button>
+                        <button className="chemistry-hub-card" onClick={() => setChemistrySection('treatments')}><HeartPulse size={22}/><span><strong>Medicines, Plant Care and Safety</strong><small>Fish treatments, plant products and invertebrate precautions.</small></span><ChevronRight size={18}/></button>
+                      </div>
+                    </section>
+                  ) : (
+                    <button className="back-button chemistry-hub-back" onClick={() => { setChemistrySection(''); setChemistryDirectoryCategory(''); setChemistryDirectorySubcategory(''); setChemistryDirectorySearch(''); }}><ArrowLeft size={15}/> All Chemistry sections</button>
+                  )}
+                                    {chemistrySection === 'parameters' && (<section className="selection-block chemistry-topics-panel">
                     <h2>Understand your water parameters</h2>
                     <p className="chemistry-readable">Each parameter appears once below, with what it measures, why it matters and how to interpret your test. Compare readings with the needs of the animals and plants in your aquarium, and look at trends rather than chasing sudden number changes.</p>
                     <div className="chemistry-parameter-list">
@@ -1478,15 +1497,15 @@ function App() {
                       <article><h3>Chlorine and chloramine</h3><p><strong>Measures:</strong> Disinfectants that may be present in municipal tap water.</p><p><strong>Why it matters:</strong> They can injure or kill fish and damage beneficial filter organisms.</p><p><strong>How to use the reading:</strong> Establish what your water supplier uses and prepare tap water appropriately before it contacts livestock or filter media. A chlorine-only test may not detect chloramine correctly.</p></article>
                     </div>
                     <p className="topic-help">Testing tip: record the date, water type, result, unit and test kit or meter. Test source water when relevant, repeat unexpected readings, and compare results over time. There is no single set of ideal numbers for every aquarium.</p>
-                  </section>
+                  </section>)}
 
-                  <section className="selection-block chemistry-directory-panel">
+                  {chemistrySection === 'care' && (<section className="selection-block chemistry-directory-panel">
                     <span className="eyebrow">CHEMISTRY DIRECTORY</span>
                     <h2>Browse water care and treatments</h2>
                     <p className="chemistry-readable">Choose a subject, then a focused subcategory. Each section is designed to open into its own topic or product information page as verified content is added.</p>
                     {!chemistryDirectoryCategory ? (
                       <div className="chemistry-directory-grid">
-                        {CHEMISTRY_DIRECTORY.map((category, index) => (
+                        {CHEMISTRY_DIRECTORY.filter(category => category.id !== 'water-parameters').map((category, index) => (
                           <button className="chemistry-directory-tile" key={category.id} onClick={() => { setChemistryDirectoryCategory(category.id); setChemistryDirectorySubcategory(''); setChemistryDirectorySearch(''); }}>
                             <span className="dashboard-number">{String(index + 1).padStart(2, '0')}</span><span><strong>{category.label}</strong><small>{category.description}</small></span><ChevronRight size={18}/>
                           </button>
@@ -1541,9 +1560,9 @@ function App() {
                         </div>
                       );
                     })()}
-                  </section>
+                  </section>)}
 
-                  <section className="selection-block chemistry-treatment-panel">
+                  {chemistrySection === 'treatments' && (<section className="selection-block chemistry-treatment-panel">
                     <span className="eyebrow">TREATMENTS AND PRODUCTS</span>
                     <h2>Choose what you are treating</h2>
                     <p className="chemistry-readable">A product that helps one aquarium problem can harm something else in the same tank. Always check the exact label, active ingredients and every inhabitant before using a treatment.</p>
@@ -1624,7 +1643,7 @@ function App() {
                       <article><strong>Tetra, Sera and JBL</strong><span>Product families cover foods, water preparation, testing and treatments. Each product must be assessed individually; a brand name alone does not establish suitability.</span></article>
                     </div>
                     <div className="cross-note"><BookOpen size={17}/> Product records are educational references, not offers for sale. Future records must state the intended use, exclusions, active ingredients where available, aquarium type, target species, label directions, warnings, evidence source and last-checked date. Product images need reuse permission or a suitable licence.</div>
-                  </details>
+                  </details>)}
                 </div>
               )}
               {active === 'Food' && (
