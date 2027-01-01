@@ -5,11 +5,13 @@ const fs = require('node:fs');
 const component = fs.readFileSync('src/components/MyAquarium.tsx', 'utf8');
 const styles = fs.readFileSync('src/styles.css', 'utf8');
 
-test('My Aquarium inhabitant search is typeable and add is an explicit button action', () => {
-  assert.match(component, /type="search" value=\{query\} onChange=/);
-  assert.match(component, /Find an inhabitant/);
-  assert.match(component, /type="button" className="primary-button" disabled=\{!selected\} onClick=\{add\}/);
-  assert.match(component, /record\.commonName\|\|record\.scientificName\|\|record\.id/);
+test('My Aquarium has one searchable add-and-check workflow rather than separate proposed and added searches', () => {
+  assert.match(component, /function ProposedInhabitantCheck/);
+  assert.match(component, /Search the catalogue<input type="search"/);
+  assert.match(component, /Check against this tank/);
+  assert.match(component, /Add to My Aquarium/);
+  assert.doesNotMatch(component, /Find an inhabitant/);
+  assert.doesNotMatch(component, /Add inhabitant/);
 });
 
 test('My Aquarium checks one proposed item against the whole existing tank and offers add after review', () => {
