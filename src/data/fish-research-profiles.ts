@@ -21,6 +21,9 @@ import { FRESHWATER_FISH_RESEARCH_BATCH_10 } from './freshwater-fish-research-ba
 import { FRESHWATER_FISH_RESEARCH_BATCH_11 } from './freshwater-fish-research-batch-11';
 import { FRESHWATER_FISH_RESEARCH_BATCH_15 } from './freshwater-fish-research-batch-15';
 import { FRESHWATER_FISH_RESEARCH_BATCH_16 } from './freshwater-fish-research-batch-16';
+import { FRESHWATER_FISH_RESEARCH_BATCH_17 } from './freshwater-fish-research-batch-17';
+import { FRESHWATER_FISH_RESEARCH_BATCH_18 } from './freshwater-fish-research-batch-18';
+import { FRESHWATER_FISH_RESEARCH_BATCH_19 } from './freshwater-fish-research-batch-19';
 export type FishResearchProfile = {
   id: string;
   status: 'researched-draft' | 'research-incomplete';
@@ -11601,3 +11604,6 @@ Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_10);
 Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_11);
 Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_15);
 Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_16);
+Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_17);
+Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_18);
+Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_19);
