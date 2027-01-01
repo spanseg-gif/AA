@@ -402,7 +402,7 @@ test('confirmed duplicate allocations remain searchable aliases on canonical rec
     "'pleco-l016': ['Blue-spotted Pleco', 'Peppermint Pleco (L016)', 'L016', 'L030', 'L315']",
     "'pleco-l017': ['Wolverine Pleco', 'L017']",
     "'pleco-l019': ['Xingu Baryancistrus', 'L019']",
-    "'pleco-l020': ['Polka-dot Pleco', 'L020', 'L354']",
+    "'pleco-l020': ['Polka-dot Pleco', 'Brick Pleco', 'L020', 'L20', 'L354', 'Oligancistrus zuanoni']",
     "'pleco-l024': ['Red-fin Cactus Pleco', 'Flame Pleco', 'L024', 'LDA118']",
     "'pleco-l025': ['Scarlet Cactus Pleco', 'Scarlet Pleco', 'L025']",
     "'pleco-l007': ['Galaxy Pleco', 'Galaxy Vampire Pleco', 'Tusken Pleco', 'L007', 'L029']",
