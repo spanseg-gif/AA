@@ -4080,16 +4080,12 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATAL
       'https://www.fishi-pedia.com/molluscs/neritina-pulligera',
       'https://www.fishi-pedia.com/molluscs/type/escargot',
       'https://commons.wikimedia.org/wiki/File:Neritina_pulligera.jpg',
-      'https://www.dffe.gov.za/sites/default/files/gazetted_notices/nemba_invasivespecieslist_g43726gon1003.pdf#page=43',
-      'https://cites.org/eng/app/appendices.php',
-      'https://checklist.cites.org/'
     ],
     researchNotes: [
       'The species is recorded from shallow coastal streams along Mozambique and KwaZulu-Natal as far south as Durban. Its shell is dark with a usually orange inner aperture band; reported size reaches about 22.5 × 29.9 mm.',
       'Fishipedia lists N. pulligera at about 2.3 cm and describes it as a freshwater grazer living alone or in groups. Its habitat page gives natural-environment values of 18–30°C and pH 7–8.5; these are habitat context, not a validated captive-care consensus. The page also describes vegetation, roots, rocks and shallow water.',
       'A secondary aquarium account describes a peaceful algae-grazing nerite and gives broad captive ranges of 18–30°C and pH 6.8–7.2. These values are single-source guidance, not a multi-source consensus.',
-      'A South African retailer lists Military Helmet Nerite Snail under the exact scientific name Neritina pulligera and showed it as available during this review. This supports local trade availability, not captive breeding or legal permission.',
-      'The 2020 NEMBA List 9 of invasive freshwater invertebrates was checked by accepted scientific name; Neritina pulligera is not one of the 12 listed taxa. Absence from this list is not blanket legal clearance.',
+      'A South African retailer lists Military Helmet Nerite Snail under the exact scientific name Neritina pulligera. This supports local trade presence, not captive breeding or current stock availability.',
       'Neritid larvae may have a free-swimming phase and require conditions different from adult freshwater habitat. Species-specific larval salinity and captive breeding are not established here.'
     ],
     reviewedOn: '2026-12-31',
