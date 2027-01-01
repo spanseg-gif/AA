@@ -2411,3 +2411,14 @@ Batch 91 contains 15 unique Freshwater-only fish: Glowlight Danio, Three-spot Go
 - Kept the Apistogramma genus guide as a group reference, not a generic species record. Kept German Blue, Electric Blue, Gold, long-fin and Balloon Rams as forms of one *M. ramirezi* species.
 - Preserved differences between German Ram, Bolivian Ram, Apistogramma, Kribensis and Curviceps water needs and breeding behaviour.
 - Full comparison: `research/catalogue/fish/TFA_DWARF_CICHLID_CROSSCHECK_2027-01-01.md`.
+
+
+## 2027-01-01 — Tropical Fish & Aquariums African cichlid comparison batch 08
+
+- Compared TF&A's African cichlid guide and linked species entries with AA's freshwater inventory and specialist taxonomy/conservation evidence.
+- Added ten eligible missing species: Kenyi (*Maylandia lombardoi*), Livingstoni (*Nimbochromis livingstonii*), Three-spot Jewel (*Rubricatochromis bimaculatus*), Auratus (*Melanochromis auratus*), Cobalt Blue Zebra (*Maylandia callainos*), Pindani (*Chindongo socolofi*), Red Empress (*Protomelas taeniolatus*), Afra (*Cynotilapia afra*), Johanni (*Pseudotropheus johannii*) and Blue Zebra (*Maylandia zebra*).
+- Red Zebra (*Maylandia estherae*) was already in AA; its research profile was enriched without creating a duplicate.
+- Applied group-level TF&A findings to 17 active African cichlid profiles, distinguishing Malawi mbuna, Malawi haps/peacocks and West African river cichlids.
+- Kept Blue Dolphin (*Cyrtocara moorii*, Vulnerable), Demasoni (*Chindongo demasoni*, Vulnerable), Maingano (*Pseudotropheus cyaneorhabdos*, Critically Endangered), Spothead Hap (*Nimbochromis fuscotaeniatus*, Vulnerable), Yellow Peacock (*Aulonocara baenschi*, Critically Endangered), Obliquidens (current specialist taxonomy maps TF&A's label to Critically Endangered *Haplochromis latifasciatus*) and Menarambo (*Paretroplus menarambo*, Endangered) out of the active catalogue.
+- Corrected older scientific combinations for *Maylandia*, *Chindongo*, *Pseudotropheus* and *Rubricatochromis*; kept the generic Peacock guide and OB hybrid from becoming duplicate species records.
+- Full comparison: `research/catalogue/fish/TFA_AFRICAN_CICHLID_CROSSCHECK_2027-01-01.md`.
