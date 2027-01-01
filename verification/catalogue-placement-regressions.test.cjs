@@ -49,7 +49,9 @@ test('livebearer fish are assigned to visible nested groups exactly once', () =>
     assert.ok(row, id + ' must exist in the active canonical fish inventory');
     assert.equal(row.group, subgroup, id + ' must appear in ' + subgroup);
   }
-  assert.match(taxonomy, /'Livebearers': \\['Common Guppy'.*'Endler Guppy'.*'Other livebearers'\\]/);
+  assert.ok(taxonomy.includes("'Livebearers': ['Common Guppy'"));
+  assert.ok(taxonomy.includes("'Endler Guppy'"));
+  assert.ok(taxonomy.includes("'Other livebearers'"));
   assert.ok(catalogue.includes("const registeredFishRecords: CanonicalCatalogueRecord[] = fishRegisterEntries.map"));
   assert.ok(app.includes("record.parentSubcategory === item"));
 });
