@@ -99,12 +99,29 @@ const sameLabel = (left: string, right: string) => slug(left) === slug(right);
  * brackish assignments are used for mangrove, tidal-creek and estuary-centred species.
  */
 const REGISTERED_FISH_PRIMARY_WATER_OVERRIDES: Record<string, 'Freshwater' | 'Brackish' | 'Marine'> = {
-  // The Knight goby is more often recorded in freshwater; hard alkaline freshwater
-  // aquarium keeping is documented. Low-brackish guidance is optional, not mandatory.
+  // Knight goby: freshwater aquarium keeping is documented; low-brackish tolerance is secondary.
   'stigmatogobius-sadanundio': 'Freshwater',
-  // Identified B. doriae trade stock is commonly recommended for brackish setups;
-  // some populations can also be maintained in hard alkaline freshwater.
+  // Identified B. doriae: brackish is the safer primary aquarium home; hard alkaline freshwater is reported for some populations.
   'brachygobius-doriae': 'Brackish',
+  // Monos: OATA says juveniles can be brackish, while adults do best in full-strength seawater.
+  'monodactylus-argenteus': 'Marine',
+  'monodactylus-sebae': 'Marine',
+  // Spotted scat adults do best in full-strength seawater; do not apply the juvenile brackish option as the adult home.
+  'scatophagus-argus': 'Marine',
+  // Green spotted puffer can be maintained in freshwater; low brackish salinity may support longer life.
+  'dichotomyctere-nigroviridis': 'Freshwater',
+  // Figure-eight puffer occurs most often in freshwater and can be maintained there; a little salt may support longevity.
+  'dichotomyctere-ocellatus': 'Freshwater',
+  // Violet goby is primarily a brackish aquarium fish; freshwater juveniles are not a long-term freshwater recommendation.
+  'gobioides-broussonnetii': 'Brackish',
+  // Jarbua terapon is mainly marine; aquarium care source gives SG 1.020–1.025.
+  'terapon-jarbua': 'Marine',
+  // Banded archerfish is best placed in brackish; distinguish it from the freshwater-capable seven-spot archerfish.
+  'toxotes-jaculatrix': 'Brackish',
+  'toxotes-chatareus': 'Freshwater',
+  // Mangrove red snapper and tarpon move into estuaries/freshwater as juveniles but adults use marine habitats.
+  'lutjanus-argentimaculatus': 'Marine',
+  'megalops-atlanticus': 'Marine',
 };
 
 const REGISTERED_FISH_WATER_TYPE_PENDING = new Set([
@@ -123,6 +140,11 @@ const REGISTERED_FISH_WATER_TYPE_PENDING = new Set([
   'awaous-ocellaris',
   'mugilogobius-notospilus',
   'brachygobius-sp',
+  // Other mixed-water species held until adult aquarium salinity is resolved.
+  'ariopsis-seemanni',
+  'plotosus-canius',
+  'bostrychus-sinensis',
+  'scatophagus-tetracanthus',
 ]);
 function resolveOrganismPath(category: string, rawSubcategory: string, waterTypes: string[] = [], primaryWaterType?: string) {
   const categoryAliases: Record<string, string[]> = {
