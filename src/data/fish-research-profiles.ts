@@ -6154,38 +6154,6 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
       "Signs of overfeeding: Persistent leftovers, bloating, excess waste, fouled substrate or deteriorating water quality."
     ]
   }),
-  'pleco-l388': createPlecoResearchDraft({
-    "id":"pleco-l388","reviewedOn":"2026-12-28",
-    "identification":"Cuiabá Hypostomus (L388) — Hypostomus sp. L388, an undescribed loricariid from the Rio Cuiabá/Canabu basin in the Pantanal, Mato Grosso, Brazil. Keep it separate from L389 and the formally described H. peckoltoides (L390); shared drainage does not prove synonymy.",
-    "adultSizeAndFootprint":"Reported above 30 cm total length, with a recommended aquarium length around 150 cm. Provide substantial floor area and strong filtration for a large, high-waste fish. No reliable sex-specific body-size difference is established.",
-    "originAndHabitat":"Rio Cuiabá/Canabu basin, Pantanal, Mato Grosso, Brazil, within the upper Paraguay drainage. Exact collection microhabitat and substrate data for L388 are limited.",
-    "waterAndStability":"Published guidance gives 22–25°C and pH 5.5–7.5. GH, KH and TDS are not established. Maintain stable, clean and well-oxygenated freshwater.",
-    "flowOxygenSubstrate":"Provide robust biological filtration, strong oxygenation, secure caves and a broad bottom area. Avoid assuming that every Rio Cuiabá Hypostomus shares the same substrate or current preference.",
-    "socialBehaviour":"Specialist guidance recommends small groups but allows individual keeping. Given the reported adult size, group housing requires a very large footprint and multiple retreats.",
-    "dietAndHealth":"Classified as omnivorous. Offer varied sinking foods with vegetable matter and suitable animal/invertebrate components. Species-specific diet proportions and disease sensitivities remain unknown.",
-    "lifespanGrowthSourcing":"No dependable captive lifespan or growth curve was found. The L388 allocation remains an undescribed species-level trade identity. Current South African legal status and local availability are unverified.",
-    "breeding":"Captive breeding is listed as unknown. No L388-specific spawning, egg, incubation or fry-rearing protocol was verified.",
-    "communitySuitability":{"verdict":"Conditional","reason":"Only consider it for a large, well-filtered specialist community with robust compatible fish. Its reported adult size and bioload make it unsuitable for small tanks, delicate bottom-dwellers or shrimp-focused aquariums."},
-    "southAfricaLegal":"Current South African import, possession, transport and invasive-species status has not been verified. Check current official requirements before acquisition or movement; never release aquarium fish.",
-    "unresolved":["Confirm adult maximum size and captive growth rate.","Verify natural microhabitat, flow, substrate and water chemistry.","Establish species-specific diet proportions and feeding behaviour.","Obtain captive breeding and fry-care observations.","Confirm current South African import and possession requirements."],
-    "sources":[
-      {"label":"Welsfans — Hypostomus sp. L388","url":"https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=479"},
-      {"label":"L-Welse — L-number index 301–400","url":"https://www.l-welse.com/index.php?page=l4"},
-      {"label":"Werner (2005) — Hypostomus from Cuiabá and surroundings, DATZ 8/2005","url":"https://www.datz.de/"}
-    ],
-    "feedingNotes":[
-      "Adult feeding frequency: Offer one measured daily omnivore feeding as a practical starting point; adjust to condition and waste.",
-      "Juvenile feeding frequency: Provide small daily meals during growth and monitor intake and body condition.",
-      "Fry feeding frequency: No verified L388-specific fry schedule or first-food protocol was found.",
-      "Suitable food types: Use varied sinking omnivore foods with vegetable matter and suitable animal/invertebrate foods.",
-      "Feeding behaviour and method: Distribute food across the bottom and observe actual intake.",
-      "Portion sizes: No measured L388 ration is available; begin modestly and adjust to condition and leftovers.",
-      "Feeding access in community aquariums: Provide multiple feeding points so other large bottom-dwellers cannot monopolise food.",
-      "Leftover food and removal: Remove uneaten prepared and frozen foods promptly and siphon accumulated waste.",
-      "Signs of underfeeding: Progressive thinning, hollow abdomen, poor growth, reduced activity or repeated failure to reach food.",
-      "Signs of overfeeding: Persistent leftovers, bloating, excess waste, fouled substrate or deteriorating water quality."
-    ]
-  }),
   'pleco-l389': createPlecoResearchDraft({
     "id":"pleco-l389","reviewedOn":"2026-12-28",
     "identification":"Cuiabá Hypostomus (L389) — Hypostomus sp. L389, an undescribed loricariid from the Rio Cuiabá basin in the Pantanal, Mato Grosso, Brazil. Specialist databases note a possible similarity or identity relationship with H. renestoi, but do not establish it; retain L389 as a separate canonical allocation and do not merge it with L388 or H. renestoi.",
@@ -6968,19 +6936,19 @@ FISH_RESEARCH_PROFILES['pleco-l221'] = createPlecoResearchDraft({
 
 FISH_RESEARCH_PROFILES['pleco-l224'] = createPlecoResearchDraft({
   "id":"pleco-l224",
-  "identification":"Cuiabá Hypostomus — *Hypostomus* sp. L224, an incompletely resolved trade form associated with the Cuiabá region/basin of Mato Grosso, Brazil. Keep the code-based identification; do not assign a species name from appearance alone. It is distinct from L233, now described as *Hypostomus fuscomaculatus*, and is not its juvenile form.",
+  "identification":"Cuiabá Hypostomus — *Hypostomus latirostris* (Regan, 1904), represented by the L224 and L388 allocations. The 2018 redescription cites both older L-number records as *H. latirostris*, and specialist L-Welse notes L388 as identical to that species. Keep both codes searchable under this one identity; retain L389 and L233 as separate records.",
   "adultSizeAndFootprint":"Specialist L-number references report a fish exceeding 30 cm total length and recommend an aquarium around 150 cm long. Treat this as a conservative starting point because reliable measured adult series are lacking. No sex-specific body-size difference is established.",
-  "originAndHabitat":"Older L-number accounts associate L224 with the Rio Cuiabá basin in Mato Grosso, while later specialist databases say the exact origin is uncertain and list Goiás-region records. Preserve this locality conflict rather than presenting a precise collection site as settled. Clear-water habitat is reported in one database.",
-  "waterAndStability":"Published guidance is broad, approximately pH 5.5–7.5; a dependable L224-specific temperature, GH, KH or TDS range was not established. Maintain stable, clean, well-oxygenated freshwater and avoid copying L233 values as if they were confirmed for L224.",
+  "originAndHabitat":"The species occurs in the upper Rio Paraguay drainage in Mato Grosso, Brazil, including the Rio Jangada, Rio Cuiabazinho, Rio Manso and Rio Cuiabá systems. The L224 and L388 aquarium allocations are both cited in the 2018 redescription of *H. latirostris*. Exact collection microhabitat for the original L-number photographs remains limited.",
+  "waterAndStability":"The L388 specialist record gives approximately 22–25°C and pH 5.5–7.5. GH, KH and TDS are not established as species-specific aquarium targets. Maintain stable, clean and well-oxygenated freshwater; avoid abrupt changes.",
   "flowOxygenSubstrate":"Provide a large footprint, strong biological filtration, good oxygenation, stable hardscape and sheltered areas. Smooth sand or gravel and sturdy caves/wood are reasonable husbandry provisions, but exact L224 microhabitat preferences remain unverified.",
   "socialBehaviour":"Specialist sources suggest individual keeping or small groups may be possible. Detailed L224-specific behaviour and aggression observations are scarce; provide generous floor space and separate retreats and monitor conspecific interactions.",
   "dietAndHealth":"Reported as omnivorous at genus/trade-reference level. Offer a varied complete sinking diet with vegetable matter and suitable animal foods. Large Hypostomus can produce substantial waste; maintain robust filtration and avoid overfeeding.",
-  "lifespanGrowthSourcing":"No dependable captive lifespan or growth curve was found. Confirm the identity and provenance because L224 has historically been confused with L233 and other Cuiabá Hypostomus. Current South African legal status is unverified.",
+  "lifespanGrowthSourcing":"*Hypostomus latirostris* is a formally described species; the L224 and L388 aquarium allocations are treated as the same species. Captive lifespan and growth curve are not established. Preserve the original L-number codes as searchable aliases.",
   "breeding":"No reliable L224-specific captive spawning, egg, parental-care or fry-rearing report was found. Do not infer breeding details from L233 or from the genus alone.",
   "communitySuitability":{"verdict":"Not assessed","reason":"There is insufficient L224-specific evidence about identity, adult requirements and temperament to approve routine community stocking. Its reported large adult size and uncertain taxonomy require specialist planning."},
   "southAfricaLegal":"Current South African import, possession, transport and invasive-species status has not been verified. Check current requirements before acquisition or movement; never release aquarium fish.",
-  "unresolved":["Resolve the precise taxonomic identity and collection locality of L224.","Verify the adult size and recommended footprint with measured specimens.","Establish temperature, GH, KH, TDS, flow and diet requirements.","Obtain reliable social and captive breeding observations.","Current South African import and possession requirements."],
-  "sources":[{"label":"Welsfans — Hypostomus sp. L224","url":"https://www.suedamerikafans.de/pt-br/wels-datenbank/welsart/?art=315"},{"label":"Welse.net — L-number list 201–300","url":"https://www.welse.net/seiten/l_nummern_liste201bis300.htm"},{"label":"AquaInfo — L-number and LDA-number reference","url":"https://aquainfo.nl/en/l-numbers-and-lda-numbers-the-explanation/"},{"label":"Neotropical Ichthyology — dark-saddled Hypostomus from Rio Cuiabá (2010)","url":"https://www.scielo.br/j/ni/a/jgvrs355wrWH8kCRTbsqGkG/"}],
+  "unresolved":["Verify measured adult size and recommended footprint across wild and captive specimens.","Establish GH, KH and TDS targets and refine seasonal temperature guidance.","Confirm natural microhabitat, substrate and flow preferences.","Establish species-specific diet proportions and feeding behaviour.","Obtain reliable captive breeding and fry-rearing observations."],
+  "sources":[{"label":"Welsfans — Hypostomus latirostris species record","url":"https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=1541"},{"label":"Welsfans — Hypostomus sp. L388 record","url":"https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=479"},{"label":"L-Welse — L388 and Hypostomus latirostris identity note","url":"https://www.l-welse.com/reviewpost/showproduct.php/product/404"},{"label":"Zawadzki et al. (2018) — Redescription of Hypostomus latirostris and recognition of H. renestoi","url":"https://www.scielo.br/j/ni/a/jgvrs355wrWH8kCRTbsqGkG/"}],
   "feedingNotes":["Adult feeding frequency: Offer a deliberate daily feeding as a cautious starting point; adjust to body condition, adult size and water quality.","Juvenile feeding frequency: Provide small daily meals appropriate to growth; no L224-specific juvenile schedule was verified.","Fry feeding frequency: No verified L224 fry feeding schedule or first-food protocol was found.","Suitable food types: Offer a varied omnivore diet with complete sinking foods, vegetable matter and suitable animal foods; exact proportions are unknown.","Feeding behaviour and method: Distribute food across the bottom and observe actual intake; do not assume algae or biofilm alone meets needs.","Portion sizes: No measured L224-specific ration is available. Start modestly and monitor body condition and water quality.","Feeding access in community aquariums: Use several feeding points and ensure the large bottom-dweller is not outcompeted or monopolising food.","Leftover food and removal: Remove uneaten prepared and frozen foods promptly and siphon waste from the large aquarium footprint.","Signs of underfeeding: Progressive thinning, hollow abdomen, poor growth, reduced activity or repeated failure to reach food.","Signs of overfeeding: Persistent leftovers, bloating, excess waste, fouled substrate or deteriorating water quality."]
 });
 
