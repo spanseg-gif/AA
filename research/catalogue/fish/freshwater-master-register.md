@@ -173,6 +173,13 @@ These are candidate names to investigate. Scientific names are provisional ident
 - Umbee cichlid — *Kronoheros umbrifer*
 - Cuban cichlid — *Nandopsis tetracanthus* (Freshwater; brackish-compatible habitat records do not imply a salt requirement)
 
+### Central American cichlid hybrids (not species)
+- Flowerhorn cichlid — man-made hybrid; no accepted binomial. Strains such as Kamfa, Zhen Zhu, Red Dragon and short-body remain under one hybrid record.
+- Blood Parrot cichlid — man-made hybrid; no accepted binomial. Colour forms remain under one record.
+- Blood Dragon cichlid — man-made hybrid trade form; exact parentage and trade-name use are inconsistent.
+- Macaw cichlid — man-made hybrid trade form, often reported as *Amphilophus* × *Parachromis*; exact parentage not confirmed.
+- Electric Blue Jack Dempsey remains a line-bred form of *Rocio octofasciata*, not a separate species.
+
 ### African cichlids
 - Yellow lab — *Labidochromis caeruleus*
 - Electric blue hap / Electric Blue Ahli — *Sciaenochromis fryeri*
