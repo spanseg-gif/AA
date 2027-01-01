@@ -29,7 +29,7 @@ const start = register.indexOf('## Complete fish inventory');
 const end = register.indexOf('## Verification status', start);
 assert.ok(start >= 0 && end > start, 'Canonical fish inventory boundaries must exist');
 const section = register.slice(start, end);
-const pattern = /^- \*\*(.+?)\*\* — \*(.+?)\* · (.+?) · (Freshwater(?:, Brackish)?(?:, Marine)?|Brackish(?:, Marine)?|Marine|Water type to confirm) · \`([^\`]+)\`$/gm;
+const pattern = /^- \*\*(.+?)\*\* — \*(.+?)\*(?: sensu lato)? · (.+?) · (Freshwater(?:, Brackish)?(?:, Marine)?|Brackish(?:, Marine)?|Marine|Water type to confirm) · \`([^\`]+)\`$/gm;
 const entries = [...section.matchAll(pattern)].map(match => ({
   name: match[1],
   group: match[3],
