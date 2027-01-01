@@ -385,15 +385,17 @@ jobs:
             if (!bumblebeeText.toLowerCase().includes('echinoderms')) throw new Error('Bumblebee shrimp detail card is missing its echinoderm-feeding caution.');
             console.log('PASS: research candidate detail rendered.');
             
-            // Empty taxonomy groups stay hidden; the held crayfish record must not appear as an active species.
+            // The researched Mexican Dwarf Crayfish has a populated Crayfish group; the held Least Crayfish remains excluded.
             await page.goto('https://spanseg-gif.github.io/AA/', { waitUntil: 'domcontentloaded', timeout: 60000 });
             await page.locator('.nav-item').filter({ hasText: 'Fresh Water' }).first().click();
             await page.locator('.category-card').filter({ hasText: 'Crustaceans' }).first().click();
-            const crayfishTile = page.locator('.dashboard-tile').filter({ hasText: 'Crayfish' });
-            if (await crayfishTile.count() !== 0) throw new Error('An empty Crayfish subgroup should not be shown in the active directory.');
+            const crayfishTile = page.locator('.dashboard-tile').filter({ hasText: 'Crayfish' }).first();
+            await crayfishTile.waitFor({ state: 'visible', timeout: 15000 });
+            await crayfishTile.click();
             const activeCrustaceanRows = page.locator('.organism-list-row');
+            await activeCrustaceanRows.filter({ hasText: 'Mexican Dwarf Crayfish' }).first().waitFor({ state: 'visible', timeout: 15000 });
             if (await activeCrustaceanRows.filter({ hasText: 'Least crayfish' }).count() !== 0) throw new Error('Least crayfish must remain outside the active aquarium catalogue.');
-            console.log('PASS: Empty Crayfish subgroup is hidden and Least crayfish remains outside the active catalogue.');
+            console.log('PASS: Mexican Dwarf Crayfish appears in the populated Crayfish group and Least crayfish remains excluded.');
 
 
 
