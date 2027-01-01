@@ -11747,9 +11747,9 @@ applyTfaGroupCrossCheck(["pleco-lda23"], "Tropical Fish & Aquariums — Otocincl
 // Shared advice is applied as supporting context only; each species keeps its own verified ranges.
 const TFA_BARB_CROSSCHECK_IDS = [
   "puntius-titteya", "oliotius-oligolepis", "desmopuntius-pentazona", "desmopuntius-rhomboocellatus",
-  "pethia-nigrofasciata", "haludaria-fasciata", "pethia-padamya", "puntigrus-tetrazona",
+  "haludaria-fasciata", "pethia-padamya", "puntigrus-tetrazona",
   "barbodes-semifasciolatus", "pethia-conchonius", "barbodes-everetti", "dawkinsia-arulius",
-  "dawkinsia-filamentosa", "dawkinsia-denisonii", "striuntius-lateristriga",
+  "dawkinsia-filamentosa", "striuntius-lateristriga",
   "barbonymus-schwanenfeldii", "barbonymus-gonionotus"
 ];
 applyTfaGroupCrossCheck(TFA_BARB_CROSSCHECK_IDS, "Tropical Fish & Aquariums — Barb group comparison", "https://tropicalfishandaquariums.com/barbs/", [
