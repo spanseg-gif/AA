@@ -291,7 +291,8 @@ test('760-row historical inventory reconciles to 762 after nine duplicate alloca
     assert.ok(entries.some(entry => entry.id === id), `Missing retained canonical listing ${id}`);
   }
   assert.ok(entries.some(entry => entry.id === 'pleco-l233' && entry.name.includes('L233')));
-  assert.ok(entries.some(entry => entry.id === 'pleco-l224'));
+  assert.ok(entries.some(entry => entry.id === 'pleco-l224' && entry.name === 'Cuiabá Hypostomus (L224 / L388)' && entry.scientificName === 'Hypostomus latirostris'));
+  assert.ok(!entries.some(entry => entry.id === 'pleco-l388'), 'L388 must be a searchable alias, not a separate catalogue row');
   assert.ok(catalogue.includes("'pleco-l007': ['Galaxy Pleco', 'Galaxy Vampire Pleco', 'Tusken Pleco', 'L007', 'L029']"));
   assert.ok(catalogue.includes("'pleco-l385': ['Green Flyer Pleco', 'Branquinho Green Flyer Pleco', 'L385', 'L492']"));
   assert.ok(catalogue.includes("'pleco-l413': ['Oriental Rubbernose Pleco', 'Maicuru Rubbernose Pleco', 'Xingu Rubbernose Pleco', 'L413', 'L416']"));
@@ -377,7 +378,7 @@ test('confirmed duplicate allocations remain searchable aliases on canonical rec
     "'pleco-l142': ['Big White-spot Pleco', 'L142', 'LDA033', 'LDA33']",
     "'pleco-l213': ['Ancistrus Pleco (L213)', 'Tapajós Ancistrus (L370)', 'L370']",
     "'pleco-l289': ['Curuá-Una Bristlenose', 'L485']",
-    "'pleco-l224': ['Cuiabá Hypostomus', 'L224']",
+    "'pleco-l224': ['Cuiabá Hypostomus', 'L224', 'L388', 'Hypostomus latirostris']",
     "'pleco-l290': ['Mega Cupu Pleco', 'L290', 'L291']",
     "'pleco-l037': ['Hypostomus Honeycomb Pleco (L161)', 'L161', 'L037', 'L37']",
     "'pleco-l187b': ['Formosa Rubbernose Pleco (L444)', 'L444', 'L187B']",
@@ -1027,7 +1028,7 @@ test('Pleco duplicate identity audit: confirmed aliases resolve to one canonical
   for (const [id, alias] of [['pleco-l104', 'LDA22'], ['pleco-l120', 'L182'], ['pleco-l141', 'L215'], ['pleco-l151', 'L216'], ['pleco-l140', 'LDA61'], ['pleco-l140', 'LDA62'], ['pleco-l206', 'LDA26'], ['pleco-l290', 'L291']]) {
     assert.ok(catalogue.includes(`'${id}':`) && catalogue.includes(`'${alias}'`), `Missing canonical alias ${alias} for ${id}`);
   }
-  assert.ok(catalogue.includes("'pleco-l224': ['Cuiabá Hypostomus', 'L224']"), 'L224 must not absorb L233/LDA09');
+  assert.ok(catalogue.includes("'pleco-l224': ['Cuiabá Hypostomus', 'L224', 'L388', 'Hypostomus latirostris']"), 'L224/L388 must not absorb L233/LDA09');
   const aliasKeys = [...catalogue.matchAll(/^\s*'([^']+)': \[/gm)].map(match => match[1]);
   assert.equal(new Set(aliasKeys).size, aliasKeys.length, 'Alias overrides must have one canonical entry per catalogue ID');
   assert.ok(catalogue.includes("'pleco-l233': ['Large-spotted Hypostomus', 'L233', 'LDA09']"));
@@ -1291,8 +1292,8 @@ test('Pleco research batch L375–L384 adds ten connected profiles and preserves
 });
 
 
-test('Pleco research batch L385–L394 adds ten profiles and merges confirmed L392/L513 identity', () => {
-  const ids = ['pleco-l385','pleco-l386','pleco-l387','pleco-l388','pleco-l389','pleco-l390','pleco-l391','pleco-l392','pleco-l393','pleco-l394'];
+test('Pleco research batch L385–L394 adds nine profiles after the L224/L388 species merge and merges confirmed L392/L513 identity', () => {
+  const ids = ['pleco-l385','pleco-l386','pleco-l387','pleco-l389','pleco-l390','pleco-l391','pleco-l392','pleco-l393','pleco-l394'];
   for (const id of ids) assert.ok(data.includes("'" + id + "': createPlecoResearchDraft({"), 'Missing connected pleco profile ' + id);
   for (const id of ids) {
     const start = data.indexOf("'" + id + "': createPlecoResearchDraft({");
@@ -1300,6 +1301,8 @@ test('Pleco research batch L385–L394 adds ten profiles and merges confirmed L3
     const block = data.slice(start, end);
     for (const label of ['Adult feeding frequency:','Juvenile feeding frequency:','Fry feeding frequency:','Suitable food types:','Feeding behaviour and method:','Portion sizes:','Feeding access in community aquariums:','Leftover food and removal:','Signs of underfeeding:','Signs of overfeeding:']) assert.ok(block.includes(label), id + ' missing ' + label);
   }
+  assert.ok(data.includes('Hypostomus latirostris') && data.includes('L224 and L388'), 'L224/L388 species identity must be documented in the canonical profile');
+  assert.ok(!data.includes("'pleco-l388': createPlecoResearchDraft({"), 'L388 must not retain a duplicate research profile');
   assert.equal(entries.filter(entry => entry.id === 'pleco-l392').length, 1, 'L392 must remain one canonical listing');
   assert.equal(entries.filter(entry => entry.id === 'pleco-l513').length, 0, 'L513 must not remain a duplicate canonical listing');
   assert.ok(catalogue.includes("'pleco-l392': ['Gold Star Bristlenose', 'Gold Star Pleco', 'Las Piedras Bristlenose', 'Ancistrus sp. L392', 'Ancistrus sp. L513', 'L392', 'L513']"), 'L392/L513 aliases must resolve to the canonical Gold Star Bristlenose');
