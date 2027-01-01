@@ -2239,9 +2239,9 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
     "waterAndStability": "Freshwater. ScotCat reports 25–29°C and pH 6.0–7.5. GH/KH/TDS consensus not established.",
     "flowOxygenSubstrate": "Provide clean, oxygenated water, small secure caves and stable rockwork. Small size does not mean it can be kept without adequate water quality or shelter.",
     "socialBehaviour": "Small loricariid; species-specific social grouping not firmly established. Provide more than one refuge and monitor competition.",
-    "dietAndHealth": "Natural gut-content study reported organic detritus and inorganic sediment, with small snail shells in one specimen. Captive diet needs to be varied; offer fine sinking foods and suitable invertebrate foods rather than assuming an algae-only diet.",
+    "dietAndHealth": "Natural gut contents from three examined specimens consisted mainly of amorphous organic detritus and inorganic sediment; one specimen also contained two small snail shells. Specialist captive-keeping reports describe L280 as a meat-eating species. Offer appropriately sized sinking protein foods and small invertebrate foods, while avoiding an unsupported algae-only assumption.",
     "lifespanGrowthSourcing": "Captive lifespan not verified.",
-    "breeding": "Captive breeding information is limited; no reliable egg/fry schedule confirmed.",
+    "breeding": "Captive reproduction is reported and described as relatively straightforward by specialist keeper literature. This supports recording the species as bred in aquaria, but reliable egg counts, incubation time, fry-development timing and first-food schedule remain unverified.",
     "communitySuitability": {
       "verdict": "Conditional",
       "reason": "Potentially suitable with peaceful small fish sharing warm, oxygen-rich freshwater; avoid large predators and food competition."
@@ -2249,7 +2249,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
     "southAfricaLegal": "",
     "unresolved": [
       "Verify a reliable minimum aquarium footprint and captive group-size recommendation.",
-      "Confirm captive breeding details and a species-specific captive diet."
+      "Confirm a detailed captive egg/fry schedule and first foods; a successful captive breeding record exists, but detailed timing remains unavailable."
     ],
     "sources": [
       {
@@ -2279,6 +2279,10 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "label": "Original 2011 description in Copeia",
         "url": "https://www.loricariidae.org/_files/ugd/e12155_21c1b45539e0406c96f274ef86e86cc9.pdf"
+      },
+      {
+        "label": "Catfish Codex L280 species profile (captive reproduction and meat-eating husbandry)",
+        "url": "https://catfishcodex.com/page-one/hypancistrus/hypancistrus-vandragti-l280/"
       }
     ],
     "appliedResearchNotes": [
@@ -2316,7 +2320,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "6. Feeding and nutrition",
         "notes": [
-          "Natural gut-content study reported organic detritus and inorganic sediment, with small snail shells in one specimen. Captive diet needs to be varied; offer fine sinking foods and suitable invertebrate foods rather than assuming an algae-only diet.",
+          "Natural gut contents from three examined specimens consisted mainly of amorphous organic detritus and inorganic sediment; one specimen also contained two small snail shells. Specialist captive-keeping reports describe L280 as a meat-eating species. Offer appropriately sized sinking protein foods and small invertebrate foods, while avoiding an unsupported algae-only assumption.",
           "Adult feeding frequency: offer small portions once or twice daily as a starting routine; exact L-number-specific schedules are not established, so adjust to observed intake and body condition.",
           "Juvenile feeding frequency: provide smaller portions more frequently than adults and ensure subordinate fish can reach food; a species-specific schedule remains unverified.",
           "Fry feeding frequency and first foods: fry first foods and feeding intervals are unknown for most entries in this batch; do not publish a fixed schedule without breeding evidence.",
@@ -2343,7 +2347,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "9. Breeding and reproduction",
         "notes": [
-          "Captive breeding information is limited; no reliable egg/fry schedule confirmed."
+          "Captive reproduction is reported and described as relatively straightforward by specialist keeper literature. This supports recording the species as bred in aquaria, but reliable egg counts, incubation time, fry-development timing and first-food schedule remain unverified."
         ]
       },
       {
@@ -2357,13 +2361,13 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
         "notes": [
           "Dwarf Spiny Pleco (L280) — Hypancistrus vandragti. Originally described as Micracanthicus vandragti by Lujan & Armbruster (2011). Lujan et al. (2017) formally transferred Micracanthicus into the synonymy of Hypancistrus; Eschmeyer's Catalog of Fishes and GBIF currently accept Hypancistrus vandragti. Retain Micracanthicus vandragti as a searchable historical name.",
           "Verify a reliable minimum aquarium footprint and captive group-size recommendation.",
-          "Confirm captive breeding details and a species-specific captive diet."
+          "Confirm a detailed captive egg/fry schedule and first foods; breeding is reported but timing details remain unverified."
         ]
       },
       {
         "section": "12. Overall care assessment",
         "notes": [
-          "Potentially suitable with peaceful small fish sharing warm, oxygen-rich freshwater; avoid large predators and food competition.",
+          "Potentially suitable with peaceful small fish sharing warm, oxygen-rich freshwater; avoid large predators and food competition. Captive breeding has been reported.",
           "Research-incomplete: captive care and breeding details remain limited."
         ]
       }
