@@ -189,8 +189,14 @@ These are candidate names to investigate. Scientific names are provisional ident
 - Parkinsoni rainbowfish — *Melanotaenia parkinsoni*
 - Celebes rainbowfish — *Marosatherina ladigesi* (held out after conservation review)
 - Clown killifish — *Epiplatys annulatus*
-- Gardner's killifish — *Fundulopanchax gardneri*
+- Gardner's / steel-blue killifish — *Fundulopanchax gardneri*
 - Golden wonder killifish — *Aplocheilus lineatus*
+- Lyretail killifish — *Aphyosemion australe*
+- Variable lampeye — *Procatopus similis*
+- Turquoise killifish — *Nothobranchius furzeri*
+- Bluefin notho — *Nothobranchius rachovii*
+- Medaka / Japanese ricefish — *Oryzias latipes* (ricefish, not a true killifish)
+- Blue Gularis (*Fundulopanchax sjoestedti*) and Redtail Notho (*Nothobranchius guentheri*) remain held out after conservation review.
 
 ### Pufferfish, gobies and specialist freshwater fish
 - Pea puffer — *Carinotetraodon travancoricus*
