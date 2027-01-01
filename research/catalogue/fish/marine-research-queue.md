@@ -392,3 +392,15 @@ Do not add a candidate first and check legal restrictions later. Each section re
 - Merged *Nassarius arcularia plicatus* into the existing Mud Snail (*Nassarius arcularia*) record as a searchable subspecies alias; removed the separate duplicate entry. CIESM marks the subspecies' ecology as unknown, so family-level scavenging is not overstated as a species-specific captive diet.
 - No new identities, duplicate entries or images were created. No unsupported tank sizes, temperature ranges or feeding schedules were invented.
 - Full report: `research/catalogue/invertebrates/marine-mollusc-batch-106.md`.
+
+
+## Marine mollusc research batch 107 — cone snails — 1 January 2027
+
+- Updated the final three outstanding cone-snail records: *Conus ebraeus*, *Conus namocanus* and *Conus biliosus*.
+- Added complete structured profiles with species-specific identity, habitat, prey evidence, reproduction where documented, and explicit gaps in captive husbandry.
+- All three remain research candidates and are not recommended for routine home-aquarium keeping. Reeflex flags *C. ebraeus* and *C. biliosus* as unsuitable for aquarium keeping and highly toxic; SeaLifeBase's human-hazard fields conflict with those warnings. The app therefore uses a conservative non-handling warning and notes the source disagreement. The Australian Museum provides genus-level cone-snail safety context.
+- Diet evidence is distinct: *C. ebraeus* is a polychaete-worm specialist; *C. biliosus* has conflicting reports of polychaete versus mollusc prey; *C. namocanus* diet remains unknown in the reviewed sources.
+- No new identities, duplicates, images, invented water parameters or feeding schedules. All three marked `researchUpdateBatch: 107`.
+- Full report: `research/catalogue/invertebrates/marine-mollusc-batch-107.md`.
+
+**Marine mollusc review status:** all currently indexed marine mollusc candidate records have now received at least one species-level review pass (Batches 92, 102–107); some remain research candidates where captive care or long-term suitability is not demonstrated. Continue only when new candidate records or better evidence are available.
