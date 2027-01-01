@@ -55,6 +55,7 @@ test('fish families are assigned to their correct freshwater groups', () => {
     'apteronotus-albifrons': 'Knifefish',
     'barbodes-everetti': 'Barbs',
     'dermogenys-pusilla': 'Halfbeaks',
+    'nannostomus-beckfordi': 'Pencilfish',
   };
   for (const [id, group] of Object.entries(expected)) {
     assert.equal(byId.get(id)?.group, group, id + ' must be in ' + group);
