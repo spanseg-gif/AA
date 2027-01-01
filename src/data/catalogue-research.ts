@@ -4955,6 +4955,64 @@ const MARINE_ANEMONE_RESEARCH_CANDIDATES_106: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'
 }
 
+  {
+    id: 'macrobrachium-lanchesteri',
+    commonName: 'Whisker Shrimp',
+    scientificName: 'Macrobrachium lanchesteri (De Man, 1911)',
+    category: 'Crustaceans',
+    subcategory: 'Freshwater prawns and shrimp',
+    waterTypes: ['Freshwater'],
+    aliases: ['Asian Glass Shrimp', 'Riceland Prawn', 'Lanchester’s Glass Shrimp'],
+    summary: 'A larger, long-armed freshwater prawn from Southeast Asia. It is an opportunistic omnivore and predator rather than a harmless algae-cleaning dwarf shrimp.',
+    caution: 'Trade identification must be checked: transparent “ghost” or “glass” shrimp are frequently sold under mixed common names, and similar Macrobrachium species can be confused. Do not place with dwarf shrimp, tiny fish, fry, slow fish or small snails. A secure lid and hides are important. The species is freshwater; do not assign brackish water merely because some other Macrobrachium species have brackish larval requirements.',
+    sourceUrl: 'https://tropicalfishandaquariums.com/shrimp/',
+    references: [
+      'https://tropicalfishandaquariums.com/shrimp/',
+      'https://www.theshrimpfarm.com/posts/whisker-shrimp-care/',
+      'https://www.blackwaterbotanicalaquariums.co.uk/knowledge/lanchesters-glass-shrimp-macrobrachium-lanchesteri-habitat-and-care/',
+      'https://www.jstor.org/stable/20103944'
+    ],
+    researchNotes: [
+      'Tropical Fish & Aquariums lists Macrobrachium lanchesteri as Whisker Shrimp and distinguishes it from the Palaemonid ghost shrimp group. It reports a 22–28°C range, pH 6.5–7.8, a 10-gallon minimum and a semi-aggressive predator/scavenger lifestyle. These are secondary care-guide values, not yet an AA consensus.',
+      'The Shrimp Farm identifies the species as native to Southeast Asia, especially Malaysia, Singapore, Thailand, Brunei and Laos, inhabiting shallow slow-flowing waters, rice paddies, ditches, ponds and reservoirs. It reports adults usually around 3.8 cm and occasionally up to 6.4 cm excluding claws.',
+      'The Shrimp Farm reports pH 6.5–8, 24–29°C, GH 2–14 and TDS 100–300. The overlapping temperature range with Tropical Fish & Aquariums is 24–28°C; GH and TDS are not corroborated by the second source and remain provisional.',
+      'The Shrimp Farm describes long chelipeds, nocturnal behaviour, jumping/climbing, opportunistic predation and aggression toward small fish and other shrimp. Use a secure lid, shelters and species-focused stocking; do not describe it as a safe community cleaner.',
+      'Breeding: females carry eggs on the pleopods; tiny free-swimming zoea are difficult to rear and may be drawn into filters or eaten. The Shrimp Farm reports metamorphosis to juvenile shrimp at roughly three weeks under its described rearing conditions. Do not assume this is a simple self-sustaining colony.',
+      'A 2024 taxonomic revision is reported by specialist literature to distinguish M. lanchesteri-like specimens from related species. A common name or transparent appearance alone is not enough to identify an individual trade shrimp; retain identification caution where provenance or diagnostic features are absent.'
+    ],
+    reviewedOn: '2027-01-01',
+    status: 'Research candidate — not verified for stocking advice'
+  },
+  {
+    id: 'red-claw-crab-parasesarma-bidens',
+    commonName: 'Red Claw Crab',
+    scientificName: 'Parasesarma bidens (De Haan, 1835)',
+    category: 'Crustaceans',
+    subcategory: 'Brackish-water crabs',
+    waterTypes: ['Brackish'],
+    aliases: ['Red-clawed Crab', 'Perisesarma bidens', 'Sesarma bidens', 'Red Crab', 'Thai Crab'],
+    summary: 'A mangrove-associated semi-terrestrial crab that requires access to land as well as brackish water. It is not a fully aquatic freshwater community crab.',
+    caution: 'Do not house permanently submerged without an accessible dry or humid land area. Provide a secure escape-proof lid, hiding places and a suitable shoreline. It is opportunistic and may catch small fish or other tank inhabitants; a species-focused paludarium is safer than a community aquarium. Older aquarium literature commonly uses Perisesarma bidens; current WoRMS and NCBI taxonomy use Parasesarma bidens.',
+    sourceUrl: 'https://tropicalfishandaquariums.com/crabs-crayfish/',
+    references: [
+      'https://tropicalfishandaquariums.com/crabs-crayfish/',
+      'https://www.marinespecies.org/aphia.php?id=1061901&p=taxdetails',
+      'https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=2675868',
+      'https://sufal.bforest.gov.bd/redlist/wp-content/uploads/2023/03/Volume-6-Crustaceans-Full-Book.pdf#page=153',
+      'https://www.aquariumsource.com/red-claw-crab/'
+    ],
+    researchNotes: [
+      'Tropical Fish & Aquariums lists Red Claw Crab under Parasesarma bidens and classifies it as brackish and semi-terrestrial, requiring a land area to climb out. Its care table gives 24–27°C and pH 7.5–8.5; these values are preliminary and require additional specialist comparison.',
+      'WoRMS and NCBI Taxonomy recognise Parasesarma bidens (De Haan, 1835) as the current name. Perisesarma bidens and Sesarma bidens are historical combinations/synonyms; retain these as searchable aliases, not separate catalogue entries.',
+      'The Bangladesh Red List crustacean account for the former combination Perisesarma bidens describes mangrove and coastal habitat, a requirement for access to land, preference for brackish conditions and opportunistic omnivory. It is not an entirely aquatic freshwater crab.',
+      'Aquarium specialist sources consistently warn that the crab needs land or an emergent platform, can climb and escape, and may prey on small fish. A tight lid, humid land section, hiding places and species-specific compatibility assessment are essential.',
+      'Assign only to Brackish Water in AA. Do not duplicate it in Fresh Water merely because some individuals may survive short-term in freshwater; survival is not evidence of suitable long-term husbandry.',
+      'Breeding and larval rearing in a home paludarium remain insufficiently established for a reliable step-by-step protocol. Do not invent an incubation period or fry schedule.'
+    ],
+    reviewedOn: '2027-01-01',
+    status: 'Research candidate — not verified for stocking advice'
+  },
+
 ];
 
 export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATALOGUE_RESEARCH_CANDIDATES_BASE.map<CatalogueResearchCandidate>(candidate => ({
