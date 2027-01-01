@@ -1419,6 +1419,14 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 
 - **Bloodfin Tetra** — *Aphyocharax anisitsi* · Tetras · Freshwater · `aphyocharax-anisitsi`
 - **Red-eye Tetra** — *Bario sanctaefilomenae* · Tetras · Freshwater · `bario-sanctaefilomenae`
+- **Flame Tetra** — *Hyphessobrycon flammeus* · Tetras · Freshwater · `hyphessobrycon-flammeus`
+- **Rummy-nose Tetra** — *Petitella rhodostoma* · Tetras · Freshwater · `petitella-rhodostoma`
+- **Red Phantom Tetra** — *Megalamphodus sweglesi* · Tetras · Freshwater · `megalamphodus-sweglesi`
+- **Black Phantom Tetra** — *Megalamphodus megalopterus* · Tetras · Freshwater · `megalamphodus-megalopterus`
+- **Diamond Tetra** — *Makunaima pittieri* · Tetras · Freshwater · `makunaima-pittieri`
+- **Bleeding Heart Tetra** — *Megalamphodus erythrostigma* · Tetras · Freshwater · `megalamphodus-erythrostigma`
+- **Mexican Tetra (Blind Cave Form)** — *Astyanax mexicanus* · Tetras · Freshwater · `astyanax-mexicanus`
+- **Silver Dollar** — *Metynnis argenteus* · Silver dollars & pacus · Freshwater · `metynnis-argenteus`
 
 
 ## Pleco common-name correction — 1 January 2027
