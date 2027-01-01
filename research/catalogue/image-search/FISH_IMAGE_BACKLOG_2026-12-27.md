@@ -113,8 +113,8 @@ A record with a URL is not automatically visually verified, identity-confirmed o
 - [ ] **Banded Pancake Pleco** — `pleco-l189` — Pseudolithoxus kelsorum
 - [ ] **Baryancistrus Hadrostomus** — `pleco-l219` — Baryancistrus hadrostomus
 - [ ] **Baryancistrus Niveatus Pleco** — `pleco-l026` — Baryancistrus niveatus
-- [ ] **L057 Baryancistrus** — `pleco-l057` — Baryancistrus sp.
-- [ ] **L084 Baryancistrus** — `pleco-l084` — Baryancistrus sp.
+- [ ] **Araguari Baryancistrus** — `pleco-l057` — Baryancistrus sp.
+- [ ] **Nova Marabá Baryancistrus** — `pleco-l084` — Baryancistrus sp.
 - [ ] **Belém Cactus Pleco** — `pleco-lda85` — Pseudacanthicus sp.
 - [ ] **Belém Hypostomus** — `pleco-lda83` — Hypostomus sp.
 - [ ] **Big White-spot Bulldog Pleco** — `pleco-l225` — Dolichancistrus setosus
@@ -233,25 +233,25 @@ A record with a URL is not automatically visually verified, identity-confirmed o
 - [ ] **Huallaga Titan Panaque** — `pleco-l418` — Panaque cf. titan
 - [ ] **Hypancistrus Furunculus Pleco** — `pleco-l199` — Hypancistrus furunculus
 - [ ] **Demini Angelicus Pleco (L158)** — `pleco-l158` — Hypancistrus sp.
-- [ ] **L297 Hypancistrus** — `pleco-l297` — Hypancistrus sp.
+- [ ] **Aripuanã Hypancistrus** — `pleco-l297` — Hypancistrus sp.
 - [ ] **Hypancistrus Pleco (L401)** — `pleco-l401` — Hypancistrus sp.
-- [ ] **L054 Hypostomus** — `pleco-l054` — Hypostomus sp.
+- [ ] **Araguari Hypostomus** — `pleco-l054` — Hypostomus sp.
 - [ ] **Goiás Pleco (L101)** — `pleco-l101` — Hypostomus sp.
 - [ ] **Trombetas Pleco (L112)** — `pleco-l112` — Hypostomus sp.
-- [ ] **L117 Hypostomus** — `pleco-l117` — Hypostomus sp.
-- [ ] **L118 Hypostomus** — `pleco-l118` — Hypostomus sp.
-- [ ] **L119 Hypostomus** — `pleco-l119` — Hypostomus sp.
-- [ ] **L130 Hypostomus** — `pleco-l130` — Hypostomus sp.
+- [ ] **Guyana Hypostomus (L117)** — `pleco-l117` — Hypostomus sp.
+- [ ] **Guyana Hypostomus (L118)** — `pleco-l118` — Hypostomus sp.
+- [ ] **Guyana Hypostomus (L119)** — `pleco-l119` — Hypostomus sp.
+- [ ] **Itaituba Pleco** — `pleco-l130` — Hypostomus sp.
 
-- [ ] **L132 Hypostomus** — `pleco-l132` — Hypostomus sp.
+- [ ] **Cupari Pleco** — `pleco-l132` — Hypostomus sp.
 - [ ] **Red-eyed Cochliodon (L138)** — `pleco-l138` — Hypostomus sp.
-- [ ] **L139 Cochliodon** — `pleco-l139` — Hypostomus sp.
+- [ ] **Itaituba Cochliodon** — `pleco-l139` — Cochliodon sp.
 - [ ] **Pará Cochliodon (L145)** — `pleco-l145` — Hypostomus sp.
 - [ ] **Rio Negro Pleco (L166)** — `pleco-l166` — Hypostomus sp.
-- [ ] **L192 Hypostomus** — `pleco-l192` — Hypostomus sp.
-- [ ] **L298 Hypostomus** — `pleco-l298` — Hypostomus sp.
-- [ ] **L331 Hypostomus** — `pleco-l331` — Hypostomus sp.
-- [ ] **L356 Hypostomus** — `pleco-l356` — Hypostomus sp.
+- [ ] **Guárico Hypostomus** — `pleco-l192` — Hypostomus sp.
+- [ ] **Aripuanã Hypostomus** — `pleco-l298` — Hypostomus sp.
+- [ ] **Magdalena Hypostomus** — `pleco-l331` — Hypostomus sp.
+- [ ] **Marajó Hypostomus** — `pleco-l356` — Hypostomus sp.
 - [ ] **Hystrix Cactus Pleco** — `pleco-l406` — Pseudacanthicus cf. hystrix
 - [ ] **Inambari Bristlenose (L505)** — `pleco-l505` — Ancistrus sp.
 - [ ] **Inambari Bristlenose (L506)** — `pleco-l506` — Ancistrus sp.
@@ -307,9 +307,9 @@ A record with a URL is not automatically visually verified, identity-confirmed o
 - [ ] **Large-spotted Hypostomus (L233 / LDA09)** — `pleco-l233` — Hypostomus fuscomaculatus
 - [ ] **Las Cascadas Ancistrini (L462)** — `pleco-l462` — Ancistrini sp.
 
-- [ ] **Lasiancistrus Pleco (L033)** — `pleco-l033` — Lasiancistrus sp.
-- [ ] **Lasiancistrus Pleco (L143)** — `pleco-l143` — Lasiancistrus sp.
-- [ ] **Lasiancistrus Pleco (L337)** — `pleco-l337` — Lasiancistrus sp.
+- [ ] **White-spotted Delta-tail Catfish** — `pleco-l033` — Lasiancistrus sp.
+- [ ] **Altamira Pseudancistrus** — `pleco-l143` — Pseudancistrus sp.
+- [ ] **Lajeado Lasiancistrus** — `pleco-l337` — Lasiancistrus sp.
 - [ ] **Lemon-spotted Pleco** — `pleco-l220` — Pseudancistrus sp.
 - [ ] **Leopard Cactus Pleco** — `pleco-l114` — Pseudacanthicus sp.
 - [ ] **Leopard Peckoltia** — `pleco-l008` — Peckoltia sp.
@@ -385,16 +385,16 @@ A record with a URL is not automatically visually verified, identity-confirmed o
 - [ ] **Padauari Hypancistrus** — `pleco-l499` — Hypancistrus sp.
 - [ ] **Palometilla Bristlenose** — `pleco-l464` — Ancistrus sp.
 - [ ] **Headspotted Stream Pleco (L299)** — `pleco-l299` — Panaqolus sp.
-- [ ] **Panaque Pleco (L105)** — `pleco-l105` — Panaque sp.
-- [ ] **Panaque Pleco (L296)** — `pleco-l296` — Panaque sp.
-- [ ] **Panaque Pleco (L341)** — `pleco-l341` — Panaque sp.
+- [ ] **Orinoco Clown Pleco** — `pleco-l105` — Panaqolus cf. maccus
+- [ ] **Aripuanã Panaqolus** — `pleco-l296` — Panaqolus sp.
+- [ ] **Tarapoto Panaqolus** — `pleco-l341` — Panaqolus sp.
 - [ ] **Pantanari Peckoltia** — `pleco-l061` — Peckoltia sp.
 - [ ] **Papa Panaque** — `pleco-l090` — Panaque bathyphilus
 - [ ] **Para Pleco** — `pleco-l075` — Peckoltia sabaji
 - [ ] **Pará Sailfin Pleco** — `pleco-l347` — Pterygoplichthys sp.
 - [ ] **Paraguay Bristlenose** — `pleco-l528` — Ancistrus sp.
 - [ ] **Paraguay Hypostomus (LDA54)** — `pleco-lda54` — Hypostomus sp.
-- [ ] **Parancistrus Pleco (L332)** — `pleco-l332` — Parancistrus sp.
+- [ ] **White-rimmed Broadhead Pleco** — `pleco-l332` — Parancistrus sp.
 - [ ] **Paru Flathead Pleco (L221 / L223)** — `pleco-l221` — Guyanancistrus sp.
 - [ ] **Paru Peckoltia** — `pleco-l494` — Peckoltia sp.
 - [ ] **Paru Rubbernose Pleco** — `pleco-l415` — Chaetostoma sp.
@@ -402,13 +402,13 @@ A record with a URL is not automatically visually verified, identity-confirmed o
 - [ ] **Pears** — `pleco-l187-b` — Chaetostoma pearsei
 - [ ] **Peckoltia Multispinis** — `pleco-l049` — Peckoltia multispinis
 - [ ] **Prince Tiger Pleco (L038)** — `pleco-l038` — Peckoltia sp.
-- [ ] **L055 Peckoltia** — `pleco-l055` — Peckoltia sp.
-- [ ] **L080 Peckoltia** — `pleco-l080` — Peckoltia sp.
-- [ ] **L099 Peckoltia** — `pleco-l099` — Peckoltia sp.
+- [ ] **Araguari Peckoltia** — `pleco-l055` — Peckoltia sp.
+- [ ] **Tiger Dwarf Pleco** — `pleco-l080` — Peckoltia sp.
+- [ ] **Anapu Peckoltia** — `pleco-l099` — Peckoltia sp.
 - [ ] **Giraffe Peckoltia (L103)** — `pleco-l103` — Peckoltia sp.
 - [ ] **Ancistomus L147** — `pleco-l147` — Peckoltia sp.
-- [ ] **L170 Peckoltia** — `pleco-l170` — Peckoltia sp.
-- [ ] **L205 Peckoltia** — `pleco-l205` — Peckoltia sp.
+- [ ] **Abacaxis Peckoltia** — `pleco-l170` — Peckoltia sp.
+- [ ] **Ucayali Peckoltia** — `pleco-l205` — Peckoltia sp.
 - [ ] **Red Tiger Peckoltia (L209)** — `pleco-l209` — Peckoltia sp.
 - [ ] **Arapiuns Peckoltia (L214)** — `pleco-l214` — Peckoltia sp.
 - [ ] **L358 Peckoltia** — `pleco-l358` — Peckoltia sp.
@@ -428,8 +428,8 @@ A record with a URL is not automatically visually verified, identity-confirmed o
 - [ ] **Portel Bristlenose (L423)** — `pleco-l423` — Ancistrus sp.
 - [ ] **Portel Peckoltia** — `pleco-l424` — Ancistomus cf. feldbergae
 - [ ] **Prince Tiger Pleco** — `pleco-l377` — Peckoltia sp.
-- [ ] **L079 Pseudacanthicus** — `pleco-l079` — Pseudacanthicus sp.
-- [ ] **L179 Pseudacanthicus** — `pleco-l179` — Pseudacanthicus sp.
+- [ ] **Tocantins Cactus Pleco (L079)** — `pleco-l079` — Pseudacanthicus sp.
+- [ ] **Tocantins Cactus Pleco (L179)** — `pleco-l179` — Pseudacanthicus sp.
 - [ ] **Black Scarlet Cactus Pleco (L186)** — `pleco-l186` — Pseudacanthicus sp.
 - [ ] **Pterygoplichthys Pleco (L154)** — `pleco-l154` — Pterygoplichthys sp.
 - [ ] **Pucallpa Cochliodon (L227)** — `pleco-l227` — Cochliodon sp.
@@ -481,7 +481,7 @@ A record with a URL is not automatically visually verified, identity-confirmed o
 - [ ] **Smoky Peckoltia** — `pleco-l009` — Peckoltia sp.
 - [ ] **Snowball Pleco** — `pleco-l102` — Hypancistrus inspector
 - [ ] **Snowflake Bristlenose (L530)** — `pleco-l530` — Ancistrus sp.
-- [ ] **Spectracanthicus Pleco (L175)** — `pleco-l175` — Spectracanthicus sp.
+- [ ] **Xingu Oligancistrus** — `pleco-l175` — Oligancistrus sp.
 - [ ] **Spilomma Pleco** — `pleco-l036` — Ancistomus spilomma
 - [ ] **Spotted Baleen Pleco** — `pleco-l217` — Paralithoxus sp.
 - [ ] **Spotted Cochliodon Pleco** — `pleco-l050` — Hypostomus cf. cochliodon
@@ -521,7 +521,7 @@ A record with a URL is not automatically visually verified, identity-confirmed o
 - [ ] **Ternetzi Hypostomus** — `pleco-lda55` — Hypostomus ternetzi
 - [ ] **Thin-striped Zebra Pleco** — `pleco-l173b` — Hypancistrus sp.
 - [ ] **Thousand-spots Pleco** — `pleco-l253` — Scobinancistrus sp.
-- [ ] **Thread-finned Pleco** — `pleco-l060` — Hypostomus nematopterus
+- [ ] **Filament Pleco** — `pleco-l060` — Hypostomus cf. nematopterus
 - [ ] **Three Beacon Pleco** — `pleco-l091` — Leporacanthicus triactis
 - [ ] **Tiger Peckoltia** — `pleco-l002` — Panaque sp.
 - [ ] **Tiger Pseudolithoxus** — `pleco-l257` — Pseudolithoxus tigris
@@ -545,7 +545,7 @@ A record with a URL is not automatically visually verified, identity-confirmed o
 - [ ] **Vaupés Debilittera Hypancistrus** — `pleco-l527` — Hypancistrus cf. debilittera
 - [ ] **Vaupés Green Phantom Pleco** — `pleco-l476` — Hemiancistrus cf. subviridis
 - [ ] **Vaupés Inspector Hypancistrus** — `pleco-l501` — Hypancistrus cf. inspector
-- [ ] **Velhomonge Pleco** — `pleco-l078` — Hypostomus velhomonge
+- [ ] **Parnaíba Hypostomus** — `pleco-l078` — Hypostomus sp.
 - [ ] **Velour Pleco** — `pleco-l193` — Acanthicus sp.
 - [ ] **Venezuelan Ancistrini (LDA70)** — `pleco-lda70` — Ancistrini sp.
 - [ ] **Venezuelan Hypancistrus (LDA69)** — `pleco-lda69` — Hypancistrus sp.
