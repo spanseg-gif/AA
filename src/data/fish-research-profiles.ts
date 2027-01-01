@@ -32,6 +32,7 @@ import { FRESHWATER_FISH_RESEARCH_BATCH_24 } from './freshwater-fish-research-ba
 import { FRESHWATER_FISH_RESEARCH_BATCH_25 } from './freshwater-fish-research-batch-25';
 import { FRESHWATER_FISH_RESEARCH_BATCH_26 } from './freshwater-fish-research-batch-26';
 import { FRESHWATER_FISH_RESEARCH_BATCH_27 } from './freshwater-fish-research-batch-27';
+import { FRESHWATER_FISH_RESEARCH_BATCH_28 } from './freshwater-fish-research-batch-28';
 export type FishResearchProfile = {
   id: string;
   status: 'researched-draft' | 'research-incomplete';
@@ -11711,6 +11712,7 @@ Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_24);
 Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_25);
 Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_26);
 Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_27);
+Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_28);
 
 // Apply the relevant TF&A catfish-guide research across all existing Corydoras/Aspidoras profiles.
 const TFA_CORYDORAS_CROSSCHECK_IDS = ["corydoras-adolfoi","hoplisoma-axelrodi","hoplisoma-metae","scleromystax-barbatus","osteogaster-aenea","aspidoras-raimundi","brochis-splendens","osteogaster-sp-cw010","hoplisoma-julii","corydoras-septentrionalis","hoplisoma-oiapoquense","osteogaster-cw023","hoplisoma-panda","hoplisoma-paleatum","gastrodermus-pygmaeus","osteogaster-rabauti","hoplisoma-simile","brochis-arcuata","hoplisoma-sterbai","gastrodermus-hastatus","hoplisoma-trilineatum","corydoras-elisae","corydoras-acutus","brochis-agassizii","hoplisoma-armatum","hoplisoma-cruziense","brochis-delphax","hoplisoma-duplicareum","gastrodermus-elegans","hoplisoma-griseum","hoplisoma-guianense","hoplisoma-habrosum","corydoras-ornatus","brochis-robineae","osteogaster-sp-cw009","brochis-haraldschultzi","brochis-imitator","hoplisoma-kanei","brochis-leopardus","hoplisoma-leucomelas","hoplisoma-loxozonum","osteogaster-melanotaenia","hoplisoma-melini","gastrodermus-napoensis","hoplisoma-nattereri","brochis-pantanalensis","hoplisoma-punctatum","brochis-reticulata","hoplisoma-schwartzi","brochis-seussi","corydoras-simulatus","gastrodermus-undulatus","osteogaster-zygata"];
@@ -11936,4 +11938,28 @@ applyTfaGroupCrossCheck(TFA_DWARF_CICHLID_CROSSCHECK_IDS, "Tropical Fish & Aquar
   "Compatibility: avoid mixing multiple territorial dwarf cichlid pairs in a small footprint, and avoid aggressive tankmates, fin-nippers or large predators. Provide sightline breaks and more than one retreat.",
   "The TFA Apistogramma genus guide is not a species record. Do not create a generic Apistogramma entry; keep individual species such as A. agassizii, A. panduro, A. cacatuoides and A. viejita separate.",
   "German Blue Ram ornamental strains (German Blue, Gold, Electric Blue, long-fin and Balloon) remain one M. ramirezi species record; note that heavily selected forms may have poorer health."
+]);
+
+
+// TF&A African cichlid comparison. Separate Malawi mbuna, Malawi haps/peacocks,
+// and West African river cichlids; never apply one water/diet/breeding template.
+const TFA_AFRICAN_CICHLID_CROSSCHECK_IDS = [
+  "maylandia-lombardoi", "nimbochromis-livingstonii", "rubricatochromis-bimaculatus",
+  "melanochromis-auratus", "maylandia-callainos", "maylandia-estherae",
+  "chindongo-socolofi", "protomelas-taeniolatus", "cynotilapia-afra",
+  "pseudotropheus-johannii", "maylandia-zebra", "nimbochromis-venustus",
+  "sciaenochromis-fryeri", "labidochromis-caeruleus", "aulonocara-stuartgranti",
+  "aulonocara-hansbaenschi", "anomalochromis-thomasi"
+];
+applyTfaGroupCrossCheck(TFA_AFRICAN_CICHLID_CROSSCHECK_IDS, "Tropical Fish & Aquariums — African Cichlid comparison", "https://tropicalfishandaquariums.com/african-cichlids/", [
+  "African cichlids are not one uniform care group. Separate Lake Malawi mbuna, Malawi haps/peacocks, Lake Victoria species and West African river cichlids. The Jewel Cichlid and African Butterfly Cichlid are West African river fish, not Malawi hard-water mbuna.",
+  "For Malawi species, use stable hard alkaline water (commonly pH 7.5–8.5 and GH around 10–20 dGH), high oxygen, strong filtration and regular partial water changes. Keep the exact species range; do not transfer these values to West African river cichlids.",
+  "Mbuna are mainly algae/biofilm grazers and need a vegetable/spirulina-led diet with animal protein limited. Predatory haps such as Nimbochromis need a more animal-based diet; peacocks sift sand for small invertebrates. Do not feed every African cichlid the same diet.",
+  "Many mbuna do best with one male and several females, but ratios vary. Some species need large groups, while large predatory haps may be solitary or kept as a carefully managed harem. Avoid multiple males in undersized tanks.",
+  "Provide stable rockwork, caves, sand/open swimming lanes and broken sightlines. Territorial aggression rises during breeding; tank length and territory layout matter more than a gallon-only minimum.",
+  "Most Malawi mbuna, haps and peacocks are maternal mouthbrooders. West African Jewel and African Butterfly cichlids are substrate spawners with parental care. Keep each species' breeding method and fry timeline separate.",
+  "Do not mix close lookalikes or locality forms that may hybridise: Maylandia zebra, M. callainos and M. estherae are distinct; Johanni is not Maingano; Pindani is not a Pseudotropheus synonym-only record. Use accepted taxonomic names and retain older trade names as aliases.",
+  "Large predatory haps may eat small fish and shrimp; mbuna can injure or kill peaceful community fish. Do not promise shrimp safety and avoid mixing aggressive mbuna with gentle peacocks/haps.",
+  "TF&A's Electric Blue Ahli is AA's Electric Blue Hap (*Sciaenochromis fryeri*); Electric Yellow Lab maps to AA's Yellow Lab Cichlid (*Labidochromis caeruleus*). These are common-name matches, not new species.",
+  "The generic Peacock Cichlid and OB Peacock hybrid guides are not species records. Keep individual Aulonocara species separate and do not create a generic Aulonocara entry."
 ]);
