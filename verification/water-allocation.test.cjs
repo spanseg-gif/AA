@@ -53,6 +53,7 @@ test('exclusive water-type totals reconcile to the 923-fish inventory', () => {
   assert.equal(count('Brackish'), 44);
   assert.equal(count('Marine'), 37);
   assert.equal(count('Freshwater') + count('Brackish') + count('Marine'), 923);
+  assert.equal(entries.filter(entry => entry.waterTypes.length !== 1).length, 0);
 });
 
 test('species with researched adult marine homes remain Marine-only', () => {
