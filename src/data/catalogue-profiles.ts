@@ -1046,13 +1046,13 @@ const CATALOGUE_DETAILED_PROFILES_SOURCE: Record<string, CatalogueDetailedProfil
     imageNotes: 'Lookalike only: Pacific blue-eye (Pseudomugil signifer), same genus but not P. cyanodorsalis. CC BY 4.0. The file page confirms the species, photographer and licence; keep the visible lookalike label and replace when an exact P. cyanodorsalis photograph is available.',
     imageStatus: 'lookalike_pending_authorisation'},
   'pseudomugil-inconspicuus': {
-    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/5/5d/Pseudomugil_tenellus_-_Tom_Ferguson_-_655859903.jpeg',
-    imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Pseudomugil_tenellus_-_Tom_Ferguson_-_655859903.jpeg',
-    imageCredit: 'Tom Ferguson',
+    imageUrl: 'https://data.nhm.ac.uk/media/76619ff5-aa0a-4260-9d55-231e8377a350',
+    imageSourceUrl: 'https://www.gbif.org/occurrence/1057006451',
+    imageCredit: 'The Trustees of the Natural History Museum, London',
     imageLicense: 'CC BY 4.0',
-    imageReviewedAt: '2026-12-28',
-    imageNotes: 'Lookalike only: Pseudomugil tenellus, same blue-eye genus but not P. inconspicuus. CC BY 4.0. The image was visually inspected; keep the visible lookalike label and replace when an exact P. inconspicuus photograph is available.',
-    imageStatus: 'lookalike_pending_authorisation'},
+    imageReviewedAt: '2026-12-31',
+    imageNotes: 'Provisional exact-species candidate from the Natural History Museum via GBIF. The accepted species key matches Pseudomugil inconspicuus and the media is recorded as CC BY 4.0. Human visual identity review is still required; replace if the media does not clearly show the fish.',
+    imageStatus: 'needs_review'},
 
   'lacustricola-myaposae': {
     imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Lacustricola_myaposae_(10.3897-zookeys.923.48420)_Figure_7.jpg',
