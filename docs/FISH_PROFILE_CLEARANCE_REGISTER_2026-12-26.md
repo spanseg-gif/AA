@@ -672,7 +672,7 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Cacao Bristlenose (L045)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l045`
 - **Amapá Grande Whiptail** — *Loricaria sp.* · Whiptails & twig catfish · Freshwater · `pleco-l062`
 - **Peppermint Bristlenose (L071 / L181 / L249)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l071`
-- **L088 Ancistrus** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l088`
+- **Black Rio Negro Ancistrus (L088)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l088`
 - **Honeycomb-patterned Ancistrus (L089)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l089`
 - **Powder-spot Bristlenose (L100)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l100`
 - **Mosaic Bristlenose (L111)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l111`
@@ -1426,8 +1426,8 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 
 The active fish inventory and image backlog now use source-supported names instead of repeating the generic labels “Ancistrus Pleco” and “Ancistrini Pleco” for every L-number. This is a naming correction only; it does not merge or remove any records.
 
-- L088 remains a distinct, undescribed *Ancistrus* entry; no sufficiently supported distinctive common name was established in this pass, so the identifier-led label “L088 Ancistrus” is retained.
-- L089 is labelled Honeycomb-patterned Ancistrus. Keep it separate from LDA093: specialist sources warn that LDA093/Purus bristlenose has sometimes been misidentified as L089.
+- L088 remains a distinct, undescribed *Ancistrus* entry; no sufficiently supported distinctive common name was established in this pass, so the identifier-led label “Black Rio Negro Ancistrus (L088)” is retained.
+- L089 is labelled Honeycomb-patterned Ancistrus. ScotCat also records “Purus catfish” as a trade name, but specialist Ancistrus sources distinguish L089 from LDA093, the Purus bristlenose that has sometimes been misidentified as L089. Keep both records separate.
 - L100 is Powder-spot Bristlenose; LDA075 is reported as a linked identifier by specialist Ancistrus references, but no identifier merge is made in this naming-only pass.
 - L111 is Mosaic Bristlenose.
 - L125 is Silver-spot Bristlenose. A secondary list links L150 to L125, but that allocation is not applied without stronger corroboration.
