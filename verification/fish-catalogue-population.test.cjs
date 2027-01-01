@@ -43,11 +43,11 @@ const entries = [...canonicalRegister.matchAll(entryPattern)].map(match => ({
   id: match[5],
 }));
 
-test('fish register contains 871 unique canonical listings', () => {
-  assert.equal(entries.length, 871);
-  assert.equal(new Set(entries.map(entry => entry.id)).size, 871);
-  assert.equal(new Set(entries.map(entry => entry.name)).size, 871);
-  assert.ok(catalogue.includes('fishRegisterEntries.length !== 871') && catalogue.includes('fishRegisterUniqueIdCount !== 871') && catalogue.includes('fishRegisterUniqueNameCount !== 871') && catalogue.includes('expected 871 unique canonical fish listings'), 'Runtime inventory validation must use the same canonical count as the register');
+test('fish register contains 926 unique canonical listings', () => {
+  assert.equal(entries.length, 926);
+  assert.equal(new Set(entries.map(entry => entry.id)).size, 926);
+  assert.equal(new Set(entries.map(entry => entry.name)).size, 926);
+  assert.ok(catalogue.includes('fishRegisterEntries.length !== 926') && catalogue.includes('fishRegisterUniqueIdCount !== 926') && catalogue.includes('fishRegisterUniqueNameCount !== 926') && catalogue.includes('expected 926 unique canonical fish listings'), 'Runtime inventory validation must use the same canonical count as the register');
 });
 
 
@@ -554,7 +554,7 @@ test('Batch 18 screens fourteen unique fish, applies research profiles and moves
   assert.ok(app.includes('Brackish Batches 17–18 add 30 distinct estuarine fish identities'));
 });
 
-test('all 871 fish receive the standard 12-category research profile without repeating the field checklist', () => {
+test('all 926 fish receive the standard 12-category research profile without repeating the field checklist', () => {
   const profiles = fs.readFileSync(path.join(root, 'src/data/fish-research-profiles.ts'), 'utf8');
   assert.match(catalogue, /FISH_RESEARCH_PROFILES\[entry\.id\] \|\| \(placement\.subcategory === 'Corydoras & Aspidoras'[\s\S]*?createPendingFishResearchProfile\(entry\.id\)\)/);
   assert.match(catalogue, /researchChecklist: FISH_RESEARCH_CHECKLIST\.map/);
