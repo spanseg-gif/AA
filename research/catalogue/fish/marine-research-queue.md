@@ -359,3 +359,15 @@ Do not add a candidate first and check legal restrictions later. Each section re
 - Taxonomic caution: *Oxystele impervia* and *O. variegata* can be confused from shell colour alone; *Bolma bathyraphis* and *B. massieri* have deep-water records; no shallow reef care values were inferred for them.
 - No new identities or duplicates created; no images attached.
 - Full research: `research/catalogue/invertebrates/marine-mollusc-batch-103.md`.
+
+
+## Marine mollusc research batch 104 — reef and sand-bed snails — 1 January 2027
+
+- Revisited 15 existing marine gastropod records and applied species-specific husbandry, feeding and taxonomic evidence.
+- Added nine populated care profiles: *Turbo fluctuosus*, *Turbo castanea*, *Turbo bruneus*, *Cerithium caeruleum*, *Nassarius vibex*, *Strombus alatus*, *Nerita polita*, *Trochus maculatus* and *Nerita funiculata*.
+- Updated six additional records with explicit evidence limits: *Lithopoma tectum* (corrected from *Astraea tecta*), *Tectus fenestratus*, *Trochus histrio*, *Cerithium litteratum*, *Scutus unguis* and *Nassarius distortus*.
+- The 53-day captive comparison found all 20 tested *Turbo bruneus* survived with average body weight increasing about 34%, while only 2 of 20 *Tectus fenestratus* survived. This is a serious species-specific contrast, but the trial is not a long-term lifespan study and water quality was unstable in some experimental tanks.
+- Feeding distinctions applied: *Nassarius vibex* and *N. distortus* are meaty-food scavengers, not algae eaters; *Cerithium caeruleum* grazes biofilm, diatoms and detritus; *Strombus alatus* forages on sand-bed detritus and algae.
+- No fixed tank sizes, feeding portions or schedules were invented where evidence was only trade guidance. No legal content added.
+- No new identities, duplicates or images created. All 15 records marked with `researchUpdateBatch: 104`.
+- Full report: `research/catalogue/invertebrates/marine-mollusc-batch-104.md`.
