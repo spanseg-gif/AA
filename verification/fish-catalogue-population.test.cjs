@@ -429,6 +429,7 @@ test('confirmed duplicate allocations remain searchable aliases on canonical rec
     "'pleco-l298': ['Aripuanã Hypostomus (L298)', 'Aripuanã Hypostomus', 'L298']",
     "'pleco-l331': ['Magdalena Hypostomus', 'L331']",
     "'pleco-l356': ['Marajó Hypostomus', 'L356']",
+    "'pleco-l358': ['Jamanxim Peckoltia', 'L358']",
     "'pleco-l033': ['White-spotted Delta-tail Catfish', 'White-spotted Delta-tail Lasiancistrus', 'L033']",
     "'pleco-l143': ['Altamira Pseudancistrus', 'L143']",
     "'pleco-l337': ['Lajeado Lasiancistrus', 'L337']",
@@ -465,7 +466,7 @@ test('confirmed duplicate allocations remain searchable aliases on canonical rec
   assert.ok(entries.some(entry => entry.id === 'pleco-l105' && entry.name === 'Orinoco Clown Pleco' && entry.scientificName === 'Panaqolus cf. maccus'));
   assert.ok(entries.some(entry => entry.id === 'pleco-l332' && entry.name === 'White-rimmed Broadhead Pleco'));
   assert.ok(entries.some(entry => entry.id === 'pleco-l298' && entry.name === 'Aripuanã Hypostomus (L298)'));
-  assert.ok(entries.some(entry => entry.id === 'pleco-l358' && entry.name === 'L358 Peckoltia'), 'L358 stays code-led until a verified common name is found.');
+  assert.ok(entries.some(entry => entry.id === 'pleco-l358' && entry.name === 'Jamanxim Peckoltia (L358)'));
 
   assert.ok(!catalogue.includes("'pleco-l121': ['Worm-line Dwarf Pleco', 'Worm-line Peckoltia', 'Wormline Dwarf Pleco', 'L121', 'L135', 'L305']"), 'L121 must not absorb the distinct L135/L305 locality/species records');
   assert.ok(!entries.some(entry => entry.id === 'pleco-l131'), 'L131 must be an alias of the Red-fin Thresher locality-form record');
