@@ -544,7 +544,6 @@ function App() {
   const [compatibilityWaterType, setCompatibilityWaterType] = useState<WaterType | ''>('');
   const [tanks, setTanks] = useState<Tank[]>([]);
   const [selectedTankId, setSelectedTankId] = useState('');
-  const [chemistryTopic, setChemistryTopic] = useState('start');
   const [chemistryTreatmentTab, setChemistryTreatmentTab] = useState('Water');
   const [chemistryDirectoryCategory, setChemistryDirectoryCategory] = useState('');
   const [chemistryDirectorySubcategory, setChemistryDirectorySubcategory] = useState('');
