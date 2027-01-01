@@ -607,6 +607,10 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Common molly** — *Poecilia sphenops* · Livebearers · Freshwater · `poecilia-sphenops`
 - **Platy** — *Xiphophorus maculatus* · Livebearers · Freshwater · `xiphophorus-maculatus`
 - **Swordtail** — *Xiphophorus hellerii* · Livebearers · Freshwater · `xiphophorus-hellerii`
+- **Least Killifish** — *Heterandria formosa* · Livebearers · Freshwater · `heterandria-formosa`
+- **Endler's Livebearer** — *Poecilia wingei* · Livebearers · Freshwater · `poecilia-wingei`
+- **Western Mosquitofish** — *Gambusia affinis* · Livebearers · Freshwater · `gambusia-affinis`
+- **Black-bellied Limia** — *Limia melanogaster* · Livebearers · Freshwater · `limia-melanogaster`
 - **Giant kuhli loach / Myer's loach** — *Pangio myersi* · Loaches · Freshwater · `pangio-myersi`
 - **Green tiger loach** — *Syncrossus hymenophysa* · Loaches · Freshwater · `syncrossus-hymenophysa`
 - **Horseface loach (supplier identity unresolved)** — *Acantopsis dialuzona (provisional; supplier label “Acanthopsis choirorhynchus”)* · Loaches · Freshwater · `acantopsis-dialuzona-trade-choirorhynchos`
