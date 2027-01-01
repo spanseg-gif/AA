@@ -16,6 +16,7 @@ import batch001Markdown from '../../research/catalogue/master-intake/batch-001-o
 import batch002Markdown from '../../research/catalogue/master-intake/batch-002-organism-information.md?raw';
 import researchImageCandidates from './research-image-candidates.json';
 import { CORYDORAS_RESEARCH_ADDITIONS } from './corydoras-research-additions';
+import { MARINE_CORAL_RESEARCH_CANDIDATES_107 } from './marine-coral-research-candidates-107';
 
 export type CatalogueResearchCandidate = {
   id: string;
@@ -26,7 +27,7 @@ export type CatalogueResearchCandidate = {
   summary?: string;
   caution?: string;
   sourceUrl?: string;
-  batch?: 1 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 | 51 | 52 | 53 | 54 | 55 | 56 | 57 | 58 | 59 | 60 | 61 | 62 | 63 | 64 | 65 | 66 | 67 | 68 | 69 | 70 | 71 | 72 | 73 | 74 | 75 | 76 | 77 | 78 | 79 | 80 | 81 | 83 | 84 | 86 | 87 | 88 | 89 | 90 | 91 | 92 | 93 | 94 | 95 | 96 | 97 | 98 | 99 | 100 | 101 | 102 | 103 | 104 | 105 | 106;
+  batch?: 1 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 | 51 | 52 | 53 | 54 | 55 | 56 | 57 | 58 | 59 | 60 | 61 | 62 | 63 | 64 | 65 | 66 | 67 | 68 | 69 | 70 | 71 | 72 | 73 | 74 | 75 | 76 | 77 | 78 | 79 | 80 | 81 | 83 | 84 | 86 | 87 | 88 | 89 | 90 | 91 | 92 | 93 | 94 | 95 | 96 | 97 | 98 | 99 | 100 | 101 | 102 | 103 | 104 | 105 | 106 | 107;
   aliases?: string[];
   references?: string[];
   researchNotes?: string[];
@@ -4198,4 +4199,4 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATAL
     status: 'Research candidate — not verified for stocking advice'
   },
 
-  ).map(candidate => candidate).filter(candidate => candidate.id !== 'cambarellus-diminutus').concat(FRESHWATER_FISH_RESEARCH_CANDIDATES_84, FRESHWATER_FISH_RESEARCH_CANDIDATES_90, FRESHWATER_FISH_RESEARCH_CANDIDATES_91, FRESHWATER_FISH_RESEARCH_CANDIDATES_92, FRESHWATER_FISH_RESEARCH_CANDIDATES_93, FRESHWATER_FISH_RESEARCH_CANDIDATES_95, FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_97, FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_101, FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_102, FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_103, FRESHWATER_MOLLUSC_RESEARCH_CANDIDATES_104, FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_105, ...MARINE_MOLLUSC_RESEARCH_CANDIDATES_94, ...MARINE_ANEMONE_RESEARCH_CANDIDATES_106) as CatalogueResearchCandidate[];
+  ).map(candidate => candidate).filter(candidate => candidate.id !== 'cambarellus-diminutus').concat(FRESHWATER_FISH_RESEARCH_CANDIDATES_84, FRESHWATER_FISH_RESEARCH_CANDIDATES_90, FRESHWATER_FISH_RESEARCH_CANDIDATES_91, FRESHWATER_FISH_RESEARCH_CANDIDATES_92, FRESHWATER_FISH_RESEARCH_CANDIDATES_93, FRESHWATER_FISH_RESEARCH_CANDIDATES_95, FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_97, FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_101, FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_102, FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_103, FRESHWATER_MOLLUSC_RESEARCH_CANDIDATES_104, FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_105, ...MARINE_MOLLUSC_RESEARCH_CANDIDATES_94, ...MARINE_ANEMONE_RESEARCH_CANDIDATES_106, ...MARINE_CORAL_RESEARCH_CANDIDATES_107) as CatalogueResearchCandidate[];
