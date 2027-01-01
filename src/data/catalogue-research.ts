@@ -2736,7 +2736,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = ([
       'South African trade check (1 January 2027): Red King Kong, Red Stardust and Red Stardust BOA appear in the Caridina trade listings. These are commercial line names only; the listings do not establish exact species identity or a shared genetic lineage. Keep them as searchable provisional aliases in this existing bee-shrimp trade-complex record, not as new species entries.',
       'South African trade check, 1 January 2027: Shrimp Nation also lists Red King Kong, Red Stardust and Red Stardust BOA in its Caridina category. These are searchable commercial line names only. The category listing does not establish a species-level identification or prove that all three share one exact genetic lineage; retain them as provisional aliases in this trade-complex record rather than creating extra species entries.',
       'South African Caridina trade check (1 January 2027): Saturn Shrimp lists Black Galaxy Zebra Pinto, Black Stardust, Deep Blue Bolt, Extreme Black King Kong, Extreme Red King Kong, Pure Black Line, Pure Red Line and Red Bolt/Red Steel within its Caridina category. Added these names only as provisional search aliases in the existing Bee Shrimp trade-complex record where their names indicate bee/Taiwan-Bee-style pattern or breeder lines. The category placement does not establish exact species identity, shared ancestry or a common care profile; do not infer C. cantonensis or C. logemanni for individual stock without breeder or specimen evidence. Orange Eye Devil variants and Racoon Tiger are not assigned here because their lineage is not established by the category listing.'
-      "Tropical Fish & Aquariums lists Crystal Red Shrimp as Caridina cantonensis and gives 20–23°C, pH 5.8–6.8 and a group of ten or more. This is useful trade-care comparison, but its confident species assignment conflicts with the specialist taxonomic uncertainty already recorded for commercial Bee Shrimp lines. Retain the colony-level trade-complex identification and do not use the website row to resolve stock ancestry.",
+      '     "Tropical Fish & Aquariums lists Crystal Red Shrimp as Caridina cantonensis and gives 20–23°C, pH 5.8–6.8 and a group of ten or more. This is useful trade-care comparison, but its confident species assignment conflicts with the specialist taxonomic uncertainty already recorded for commercial Bee Shrimp lines. Retain the colony-level trade-complex identification and do not use the website row to resolve stock ancestry.',,
     ],
     reviewedOn: '2027-01-01',
     batch: 100,
@@ -4984,6 +4984,35 @@ const MARINE_ANEMONE_RESEARCH_CANDIDATES_106: CatalogueResearchCandidate[] = [
       'The Shrimp Farm describes long chelipeds, nocturnal behaviour, jumping/climbing, opportunistic predation and aggression toward small fish and other shrimp. Use a secure lid, shelters and species-focused stocking; do not describe it as a safe community cleaner.',
       'Breeding: females carry eggs on the pleopods; tiny free-swimming zoea are difficult to rear and may be drawn into filters or eaten. The Shrimp Farm reports metamorphosis to juvenile shrimp at roughly three weeks under its described rearing conditions. Do not assume this is a simple self-sustaining colony.',
       'A 2024 taxonomic revision is reported by specialist literature to distinguish M. lanchesteri-like specimens from related species. A common name or transparent appearance alone is not enough to identify an individual trade shrimp; retain identification caution where provenance or diagnostic features are absent.'
+    ],
+    reviewedOn: '2027-01-01',
+    status: 'Research candidate — not verified for stocking advice'
+  },
+  {
+    id: 'red-claw-crab-parasesarma-bidens',
+    commonName: 'Red Claw Crab',
+    scientificName: 'Parasesarma bidens (De Haan, 1835)',
+    category: 'Crustaceans',
+    subcategory: 'Brackish-water crabs',
+    waterTypes: ['Brackish'],
+    aliases: ['Red-clawed Crab', 'Perisesarma bidens', 'Sesarma bidens', 'Thai Crab'],
+    summary: 'A mangrove-associated semi-terrestrial crab that needs a humid land area and access to brackish water; it is not a fully aquatic freshwater community crab.',
+    caution: 'Do not keep permanently submerged without a dry or humid land section. Provide a secure escape-proof lid, hiding places and a suitable shoreline. It is opportunistic and may catch small fish or other tank inhabitants; a species-focused paludarium is safer than a community aquarium. Older aquarium literature uses Perisesarma bidens; current taxonomic databases use Parasesarma bidens.',
+    sourceUrl: 'https://tropicalfishandaquariums.com/crabs-crayfish/',
+    references: [
+      'https://tropicalfishandaquariums.com/crabs-crayfish/',
+      'https://www.marinespecies.org/aphia.php?id=1061901&p=taxdetails',
+      'https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=2675868',
+      'https://sufal.bforest.gov.bd/redlist/wp-content/uploads/2023/03/Volume-6-Crustaceans-Full-Book.pdf#page=153',
+      'https://www.aquariumsource.com/red-claw-crab/'
+    ],
+    researchNotes: [
+      'Tropical Fish & Aquariums lists Red Claw Crab as Parasesarma bidens and classifies it as brackish and semi-terrestrial, requiring land to climb out. It gives 24–27°C and pH 7.5–8.5; these are preliminary secondary-care values, not an AA consensus.',
+      'WoRMS and NCBI Taxonomy recognise Parasesarma bidens (De Haan, 1835) as the current name. Perisesarma bidens and Sesarma bidens are historical combinations/search aliases, not separate catalogue entries.',
+      'The Bangladesh Red List crustacean account for the former combination Perisesarma bidens describes mangrove/coastal habitat, access to land, brackish conditions and opportunistic omnivory. It is not an entirely aquatic freshwater crab.',
+      'Aquarium specialist sources warn that the crab needs land or an emergent platform, can climb and escape, and may prey on small fish. A tight lid, humid land section, hiding places and species-specific compatibility assessment are essential.',
+      'Assign only to Brackish Water in AA. Do not duplicate it in Fresh Water merely because some individuals may survive short-term in freshwater; survival is not evidence of suitable long-term husbandry.',
+      'Breeding and larval rearing in a home paludarium remain insufficiently established for a reliable step-by-step protocol. Do not invent an incubation period or fry schedule.'
     ],
     reviewedOn: '2027-01-01',
     status: 'Research candidate — not verified for stocking advice'
