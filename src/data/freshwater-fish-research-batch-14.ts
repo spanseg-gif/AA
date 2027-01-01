@@ -1475,6 +1475,10 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "label": "Welsfans L-number database",
         "url": "https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=379"
+      },
+      {
+        "label": "Welsfans L-number database (Peckoltia listing)",
+        "url": "https://www.suedamerikafans.de/en/wels-datenbank/welsgattung/?gattung_name=Peckoltia"
       }
     ],
     "appliedResearchNotes": [
