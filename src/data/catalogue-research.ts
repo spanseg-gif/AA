@@ -5709,12 +5709,14 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATAL
       'https://www.dffe.gov.za/sites/default/files/gazetted_notices/nemba_invasivespecieslist_g43726gon1003.pdf#page=43',
       'https://cites.org/eng/app/appendices.php',
       'https://checklist.cites.org/'
-    ],
+    ,
+      'https://tropicalfishandaquariums.com/snails/'],
     researchNotes: [
       'The former combination Neritina natalensis is recorded from coastal lowlands of Mozambique and KwaZulu-Natal southwards to the Umzimkulu River. Current taxonomic usage is Vittina natalensis; Neritina natalensis is retained as a searchable former combination.',
       'Cautious aquarium guidance gives approximately 2–3 cm, 22–26°C and pH 7–8, but reliable species-specific long-term care and breeding information is limited and some guidance is extrapolated from related nerites.',
       'A South African shop lists Zebra Nerite under the former name Neritina natalensis, matching the accepted combination Vittina natalensis. Separate assorted nerite products remain mixed-species listings and must not be used as proof of a particular taxon.',
       'The 2020 NEMBA List 9 of invasive freshwater invertebrates was checked by accepted name and former combination; neither is listed. This is not blanket legal clearance.'
+      "Tropical Fish & Aquariums lists Zebra Nerite (Vittina natalensis) at 1.3–2.5 cm, 22–26°C and pH 7.0–8.2, with a 5 US gallon editorial starting estimate. Its guide says nerite eggs do not hatch in freshwater. Treat the size and adult-water values as a useful cross-check; the larval salinity claim is group-level and does not by itself establish a species-specific breeding protocol for V. natalensis.",
     ],
     reviewedOn: '2026-12-31',
     status: 'Research candidate — not verified for stocking advice'
@@ -5745,13 +5747,15 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATAL
       'https://commons.wikimedia.org/wiki/File:Pomacea_diffusa_live.jpg',
       'https://cites.org/eng/app/appendices.php',
       'https://checklist.cites.org/'
-    ],
+    ,
+      'https://tropicalfishandaquariums.com/snails/'],
     researchNotes: [
       'A South African shop lists Assorted Apple Snails under Pomacea diffusa and reports an adult size of 5–7 cm, temperature 18–28°C, pH 7–8 and egg laying above the waterline. The page was out of stock when checked; it is evidence of a South African shop listing, not current stock.',
       'South African freshwater mollusc research says Pomacea and Marisa were imported through the aquarium trade. It notes that the genera were then confined to artificial environments but had potential to invade natural waters in southern Africa.',
       'A 2025 ecological risk screening summary cites Appleton and Miranda (2015) for Pomacea diffusa as introduced but not invasive in South Africa. This species-specific report is not a legal clearance and does not negate the genus-level warning.',
       'The official NEMBA 2020 List 9 of invasive freshwater invertebrates was checked; Pomacea diffusa is not among the 12 listed taxa. The absence of a listing does not prove that import, trade or home keeping is permitted.',
       'Do not confuse Pomacea diffusa with other apple snails, including invasive Pomacea species. Shop stock must be identified at species level; generic Golden Apple Snail labels are not sufficient.'
+      "Tropical Fish & Aquariums lists Mystery Snail (Pomacea diffusa) at 4–5 cm, 20–26°C and pH 7.0–8.0, with separate sexes and egg clutches laid above the waterline. These are useful species-level comparison values. The same page also has a separate generic Pomacea Apple Snail row; do not merge that genus-level entry or its larger plant-eating species into P. diffusa.",
     ],
     reviewedOn: '2026-12-31',
     status: 'Research candidate — not verified for stocking advice'
@@ -5786,7 +5790,8 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATAL
       'https://www.dffe.gov.za/sites/default/files/gazetted_notices/nemba_invasivespecieslist_g43726gon1003.pdf#page=43',
       'https://cites.org/eng/app/appendices.php',
       'https://checklist.cites.org/'
-    ],
+    ,
+      'https://tropicalfishandaquariums.com/snails/'],
     researchNotes: [
       'South African freshwater records show the species across much of the eastern side of the country, with records extending from Limpopo through KwaZulu-Natal toward the Eastern Cape. It is indigenous in parts of South Africa, although some isolated records may represent movement beyond its usual range.',
       'The species reaches about 45 mm shell height. It is predominantly parthenogenetic and ovoviviparous; females carry developing young and release small live juveniles. Population growth can be rapid when food is abundant.',
@@ -5794,6 +5799,7 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATAL
       'A South African hobbyist breeder lists the exact scientific name Melanoides tuberculata and showed 290 available on the review date; collection-only terms were displayed. This confirms a local breeder listing, not the origin of broodstock or a permanent stock guarantee.',
       'Pre-add legal screen: the AA legal-exclusion register and NEMBA 2020 List 9 were checked. Melanoides tuberculata is not among the 12 List 9 taxa; Quilted Melania, Tarebia granifera, is listed separately and must not be confused with this species. Absence from List 9 is not blanket legal clearance.',
       'The current CITES Appendices (valid from 5 March 2026) and the official CITES Checklist were searched for Melanoides tuberculata, the older spelling Melanoides tuberculatus and the family Thiaridae. No exact species or applicable higher-taxon listing was identified. CITES is an international-trade screen, not South African home-keeping permission.'
+      "Tropical Fish & Aquariums lists Malaysian Trumpet Snail (Melanoides tuberculata) at 2–3 cm, 21–28°C and pH 7.0–8.0, and confirms its burrowing and livebearing habits. This is a typical aquarium-size estimate; the WRC record reports shells can reach about 45 mm. Keep its freshwater primary category and brackish compatibility note distinct; do not create a duplicate brackish entry.",
     ],
     reviewedOn: '2026-12-31',
     status: 'Research candidate — not verified for stocking advice'
@@ -5863,13 +5869,15 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATAL
       'https://nathab.co.za/product/ramshorn-snail/',
       'https://valleyaquariums.co.za/product/ramshorn-snail/',
       'https://www.iucngisd.org/gisd/pdf.php?sc=1920#page=1'
-    ],
+    ,
+      'https://tropicalfishandaquariums.com/snails/'],
     researchNotes: [
       'NCBI Taxonomy lists Planorbella duryi as the current species name and Helisoma duryi as a homotypic synonym. The Water Research Commission Freshwater Invertebrate Guide 6 treats Helisoma duryi as an alien species introduced into southern Africa via the aquarium industry; the former name is therefore retained as a searchable alias.',
       'Nathab identifies its Ramshorn Snail as Planorbella duryi and showed stock during this review. Valley Aquariums separately lists Ramshorn Snails but only identifies them as freshwater Planorbidae, so that second listing supports the general trade presence, not species identity.',
       'The Water Research Commission describes Helisoma duryi as rare in natural wetland systems despite being common in aquaria and ornamental ponds. A 1988 experimental study found self-fertilisation in isolated Helisoma duryi, with viable egg production varying markedly between strains and individuals. Therefore, do not state that a single snail is incapable of reproducing; the likelihood and success are variable.',
       'A 2015 South African study of introduced freshwater snails classifies Helisoma duryi as established but not invasive in South Africa. A 2025 KwaZulu-Natal natural-history collections study also identifies Planorbella duryi as non-invasive in its KZN records. These findings do not remove the need to prevent escape or release.',
       'The IUCN Global Invasive Species Database records alien-range information for Planorbella duryi in southern Africa, while its entry does not provide a detailed risk assessment. This is treated as an additional alien-range signal, not proof that the species is invasive in South Africa.'
+      "Tropical Fish & Aquariums lists Ramshorn Snail (Planorbella duryi) at 1.2–2.5 cm, 21–26°C and pH 7.0–8.0. It describes red, pink and blue shell forms as colour variants and reports free breeding. Keep these colour forms under one species profile; the 5 US gallon figure is an editorial starting estimate, not a universal stocking minimum.",
     ],
     reviewedOn: '2027-01-01',
     status: 'Research candidate — not verified for stocking advice'
