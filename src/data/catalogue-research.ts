@@ -5437,6 +5437,66 @@ const MARINE_ANEMONE_RESEARCH_CANDIDATES_106: CatalogueResearchCandidate[] = [
   status: 'Researched profile — care guidance available'
 }
 
+  {
+    id: 'geosesarma-vampire-crab',
+    commonName: 'Vampire Crab',
+    scientificName: 'Geosesarma spp. (trade group; species identity must be established for individual stock)',
+    category: 'Crustaceans',
+    subcategory: 'Freshwater semi-terrestrial crabs',
+    waterTypes: ['Freshwater'],
+    aliases: ['Vampire Crabs', 'Geosesarma Crab', 'Purple Vampire Crab', 'Red Devil Vampire Crab'],
+    summary: 'Small Southeast Asian semi-terrestrial crabs sold under the collective trade name Vampire Crab. They require a humid land-dominant paludarium with a shallow freshwater pool, not a conventional fully aquatic aquarium.',
+    caution: 'Geosesarma is a diverse genus, not one aquarium species. Different colour forms sold as vampire crabs may be different species and should not be mixed or assigned one species-level profile without identification. The exact care needs and conservation sensitivity vary by species and locality. Use captive-bred stock where its identity and origin are documented.',
+    sourceUrl: 'https://tropicalfishandaquariums.com/crabs-crayfish/vampire-crab/',
+    references: [
+      'https://tropicalfishandaquariums.com/crabs-crayfish/vampire-crab/',
+      'https://lkcnhm.nus.edu.sg/wp-content/uploads/sites/11/app/uploads/2017/04/65rbz226-242.pdf#page=2',
+      'https://pubmed.ncbi.nlm.nih.gov/30485965/',
+      'https://pmc.ncbi.nlm.nih.gov/articles/PMC8062379/',
+      'https://aquaticarts.com/collections/terrestrial-crabs/products/lecaude-vampire-crab'
+    ],
+    researchNotes: [
+      'Tropical Fish & Aquariums treats Vampire Crab as Geosesarma, a genus-level trade group. Its genus care sheet describes a semi-terrestrial freshwater animal with a land-dominant paludarium, approximately 60–75% damp land, a shallow freshwater pool, 22–27°C, pH 7.0–8.0 and high humidity. These are provisional genus-level aquarium values, not verified for every Geosesarma species.',
+      'The Raffles Bulletin of Zoology review identifies Geosesarma as a genus in Sesarmidae, with dozens of described species, almost all semi-terrestrial and associated with freshwater habitats in Southeast Asia. It notes direct development in many species, with large eggs and abbreviated larval development.',
+      'Peer-reviewed descriptions of Geosesarma larsi, G. todaeng and G. sodalis demonstrate that species-level identification depends on diagnostic morphology and locality, not colour alone. New species continue to be described; a generic trade label is not enough to assign a scientific species name.',
+      'Aquatic Arts explicitly warns that its differently coloured vampire crab forms are not necessarily the same species and should not be housed together. Treat each identified species as a separate future record if the trade identity can be verified.',
+      'Tropical Fish & Aquariums reports 2–3 year lifespan, omnivorous scavenging, a small group structure and direct development of young in the female brood chamber. Exact egg number, incubation time and crablet survival are likely species-dependent; do not publish the site genus-level numbers as universal.',
+      'Compatibility: species-focused paludarium is safest. Adults may injure or consume molting crabs and crablets; avoid mixing different Geosesarma species or treating the group as harmless aquarium cleanup crew.',
+      'Assign to Fresh Water only. The need for land is an enclosure requirement, not a separate water category. Keep the pool shallow and escape-proof enclosure design prominent in the profile.'
+    ],
+    reviewedOn: '2027-01-01',
+    status: 'Research candidate — not verified for stocking advice'
+  },
+  {
+    id: 'leptuca-pugilator-fiddler-crab',
+    commonName: 'Atlantic Sand Fiddler Crab',
+    scientificName: 'Leptuca pugilator (Bosc, 1802)',
+    category: 'Crustaceans',
+    subcategory: 'Brackish-water semi-terrestrial crabs',
+    waterTypes: ['Brackish'],
+    aliases: ['Fiddler Crab', 'Atlantic Fiddler Crab', 'Atlantic Sand Fiddler', 'Uca pugilator'],
+    summary: 'A small Atlantic salt-marsh and estuary fiddler crab. It is semi-terrestrial and needs a sloping damp sand beach with access to shallow brackish water.',
+    caution: '“Fiddler Crab” is used for many species in the aquarium trade. This entry is specifically Leptuca pugilator; do not assign its parameters to Asian or African fiddler crabs sold under the same common name. It is not a fully aquatic freshwater crab and must have a land/beach section.',
+    sourceUrl: 'https://tropicalfishandaquariums.com/crabs-crayfish/fiddler-crab/',
+    references: [
+      'https://tropicalfishandaquariums.com/crabs-crayfish/fiddler-crab/',
+      'https://gce-lter.marsci.uga.edu/public/app/species_details.asp?id=Uca+pugilator',
+      'https://par.nsf.gov/servlets/purl/10500436',
+      'https://www.marinespecies.org/aphia.php?p=taxdetails&id=421813'
+    ],
+    researchNotes: [
+      'Tropical Fish & Aquariums identifies its Fiddler Crab as Leptuca pugilator (Bosc, 1801), the Atlantic sand fiddler. Its care guide recommends 22–27°C, pH 7.5–8.5, specific gravity 1.005–1.010, a damp sand beach occupying roughly 40–60% of the enclosure and a shallow water section. These are aquarium guidance values, not a universal range for all fiddler crab species.',
+      'The Georgia Coastal Ecosystems Long Term Ecological Research site recognises Leptuca pugilator (older synonym Uca pugilator) and records it from sandy salt-marsh habitat on the Atlantic coast of North America. Its salinity-zone field labels the species Marine, which differs from the low-brackish aquarium salinity recommended by Tropical Fish & Aquariums. This reflects estuarine/salt-marsh variability; the AA aquarium husbandry category is provisionally Brackish, with the conflict retained.',
+      'A peer-reviewed study describes L. pugilator grazing benthic microalgae in estuarine salt pannes, supporting a deposit-feeding ecology based on wet sediment and microalgae rather than a fish-food-only diet.',
+      'The male has one greatly enlarged claw and the female has two small claws. Males defend burrows and may spar; provide separate beach/burrow space and avoid overcrowding.',
+      'Fiddler crabs are semiterrestrial and breathe using moist gill chambers. A fully submerged aquarium without a land beach is unsuitable. Fit a tight lid and provide a gently sloped, damp substrate so the crab can move between air and water.',
+      'Feeding: allow natural surface grazing on wet sand and offer small amounts of sinking foods, algae-based foods and vegetable matter. Remove leftovers promptly to avoid fouling the shallow water section.',
+      'Breeding and larval rearing: do not assume home breeding is straightforward. The larval stage is planktonic and requires marine conditions; no simple captive rearing protocol was confirmed in the reviewed aquarium source.'
+    ],
+    reviewedOn: '2027-01-01',
+    status: 'Research candidate — not verified for stocking advice'
+  },
+
 ];
 
 export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATALOGUE_RESEARCH_CANDIDATES_BASE.map<CatalogueResearchCandidate>(candidate => ({
