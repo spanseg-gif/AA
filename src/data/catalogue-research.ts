@@ -5218,6 +5218,38 @@ const MARINE_ANEMONE_RESEARCH_CANDIDATES_106: CatalogueResearchCandidate[] = [
     status: 'Research candidate — not verified for stocking advice'
   },
 
+  {
+    id: 'physoschistura-mango',
+    commonName: 'Rosy Loach',
+    scientificName: 'Physoschistura mango Conway & Kottelat, 2023',
+    category: 'Fish',
+    subcategory: 'Loaches',
+    waterTypes: ['Freshwater'],
+    aliases: ["Petruichthys sp. 'rosy'", "Yunnanilus sp. 'rosy'", "Yunnanilus sp. 'orange'", 'Burmese Pink Loach', 'Tuberoschistura arakensis'],
+    summary: 'A tiny, peaceful, highly social loach from the Hopong area of Shan State, Myanmar. It was described scientifically in 2023 after years in the aquarium trade as Petruichthys sp. “rosy”.',
+    caution: 'The Browse by Fish page still uses the older undescribed trade label Petruichthys sp. “rosy”. This is now a formally described species, Physoschistura mango. Keep the old trade names searchable, but do not create separate entries for them or use the former genus as the accepted scientific name.',
+    sourceUrl: 'https://tropicalfishandaquariums.com/loaches/',
+    references: [
+      'https://tropicalfishandaquariums.com/loaches/',
+      'https://www.seriouslyfish.com/species/physoschistura-mango/',
+      'https://www.aquariumglaser.de/en/fisharchive/physoschistura-mango-yunnanilus-sp-rosy-2/',
+      'https://lkcnhm.nus.edu.sg/wp-content/uploads/sites/10/2023/11/RBZ-2023-0051.pdf',
+      'https://www.wwf.de/fileadmin/fm-wwf/Publikationen-PDF/Asien/WWF-New-Species-Report-Greater-Mekong-2023.pdf#page=30',
+      'https://mcmerwe.co.za/shop/rosy-loach-petruichthys-sp-rosy/'
+    ],
+    researchNotes: [
+      'Taxonomy: the rosy loach was described as Physoschistura mango by Conway and Kottelat in 2023. Before its description it circulated in the trade as Petruichthys sp. “rosy”, Yunnanilus sp. and related provisional labels. The Tropical Fish & Aquariums page retains the older name; use Physoschistura mango as the AA scientific name and keep historical trade labels as aliases.',
+      'Native range: waters around Hopong in Shan State, eastern Myanmar, in the Salween drainage. It is endemic to this area and has been collected alongside Danio margaritatus.',
+      'Seriously Fish reports a maximum of 30 mm standard length, a 60 × 30 cm aquarium base, 20–26°C, pH 6.5–8.0 and GH 5–15 dGH. Tropical Fish & Aquariums gives 20–25°C and pH 6.5–7.5. The practical overlapping range is approximately 20–25°C and pH 6.5–7.5; retain the broader specialist values as context.',
+      'It is highly gregarious and should be kept in a group of at least 8–10, preferably more. It is unusually active in open water for a loach and often hovers or schools in midwater rather than remaining on the substrate.',
+      'A mature, planted aquarium with fine cover and open swimming space is suitable. It is peaceful but small and may be intimidated or outcompeted by larger or more boisterous fish. Choose similarly small peaceful companions.',
+      'Diet: small omnivorous micropredator. Offer appropriately sized prepared foods plus small live/frozen invertebrates such as Daphnia, Moina and Artemia nauplii. Feed small portions that fit its mouth and ensure larger tankmates do not monopolise food.',
+      'Breeding: egg-scattering spawner with no parental care. Seriously Fish reports that adults may spawn frequently in mature planted aquaria, with small numbers of fry sometimes appearing without intervention. A complete reliable fry schedule and first-food protocol still need species-specific verification.'
+    ],
+    reviewedOn: '2027-01-01',
+    status: 'Research candidate — not verified for stocking advice'
+  },
+
 ];
 
 export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATALOGUE_RESEARCH_CANDIDATES_BASE.map<CatalogueResearchCandidate>(candidate => ({
