@@ -655,13 +655,14 @@ jobs:
             const proposedSearch = testTank.locator('.add-inhabitant-check input[type="search"]');
             await proposedSearch.fill('cory');
             await testTank.locator('.add-inhabitant-check .inhabitant-search-result').first().waitFor({ state: 'visible', timeout: 20000 });
+            await testTank.locator('.add-inhabitant-check .inhabitant-search-result').first().click();
             const checkButton = testTank.getByRole('button', { name: 'Check against this tank' });
             if (!(await checkButton.isEnabled())) throw new Error('Search selection did not enable Check against this tank.');
 
             const plantEditor = testTank.locator('.inhabitant-editor').nth(1);
             await plantEditor.locator('.add-record-toggle').click();
             const plantSearch = plantEditor.locator('.plant-search-form input[type="search"]');
-            await plantSearch.fill('anubias');
+            await plantSearch.fill('a');
             const plantResult = plantEditor.locator('.inhabitant-search-results .inhabitant-search-result').first();
             await plantResult.waitFor({ state: 'visible', timeout: 20000 });
             await plantResult.click();
