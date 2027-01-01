@@ -143,6 +143,7 @@ These are candidate names to investigate. Scientific names are provisional ident
 - Discus — *Symphysodon* species (resolve species and hybrids)
 - German blue ram — *Mikrogeophagus ramirezi*
 - Bolivian ram — *Mikrogeophagus altispinosus*
+- Curviceps / Flag Acara — *Laetacara curviceps*
 - Cockatoo dwarf cichlid — *Apistogramma cacatuoides*
 - Kribensis — *Pelvicachromis pulcher* (African; cross-reference under African cichlids, not South American)
 - Oscar — *Astronotus ocellatus*
