@@ -11721,3 +11721,14 @@ applyTfaGroupCrossCheck(["botia-lohachata"], "Tropical Fish & Aquariums — Yoyo
   "AA now keeps B. lohachata and true B. almorhae as separate records. The common trade alias Yoyo Loach points to the existing B. lohachata entry; do not merge the two species or copy a specimen identity without diagnostic evidence.",
   "TFA/Fluval group guidance supports six or more, a long mature aquarium with caves, approximately 23–27°C and pH 6.0–7.5. Keep species-specific hardness and compatibility details separate."
 ]);
+
+
+const TFA_LOACH_CROSSCHECK_IDS = ["homaloptera-orthogoniata","pangio-myersi","syncrossus-hymenophysa","acantopsis-dialuzona-trade-choirorhynchos","gastromyzon-ocellatus","gastromyzon-ornaticauda","botia-lohachata","gastromyzon-punctulatus","chromobotia-macracanthus","pangio-semicincta","petruichthys-rosy","ambastaia-sidthimunki","pangio-kuhlii","lepidocephalichthys-guntea","yasuhikotakia-morleti","botia-almorhae","botia-kubotai","misgurnus-anguillicaudatus","cobitis-taenia","sewellia-lineolata","yaoshania-pachychilus","schistura-balteata","mesonoemacheilus-triangularis","schistura-crimson","barbatula-barbatula","botia-striata"];
+applyTfaGroupCrossCheck(TFA_LOACH_CROSSCHECK_IDS, "Tropical Fish & Aquariums — Loach group comparison", "https://tropicalfishandaquariums.com/loaches/", [
+  "Loaches are not one uniform care group. Use the species-specific temperature, pH, hardness, adult size and footprint; cool-water stone/dojo/spined loaches and fast-stream hillstream species must not be treated like warm-water Botia or burrowing Pangio.",
+  "Most loaches need a group, but the minimum varies by genus and species. Social Botia and shoaling Rosy Loaches need conspecific groups; territorial Schistura may require separate territories and should not be mixed casually.",
+  "Match substrate to behaviour: fine smooth sand for burrowing Pangio, Serpent and Dojo loaches; smooth rounded stones and current for hillstream specialists; caves and broken sightlines for territorial Botia/Schistura.",
+  "Feeding: use appropriately sized sinking foods, live/frozen invertebrates and suitable plant/biofilm foods according to species. Feed after lights dim for nocturnal species, ensure every fish gets access and remove uneaten food.",
+  "Snails and small shrimp may be eaten by many Botia and other predatory loaches. Do not describe them as harmless snail-control fish or assume adult shrimp safety applies to shrimplets.",
+  "Breeding and fry care vary widely. Do not apply one loach species' spawning behaviour, egg count or fry schedule to another; mark captive breeding as unresolved where reliable evidence is absent."
+]);
