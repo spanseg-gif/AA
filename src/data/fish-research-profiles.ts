@@ -35,6 +35,7 @@ import { FRESHWATER_FISH_RESEARCH_BATCH_27 } from './freshwater-fish-research-ba
 import { FRESHWATER_FISH_RESEARCH_BATCH_28 } from './freshwater-fish-research-batch-28';
 import { FRESHWATER_FISH_RESEARCH_BATCH_29 } from './freshwater-fish-research-batch-29';
 import { FRESHWATER_FISH_RESEARCH_BATCH_30 } from './freshwater-fish-research-batch-30';
+import { FRESHWATER_FISH_RESEARCH_BATCH_31 } from './freshwater-fish-research-batch-31';
 export type FishResearchProfile = {
   id: string;
   status: 'researched-draft' | 'research-incomplete';
@@ -11750,6 +11751,7 @@ Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_27);
 Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_28);
 Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_29);
 Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_30);
+Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_31);
 
 // Apply the relevant TF&A catfish-guide research across all existing Corydoras/Aspidoras profiles.
 const TFA_CORYDORAS_CROSSCHECK_IDS = ["corydoras-adolfoi","hoplisoma-axelrodi","hoplisoma-metae","scleromystax-barbatus","osteogaster-aenea","aspidoras-raimundi","brochis-splendens","osteogaster-sp-cw010","hoplisoma-julii","corydoras-septentrionalis","hoplisoma-oiapoquense","osteogaster-cw023","hoplisoma-panda","hoplisoma-paleatum","gastrodermus-pygmaeus","osteogaster-rabauti","hoplisoma-simile","brochis-arcuata","hoplisoma-sterbai","gastrodermus-hastatus","hoplisoma-trilineatum","corydoras-elisae","corydoras-acutus","brochis-agassizii","hoplisoma-armatum","hoplisoma-cruziense","brochis-delphax","hoplisoma-duplicareum","gastrodermus-elegans","hoplisoma-griseum","hoplisoma-guianense","hoplisoma-habrosum","corydoras-ornatus","brochis-robineae","osteogaster-sp-cw009","brochis-haraldschultzi","brochis-imitator","hoplisoma-kanei","brochis-leopardus","hoplisoma-leucomelas","hoplisoma-loxozonum","osteogaster-melanotaenia","hoplisoma-melini","gastrodermus-napoensis","hoplisoma-nattereri","brochis-pantanalensis","hoplisoma-punctatum","brochis-reticulata","hoplisoma-schwartzi","brochis-seussi","corydoras-simulatus","gastrodermus-undulatus","osteogaster-zygata"];
@@ -12046,4 +12048,18 @@ applyTfaGroupCrossCheck(TFA_CENTRAL_AMERICAN_CICHLID_CROSSCHECK_IDS, "Tropical F
   "The Green Guapote is Mayaheros beani, not Parachromis dovii. The Dovii/Wolf Cichlid is much larger and more predatory; keep two separate species records.",
   "Cuban Cichlid Nandopsis tetracanthus and Green Guapote Mayaheros beani have records from brackish habitats, but this does not establish a routine salt requirement. Keep both under Freshwater with a brackish-compatible note, not overlapping categories.",
   "Flowerhorn, Blood Parrot, Blood Dragon and Macaw cichlids are man-made hybrids without a stable species-level scientific name. Keep them in a separate hybrid/trade-form treatment if added; do not assign an invented binomial or merge them with parent species."
+]);
+
+
+// Hybrid cichlid profiles are trade-form records, not species taxa.
+applyTfaGroupCrossCheck([
+  "flowerhorn-hybrid", "blood-parrot-hybrid", "blood-dragon-hybrid", "macaw-hybrid",
+  "rocio-octofasciata-trade-archocentrus"
+], "Tropical Fish & Aquariums — Central American cichlid hybrid guides", "https://tropicalfishandaquariums.com/central-american-cichlids/", [
+  "Flowerhorn, Blood Parrot, Blood Dragon and Macaw are man-made hybrid trade forms, not accepted biological species. Do not invent scientific names or treat colour/strain names as species.",
+  "Blood Parrot has a small beak-like mouth and body compression that can impair feeding and swimming; use small, soft pellets and ensure faster tankmates do not outcompete it.",
+  "Blood Dragon is not a standardised trade name. TF&A describes a typical normal-mouthed red hybrid, but the name may also be applied to red Blood Parrot forms or colour-fed Red Devils; verify the individual fish before assigning its profile.",
+  "Macaw hybrid is a large aggressive predatory trade form, reported as Amphilophus × Parachromis; keep parentage explicitly provisional.",
+  "Flowerhorn strains (Zhen Zhu, Kamfa, Red Dragon, Fader, short-body and others) are trade lines within the hybrid group, not separate species records.",
+  "Electric Blue Jack Dempsey is a line-bred colour form of Rocio octofasciata, not a separate species."
 ]);
