@@ -368,8 +368,8 @@ A record with a URL is not automatically visually verified, identity-confirmed o
 - [ ] **Nhamundá Peckoltia (L477)** — `pleco-l477` — Peckoltia sp.
 - [ ] **Nhamundá Peckoltia (L478)** — `pleco-l478` — Peckoltia sp.
 - [ ] **Night Sky Pleco** — `pleco-l353` — Spectracanthicus sp.
-- [ ] **Portel Pineapple Pleco (L197)** — `pleco-l197` — Spectracanthicus cf. immaculatus
-- [ ] **Tapajós Pineapple Pleco (L269)** — `pleco-l269` — Spectracanthicus immaculatus
+- [ ] **Pineapple Pleco (L197)** — `pleco-l197` — Ancistrini sp.
+- [ ] **Pineapple Pleco (L269)** — `pleco-l269` — Spectracanthicus immaculatus
 - [ ] **Northeastern Parancistrus** — `pleco-lda46` — Parancistrus sp.
 - [ ] **Nudiceps Bristlenose** — `pleco-l304` — Ancistrus nudiceps
 - [ ] **Oligancistrus Pleco** — `pleco-l086` — Oligancistrus sp.
