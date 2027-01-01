@@ -2778,7 +2778,7 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
 
   'pleco-l011': createPlecoResearchDraft({
       "id": "pleco-l011",
-      "identification": "Red-fin Thresher Pleco — Aphanotorulus emarginatus (Valenciennes, 1840). L011 (Rio Xingu), L035 (Rio Araguaia), L108 (Rio Napo) and L116 (Rio Trombetas) are recognised geographic forms; retain locality provenance. Do not add L131 without stronger evidence.",
+      "identification": "Red-fin Thresher Pleco — Aphanotorulus cf. emarginatus (Valenciennes, 1840). L011 (Rio Xingu), L035 (Rio Araguaia), L108 (Rio Napo), L116 (Rio Trombetas) and L131 (Rio Tapajós) are treated as locality forms within the A. cf. emarginatus group. Keep each locality visible; specialist sources note that some numbered forms may represent distinct species or geographic colour forms.",
       "adultSizeAndFootprint": "Up to about 40 cm standard length is reported; do not confuse SL with total length. A 120 × 45 cm base is described as barely adequate for one fish, not a comfortable universal minimum. Plan substantially larger for adults and multiple fish.",
       "originAndHabitat": "Amazon region of Brazil, Ecuador, Peru and Bolivia. The L-number forms have distinct river localities. Inhabits flowing, highly oxygenated water over sand, rocks and stones.",
       "waterAndStability": "Published temperature 25–29°C; pH about 6.0–7.5; one reference gives 5–10 dGH. KH/TDS consensus is limited. Maintain stable clean water, ammonia/nitrite 0 and low nitrate.",
