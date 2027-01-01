@@ -1836,3 +1836,33 @@ test('South African possession and cultivation exclusions stay out of the active
   assert.doesNotMatch(plantSource.slice(helanthiumStart, helanthiumEnd), /Potential match to Echinodorus tenellus/);
 
 });
+
+test('Every pleco public common name retains its primary L-number or LDA-number', () => {
+  const register = fs.readFileSync(path.join(root, 'docs/FISH_PROFILE_CLEARANCE_REGISTER_2026-12-26.md'), 'utf8');
+  const start = register.indexOf('## Complete fish inventory');
+  const end = register.indexOf('## Verification status', start);
+  assert.ok(start >= 0 && end > start, 'Canonical fish inventory section must exist');
+  const lines = register.slice(start, end).split(/\\r?\\n/);
+  const plecos = lines.flatMap(line => {
+    const match = line.match(/^- \\*\\*(.+?)\\*\\* — \\*(.+?)\\* · (.+?) · (?:Freshwater(?:, Brackish)?(?:, Marine)?|Brackish(?:, Marine)?|Marine|Water type to confirm) · \`([^\`]+)\`$/);
+    return match && match[3].includes('Plecos & suckermouth catfish')
+      ? [{ name: match[1], id: match[4] }]
+      : [];
+  });
+  assert.ok(plecos.length > 500, 'Pleco audit must cover the complete active inventory');
+  for (const entry of plecos) {
+    const code = entry.id.match(/(?:^|-)l(da)?(\\d+)([a-z])?(?:-([a-z]))?$/i);
+    if (!code) continue; // Formally named species without an L/LDA allocation keep their scientific/common name.
+    const expected = (code[1] ? 'LDA' : 'L') + code[2] + (code[3] || code[4] || '');
+    assert.match(entry.name, new RegExp('\\\\b' + expected + '\\\\b', 'i'), entry.id + ' must retain ' + expected + ' in its public name');
+  }
+  const requiredNames = [
+    'Leaf Stream Pleco (L439)',
+    'Jauperi Stream Pleco (L491)',
+    'Villavicencio III Rubbernose Pleco (L446)',
+    'Rio Meta Rubbernose Pleco (L447)',
+    'Mazaruni Unplaced Hypostominae (LDA50)',
+  ];
+  for (const name of requiredNames) assert.ok(plecos.some(entry => entry.name === name), 'Missing corrected pleco title: ' + name);
+  assert.equal(new Set(plecos.map(entry => entry.name)).size, plecos.length, 'Pleco public common names must be unique');
+});
