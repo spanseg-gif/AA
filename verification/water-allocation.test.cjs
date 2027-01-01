@@ -379,7 +379,7 @@ test('Freshwater snail candidates retain their species-specific Freshwater subca
     assert.ok(start >= 0, id + ' must exist in its research source');
     const record = source.slice(start, start + 1800);
     assert.ok(record.includes("subcategory: '" + subcategory + "'"), id + ' must remain in ' + subcategory);
-    assert.match(record, /waterTypes: \\[('Freshwater'|\"Freshwater\")\\]/, id + ' must remain Freshwater');
+    assert.match(record, /waterTypes: \[('Freshwater'|"Freshwater")\]/, id + ' must remain Freshwater');
   }
 });
 
@@ -399,6 +399,6 @@ test('Freshwater shrimp research uses the dedicated Neocaridina, Caridina, Amano
     assert.ok(start >= 0, id + ' must be connected to the shrimp research source');
     const record = sources.slice(start, start + 1400);
     assert.ok(record.includes("subcategory: '" + subcategory + "'"), id + ' must remain in ' + subcategory);
-    assert.match(record, /waterTypes: \\[('Freshwater'|\"Freshwater\")\\]/, id + ' must remain Freshwater');
+    assert.match(record, /waterTypes: \[('Freshwater'|"Freshwater")\]/, id + ' must remain Freshwater');
   }
 });
