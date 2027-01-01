@@ -2279,122 +2279,55 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = ([
   // Bee/Taiwan Bee colour lines are grouped cautiously around the ornamental C. cantonensis lineage;
   // hybrid and breeder-line ancestry is not inferred from a trade name.
   {
-    id: 'caridina-crystal-red',
-    commonName: 'Crystal Red Shrimp',
-    scientificName: 'Caridina cf. cantonensis (ornamental bee-shrimp line; exact stock lineage may vary)',
-    category: 'Crustaceans', subcategory: 'Caridina shrimp', waterTypes: ['Freshwater'],
-    aliases: ['Red Bee Shrimp', 'Crystal Red Bee'],
-    summary: 'A separately selected red-and-white bee-shrimp line with distinct banding and grading. Listed independently from Crystal Black and other Caridina forms.',
-    caution: 'Trade taxonomy is inconsistent: some aquarium sources use Caridina logemanni, while taxonomic research on ornamental bee-shrimp lineages found sampled lines clustering with C. cantonensis. Do not claim a certain species for unverified retail stock. Legal home-keeping status in South Africa remains unchecked.',
-    sourceUrl: 'https://www.aquariumcoop.com/blogs/aquarium/freshwater-dwarf-shrimp',
-    references: ['https://www.aquariumcoop.com/blogs/aquarium/freshwater-dwarf-shrimp', 'https://doi.org/10.11646/zootaxa.3889.2.1', 'https://www.soshrimp.com/caridina/'],
-    researchNotes: ['Distinct red-and-white colour/pattern line; grading reflects colour coverage and pattern quality, not a different care requirement.', 'Scientific naming conflict: Aquarium Co-Op uses C. logemanni; the 2014 molecular study found sampled ornamental bee-shrimp strains grouped with C. cantonensis. Retail trade names alone cannot resolve an individual colony.', 'Share species-line husbandry data only after breeder stock identity and water profile are verified; do not copy Neocaridina parameters.', 'Keep separately searchable from Crystal Black, Blue Bolt and Taiwan Bee varieties.', 'Legal status: South African ordinary home keeping has not been verified; leave legal field blank.'],
-    reviewedOn: '2026-12-31', batch: 100, status: 'Research candidate — not verified for stocking advice'
+    id: 'caridina-bee-shrimp',
+    commonName: 'Bee Shrimp',
+    scientificName: 'Caridina cf. cantonensis / Caridina logemanni (ornamental trade complex; exact stock ancestry varies)',
+    category: 'Crustaceans',
+    subcategory: 'Caridina shrimp',
+    waterTypes: ['Freshwater'],
+    aliases: [
+      'Crystal Red Shrimp', 'Crystal Black Shrimp', 'Red Bee Shrimp', 'Black Bee Shrimp',
+      'Crystal Red Bee', 'Crystal Black Bee', 'Blue Bolt Shrimp', 'Blue Bolt Taiwan Bee',
+      'Extreme Blue Bolt', 'Black King Kong Shrimp', 'Black King Kong', 'BKK Shrimp',
+      'Panda Shrimp', 'Black Panda Shrimp', 'Panda Taiwan Bee', 'Golden Bee Shrimp',
+      'Golden Bee', 'White Bee Shrimp', 'Wine Red Taiwan Bee Shrimp', 'Wine Red Shrimp',
+      'Red Wine Taiwan Bee', 'Red Galaxy Pinto Shrimp', 'Red Galaxy Shrimp',
+      'Red Galaxy Fishbone Pinto', 'Black Pinto Shrimp', 'Black Galaxy Pinto',
+      'Black Fishbone Pinto', 'Taiwan Bee Shrimp'
+    ],
+    summary: 'A group of selectively bred freshwater bee-shrimp lines. Crystal Red, Crystal Black, Blue Bolt, King Kong, Panda, Wine Red and Pinto/Galaxy names describe colour, pattern or breeder lines rather than separate catalogue species.',
+    caution: 'Commercial bee-shrimp stock is taxonomically inconsistent. Research has linked ornamental lines with Caridina cantonensis, while Caridina logemanni is a separately described species and some aquarium sources assign Crystal Red/Black lines to it. Captive lines may have mixed ancestry. Do not assign a definitive species to an individual colony without breeder provenance or diagnostic evidence. These lines need soft, stable water and should not be given Neocaridina care values. Colour grades do not establish separate care requirements; mixed lines can produce variable offspring.',
+    sourceUrl: 'https://www.tfhmagazine.com/articles/freshwater/dwarf-freshwater-shrimps',
+    references: [
+      'https://www.tfhmagazine.com/articles/freshwater/dwarf-freshwater-shrimps',
+      'https://doi.org/10.11646/zootaxa.3889.2.1',
+      'https://www.marinespecies.org/aphia.php?id=877335&p=taxdetails',
+      'https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=382063',
+      'https://www.ecaac.co.za/freshwater-shrimp-keeping',
+      'https://shrimphub.com.sg/2026/10/20/taiwan-bee-shrimp-guide/',
+      'https://www.theshrimpfarm.com/posts/dwarf-shrimp-scientific-names/',
+      'https://niade.com/critters/tangerine-tiger-shrimp-are-caridina-cantonensis/'
+    ],
+    researchNotes: [
+      'The 2014 Klotz and von Rintelen study used morphology and mitochondrial DNA to describe Caridina logemanni, C. mariae and C. conghuensis as distinct species. Its ornamental-shrimp sampling also found trade-line specimens clustering with C. cantonensis; this does not prove that every current commercial colony has the same ancestry.',
+      'Taxonomic and hobby sources disagree about whether Crystal Red and Crystal Black stock should be called Caridina logemanni or C. cantonensis. Keep the colony-level identification provisional rather than treating the trade name as a diagnostic species identification.',
+      'Crystal Red, Crystal Black and Taiwan Bee names cover selectively bred colour and pattern forms. Blue Bolt, King Kong, Panda, Wine Red, Golden Bee and Pinto/Galaxy are trade lines or pattern grades, not independently established species records.',
+      'Taiwan Bee lines can produce offspring with Crystal-like patterns and may carry mixed breeder ancestry. Preserve the seller or breeder line as an alias/search term, but do not split colour grades into separate species profiles.',
+      'Bee shrimp are more sensitive to water instability than Neocaridina. Specialist sources broadly recommend soft, stable water and cooler conditions; a final numeric care range still needs a multi-source species/line review.',
+      'Keep Tangerine Tiger as a separate candidate for now: specialist sources treat it as a C. cantonensis-associated tiger-patterned form, while its trade identity has its own unresolved taxonomic discussion.'
+    ],
+    reviewedOn: '2027-01-01',
+    batch: 100,
+    status: 'Research candidate — not verified for stocking advice'
   },
-  {
-    id: 'caridina-crystal-black',
-    commonName: 'Crystal Black Shrimp',
-    scientificName: 'Caridina cf. cantonensis (ornamental bee-shrimp line; exact stock lineage may vary)',
-    category: 'Crustaceans', subcategory: 'Caridina shrimp', waterTypes: ['Freshwater'],
-    aliases: ['Black Bee Shrimp', 'Crystal Black Bee'],
-    summary: 'A separately selected black-and-white bee-shrimp line. Its banding, white coverage and grade are distinct from Crystal Red and other Caridina forms.',
-    caution: 'Trade taxonomy is inconsistent for ornamental bee shrimp; do not force a species-level identity from the shop name alone. Legal home-keeping status in South Africa remains unchecked.',
-    sourceUrl: 'https://www.shrimpscience.com/species/caridina/crystal-black-shrimp/',
-    references: ['https://www.shrimpscience.com/species/caridina/crystal-black-shrimp/', 'https://doi.org/10.11646/zootaxa.3889.2.1', 'https://www.soshrimp.com/caridina/'],
-    researchNotes: ['Black-and-white bee-shrimp line; grades describe pattern and colour coverage.', 'Some sources use C. cantonensis; the exact species attribution of commercial ornamental bee lines is disputed across aquarium references.', 'Grade changes appearance and commercial value, not a separate biological species or a proven separate care profile.', 'Keep separately searchable from Crystal Red.', 'Legal status: South African ordinary home keeping has not been verified; leave legal field blank.'],
-    reviewedOn: '2026-12-31', batch: 100, status: 'Research candidate — not verified for stocking advice'
-  },
-  {
-    id: 'caridina-blue-bolt',
-    commonName: 'Blue Bolt Shrimp',
-    scientificName: 'Caridina cf. cantonensis (Taiwan Bee trade line; exact stock lineage may vary)',
-    category: 'Crustaceans', subcategory: 'Caridina shrimp', waterTypes: ['Freshwater'],
-    aliases: ['Blue Bolt Taiwan Bee', 'Extreme Blue Bolt'],
-    summary: 'A distinct Taiwan Bee trade variety selected for blue and white colour, with grades differing in the extent and intensity of blue coverage.',
-    caution: 'A selectively bred trade line, not a separate species. Extreme Blue Bolt is a grade/coverage description unless a breeder documents a distinct line. South African legal status remains unchecked.',
-    sourceUrl: 'https://www.soshrimp.com/caridina/',
-    references: ['https://www.soshrimp.com/caridina/', 'https://www.shrimpscience.com/species/caridina/', 'https://doi.org/10.11646/zootaxa.3889.2.1'],
-    researchNotes: ['Blue Bolt is a named Taiwan Bee variety and is sold separately from Crystal Red/Black.', 'The 2014 taxonomic study reported ornamental King Kong and Blue Bolt lines among bee-shrimp samples clustering with C. cantonensis; do not assume every breeder colony has identical ancestry.', 'Grade describes blue coverage/intensity, not a separate species or care profile.', 'Caridina bee/Taiwan Bee care generally requires softer, stable water; exact values must be reconciled from specialist husbandry sources before publication.', 'Legal status: South African ordinary home keeping has not been verified; leave legal field blank.'],
-    reviewedOn: '2026-12-31', batch: 100, status: 'Research candidate — not verified for stocking advice'
-  },
-  {
-    id: 'caridina-black-king-kong',
-    commonName: 'Black King Kong Shrimp',
-    scientificName: 'Caridina cf. cantonensis (Taiwan Bee trade line; exact stock lineage may vary)',
-    category: 'Crustaceans', subcategory: 'Caridina shrimp', waterTypes: ['Freshwater'],
-    aliases: ['Black King Kong', 'BKK Shrimp', 'Black Bolt'],
-    summary: 'A separately named Taiwan Bee variety selected for a predominantly solid, deep-black appearance. Retailers distinguish it from Panda and Blue Bolt forms.',
-    caution: 'Trade names and line ancestry can overlap; “Black Bolt” is sometimes used for Black King Kong but is not a safe universal synonym. Confirm breeder line before merging aliases. South African legal status remains unchecked.',
-    sourceUrl: 'https://www.soshrimp.com/caridina/',
-    references: ['https://www.soshrimp.com/caridina/', 'https://www.shrimpkeepers.com/guides/caridina/', 'https://doi.org/10.11646/zootaxa.3889.2.1'],
-    researchNotes: ['Black King Kong is sold as a distinct Taiwan Bee line; keep separate from Panda and Blue Bolt.', 'Commercial descriptions vary in how they distinguish Black King Kong, Black Bolt and related grades; do not merge without breeder-level confirmation.', 'Use verified Taiwan Bee husbandry guidance, not Neocaridina parameters.', 'The 2014 taxonomic study found ornamental King Kong-line samples clustered with C. cantonensis, while individual trade stock may have mixed ancestry.', 'Legal status: South African ordinary home keeping has not been verified; leave legal field blank.'],
-    reviewedOn: '2026-12-31', batch: 100, status: 'Research candidate — not verified for stocking advice'
-  },
-  {
-    id: 'caridina-panda',
-    commonName: 'Panda Shrimp',
-    scientificName: 'Caridina cf. cantonensis (Taiwan Bee trade line; exact stock lineage may vary)',
-    category: 'Crustaceans', subcategory: 'Caridina shrimp', waterTypes: ['Freshwater'],
-    aliases: ['Black Panda Shrimp', 'Panda Taiwan Bee'],
-    summary: 'A separately selected black-and-white Taiwan Bee pattern with broad contrasting patches rather than the more regular bands associated with Crystal Black.',
-    caution: 'Panda is a trade pattern/line, not a separate species. Similar-looking animals may have different breeder histories. South African legal status remains unchecked.',
-    sourceUrl: 'https://www.soshrimp.com/caridina/',
-    references: ['https://www.soshrimp.com/caridina/', 'https://www.shrimpkeepers.com/guides/caridina/', 'https://www.caridina.co.uk/caridina-species-varieties-understanding-the-different-types/'],
-    researchNotes: ['Distinct Taiwan Bee pattern line; list separately from Crystal Black and Black King Kong.', 'Panda and King Kong names can be used for mixed or adjacent grades by sellers; retain the breeder label and avoid assuming exact genetics.', 'Use verified Taiwan Bee husbandry guidance; no separate water parameters are established by the pattern name.', 'Legal status: South African ordinary home keeping has not been verified; leave legal field blank.'],
-    reviewedOn: '2026-12-31', batch: 100, status: 'Research candidate — not verified for stocking advice'
-  },
-  {
-    id: 'caridina-golden-bee',
-    commonName: 'Golden Bee Shrimp',
-    scientificName: 'Caridina cf. cantonensis (bee-shrimp trade line; exact stock lineage may vary)',
-    category: 'Crustaceans', subcategory: 'Caridina shrimp', waterTypes: ['Freshwater'],
-    aliases: ['White Bee Shrimp', 'Golden Bee'],
-    summary: 'A separately marketed pale gold to opaque white bee-shrimp line. The trade names Golden Bee and White Bee may overlap, so the exact line should be retained as supplied by the breeder.',
-    caution: 'Colour form and trade name do not prove a separate species. Do not merge Golden Bee and White Bee automatically where the breeder distinguishes them. South African legal status remains unchecked.',
-    sourceUrl: 'https://www.soshrimp.com/caridina/',
-    references: ['https://www.soshrimp.com/caridina/', 'https://www.caridina.co.uk/caridina-species-varieties-understanding-the-different-types/'],
-    researchNotes: ['Golden Bee/White Bee are recognised ornamental bee-shrimp trade forms.', 'Retail usage overlaps between pale gold and white lines; keep exact breeder naming and photograph evidence.', 'Use verified bee-shrimp husbandry guidance; no separate parameters established by colour alone.', 'Legal status: South African ordinary home keeping has not been verified; leave legal field blank.'],
-    reviewedOn: '2026-12-31', batch: 100, status: 'Research candidate — not verified for stocking advice'
-  },
-  {
-    id: 'caridina-wine-red',
-    commonName: 'Wine Red Taiwan Bee Shrimp',
-    scientificName: 'Caridina cf. cantonensis (Taiwan Bee trade line; exact stock lineage may vary)',
-    category: 'Crustaceans', subcategory: 'Caridina shrimp', waterTypes: ['Freshwater'],
-    aliases: ['Wine Red Shrimp', 'Red Wine Taiwan Bee'],
-    summary: 'A separately marketed deep burgundy-red Taiwan Bee line, distinct in trade appearance from standard Crystal Red and Red King Kong forms.',
-    caution: 'Wine Red is a trade colour/line name, not a separate species. Similar burgundy forms may have different breeding histories. South African legal status remains unchecked.',
-    sourceUrl: 'https://www.soshrimp.com/caridina/',
-    references: ['https://www.soshrimp.com/caridina/', 'https://www.shrimpkeepers.com/guides/caridina/', 'https://www.caridina.co.uk/caridina-species-varieties-understanding-the-different-types/'],
-    researchNotes: ['Wine Red is separately listed by specialist Caridina sellers and described as a Taiwan Bee form.', 'Do not merge with Crystal Red or Red King Kong without documented breeder lineage.', 'Use verified Taiwan Bee husbandry guidance; colour name alone does not establish different water needs.', 'Legal status: South African ordinary home keeping has not been verified; leave legal field blank.'],
-    reviewedOn: '2026-12-31', batch: 100, status: 'Research candidate — not verified for stocking advice'
-  },
-  {
-    id: 'caridina-red-galaxy-pinto',
-    commonName: 'Red Galaxy Pinto Shrimp',
-    scientificName: 'Caridina cf. cantonensis (ornamental Pinto/Galaxy trade line; hybrid ancestry possible)',
-    category: 'Crustaceans', subcategory: 'Caridina shrimp', waterTypes: ['Freshwater'],
-    aliases: ['Red Galaxy Shrimp', 'Red Galaxy Fishbone Pinto'],
-    summary: 'A separately selected red-and-white Pinto/Galaxy pattern line with broken, speckled markings rather than the regular bands of Crystal Red.',
-    caution: 'Pinto and Galaxy trade lines can have complex or hybrid ancestry. A trade name alone cannot establish pure species identity or parentage. South African legal status remains unchecked.',
-    sourceUrl: 'https://aquaticarts.com/collections/caridina/products/red-galaxy-pinto-shrimp-caridina-cantonensis-a-grade-tank-bred',
-    references: ['https://aquaticarts.com/collections/caridina/products/red-galaxy-pinto-shrimp-caridina-cantonensis-a-grade-tank-bred', 'https://www.soshrimp.com/caridina/', 'https://www.neomaaquatics.com/en/guides/caridina-bee-shrimp-care'],
-    researchNotes: ['Red Galaxy Pinto is sold as a distinct patterned Caridina trade line.', 'Pattern is visibly different from Crystal Red banding and merits its own catalogue search entry.', 'Retail sources may label these C. cantonensis; Pinto/TaiTiBee breeding histories can involve crosses, so breeder lineage is required before making a definitive species claim.', 'Use specialist Caridina care guidance; no unique water range is established by the pattern name.', 'Legal status: South African ordinary home keeping has not been verified; leave legal field blank.'],
-    reviewedOn: '2026-12-31', batch: 100, status: 'Research candidate — not verified for stocking advice'
-  },
-  {
-    id: 'caridina-black-pinto',
-    commonName: 'Black Pinto Shrimp',
-    scientificName: 'Caridina cf. cantonensis (ornamental Pinto trade line; hybrid ancestry possible)',
-    category: 'Crustaceans', subcategory: 'Caridina shrimp', waterTypes: ['Freshwater'],
-    aliases: ['Black Galaxy Pinto', 'Black Fishbone Pinto'],
-    summary: 'A separately named black-based Pinto pattern line, with fishbone, zebra or spotted-head forms selected as distinct pattern grades.',
-    caution: 'Pinto pattern labels and ancestry vary between breeders. Do not assume every Black Pinto, Galaxy or Fishbone specimen is genetically identical. South African legal status remains unchecked.',
-    sourceUrl: 'https://www.soshrimp.com/caridina/',
-    references: ['https://www.soshrimp.com/caridina/', 'https://www.neomaaquatics.com/en/guides/caridina-bee-shrimp-care', 'https://www.caridina.co.uk/caridina-species-varieties-understanding-the-different-types/'],
-    researchNotes: ['Black Pinto is a separately marketed pattern line; fishbone, zebra and spotted-head describe different pattern expressions and should be recorded distinctly when the source confirms them.', 'Some Pinto lines have hybrid breeding histories; keep lineage uncertainty visible rather than assigning a pure species.', 'No separate care values are established by Pinto pattern alone; use verified parent-line husbandry where known.', 'Legal status: South African ordinary home keeping has not been verified; leave legal field blank.'],
-    reviewedOn: '2026-12-31', batch: 100, status: 'Research candidate — not verified for stocking advice'
-  },
+
+
+
+
+
+
+
+
   {
     id: 'caridina-tiger',
     commonName: 'Tiger Shrimp',
