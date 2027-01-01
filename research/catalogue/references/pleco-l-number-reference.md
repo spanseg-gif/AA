@@ -515,3 +515,57 @@ The existing Tiger Pleco record now has a 12-section research draft. L002 and L0
 - **L270:** L307 and LDA76/LDA076 are synonyms of the Curuá Una Chocolate Zebra Pleco.
 - **L474:** retain *Hypancistrus cf. debilittera* as a separate Cinaruco population; preserve lineages rather than merging it with L129/L340/L454.
 
+
+
+## Common-name cleanup for remaining generic labels — 1 January 2027
+
+A further scan found 32 active pleco records whose public labels were only an L-number plus a genus. The catalogue now uses a source-backed English common name where one is available. For records without a published English common name, it uses a locality-based working name so the public label is distinguishable without pretending it is an established trade name. L358 remains code-led because the reviewed specialist sources did not establish a reliable common name or locality.
+
+| L-number | Public catalogue name | Evidence / qualification |
+|---|---|---|
+| L033 | White-spotted Delta-tail Catfish | Translation of L-Welse's *Weißflecken-Deltaschwanzwels*. |
+| L054 / L055 / L057 | Araguari Hypostomus / Araguari Peckoltia / Araguari Baryancistrus | Separate genera and records from the Rio Araguari; locality-based working names. |
+| L060 | Filament Pleco | Translation of L-Welse's *Filament-Schilderwels*; specialist profile identifies *Hypostomus nematopterus*. |
+| L061 | Pantanari Peckoltia | Rio Pantanari locality; working name. |
+| L078 | Parnaíba Hypostomus | Rio Parnaíba drainage; working name. Aquarist Atlas lists *Hypostomus velhomonge* for L078, but AA retains its existing species-level uncertainty pending taxonomic review. |
+| L079 / L179 | Tocantins Cactus Pleco | Both are separate *Pseudacanthicus* forms from the Tocantins; keep their L-codes distinct. |
+| L080 | Tiger Dwarf Pleco | Translation of L-Welse's *Tiger-Zwergschilderwels*. |
+| L084 | Nova Marabá Baryancistrus | Rio Tocantins basin near Nova Marabá; working name. |
+| L099 | Anapu Peckoltia | Rio Anapu locality; working name. |
+| L105 | Orinoco Clown Pleco | *Panaqolus cf. maccus* from the Orinoco near Puerto Ayacucho; specialist sources use Clown Pleco as a synonym, but retain the cf. identification. |
+| L117 / L118 / L119 | Guyana Hypostomus | All three were introduced as *Hypostomus* sp. from Guyana; the L-code distinguishes each form because no separate English common names were verified. |
+| L130 / L132 / L139 | Itaituba Pleco / Cupari Pleco / Itaituba Cochliodon | Translations or locality-based names for separate Tapajós-basin forms. L139 is placed as *Cochliodon* sp. following Welsfans. |
+| L143 | Altamira Pseudancistrus | Welse.net lists L143 as *Pseudancistrus* sp. (possibly Altamira/Rio Xingu), correcting the previous Lasiancistrus label. |
+| L170 | Abacaxis Peckoltia | Rio Abacaxis locality; working name. |
+| L175 | Xingu Oligancistrus | L-Welse lists L175 as *Oligancistrus* sp.; do not label it *Spectracanthicus*. |
+| L192 | Guárico Hypostomus | Río Guárico / Guariquito locality; working name. |
+| L205 | Ucayali Peckoltia | Río Ucayali locality; working name. |
+| L296 / L298 | Aripuanã Panaqolus / Aripuanã Hypostomus | Rio Aripuanã locality; retain separate genera and identities. |
+| L297 | Aripuanã Hypancistrus | Rio Aripuanã locality; ScotCat records the common name as L297 only, so this is a locality-based working name. |
+| L331 | Magdalena Hypostomus | Rio Magdalena / Rio Meta locality; working name. |
+| L332 | White-rimmed Broadhead Pleco | Translation of Welsfans' *Weißsaum-Breitkopfharnischwels*. |
+| L337 | Lajeado Lasiancistrus | Rio Lajeado locality; working name. |
+| L341 | Tarapoto Panaqolus | Tarapoto, San Martín, Peru locality; working name. |
+| L356 | Marajó Hypostomus | Ilha Marajó locality; working name. |
+
+### Sources checked for these names and corrections
+
+- L-Welse — L060 *Hypostomus nematopterus*: https://www.l-welse.com/reviewpost/showproduct.php/product/72/cat/all
+- L-Welse — L033 *Lasiancistrus* sp.: https://www.l-welse.com/reviewpost/showproduct.php/product/44/cat/all
+- L-Welse — L080 *Peckoltia* sp.: https://www.l-welse.com/reviewpost/showproduct.php/product/92
+- L-Welse — L130 Itaituba *Hypostomus*: https://www.l-welse.com/reviewpost/showproduct.php/product/142/cat/47
+- L-Welse — L132 Cupari *Hypostomus*: https://www.l-welse.com/reviewpost/showproduct.php/product/144/cat/all
+- Welsfans — L139 *Cochliodon* sp.: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=228
+- Welsfans — L078 *Hypostomus*: https://www.aquaristatlas.com/plecos/l-numbers/
+- Welsfans — L084 *Baryancistrus*: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=171
+- Welsfans — L105 *Panaqolus cf. maccus*: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=193
+- L-Welse — L105 *Panaqolus* sp.: https://www.l-welse.com/reviewpost/showproduct.php/product/117/cat/all
+- Welse.net — L117–L119, L130–L132, L143, L170, L175, L179 and other L-number locality records: https://www.welse.net/seiten/l_nummern_liste101bis200.htm
+- Welse.net — L331, L332, L337, L341 and L356 locality records: https://www.welse.net/seiten/l_nummern_liste301bis400.htm
+- Welsfans — L332 *Parancistrus* sp.: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=423
+- Welsfans — L296 and L341 *Panaqolus*: https://www.suedamerikafans.de/en/wels-datenbank/welsgattung/?gattung_name=Panaqolus
+- Welsfans — L297 *Hypancistrus*: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=387
+- ScotCat — L297 common name is listed as L297: https://www.scotcat.com/loricariidae/hypancistrus_sp_l297.htm
+- Welsfans — L337 *Lasiancistrus*: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=428
+- Welsfans — L179 *Pseudacanthicus*: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=269
+- ScotCat — L079 *Pseudacanthicus*: https://www.scotcat.com/loricariidae/pseudacanthicus_sp_l79.htm
