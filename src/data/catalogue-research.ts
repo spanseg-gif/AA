@@ -19,6 +19,9 @@ import batch002Markdown from '../../research/catalogue/master-intake/batch-002-o
 import researchImageCandidates from './research-image-candidates.json';
 import { CORYDORAS_RESEARCH_ADDITIONS } from './corydoras-research-additions';
 import { MARINE_CORAL_RESEARCH_CANDIDATES_107 } from './marine-coral-research-candidates-107';
+import { MARINE_CRUSTACEAN_RESEARCH_CANDIDATES_110 } from './marine-crustacean-research-candidates-110';
+import { MARINE_ECHINODERM_RESEARCH_CANDIDATES_110 } from './marine-echinoderm-research-candidates-110';
+import { MARINE_CORAL_RESEARCH_CANDIDATES_108 } from './marine-coral-research-candidates-108';
 
 export type CatalogueResearchCandidate = {
   id: string;
@@ -5627,10 +5630,14 @@ const TFA_INVERTEBRATE_CROSSCHECKS: Record<string, { url: string; notes: string[
   ]},
   'clibanarius-tricolor': { url: 'https://tropicalfishandaquariums.com/crabs-crayfish/', notes: [
     'TFA gives 24–27°C and pH 8.1–8.4 and identifies this as a marine reef hermit only. Provide spare empty shells of suitable sizes and stable marine salinity.'
-  ]},
+  
+      "TF&A confirms Blue Leg Hermit Crab as a small scavenging hermit. Provide spare empty shells in several sizes, a mature algae/biofilm supply and stable full-strength seawater; it may attack snails for shells if suitable shells are unavailable.",
+    ]},
   'mithraculus-sculptus': { url: 'https://tropicalfishandaquariums.com/crabs-crayfish/', notes: [
     'TFA gives 24–27°C and pH 8.1–8.4 and notes bubble-algae grazing. Keep marine-only placement; it may become opportunistic and pick at corals or small invertebrates when food is scarce.'
-  ]},
+  
+      "TF&A confirms Emerald Crab as an algae-grazing crab, but it is opportunistic and may take coral polyps or small invertebrates if hungry. Do not treat it as guaranteed bubble-algae control; provide varied foods and monitor reef compatibility.",
+    ]},
   'corbicula-fluminea': { url: 'https://tropicalfishandaquariums.com/crabs-crayfish/', notes: [
     'TFA warns that freshwater clams often starve in clean home aquariums because suspended microalgae and bacteria are insufficient. Do not describe this clam as an easy filter-feeding cleaner or routine beginner invertebrate.'
   ]},
@@ -5664,6 +5671,97 @@ const TFA_INVERTEBRATE_CROSSCHECKS: Record<string, { url: string; notes: string[
   ]},
   'tylomelania-patriarchalis': { url: 'https://tropicalfishandaquariums.com/snails/', notes: [
     "TFA's Rabbit Snail guide cross-checks warm, mineral-rich Sulawesi habitat and slow reproduction. Keep T. patriarchalis separate from unidentified orange Tylomelania trade forms."
+  ]}
+,
+  'paguristes-cadenati': { url: 'https://tropicalfishandaquariums.com/saltwater/', notes: [
+    "TF&A identifies Scarlet Reef Hermit Crab as a small scavenger. Provide multiple spare shells, mature biofilm and supplemental algae/meaty foods; monitor competition with snails and other hermits."
+  ]},
+  'neopetrolisthes-maculatus': { url: 'https://tropicalfishandaquariums.com/saltwater/', notes: [
+    "TF&A describes Porcelain Crab as a filter-feeding associate of anemones/corals. It needs suitable suspended fine foods and moderate water movement; do not treat it as an algae grazer."
+  ]},
+  'lybia-tessellata': { url: 'https://tropicalfishandaquariums.com/saltwater/', notes: [
+    "TF&A notes Pom Pom Crab carries small anemones for defence. Provide rock crevices and small meaty foods; it is delicate and may be outcompeted by aggressive crabs."
+  ]},
+  'percnon-gibbesi': { url: 'https://tropicalfishandaquariums.com/saltwater/', notes: [
+    "TF&A includes Sally Lightfoot Crab among marine crabs. It is an active omnivore, not an algae-only cleaner; provide rockwork, varied foods and a secure lid, and monitor small invertebrates."
+  ]},
+  'stenorhynchus-seticornis': { url: 'https://tropicalfishandaquariums.com/saltwater/', notes: [
+    "TF&A notes Arrow Crab is a predator/scavenger that may eat worms, small shrimp and other invertebrates. It is not a harmless reef clean-up animal; provide suitable meaty foods and monitor tankmates."
+  ]},
+  'ciliopagurus-strigatus': { url: 'https://tropicalfishandaquariums.com/saltwater/', notes: [
+    "TF&A identifies Halloween Hermit Crab as an active scavenger. Supply spare shells, algae and supplemental meaty foods; it may attack snails or other hermits if shells or food are limited."
+  ]},
+  'lysmata-amboinensis': { url: 'https://tropicalfishandaquariums.com/saltwater/', notes: [
+    "TF&A describes Skunk Cleaner Shrimp as a cleaner species, but it should not be relied on to cure fish parasites. Provide stable marine water, crevices and regular small meaty feedings; monitor aggressive fish that may prey on it."
+  ]},
+  'lysmata-debelius': { url: 'https://tropicalfishandaquariums.com/saltwater/', notes: [
+    "TF&A identifies Blood Red Fire Shrimp as a shy ornamental shrimp. Provide caves and crevices, stable salinity and varied meaty foods; it may hide more than cleaner shrimp and can be bullied by larger fish."
+  ]},
+  'lysmata-wurdemanni': { url: 'https://tropicalfishandaquariums.com/saltwater/', notes: [
+    "TF&A notes Peppermint Shrimp may consume Aiptasia, but effectiveness varies by species and individual. Do not assume every shrimp sold as peppermint is the same species or guaranteed pest control."
+  ]},
+  'stenopus-hispidus': { url: 'https://tropicalfishandaquariums.com/saltwater/', notes: [
+    "TF&A describes Coral Banded Shrimp as territorial and capable of attacking other shrimp and small crustaceans. Usually keep one per tank or a proven pair; provide caves and meaty foods."
+  ]},
+  'stenopus-scutellatus': { url: 'https://tropicalfishandaquariums.com/saltwater/', notes: [
+    "TF&A lists Golden Coral Banded Shrimp as a separate Stenopus species. Keep its identity separate from S. hispidus; it is territorial and needs caves, stable salinity and meaty foods."
+  ]},
+  'stenopus-tenuirostris': { url: 'https://tropicalfishandaquariums.com/saltwater/', notes: [
+    "TF&A lists Blue Boxer Shrimp as a separate Stenopus species. Keep it distinct from Coral Banded Shrimp; provide crevices, stable marine chemistry and varied meaty foods."
+  ]},
+  'odontodactylus-scyllarus': { url: 'https://tropicalfishandaquariums.com/saltwater/', notes: [
+    "TF&A identifies Peacock Mantis Shrimp as a powerful smasher with a solitary, predatory lifestyle. Use a species-only, escape-proof aquarium with robust construction; do not house with fish, shrimp, snails or other crustaceans."
+  ]},
+  'turbo-fluctuosus': { url: 'https://tropicalfishandaquariums.com/saltwater/', notes: [
+    "TF&A describes Mexican Turbo Snail as a strong algae grazer. It needs established algae, stable marine chemistry and adequate oxygen; it may starve after the aquarium is stripped of algae, so supplement with algae sheets when needed."
+  ]},
+  'entacmaea-quadricolor': { url: 'https://tropicalfishandaquariums.com/saltwater/', notes: [
+    "TF&A identifies Bubble Tip Anemone as a host for several clownfish. It needs a mature, stable reef, strong appropriate lighting and moderate flow; it can move and sting corals, so guard pump intakes and leave space."
+  ]},
+  'heteractis-magnifica': { url: 'https://tropicalfishandaquariums.com/saltwater/', notes: [
+    "TF&A describes Magnificent Anemone as a demanding species needing intense lighting and strong, varied flow. It grows large, can move and sting corals, and is not suitable for new or unstable aquariums."
+  ]},
+  'heteractis-crispa': { url: 'https://tropicalfishandaquariums.com/saltwater/', notes: [
+    "TF&A describes Sebae Anemone as a demanding host anemone that needs a mature system, stable chemistry and appropriate lighting. It can move and sting corals; do not add to a new tank."
+  ]},
+  'macrodactyla-doreensis': { url: 'https://tropicalfishandaquariums.com/saltwater/', notes: [
+    "TF&A notes Long Tentacle Anemone needs a deep sand bed to anchor its foot and a mature stable aquarium. It may move and sting neighbouring corals; protect pump intakes."
+  ]},
+  'stichodactyla-gigantea': { url: 'https://tropicalfishandaquariums.com/saltwater/', notes: [
+    "TF&A identifies Giant Carpet Anemone as a large, demanding host anemone with potent stinging tentacles. It can capture fish and requires a mature, spacious system with strong light and flow; expert-only."
+  ]},
+  'stichodactyla-haddoni': { url: 'https://tropicalfishandaquariums.com/saltwater/', notes: [
+    "TF&A identifies Haddon's Carpet Anemone as a large sand-dwelling predator that can capture fish. Provide a deep sand bed, mature stable water and a protected pump intake; expert-only."
+  ]},
+  'briareum-violaceum': { url: 'https://tropicalfishandaquariums.com/saltwater/', notes: [
+    "TF&A lists Green Star Polyps as a fast-growing soft coral. Keep it isolated on a separate rock island to prevent it spreading over neighbouring corals; use moderate-to-strong indirect flow."
+  ]},
+  'duncanopsammia-axifuga': { url: 'https://tropicalfishandaquariums.com/saltwater/', notes: [
+    "TF&A lists Duncan Coral as a beginner LPS when water chemistry is stable. Use moderate light and gentle-to-moderate flow, leave space around the colony and offer occasional small meaty foods."
+  ]},
+  'fimbriaphyllia-ancora': { url: 'https://tropicalfishandaquariums.com/saltwater/', notes: [
+    "TF&A lists Hammer Coral as an LPS coral needing stable alkalinity/calcium, moderate light and gentle indirect flow. Sweeper tentacles can sting neighbouring corals; leave generous spacing."
+  ]},
+  'caulastrea-furcata': { url: 'https://tropicalfishandaquariums.com/saltwater/', notes: [
+    "TF&A lists Candy Cane Coral as a relatively forgiving LPS coral. Maintain stable alkalinity/calcium, moderate light and low-to-moderate indirect flow; occasional small meaty foods may be accepted."
+  ]},
+  'ophiarachna-incrassata': { url: 'https://tropicalfishandaquariums.com/saltwater/', notes: [
+    "TF&A warns Green Brittle Star is a large nocturnal opportunist that may capture small fish or shrimp. Do not treat it as a harmless detritivore; target-feed meaty foods and avoid small tankmates."
+  ]},
+  'protoreaster-nodosus': { url: 'https://tropicalfishandaquariums.com/saltwater/', notes: [
+    "TF&A warns Chocolate Chip Starfish is not reef safe and may consume corals and anemones. It needs a large fish-only system and should not be placed on live coral."
+  ]},
+  'fromia-milleporella': { url: 'https://tropicalfishandaquariums.com/saltwater/', notes: [
+    "TF&A notes Red Fromia Starfish depends on mature live-rock biofilm and is vulnerable to starvation. Add only to a mature, stable aquarium and acclimate slowly."
+  ]},
+  'astropecten-polyacanthus': { url: 'https://tropicalfishandaquariums.com/saltwater/', notes: [
+    "TF&A warns Sand Sifting Starfish can deplete sand-bed microfauna and starve. It is not a routine clean-up animal and should not be added to new or shallow sand beds."
+  ]},
+  'oreaster-reticulatus': { url: 'https://tropicalfishandaquariums.com/saltwater/', notes: [
+    "TF&A describes Bahama Starfish as a large benthic feeder requiring a mature food supply and substantial space. It is not a general-purpose reef clean-up animal."
+  ]},
+  'linckia-laevigata': { url: 'https://tropicalfishandaquariums.com/saltwater/', notes: [
+    "TF&A notes Blue Linckia Starfish is highly sensitive to acclimation and often starves in home aquariums. Only consider a healthy specimen in a mature reef with abundant live rock and stable salinity."
   ]}
 };
 export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = (CATALOGUE_RESEARCH_CANDIDATES_BASE.map<CatalogueResearchCandidate>(candidate => ({
@@ -6287,6 +6385,9 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = (CATA
   },
 
   ).map(candidate => candidate).filter(candidate => candidate.id !== 'cambarellus-diminutus').concat(FRESHWATER_FISH_RESEARCH_CANDIDATES_84, FRESHWATER_FISH_RESEARCH_CANDIDATES_90, FRESHWATER_FISH_RESEARCH_CANDIDATES_91, FRESHWATER_FISH_RESEARCH_CANDIDATES_92, FRESHWATER_FISH_RESEARCH_CANDIDATES_93, FRESHWATER_FISH_RESEARCH_CANDIDATES_95, FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_97, FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_101, FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_102, FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_103, FRESHWATER_MOLLUSC_RESEARCH_CANDIDATES_104, FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_105, FRESHWATER_MOLLUSC_RESEARCH_CANDIDATES_106, FRESHWATER_MOLLUSC_RESEARCH_CANDIDATES_107, ...MARINE_MOLLUSC_RESEARCH_CANDIDATES_94, ...MARINE_ANEMONE_RESEARCH_CANDIDATES_106, ...MARINE_CORAL_RESEARCH_CANDIDATES_107,
+  ...MARINE_CRUSTACEAN_RESEARCH_CANDIDATES_110,
+  ...MARINE_ECHINODERM_RESEARCH_CANDIDATES_110,
+  ...MARINE_CORAL_RESEARCH_CANDIDATES_108,
   {
     id: 'za-marine-rochia-nilotica',
     commonName: 'Nile topsnail (Commercial Trochus)',
