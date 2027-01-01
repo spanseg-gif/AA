@@ -209,7 +209,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_30: Record<string, FishResearchProfi
     dietAndHealth: "Predatory carnivore. FishBase describes a diet mainly of other live fish, shrimp and crabs. In captivity use large quality carnivore pellets and suitable frozen foods; do not rely on live feeder fish.",
     lifespanGrowthSourcing: "TF&A reports 10–15 years. FishBase lists Least Concern; its large adult size and predatory behaviour require specialist-scale housing.",
     breeding: "Territorial substrate spawner with parental care; FishBase notes female guarding of eggs and larvae and male territorial defence. Captive breeding details need further verification.",
-    communitySuitability: { verdict: "Not recommended", reason: "Not suitable for ordinary community aquariums. Keep singly in a custom very-large tank; it may prey on fish and large invertebrates." },
+    communitySuitability: { verdict: "No", reason: "Not suitable for ordinary community aquariums. Keep singly in a custom very-large tank; it may prey on fish and large invertebrates." },
     southAfricaLegal: "",
     unresolved: ["Resolve TF&A's adult total-length range versus FishBase's standard-length maximum.", "Confirm exact water hardness and adult footprint."],
     sources: [
