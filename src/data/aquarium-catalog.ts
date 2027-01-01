@@ -1246,6 +1246,16 @@ const fishProfilesWithAnyResearch = FISH_CATALOGUE_RECORDS.filter(record => {
     || isSubstantiveResearchText(profile.communitySuitability?.reason)
     || (profile.appliedResearchNotes || []).some(section => Array.isArray(section.notes) && section.notes.some(isSubstantiveResearchText));
 });
+
+// Export the exact queue from the fully assembled canonical read model.
+// This deliberately runs after every imported research batch and supplementary
+// note has been merged, so batch selection cannot mistake an enriched profile
+// for an untouched fish.
+const fishProfilesWithAnyResearchIds = new Set(fishProfilesWithAnyResearch.map(record => record.id));
+export const FISH_RESEARCH_OUTSTANDING_RECORDS = FISH_CATALOGUE_RECORDS
+  .filter(record => !fishProfilesWithAnyResearchIds.has(record.id))
+  .map(record => ({ id: record.id, commonName: record.commonName, scientificName: record.scientificName, subcategory: record.subcategory, waterType: record.primaryWaterType || record.waterTypes[0] || '' }));
+export const FISH_RESEARCH_OUTSTANDING_IDS = FISH_RESEARCH_OUTSTANDING_RECORDS.map(record => record.id);
 const fishProfilesFullyCompleted = FISH_CATALOGUE_RECORDS.filter(record => {
   const profile = record.researchProfile;
   if (!profile) return false;
