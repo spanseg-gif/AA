@@ -404,3 +404,13 @@ Do not add a candidate first and check legal restrictions later. Each section re
 - Full report: `research/catalogue/invertebrates/marine-mollusc-batch-107.md`.
 
 **Marine mollusc review status:** all currently indexed marine mollusc candidate records have now received at least one species-level review pass (Batches 92, 102–107); some remain research candidates where captive care or long-term suitability is not demonstrated. Continue only when new candidate records or better evidence are available.
+
+
+## Marine crustacean research batch 108 — reef crabs, pistol shrimp and reef lobsters — 1 January 2027
+
+- Updated 15 existing marine crustacean candidates directly in `src/data/catalogue-research.ts`: *Clibanarius tricolor*, *Paguristes cadenati*, *Ciliopagurus strigatus*, *Mithraculus sculptus*, *Lybia tessellata*, *Stenorhynchus seticornis*, *Neopetrolisthes maculatus*, *Alpheus bellulus*, *Alpheus randalli*, *Odontodactylus scyllarus*, *Calcinus elegans*, *Enoplometopus debelius*, *Enoplometopus occidentalis*, *Lysmata grabhami* and *Lysmata kuekenthali*.
+- Added structured profiles, species-level natural history, feeding distinctions, compatibility cautions and references. All remain research candidates because compatibility varies, some data are retailer guidance, or long-term captive evidence is limited.
+- Key distinctions: hermits need spare shells; emerald crabs may nip sessile animals when underfed; boxer crabs rely on carried anemones and have poor reported aquarium survival; porcelain anemone crabs are filter feeders; pistol shrimp/goby pairings are species-specific; peacock mantis shrimp is a solitary specialist predator.
+- No new identities, duplicates or images.
+- Full report: `research/catalogue/invertebrates/marine-crustacean-batch-108.md`.
+
