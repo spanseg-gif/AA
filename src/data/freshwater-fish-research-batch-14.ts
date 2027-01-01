@@ -1,7 +1,7 @@
 import type { FishResearchProfile } from './fish-research-profiles';
 
 // Research batch 14: exact next 20 entries from the successful queue export.
-// Ambiguous L-number identities and unsupported care values are deliberately left unresolved.
+// Taxonomic uncertainty is retained where the L-number alone does not establish a species.
 export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfile> = {
   "pleco-lda08": {
     "id": "pleco-lda08",
@@ -12,18 +12,17 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
     "originAndHabitat": "Rios Claro and Coxipó in Mato Grosso, Brazil; flowing clear streams over boulders and bedrock.",
     "waterAndStability": "Freshwater. Seriously Fish: 23–28°C, pH 6.0–7.5, GH 2–15 dGH. Another specialist profile reports pH 6–8.5 and conductivity below 450 µS/cm. Prefer the overlapping pH 6.0–7.5; KH/TDS not established.",
     "flowOxygenSubstrate": "Clean, oxygen-rich water with noticeable current; provide smooth rockwork, caves and grazing surfaces. A 60 × 30 cm base is the specialist minimum reference; larger is preferable for a pair.",
-    "socialBehaviour": "Peaceful cave-dwelling bristlenose; best as a pair or singly where territory is limited. Provide more than one cave and visual separation.",
+    "socialBehaviour": "Generally peaceful. Several may be kept together in a well-structured aquarium, although males can be territorial around caves. Provide multiple caves and visual barriers.",
     "dietAndHealth": "Omnivorous grazer. Biofilm and aufwuchs are supplemented with sinking prepared foods, vegetable matter and small frozen/live foods. Do not rely on algae alone.",
     "lifespanGrowthSourcing": "Captive lifespan and growth curve not verified in this pass.",
-    "breeding": "Cave-spawner; bred in aquaria. Provide secure caves; detailed egg and fry timelines need confirmation.",
+    "breeding": "A proven cave-spawner. The male guards the eggs and brood; the species has been bred repeatedly in aquaria. Exact fry-development timing and first-food schedule remain unverified.",
     "communitySuitability": {
       "verdict": "Conditional",
       "reason": "Generally peaceful with suitably sized community fish sharing clean, oxygenated freshwater. Avoid crowding multiple cave-territorial catfish into a small footprint."
     },
     "southAfricaLegal": "",
     "unresolved": [
-      "Confirm lifespan and fry development/first foods.",
-      "Confirm exact social grouping beyond pairs."
+      "Confirm captive lifespan and a documented fry-development/first-food schedule."
     ],
     "sources": [
       {
@@ -88,7 +87,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "7. Behaviour and temperament",
         "notes": [
-          "Peaceful cave-dwelling bristlenose; best as a pair or singly where territory is limited. Provide more than one cave and visual separation."
+          "Generally peaceful. Several may be kept together in a well-structured aquarium, although males can be territorial around caves. Provide multiple caves and visual barriers."
         ]
       },
       {
@@ -100,7 +99,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "9. Breeding and reproduction",
         "notes": [
-          "Cave-spawner; bred in aquaria. Provide secure caves; detailed egg and fry timelines need confirmation."
+          "A proven cave-spawner. The male guards the eggs and brood; the species has been bred repeatedly in aquaria. Exact fry-development timing and first-food schedule remain unverified."
         ]
       },
       {
@@ -130,10 +129,10 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
     "id": "pleco-l350",
     "status": "research-incomplete",
     "reviewedOn": "2027-01-01",
-    "identification": "Coal Pleco (L350) — Peckoltia pankimpuju. L350 was described as Peckoltia pankimpuju; older hobby material may list it under an Ancistrinae sp. L-number. Preserve L350 as a searchable alias.",
-    "adultSizeAndFootprint": "A defensible adult-size figure and aquarium footprint were not independently reconciled in this pass; do not substitute a generic Peckoltia maximum.",
-    "originAndHabitat": "Peruvian Amazon drainage; specialist catfish references describe a deep river-channel habitat.",
-    "waterAndStability": "Freshwater. Source material describes a warm, well-oxygenated river fish, but a reliable species-specific temperature/pH/GH consensus was not established here. Avoid narrow numeric claims pending corroboration.",
+    "identification": "Coal Pleco (L350) — Peckoltia pankimpuju (described species; synonym Hemiancistrus pankimpuju). Known from the upper Amazon in Peru, including the Río Marañón type locality.",
+    "adultSizeAndFootprint": "ScotCat reports 13 cm. A defensible minimum aquarium footprint was not verified; do not use the conflicting 40 cm figure from a secondary hobby page without stronger evidence.",
+    "originAndHabitat": "Upper Amazon drainage, Peru; type locality is the Río Marañón near Pongo de Manseriche. Reported from deep, fast-flowing main-channel habitat.",
+    "waterAndStability": "Freshwater. ScotCat reports 24–27°C and pH 6.0–7.5. These are single-source species-specific values rather than a multi-source consensus; GH/KH/TDS are not established.",
     "flowOxygenSubstrate": "Prioritise high oxygen, clean water and stable current. Provide rock crevices and sheltered resting places; secure décor and maintain open flow paths.",
     "socialBehaviour": "Reported as peaceful in aquaria; observe competition around caves and feeding stations.",
     "dietAndHealth": "Omnivorous. Specialist catfish notes include vegetable foods, tablets/pellets, insect larvae, zooplankton and soft wood; do not assume it is a wood-dependent Panaque.",
@@ -145,8 +144,8 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
     },
     "southAfricaLegal": "",
     "unresolved": [
-      "Confirm adult length, footprint and exact water range.",
-      "Verify reproductive mode, egg/fry details and captive lifespan."
+      "Confirm minimum aquarium footprint, GH/KH/TDS and captive lifespan.",
+      "Verify reproductive mode, egg/fry details and a reliable captive breeding record."
     ],
     "sources": [
       {
@@ -162,13 +161,13 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "1. Fish identification",
         "notes": [
-          "L350 was described as Peckoltia pankimpuju; older hobby material may list it under an Ancistrinae sp. L-number. Preserve L350 as a searchable alias."
+          "Coal Pleco (L350) — Peckoltia pankimpuju (described species; synonym Hemiancistrus pankimpuju). Known from the upper Amazon in Peru, including the Río Marañón type locality."
         ]
       },
       {
         "section": "2. Physical characteristics",
         "notes": [
-          "A defensible adult-size figure and aquarium footprint were not independently reconciled in this pass; do not substitute a generic Peckoltia maximum."
+          "ScotCat reports 13 cm. A defensible minimum aquarium footprint was not verified; do not use the conflicting 40 cm figure from a secondary hobby page without stronger evidence."
         ]
       },
       {
@@ -180,7 +179,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "4. Water parameters",
         "notes": [
-          "Freshwater. Source material describes a warm, well-oxygenated river fish, but a reliable species-specific temperature/pH/GH consensus was not established here. Avoid narrow numeric claims pending corroboration."
+          "Freshwater. ScotCat reports 24–27°C and pH 6.0–7.5. These are single-source species-specific values rather than a multi-source consensus; GH/KH/TDS are not established."
         ]
       },
       {
@@ -249,8 +248,8 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
     "id": "pleco-l096",
     "status": "research-incomplete",
     "reviewedOn": "2027-01-01",
-    "identification": "Coffee-and-cream Pleco (L096) — Pseudacanthicus spinosus. L096 is used in the hobby for a form/colour variant associated with the Pseudacanthicus spinosus complex. Specialist sources state that L096, L160 and L375 may not be distinct species; treat the L-number identity cautiously.",
-    "adultSizeAndFootprint": "ScotCat reports Pseudacanthicus spinosus to about 35 cm. A large adult needs a very large aquarium with substantial floor area; no precise minimum footprint was verified.",
+    "identification": "Coffee-and-cream Pleco (L096) — commonly associated with the Pseudacanthicus spinosus complex, but the L-number alone does not prove a species-level identity. ScotCat treats L096, L160 and L375 as similar forms that may be geographic variants; specialist L-number records place L160 in the Tocantins and L375 in the upper Anapu. Keep L096 distinct and do not merge these codes without locality/specimen evidence.",
+    "adultSizeAndFootprint": "Pseudacanthicus spinosus is reported to about 35 cm; related L-number forms may exceed 40 cm. No reliable L096-specific maximum or minimum footprint was verified. Plan for a very large, territorial fish only if its identity and adult size are confirmed.",
     "originAndHabitat": "Reported across parts of the Amazon basin; the L096 trade form's exact collection locality is not securely established by the sources reviewed.",
     "waterAndStability": "Freshwater. ScotCat gives 25–29°C and pH 6.0–7.5 for P. spinosus. GH/KH/TDS consensus not established.",
     "flowOxygenSubstrate": "Large, powerful catfish requiring excellent filtration, high oxygen, stable rockwork and multiple robust shelters. Leave broad turning and swimming space.",
@@ -264,27 +263,34 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
     },
     "southAfricaLegal": "",
     "unresolved": [
-      "Resolve L096/L160/L375 taxonomic status and locality.",
-      "Confirm precise adult size for the L096 form and minimum footprint.",
-      "Verify species-specific breeding and fry care."
+      "Confirm the L096 collection locality and whether it is P. spinosus or an undescribed close relative.",
+      "Verify L096-specific adult maximum, footprint, breeding and fry care."
     ],
     "sources": [
       {
         "label": "ScotCat",
         "url": "https://www.scotcat.com/loricariidae/pseudacanthicus_spinosus.htm"
+      },
+      {
+        "label": "Welsfans L160 record",
+        "url": "https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=244"
+      },
+      {
+        "label": "Catfish Study Group journal",
+        "url": "https://catfishstudygroup.org/pdf/journal/2015_4.pdf"
       }
     ],
     "appliedResearchNotes": [
       {
         "section": "1. Fish identification",
         "notes": [
-          "L096 is used in the hobby for a form/colour variant associated with the Pseudacanthicus spinosus complex. Specialist sources state that L096, L160 and L375 may not be distinct species; treat the L-number identity cautiously."
+          "Coffee-and-cream Pleco (L096) — commonly associated with the Pseudacanthicus spinosus complex, but the L-number alone does not prove a species-level identity. ScotCat treats L096, L160 and L375 as similar forms that may be geographic variants; specialist L-number records place L160 in the Tocantins and L375 in the upper Anapu. Keep L096 distinct and do not merge these codes without locality/specimen evidence."
         ]
       },
       {
         "section": "2. Physical characteristics",
         "notes": [
-          "ScotCat reports Pseudacanthicus spinosus to about 35 cm. A large adult needs a very large aquarium with substantial floor area; no precise minimum footprint was verified."
+          "Pseudacanthicus spinosus is reported to about 35 cm; related L-number forms may exceed 40 cm. No reliable L096-specific maximum or minimum footprint was verified. Plan for a very large, territorial fish only if its identity and adult size are confirmed."
         ]
       },
       {
@@ -366,15 +372,15 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
     "id": "pleco-lda72",
     "status": "research-incomplete",
     "reviewedOn": "2027-01-01",
-    "identification": "Colombian Ancistrus (LDA72) — Ancistrus triradiatus. The LDA072 trade code is associated with Ancistrus triradiatus, not an unidentified Ancistrus. Keep the LDA72 alias searchable and do not merge with common bristlenose Ancistrus.",
-    "adultSizeAndFootprint": "Seriously Fish reports up to 120 mm standard length; Ancistrus.at reports males around 11–12 cm. Use about 11–12 cm as a working adult size.",
+    "identification": "Colombian Ancistrus (LDA72/LDA072) — Ancistrus triradiatus. Specialist Ancistrus references support this identity. Catalogue conflict: Ancistrus.at also lists LDA094 as an A. triradiatus alias, while Welsfans records LDA94 as a separate unidentified Ancistrus sp. Keep LDA72 and LDA94 separate until original locality/specimens are reconciled.",
+    "adultSizeAndFootprint": "Seriously Fish reports up to 12 cm standard length; Ancistrus.at reports males around 11–12 cm. A pair may be kept in a tank around 75 cm long; groups need a larger footprint.",
     "originAndHabitat": "Colombia and Venezuela, including the Orinoco/Meta drainage; found among rocks in flowing streams.",
-    "waterAndStability": "Freshwater. Seriously Fish: 24–30°C, pH 6.6–7.6, GH 5–15 dGH. Ancistrus.at reports 25–29°C and pH 6–8. Use the overlap 25–29°C, pH 6.6–7.6; GH 5–15 dGH from specialist source. KH/TDS not verified.",
+    "waterAndStability": "Freshwater. Specialist ranges overlap around 25–29°C and pH 6.6–8.0. GH/KH/TDS consensus was not established.",
     "flowOxygenSubstrate": "Provide clean, oxygenated water, moderate current, rockwork and caves. Ensure caves fit adult fish and offer multiple refuges.",
     "socialBehaviour": "Generally peaceful but cave-territorial. Males develop prominent branched head tentacles; provide enough shelter to reduce competition.",
     "dietAndHealth": "Omnivorous grazer; biofilm, algae/aufwuchs, vegetables and balanced sinking foods. Supplement with small invertebrate foods.",
     "lifespanGrowthSourcing": "Captive lifespan not verified.",
-    "breeding": "Cave-spawning Ancistrus; detailed species-specific egg/fry schedule not verified in this pass.",
+    "breeding": "A cave-spawning Ancistrus reported as readily bred once mature. The male guards the eggs. A precise fry-development and first-food timetable remains unverified.",
     "communitySuitability": {
       "verdict": "Conditional",
       "reason": "Generally suitable for peaceful freshwater communities, provided tankmates do not monopolise bottom foods or harass it."
@@ -382,7 +388,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
     "southAfricaLegal": "",
     "unresolved": [
       "Confirm captive lifespan and detailed fry-rearing schedule.",
-      "Confirm footprint recommendation for adult groups."
+      "Confirm minimum footprint for adult groups and resolve the LDA094 alias conflict."
     ],
     "sources": [
       {
@@ -392,19 +398,23 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "label": "Ancistrus.at",
         "url": "https://www.ancistrus.at/ancistrus/ancistrus-triradiatus-lda072-eigenmann-1918/"
+      },
+      {
+        "label": "Ancistrus.at",
+        "url": "https://www.ancistrus.at/en/ancistrus/ancistrus-triradiatus-lda072-eigenmann-1918/"
       }
     ],
     "appliedResearchNotes": [
       {
         "section": "1. Fish identification",
         "notes": [
-          "The LDA072 trade code is associated with Ancistrus triradiatus, not an unidentified Ancistrus. Keep the LDA72 alias searchable and do not merge with common bristlenose Ancistrus."
+          "Colombian Ancistrus (LDA72/LDA072) — Ancistrus triradiatus. Specialist Ancistrus references support this identity. Catalogue conflict: Ancistrus.at also lists LDA094 as an A. triradiatus alias, while Welsfans records LDA94 as a separate unidentified Ancistrus sp. Keep LDA72 and LDA94 separate until original locality/specimens are reconciled."
         ]
       },
       {
         "section": "2. Physical characteristics",
         "notes": [
-          "Seriously Fish reports up to 120 mm standard length; Ancistrus.at reports males around 11–12 cm. Use about 11–12 cm as a working adult size."
+          "Seriously Fish reports up to 12 cm standard length; Ancistrus.at reports males around 11–12 cm. A pair may be kept in a tank around 75 cm long; groups need a larger footprint."
         ]
       },
       {
@@ -416,7 +426,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "4. Water parameters",
         "notes": [
-          "Freshwater. Seriously Fish: 24–30°C, pH 6.6–7.6, GH 5–15 dGH. Ancistrus.at reports 25–29°C and pH 6–8. Use the overlap 25–29°C, pH 6.6–7.6; GH 5–15 dGH from specialist source. KH/TDS not verified."
+          "Freshwater. Specialist ranges overlap around 25–29°C and pH 6.6–8.0. GH/KH/TDS consensus was not established."
         ]
       },
       {
@@ -455,7 +465,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "9. Breeding and reproduction",
         "notes": [
-          "Cave-spawning Ancistrus; detailed species-specific egg/fry schedule not verified in this pass."
+          "A cave-spawning Ancistrus reported as readily bred once mature. The male guards the eggs. A precise fry-development and first-food timetable remains unverified."
         ]
       },
       {
@@ -485,13 +495,13 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
     "id": "pleco-lda94",
     "status": "research-incomplete",
     "reviewedOn": "2027-01-01",
-    "identification": "Colombian Bristlenose (LDA94) — Ancistrus sp.. LDA94 is retained as an Ancistrus sp. trade form in the queue. The species-level identification was not verified; do not assign a named Ancistrus species from appearance alone.",
-    "adultSizeAndFootprint": "Adult size not reliably established for the LDA94 trade form. Do not copy the size of A. triradiatus or A. claro.",
-    "originAndHabitat": "Colombian origin is indicated by the trade name, but a verified collection drainage/locality was not established.",
+    "identification": "Colombian Bristlenose (LDA94) — Ancistrus sp. “LDA94”. The genus-level placement is supported by the specialist L-number database; no named species is verified. A conflicting source lists LDA094 as an alias of Ancistrus triradiatus, so do not merge it with LDA72 until original locality and specimen identity are confirmed.",
+    "adultSizeAndFootprint": "The L-number database estimates about 15 cm total length and suggests an aquarium around 100 cm long. Treat these as provisional LDA94 trade-form estimates.",
+    "originAndHabitat": "Colombia is the reported country, but the exact collection locality is unknown.",
     "waterAndStability": "Freshwater. Species-specific temperature, pH and hardness are unresolved; use stable, clean, oxygenated freshwater without publishing unsupported numerical targets.",
     "flowOxygenSubstrate": "Provide caves, smooth wood/rock surfaces, oxygenated water and excellent filtration. Adjust flow to the fish's actual activity and avoid stagnant areas.",
     "socialBehaviour": "Ancistrus-like cave use is plausible at genus level, but LDA94-specific social behaviour has not been independently documented.",
-    "dietAndHealth": "Use a cautious omnivorous Ancistrus-style diet of biofilm, sinking prepared foods and vegetable matter, while confirming feeding response.",
+    "dietAndHealth": "The L-number record classifies the trade form as mainly vegetarian, but a species-specific natural diet has not been established. Offer a varied sinking diet with vegetable matter and suitable animal foods.",
     "lifespanGrowthSourcing": "Unknown for this trade form.",
     "breeding": "LDA94-specific captive breeding and fry details not verified.",
     "communitySuitability": {
@@ -500,26 +510,34 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
     },
     "southAfricaLegal": "",
     "unresolved": [
-      "Verify taxonomic identity and collection locality.",
-      "Confirm adult size, water range, feeding ecology and captive breeding."
+      "Resolve the LDA94/LDA094 conflict with LDA72 using original locality or diagnostic specimens.",
+      "Confirm water parameters, detailed diet and captive breeding."
     ],
     "sources": [
       {
         "label": "Welsfans L-number database",
         "url": "https://www.welse.net/seiten/l_nummern_liste301bis400.htm"
+      },
+      {
+        "label": "Welsfans L-number database",
+        "url": "https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=611"
+      },
+      {
+        "label": "Ancistrus.at",
+        "url": "https://www.ancistrus.at/en/ancistrus/ancistrus-triradiatus-eigenmann-1918/"
       }
     ],
     "appliedResearchNotes": [
       {
         "section": "1. Fish identification",
         "notes": [
-          "LDA94 is retained as an Ancistrus sp. trade form in the queue. The species-level identification was not verified; do not assign a named Ancistrus species from appearance alone."
+          "Colombian Bristlenose (LDA94) — Ancistrus sp. “LDA94”. The genus-level placement is supported by the specialist L-number database; no named species is verified. A conflicting source lists LDA094 as an alias of Ancistrus triradiatus, so do not merge it with LDA72 until original locality and specimen identity are confirmed."
         ]
       },
       {
         "section": "2. Physical characteristics",
         "notes": [
-          "Adult size not reliably established for the LDA94 trade form. Do not copy the size of A. triradiatus or A. claro."
+          "The L-number database estimates about 15 cm total length and suggests an aquarium around 100 cm long. Treat these as provisional LDA94 trade-form estimates."
         ]
       },
       {
@@ -600,13 +618,13 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
     "id": "pleco-lda88",
     "status": "research-incomplete",
     "reviewedOn": "2027-01-01",
-    "identification": "Colombian Dolichancistrus (LDA88) — Dolichancistrus sp.. LDA88 is retained as Dolichancistrus sp.; a species-level name was not verified. Do not substitute a different Dolichancistrus species.",
-    "adultSizeAndFootprint": "Reliable adult size and minimum aquarium footprint for LDA88 were not established.",
+    "identification": "Colombian Dolichancistrus (LDA88) — Dolichancistrus sp. Genus-level identification is supported; exact species and collection locality remain unknown.",
+    "adultSizeAndFootprint": "The specialist L-number database estimates about 12 cm total length and an aquarium around 80 cm long. Treat as provisional LDA88 trade-form guidance.",
     "originAndHabitat": "Colombian trade locality is indicated, but a precise collection drainage and habitat description were not confirmed.",
-    "waterAndStability": "Freshwater. Exact temperature, pH, GH, KH and TDS targets remain unverified; maintain clean, highly oxygenated water while researching the collection locality.",
+    "waterAndStability": "Freshwater. The L-number record lists 20–26°C. Species-specific pH/GH/KH/TDS values are not established.",
     "flowOxygenSubstrate": "As a stream-associated loricariid, provide strong oxygenation, clean surfaces and stable rockwork; avoid assuming all Dolichancistrus share identical flow needs.",
     "socialBehaviour": "Species-specific social and territorial behaviour not confirmed.",
-    "dietAndHealth": "Diet should not be assumed from other loricariids; offer a varied sinking diet and observe whether it grazes biofilm or takes invertebrate foods.",
+    "dietAndHealth": "The LDA88 record classifies it as mainly herbivorous. Offer suitable vegetable-based sinking foods and natural grazing surfaces; detailed natural diet is not documented.",
     "lifespanGrowthSourcing": "Unknown.",
     "breeding": "Captive breeding details not verified.",
     "communitySuitability": {
@@ -615,26 +633,29 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
     },
     "southAfricaLegal": "",
     "unresolved": [
-      "Verify LDA88 identity and collection locality.",
-      "Confirm adult size, water parameters, diet and aquarium breeding."
+      "Confirm exact species/locality, pH/GH/KH/TDS, detailed diet and captive breeding."
     ],
     "sources": [
       {
         "label": "Welsfans L-number database",
         "url": "https://www.welse.net/seiten/l_nummern_liste301bis400.htm"
+      },
+      {
+        "label": "Welsfans L-number database",
+        "url": "https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=606"
       }
     ],
     "appliedResearchNotes": [
       {
         "section": "1. Fish identification",
         "notes": [
-          "LDA88 is retained as Dolichancistrus sp.; a species-level name was not verified. Do not substitute a different Dolichancistrus species."
+          "Colombian Dolichancistrus (LDA88) — Dolichancistrus sp. Genus-level identification is supported; exact species and collection locality remain unknown."
         ]
       },
       {
         "section": "2. Physical characteristics",
         "notes": [
-          "Reliable adult size and minimum aquarium footprint for LDA88 were not established."
+          "The specialist L-number database estimates about 12 cm total length and an aquarium around 80 cm long. Treat as provisional LDA88 trade-form guidance."
         ]
       },
       {
@@ -646,7 +667,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "4. Water parameters",
         "notes": [
-          "Freshwater. Exact temperature, pH, GH, KH and TDS targets remain unverified; maintain clean, highly oxygenated water while researching the collection locality."
+          "Freshwater. The L-number record lists 20–26°C. Species-specific pH/GH/KH/TDS values are not established."
         ]
       },
       {
@@ -715,13 +736,13 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
     "id": "pleco-lda95",
     "status": "research-incomplete",
     "reviewedOn": "2027-01-01",
-    "identification": "Colombian Hypostomus (LDA95) — Hypostomus sp.. LDA95 remains Hypostomus sp. in the current queue; no accepted species-level identification was verified.",
-    "adultSizeAndFootprint": "Adult size cannot be assigned safely from the genus name; Hypostomus includes species with widely differing adult sizes.",
+    "identification": "Colombian Hypostomus/Cochliodon (LDA95) — retained as Hypostomus sp. / Cochliodon-group LDA95. Specialist databases use both genus labels; species-level identity and exact locality are unresolved.",
+    "adultSizeAndFootprint": "The L-number database estimates about 30 cm total length and suggests an aquarium around 150 cm long. Treat as a provisional trade-form estimate, not a confirmed species maximum.",
     "originAndHabitat": "Colombian trade origin is indicated, but exact river basin and habitat for LDA95 remain unverified.",
     "waterAndStability": "Freshwater. Do not publish genus-wide numerical water values as LDA95-specific. Maintain stable, clean, well-filtered water pending locality confirmation.",
     "flowOxygenSubstrate": "Provide robust filtration, oxygenation, stable décor and enough floor area for the verified adult size. Avoid assuming it is a small pleco.",
     "socialBehaviour": "Species-specific temperament and social needs unresolved.",
-    "dietAndHealth": "Hypostomus diets vary; do not assume a strict algae-only diet. Use varied sinking foods and observe grazing and feeding response.",
+    "dietAndHealth": "The specialist record classifies LDA95 as mainly wood-eating and plant-associated. Provide suitable driftwood and a varied plant-rich sinking diet; wood alone is not nutritionally complete.",
     "lifespanGrowthSourcing": "Unknown.",
     "breeding": "LDA95-specific breeding data not verified.",
     "communitySuitability": {
@@ -730,27 +751,30 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
     },
     "southAfricaLegal": "",
     "unresolved": [
-      "Verify LDA95 taxon and locality.",
-      "Establish adult size and minimum footprint before making aquarium-size recommendations.",
-      "Confirm diet, water parameters and breeding."
+      "Resolve Hypostomus versus Cochliodon placement and collection locality.",
+      "Confirm water parameters, captive breeding and reliability of the 30 cm adult-size estimate."
     ],
     "sources": [
       {
         "label": "Welsfans L-number database",
         "url": "https://www.welse.net/seiten/l_nummern_liste301bis400.htm"
+      },
+      {
+        "label": "Welsfans L-number database",
+        "url": "https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=612"
       }
     ],
     "appliedResearchNotes": [
       {
         "section": "1. Fish identification",
         "notes": [
-          "LDA95 remains Hypostomus sp. in the current queue; no accepted species-level identification was verified."
+          "Colombian Hypostomus/Cochliodon (LDA95) — retained as Hypostomus sp. / Cochliodon-group LDA95. Specialist databases use both genus labels; species-level identity and exact locality are unresolved."
         ]
       },
       {
         "section": "2. Physical characteristics",
         "notes": [
-          "Adult size cannot be assigned safely from the genus name; Hypostomus includes species with widely differing adult sizes."
+          "The L-number database estimates about 30 cm total length and suggests an aquarium around 150 cm long. Treat as a provisional trade-form estimate, not a confirmed species maximum."
         ]
       },
       {
@@ -947,13 +971,13 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
     "id": "pleco-lda92",
     "status": "research-incomplete",
     "reviewedOn": "2027-01-01",
-    "identification": "Colombian Rubbernose Pleco (LDA92) — Chaetostoma sp.. LDA92 is listed as Chaetostoma sp.; species-level identity is unresolved. Trade names such as rubbernose/ bulldog pleco are used for multiple Chaetostoma species.",
-    "adultSizeAndFootprint": "Adult size for LDA92 specifically was not verified; do not borrow a size from another Chaetostoma species.",
+    "identification": "Colombian Rubbernose Pleco (LDA92) — Chaetostoma sp. The genus is supported by specialist L-number records, but exact species and collection locality are unknown.",
+    "adultSizeAndFootprint": "The specialist L-number database estimates about 16 cm total length and an aquarium around 150 cm long. Treat these as provisional trade-form estimates.",
     "originAndHabitat": "Colombian trade locality is indicated, but exact collection drainage and altitude are not confirmed.",
     "waterAndStability": "Freshwater. Chaetostoma often inhabit cool, fast, oxygen-rich streams, but no reliable LDA92-specific numerical consensus was established. Avoid treating warm-water generic pleco values as suitable.",
     "flowOxygenSubstrate": "Prioritise high dissolved oxygen, clean water, current and smooth rock grazing surfaces; keep temperature appropriate to verified collection locality.",
     "socialBehaviour": "Species-specific social behaviour not verified; provide multiple grazing surfaces and avoid crowding.",
-    "dietAndHealth": "Biofilm/aufwuchs and small invertebrates may form part of the natural diet in the genus; supplement with suitable sinking foods and observe acceptance.",
+    "dietAndHealth": "The LDA92 record classifies it as mainly vegetarian. Provide grazing surfaces and suitable vegetable-based sinking foods; exact natural diet is not documented.",
     "lifespanGrowthSourcing": "Unknown.",
     "breeding": "LDA92-specific breeding and fry care not verified.",
     "communitySuitability": {
@@ -962,27 +986,30 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
     },
     "southAfricaLegal": "",
     "unresolved": [
-      "Verify species and exact collection locality.",
-      "Confirm temperature range, adult size, flow requirement and diet.",
-      "Find captive breeding evidence."
+      "Confirm exact species/locality and a species-specific temperature range.",
+      "Find reliable captive breeding and detailed diet evidence."
     ],
     "sources": [
       {
         "label": "Welsfans L-number database",
         "url": "https://www.welse.net/seiten/l_nummern_liste301bis400.htm"
+      },
+      {
+        "label": "Welsfans L-number database",
+        "url": "https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=609"
       }
     ],
     "appliedResearchNotes": [
       {
         "section": "1. Fish identification",
         "notes": [
-          "LDA92 is listed as Chaetostoma sp.; species-level identity is unresolved. Trade names such as rubbernose/ bulldog pleco are used for multiple Chaetostoma species."
+          "Colombian Rubbernose Pleco (LDA92) — Chaetostoma sp. The genus is supported by specialist L-number records, but exact species and collection locality are unknown."
         ]
       },
       {
         "section": "2. Physical characteristics",
         "notes": [
-          "Adult size for LDA92 specifically was not verified; do not borrow a size from another Chaetostoma species."
+          "The specialist L-number database estimates about 16 cm total length and an aquarium around 150 cm long. Treat these as provisional trade-form estimates."
         ]
       },
       {
@@ -1064,9 +1091,9 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
     "id": "pleco-l129",
     "status": "research-incomplete",
     "reviewedOn": "2027-01-01",
-    "identification": "Colombian Zebra Pleco (L129) — Hypancistrus debilittera. L129 is Hypancistrus debilittera. It can be confused with L340 in the trade; confirm identification rather than merging the two.",
-    "adultSizeAndFootprint": "About 10 cm total length is reported by specialist sources. Provide a structured aquarium with caves and enough floor area for multiple shelters; an exact footprint consensus was not established.",
-    "originAndHabitat": "Upper Orinoco region of Venezuela/Colombia, including the Río Bita and Río Meta in published aquarium references; locality statements differ among sources.",
+    "identification": "Colombian Zebra Pleco (L129) — Hypancistrus debilittera. Reported from the Río Bita/Río Meta system in Colombia. Often confused in trade with L340, but the forms should not be merged; Catfish Codex notes a diagnostic lower-jaw tooth-count difference.",
+    "adultSizeAndFootprint": "About 10 cm total length is reported by Catfish Codex. Provide caves and a structured bottom area; exact minimum footprint and GH consensus were not established.",
+    "originAndHabitat": "Colombia, especially the Río Bita and Río Meta system; reported as the northernmost known distribution of the genus.",
     "waterAndStability": "Freshwater. ScotCat reports 25–29°C and pH 6.5–7.5. GH/KH/TDS targets were not reconciled in this pass.",
     "flowOxygenSubstrate": "Warm, clean, highly oxygenated water; caves and rockwork with open flow paths. Avoid stagnant pockets and provide more caves than fish.",
     "socialBehaviour": "Generally manageable in community aquaria but cave territoriality and feeding competition should be watched.",
@@ -1079,9 +1106,8 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
     },
     "southAfricaLegal": "",
     "unresolved": [
-      "Reconcile exact collection range and locality.",
-      "Confirm GH and footprint recommendation.",
-      "Verify egg incubation, fry development and lifespan."
+      "Confirm GH and minimum aquarium footprint from independent species-specific sources.",
+      "Verify egg incubation, fry development/first foods and captive lifespan."
     ],
     "sources": [
       {
@@ -1097,13 +1123,13 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "1. Fish identification",
         "notes": [
-          "L129 is Hypancistrus debilittera. It can be confused with L340 in the trade; confirm identification rather than merging the two."
+          "Colombian Zebra Pleco (L129) — Hypancistrus debilittera. Reported from the Río Bita/Río Meta system in Colombia. Often confused in trade with L340, but the forms should not be merged; Catfish Codex notes a diagnostic lower-jaw tooth-count difference."
         ]
       },
       {
         "section": "2. Physical characteristics",
         "notes": [
-          "About 10 cm total length is reported by specialist sources. Provide a structured aquarium with caves and enough floor area for multiple shelters; an exact footprint consensus was not established."
+          "About 10 cm total length is reported by Catfish Codex. Provide caves and a structured bottom area; exact minimum footprint and GH consensus were not established."
         ]
       },
       {
@@ -1186,12 +1212,12 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
     "status": "research-incomplete",
     "reviewedOn": "2027-01-01",
     "identification": "Cumina Pseudancistrus (L251) — Pseudancistrus sp.. L251 is a Pseudancistrus sp. from the Rio Erepecuru/Cuminá region; no species-level name was verified.",
-    "adultSizeAndFootprint": "Adult size and minimum footprint not confirmed in the sources retrieved.",
-    "originAndHabitat": "Rio Erepecuru (Rio Cuminá), Pará, Brazil, according to L-number catalogue records.",
-    "waterAndStability": "Freshwater. No reliable L251-specific temperature, pH or hardness consensus was found. Use stable, clean, oxygen-rich water and avoid inventing exact values.",
+    "adultSizeAndFootprint": "The specialist L-number database estimates about 25 cm total length and suggests an aquarium around 150 cm long. Treat as provisional trade-form figures pending a species description.",
+    "originAndHabitat": "Rio Paru de Oeste (also called Rio Erepecuru/Cuminá), Pará, Brazil; clear-water Amazon tributary.",
+    "waterAndStability": "Freshwater. The specialist L-number database lists 25–29°C and pH 5.5–7.5. GH/KH/TDS are not established.",
     "flowOxygenSubstrate": "Provide strong filtration, oxygenation, stable rockwork and caves. Match flow and substrate to the river locality once verified.",
     "socialBehaviour": "L251-specific temperament and social requirements unresolved.",
-    "dietAndHealth": "Species-specific diet not established; provide varied sinking foods and observe grazing/feeding behaviour rather than assuming a generic algae diet.",
+    "dietAndHealth": "The L251 record classifies it as mainly vegetarian. Provide a varied plant-rich sinking diet and grazing surfaces.",
     "lifespanGrowthSourcing": "Unknown.",
     "breeding": "No verified L251-specific breeding details found.",
     "communitySuitability": {
@@ -1200,13 +1226,16 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
     },
     "southAfricaLegal": "",
     "unresolved": [
-      "Confirm adult size, aquarium footprint and water values.",
-      "Verify diet, behaviour and breeding from specialist L251 records."
+      "Confirm captive breeding, detailed natural diet and adult-size estimate from independent evidence."
     ],
     "sources": [
       {
         "label": "Welsfans L-number database",
         "url": "https://www.welse.net/seiten/l_nummern_liste201bis300.htm"
+      },
+      {
+        "label": "Welsfans L-number database",
+        "url": "https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=340"
       }
     ],
     "appliedResearchNotes": [
@@ -1219,7 +1248,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "2. Physical characteristics",
         "notes": [
-          "Adult size and minimum footprint not confirmed in the sources retrieved."
+          "The specialist L-number database estimates about 25 cm total length and suggests an aquarium around 150 cm long. Treat as provisional trade-form figures pending a species description."
         ]
       },
       {
@@ -1231,7 +1260,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "4. Water parameters",
         "notes": [
-          "Freshwater. No reliable L251-specific temperature, pH or hardness consensus was found. Use stable, clean, oxygen-rich water and avoid inventing exact values."
+          "Freshwater. The specialist L-number database lists 25–29°C and pH 5.5–7.5. GH/KH/TDS are not established."
         ]
       },
       {
@@ -1301,28 +1330,31 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
     "status": "research-incomplete",
     "reviewedOn": "2027-01-01",
     "identification": "Curuá Cactus Pleco (L520) — Pseudacanthicus sp.. L520 is traded as Pseudacanthicus sp.; a verified species-level identification was not established. Keep the L-number as the primary identity.",
-    "adultSizeAndFootprint": "Adult size is not reliably established from the sources retrieved. Pseudacanthicus species can become large; do not assign a small-tank recommendation.",
-    "originAndHabitat": "Curuá River region, Pará, Brazil, as indicated by the trade name; exact collection site and taxon require confirmation.",
-    "waterAndStability": "Freshwater. Exact L520-specific temperature, pH and hardness range not verified.",
+    "adultSizeAndFootprint": "The specialist L-number database reports over 30 cm total length and suggests an aquarium around 150 cm long. This is a minimum planning reference, not a precise maximum.",
+    "originAndHabitat": "Rio Curuá near Alenquer, Pará, Brazil; clear-water Amazon drainage.",
+    "waterAndStability": "Freshwater. The L-number database lists 25–29°C and pH 5.0–7.0. GH/KH/TDS consensus not established.",
     "flowOxygenSubstrate": "Plan for strong filtration, high oxygen, stable rock shelters and substantial floor space. Assume adult space needs may be large until better data are found.",
     "socialBehaviour": "Pseudacanthicus are often territorial, especially at shelters; treat this as a genus-level caution, not a confirmed L520 temperament score.",
-    "dietAndHealth": "Likely needs a varied omnivorous/carnivorous sinking diet, but L520-specific natural diet evidence was not found. Avoid describing it as an algae eater.",
+    "dietAndHealth": "Classified as mainly carnivorous. Offer quality sinking foods and suitable animal-based foods; do not treat it as an algae-cleaning pleco.",
     "lifespanGrowthSourcing": "Unknown.",
-    "breeding": "No L520-specific captive breeding protocol verified.",
+    "breeding": "Captive breeding is recorded for the L520 trade form, but a reliable egg/fry timetable was not verified.",
     "communitySuitability": {
       "verdict": "Conditional",
       "reason": "Cautious/conditional only; do not house with small fish or competing territorial plecos until size and temperament are known."
     },
     "southAfricaLegal": "",
     "unresolved": [
-      "Verify species identity and adult size.",
-      "Confirm habitat, water parameters, diet and breeding.",
-      "Establish minimum aquarium footprint."
+      "Confirm species-level identity and a precise adult maximum.",
+      "Verify GH/KH/TDS and fry-rearing details."
     ],
     "sources": [
       {
         "label": "Welsfans L-number database",
         "url": "https://www.welse.net/seiten/l_nummern_liste501bis600.htm"
+      },
+      {
+        "label": "Welsfans L-number database",
+        "url": "https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=914"
       }
     ],
     "appliedResearchNotes": [
@@ -1335,7 +1367,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "2. Physical characteristics",
         "notes": [
-          "Adult size is not reliably established from the sources retrieved. Pseudacanthicus species can become large; do not assign a small-tank recommendation."
+          "The specialist L-number database reports over 30 cm total length and suggests an aquarium around 150 cm long. This is a minimum planning reference, not a precise maximum."
         ]
       },
       {
@@ -1347,7 +1379,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "4. Water parameters",
         "notes": [
-          "Freshwater. Exact L520-specific temperature, pH and hardness range not verified."
+          "Freshwater. The L-number database lists 25–29°C and pH 5.0–7.0. GH/KH/TDS consensus not established."
         ]
       },
       {
@@ -1386,7 +1418,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "9. Breeding and reproduction",
         "notes": [
-          "No L520-specific captive breeding protocol verified."
+          "Captive breeding is recorded for the L520 trade form, but a reliable egg/fry timetable was not verified."
         ]
       },
       {
@@ -1418,27 +1450,31 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
     "status": "research-incomplete",
     "reviewedOn": "2027-01-01",
     "identification": "Curuá Peckoltia (L496) — Peckoltia sp.. L496 is retained as Peckoltia sp. from the Curuá region; no species-level name was verified.",
-    "adultSizeAndFootprint": "Adult size and footprint remain unresolved for L496 specifically.",
-    "originAndHabitat": "Curuá River region, Pará, Brazil, indicated by the trade name; collection locality needs confirmation.",
-    "waterAndStability": "Freshwater. Reliable L496-specific temperature, pH and hardness consensus not established.",
+    "adultSizeAndFootprint": "The specialist L-number database reports about 15 cm total length and suggests an aquarium around 100 cm long.",
+    "originAndHabitat": "Rio Curuá, at Cachoeira da Lontra, Pará, Brazil; Amazon drainage.",
+    "waterAndStability": "Freshwater. The L-number database lists 25–29°C. Species-specific pH/GH/KH/TDS values were not available.",
     "flowOxygenSubstrate": "Provide clean, oxygenated water, rock/wood structure and secure caves; maintain open routes between shelters.",
     "socialBehaviour": "Peckoltia are often less aggressive than large Pseudacanthicus, but L496-specific social behaviour is not confirmed.",
     "dietAndHealth": "Do not assume an algae-only diet. Provide varied sinking foods and suitable invertebrate/vegetable supplements while observing actual preference.",
     "lifespanGrowthSourcing": "Unknown.",
-    "breeding": "No L496-specific breeding data verified.",
+    "breeding": "Captive breeding is recorded for the L496 trade form. Detailed egg incubation and fry development remain undocumented.",
     "communitySuitability": {
       "verdict": "Conditional",
       "reason": "Potentially compatible with peaceful fish if size and water needs match; avoid overstocking caves and bottom-feeding space."
     },
     "southAfricaLegal": "",
     "unresolved": [
-      "Verify taxonomic identity, adult size and minimum footprint.",
-      "Confirm water range, natural diet and breeding details."
+      "Confirm species-level identity, detailed natural diet and water chemistry beyond temperature.",
+      "Verify fry development and first foods."
     ],
     "sources": [
       {
         "label": "Welsfans L-number database",
         "url": "https://www.welse.net/seiten/l_nummern_liste401bis500.htm"
+      },
+      {
+        "label": "Welsfans L-number database",
+        "url": "https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=379"
       }
     ],
     "appliedResearchNotes": [
@@ -1451,7 +1487,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "2. Physical characteristics",
         "notes": [
-          "Adult size and footprint remain unresolved for L496 specifically."
+          "The specialist L-number database reports about 15 cm total length and suggests an aquarium around 100 cm long."
         ]
       },
       {
@@ -1463,7 +1499,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "4. Water parameters",
         "notes": [
-          "Freshwater. Reliable L496-specific temperature, pH and hardness consensus not established."
+          "Freshwater. The L-number database lists 25–29°C. Species-specific pH/GH/KH/TDS values were not available."
         ]
       },
       {
@@ -1502,7 +1538,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "9. Breeding and reproduction",
         "notes": [
-          "No L496-specific breeding data verified."
+          "Captive breeding is recorded for the L496 trade form. Detailed egg incubation and fry development remain undocumented."
         ]
       },
       {
@@ -1533,28 +1569,34 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
     "status": "research-incomplete",
     "reviewedOn": "2027-01-01",
     "identification": "Curuá-Una Panaqolus (L483) — Panaqolus sp.. L483 is traded as Panaqolus sp. from the Curuá-Una region; species-level identity is unresolved.",
-    "adultSizeAndFootprint": "Adult size and aquarium footprint were not reliably established for L483.",
+    "adultSizeAndFootprint": "The specialist L-number database estimates about 13 cm total length and suggests an aquarium around 100 cm long.",
     "originAndHabitat": "Rio Curuá-Una, Pará, Brazil, as indicated by the L-number trade record.",
-    "waterAndStability": "Freshwater. No reliable L483-specific temperature/pH/GH consensus found.",
+    "waterAndStability": "Freshwater. The L-number database lists 26–29°C and pH 6.0–7.0. GH/KH/TDS are not established.",
     "flowOxygenSubstrate": "Provide stable wood and rock structure, caves and good oxygenation. Do not assume a wood-heavy diet from genus alone without confirming the species and observed feeding.",
     "socialBehaviour": "Species-specific social behaviour not verified; provide several shelters and watch for competition.",
-    "dietAndHealth": "Panaqolus species often consume wood-associated foods, but L483-specific feeding evidence was not confirmed. Offer suitable wood, sinking foods and balanced vegetable/animal supplements while monitoring intake.",
+    "dietAndHealth": "Classified as a wood-eating Panaqolus. Provide safe aquarium driftwood as a constant dietary resource alongside a balanced plant-rich sinking diet; wood should not be the only food.",
     "lifespanGrowthSourcing": "Unknown.",
-    "breeding": "No reliable L483-specific captive breeding information found.",
+    "breeding": "Captive breeding is recorded by the specialist L-number database, but exact egg/fry development and first foods were not verified.",
     "communitySuitability": {
       "verdict": "Conditional",
       "reason": "Not assessed confidently until adult size and feeding needs are verified; ensure tankmates do not outcompete it."
     },
     "southAfricaLegal": "",
     "unresolved": [
-      "Confirm L483 identity, adult size and aquarium footprint.",
-      "Verify whether wood is a required dietary component and establish feeding balance.",
-      "Confirm water parameters and breeding."
+      "Confirm fry development/first foods and nutritional balance alongside wood."
     ],
     "sources": [
       {
         "label": "Welsfans L-number database",
         "url": "https://www.welse.net/seiten/l_nummern_liste401bis500.htm"
+      },
+      {
+        "label": "Welsfans L-number database",
+        "url": "https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=616"
+      },
+      {
+        "label": "Panaqolus.at",
+        "url": "https://www.panaqolus.at/panaqolus/"
       }
     ],
     "appliedResearchNotes": [
@@ -1567,7 +1609,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "2. Physical characteristics",
         "notes": [
-          "Adult size and aquarium footprint were not reliably established for L483."
+          "The specialist L-number database estimates about 13 cm total length and suggests an aquarium around 100 cm long."
         ]
       },
       {
@@ -1579,7 +1621,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "4. Water parameters",
         "notes": [
-          "Freshwater. No reliable L483-specific temperature/pH/GH consensus found."
+          "Freshwater. The L-number database lists 26–29°C and pH 6.0–7.0. GH/KH/TDS are not established."
         ]
       },
       {
@@ -1591,7 +1633,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "6. Feeding and nutrition",
         "notes": [
-          "Panaqolus species often consume wood-associated foods, but L483-specific feeding evidence was not confirmed. Offer suitable wood, sinking foods and balanced vegetable/animal supplements while monitoring intake.",
+          "Classified as a wood-eating Panaqolus. Provide safe aquarium driftwood as a constant dietary resource alongside a balanced plant-rich sinking diet; wood should not be the only food.",
           "Adult feeding frequency: offer small portions once or twice daily as a starting routine; exact L-number-specific schedules are not established, so adjust to observed intake and body condition.",
           "Juvenile feeding frequency: provide smaller portions more frequently than adults and ensure subordinate fish can reach food; a species-specific schedule remains unverified.",
           "Fry feeding frequency and first foods: fry first foods and feeding intervals are unknown for most entries in this batch; do not publish a fixed schedule without breeding evidence.",
@@ -1618,7 +1660,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "9. Breeding and reproduction",
         "notes": [
-          "No reliable L483-specific captive breeding information found."
+          "Captive breeding is recorded by the specialist L-number database, but exact egg/fry development and first foods were not verified."
         ]
       },
       {
@@ -1649,13 +1691,13 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
     "id": "pleco-l484",
     "status": "research-incomplete",
     "reviewedOn": "2027-01-01",
-    "identification": "Curuá-Una Panaqolus (L484) — Panaqolus sp.. L484 is a separate L-number from L483; do not merge the two without taxonomic evidence. It is traded as Panaqolus sp. from the Curuá-Una region.",
-    "adultSizeAndFootprint": "Adult size and minimum footprint for L484 not verified.",
-    "originAndHabitat": "Rio Curuá-Una, Pará, Brazil, according to specialist L-number records.",
-    "waterAndStability": "Freshwater. L484-specific temperature, pH and hardness range unresolved.",
+    "identification": "Curuá-Una Panaqolus (L484) — Panaqolus sp. “Curuá-Una”. L484 is a separate L-number from L483, although both are reported from the Rio Curuá-Una. A shared river name does not establish that they are the same species; retain separate records.",
+    "adultSizeAndFootprint": "No reliable adult-size or minimum-footprint value was available for L484. Do not copy L483's size or aquarium recommendation.",
+    "originAndHabitat": "Rio Curuá-Una, Pará, Brazil; the available L-number record confirms the river but gives no detailed microhabitat.",
+    "waterAndStability": "Freshwater. L484-specific temperature, pH, GH, KH and TDS values were not published in the sources reviewed.",
     "flowOxygenSubstrate": "Provide clean, oxygenated water, caves and wood/rock structure. Confirm wood preference rather than assuming identical care to L483.",
     "socialBehaviour": "L484-specific behaviour not documented sufficiently; provide multiple refuges and observe territorial interactions.",
-    "dietAndHealth": "Panaqolus-type wood-associated feeding is plausible but not established for this L-number in the sources reviewed. Provide wood and varied sinking foods while monitoring condition.",
+    "dietAndHealth": "Panaqolus species are commonly wood-associated, but L484-specific dietary evidence was not found. Do not publish wood dependence as a confirmed species trait.",
     "lifespanGrowthSourcing": "Unknown.",
     "breeding": "No verified L484-specific breeding protocol found.",
     "communitySuitability": {
@@ -1664,26 +1706,34 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
     },
     "southAfricaLegal": "",
     "unresolved": [
-      "Confirm L484 taxonomy and how it differs from L483.",
-      "Verify adult size, water values, wood dependence and breeding."
+      "Obtain original L484 description or diagnostic comparison with L483.",
+      "Confirm adult size, aquarium footprint, water values, natural diet and captive breeding."
     ],
     "sources": [
       {
         "label": "Welsfans L-number database",
         "url": "https://www.welse.net/seiten/l_nummern_liste401bis500.htm"
+      },
+      {
+        "label": "Welsfans L-number database",
+        "url": "https://www.suedamerikafans.de/en/wels-datenbank/l-nummern/"
+      },
+      {
+        "label": "Panaqolus.at",
+        "url": "https://www.panaqolus.at/panaqolus/"
       }
     ],
     "appliedResearchNotes": [
       {
         "section": "1. Fish identification",
         "notes": [
-          "L484 is a separate L-number from L483; do not merge the two without taxonomic evidence. It is traded as Panaqolus sp. from the Curuá-Una region."
+          "Curuá-Una Panaqolus (L484) — Panaqolus sp. “Curuá-Una”. L484 is a separate L-number from L483, although both are reported from the Rio Curuá-Una. A shared river name does not establish that they are the same species; retain separate records."
         ]
       },
       {
         "section": "2. Physical characteristics",
         "notes": [
-          "Adult size and minimum footprint for L484 not verified."
+          "No reliable adult-size or minimum-footprint value was available for L484. Do not copy L483's size or aquarium recommendation."
         ]
       },
       {
@@ -1695,7 +1745,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "4. Water parameters",
         "notes": [
-          "Freshwater. L484-specific temperature, pH and hardness range unresolved."
+          "Freshwater. L484-specific temperature, pH, GH, KH and TDS values were not published in the sources reviewed."
         ]
       },
       {
@@ -1765,22 +1815,21 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
     "status": "research-incomplete",
     "reviewedOn": "2027-01-01",
     "identification": "Curuá-Una Peckoltia (L288) — Peckoltia sp.. L288 is a Peckoltia sp. from the Rio Curuá-Una; the L-number remains the safest catalogue identity rather than an unsupported species name.",
-    "adultSizeAndFootprint": "Specialist L-number sources report approximately 13–14 cm total length. A base length of at least 80 cm is reported for a pair; larger footprints are needed for groups.",
+    "adultSizeAndFootprint": "Seriously Fish reports 10 cm standard length; Welsfans reports about 14 cm total length. These are different measurement bases, not necessarily a disagreement. Seriously Fish recommends a base of at least 80 × 30 cm.",
     "originAndHabitat": "Rio Curuá-Una and Rio Uruará, Pará, Brazil.",
-    "waterAndStability": "Freshwater. L-Welse reports 26–30°C and pH 5.5–7.5. GH/KH/TDS not verified.",
+    "waterAndStability": "Freshwater. Seriously Fish reports 26–30°C, pH 5.0–7.0 and GH 1–8 dGH. KH/TDS not established.",
     "flowOxygenSubstrate": "Provide caves, wood/rock structure, sand or fine gravel and territories separated by décor. Strong filtration and clean water are important.",
     "socialBehaviour": "Reported as peaceful in community aquaria, but territorial shelter use should be expected; groups need a larger, divided footprint.",
     "dietAndHealth": "Omnivorous with a tendency toward meaty foods; sinking pellets/tablets and frozen/live invertebrates are suitable. Not an effective algae eater.",
     "lifespanGrowthSourcing": "Captive lifespan not verified.",
-    "breeding": "Cave-spawner; breeding in aquaria has been reported. Detailed fry schedule not confirmed.",
+    "breeding": "A cave-spawner; the male is responsible for brood care. Captive breeding is recorded. Exact egg incubation and fry first-food schedule remain unverified.",
     "communitySuitability": {
       "verdict": "Conditional",
       "reason": "Generally peaceful with suitable community fish; ensure it receives meaty sinking foods and provide adequate cave space."
     },
     "southAfricaLegal": "",
     "unresolved": [
-      "Confirm adult size range from additional independent source.",
-      "Verify fry incubation and first-food schedule and lifespan."
+      "Confirm fry incubation/first-food schedule and captive lifespan."
     ],
     "sources": [
       {
@@ -1790,6 +1839,10 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "label": "Welsfans",
         "url": "https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=379"
+      },
+      {
+        "label": "Seriously Fish",
+        "url": "https://www.seriouslyfish.com/species/peckoltia-sp-l288"
       }
     ],
     "appliedResearchNotes": [
@@ -1802,7 +1855,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "2. Physical characteristics",
         "notes": [
-          "Specialist L-number sources report approximately 13–14 cm total length. A base length of at least 80 cm is reported for a pair; larger footprints are needed for groups."
+          "Seriously Fish reports 10 cm standard length; Welsfans reports about 14 cm total length. These are different measurement bases, not necessarily a disagreement. Seriously Fish recommends a base of at least 80 × 30 cm."
         ]
       },
       {
@@ -1814,7 +1867,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "4. Water parameters",
         "notes": [
-          "Freshwater. L-Welse reports 26–30°C and pH 5.5–7.5. GH/KH/TDS not verified."
+          "Freshwater. Seriously Fish reports 26–30°C, pH 5.0–7.0 and GH 1–8 dGH. KH/TDS not established."
         ]
       },
       {
@@ -1853,7 +1906,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "9. Breeding and reproduction",
         "notes": [
-          "Cave-spawner; breeding in aquaria has been reported. Detailed fry schedule not confirmed."
+          "A cave-spawner; the male is responsible for brood care. Captive breeding is recorded. Exact egg incubation and fry first-food schedule remain unverified."
         ]
       },
       {
@@ -1883,9 +1936,9 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
     "id": "pleco-l094",
     "status": "research-incomplete",
     "reviewedOn": "2027-01-01",
-    "identification": "Cute Pleco (L094) — Aphanotorulus ammophilus. L094 and L123 are the same species, Aphanotorulus ammophilus; L123 is an earlier/alternate L-number. Merge L094/L123 as searchable aliases, not separate fish.",
+    "identification": "Cute Pleco (L094) — Aphanotorulus ammophilus. L094 and L123 are confirmed to be the same species; retain L123 as a searchable alias and do not create a second fish record.",
     "adultSizeAndFootprint": "Specialist L-number sources report around 15–20 cm; provide a substantial sandy-bottom footprint. Exact minimum base dimensions need corroboration.",
-    "originAndHabitat": "Tributaries of the Orinoco drainage in Venezuela and Colombia; associated with sandy habitats.",
+    "originAndHabitat": "Tributaries of the Río Orinoco in Venezuela and Colombia. The species name refers to its preference for sandy habitats; provide a fine-sand area.",
     "waterAndStability": "Freshwater. L-Welse reports 25–29°C. A reliable species-specific pH/GH consensus was not established in the sources reviewed.",
     "flowOxygenSubstrate": "Fine sand is important for its sand-associated feeding ecology; provide clean, well-filtered water and sheltered areas. Ensure enough open sand for foraging.",
     "socialBehaviour": "Generally manageable loricariid, but individual shelter and feeding space are needed.",
@@ -1898,8 +1951,8 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
     },
     "southAfricaLegal": "",
     "unresolved": [
-      "Confirm water pH/GH and minimum footprint.",
-      "Verify fry development, first foods and lifespan."
+      "Confirm species-specific pH/GH and minimum footprint.",
+      "Verify fry development, first foods and captive lifespan."
     ],
     "sources": [
       {
@@ -1915,7 +1968,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "1. Fish identification",
         "notes": [
-          "L094 and L123 are the same species, Aphanotorulus ammophilus; L123 is an earlier/alternate L-number. Merge L094/L123 as searchable aliases, not separate fish."
+          "Cute Pleco (L094) — Aphanotorulus ammophilus. L094 and L123 are confirmed to be the same species; retain L123 as a searchable alias and do not create a second fish record."
         ]
       },
       {
@@ -2002,13 +2055,13 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
     "id": "pleco-l256",
     "status": "research-incomplete",
     "reviewedOn": "2027-01-01",
-    "identification": "Dotted Snake Pleco (L256) — Lithoxus sp.. L256 is traded as Lithoxus sp.; the species-level name was not verified in this research pass.",
-    "adultSizeAndFootprint": "Adult size and minimum footprint for L256 remain unresolved.",
-    "originAndHabitat": "Trade references associate L256 with the Guiana Shield region; precise collection locality needs verification.",
-    "waterAndStability": "Freshwater. Lithoxus are associated with fast, oxygen-rich rocky waters, but L256-specific temperature and chemistry values were not confirmed.",
+    "identification": "Dotted Snake Pleco (L256) — Lithoxus sp. The specialist L-number database identifies the genus and locality; no accepted species-level name was verified.",
+    "adultSizeAndFootprint": "The specialist L-number database estimates about 6 cm total length and suggests an aquarium around 60 cm long.",
+    "originAndHabitat": "Rio Paru de Oeste (also called Rio Erepecuru), Pará, Brazil; Trombetas/Amazon drainage.",
+    "waterAndStability": "Freshwater. The L-number database lists 24–28°C and pH 5.5–7.5. GH/KH/TDS are not established.",
     "flowOxygenSubstrate": "Provide very clean, highly oxygenated water, strong current and smooth rock surfaces with established biofilm. Ensure the fish can rest in sheltered flow breaks.",
     "socialBehaviour": "Species-specific social behaviour not verified; provide several rock refuges and observe competition.",
-    "dietAndHealth": "Likely specialised aufwuchs/biofilm grazer with small invertebrate intake, but L256-specific diet needs confirmation. Provide mature grazing surfaces and suitable small sinking foods.",
+    "dietAndHealth": "Classified as mainly insect-eating. Offer small sinking invertebrate foods and appropriately sized frozen/live insect larvae; do not assume an algae-only diet.",
     "lifespanGrowthSourcing": "Unknown.",
     "breeding": "No reliable L256-specific captive breeding data found.",
     "communitySuitability": {
@@ -2017,27 +2070,30 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
     },
     "southAfricaLegal": "",
     "unresolved": [
-      "Verify species identity, locality and adult size.",
-      "Confirm water temperature, current and diet from species-specific sources.",
-      "Find breeding evidence."
+      "Confirm exact Lithoxus species identity and a second independent adult-size source.",
+      "Find reliable captive breeding evidence and confirm detailed current/oxygen requirements."
     ],
     "sources": [
       {
         "label": "Welsfans L-number database",
         "url": "https://www.welse.net/seiten/l_nummern_liste201bis300.htm"
+      },
+      {
+        "label": "Welsfans L-number database",
+        "url": "https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=342"
       }
     ],
     "appliedResearchNotes": [
       {
         "section": "1. Fish identification",
         "notes": [
-          "L256 is traded as Lithoxus sp.; the species-level name was not verified in this research pass."
+          "Dotted Snake Pleco (L256) — Lithoxus sp. The specialist L-number database identifies the genus and locality; no accepted species-level name was verified."
         ]
       },
       {
         "section": "2. Physical characteristics",
         "notes": [
-          "Adult size and minimum footprint for L256 remain unresolved."
+          "The specialist L-number database estimates about 6 cm total length and suggests an aquarium around 60 cm long."
         ]
       },
       {
@@ -2049,7 +2105,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "4. Water parameters",
         "notes": [
-          "Freshwater. Lithoxus are associated with fast, oxygen-rich rocky waters, but L256-specific temperature and chemistry values were not confirmed."
+          "Freshwater. The L-number database lists 24–28°C and pH 5.5–7.5. GH/KH/TDS are not established."
         ]
       },
       {
@@ -2061,7 +2117,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "6. Feeding and nutrition",
         "notes": [
-          "Likely specialised aufwuchs/biofilm grazer with small invertebrate intake, but L256-specific diet needs confirmation. Provide mature grazing surfaces and suitable small sinking foods.",
+          "Classified as mainly insect-eating. Offer small sinking invertebrate foods and appropriately sized frozen/live insect larvae; do not assume an algae-only diet.",
           "Adult feeding frequency: offer small portions once or twice daily as a starting routine; exact L-number-specific schedules are not established, so adjust to observed intake and body condition.",
           "Juvenile feeding frequency: provide smaller portions more frequently than adults and ensure subordinate fish can reach food; a species-specific schedule remains unverified.",
           "Fry feeding frequency and first foods: fry first foods and feeding intervals are unknown for most entries in this batch; do not publish a fixed schedule without breeding evidence.",
@@ -2119,10 +2175,10 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
     "id": "pleco-l234",
     "status": "research-incomplete",
     "reviewedOn": "2027-01-01",
-    "identification": "Dragon Hi-fin Pleco (L234) — Megalancistrus sp.. L234 is taxonomically ambiguous in aquarium literature: the current specialist profile treats L234 from the São Francisco system as an unidentified Megalancistrus sp.; older trade use also applied L234 to M. parananus (L113). Do not merge these without locality/identity evidence.",
-    "adultSizeAndFootprint": "Seriously Fish reports 500–600 mm standard length for the São Francisco L234 form and says it is suitable only for public installations or the very largest private aquaria. Do not describe it as a normal home-aquarium pleco.",
+    "identification": "Dragon Hi-fin Pleco (L234) — locality-dependent trade identity. Seriously Fish treats the São Francisco L234 as an unidentified Megalancistrus sp.; it separates it from M. parananus (L113), native to the Paraná/Paraguay/Uruguay drainages. Some aquarium trade literature still applies L234 to M. parananus. Do not publish L234 as M. parananus unless locality/identity is verified.",
+    "adultSizeAndFootprint": "For the São Francisco L234 form, Seriously Fish reports 50–60 cm standard length and says it is suitable only for public installations or the very largest private aquaria. Do not apply this size to an unverified fish sold under the older M. parananus/L113 trade usage.",
     "originAndHabitat": "São Francisco River system, eastern Brazil, for the L234 form described by Seriously Fish. Other trade fish called L234 may be M. parananus from a different drainage.",
-    "waterAndStability": "Freshwater. Seriously Fish gives 20–30°C, pH 6.0–7.5 and GH 2–12 dGH for the São Francisco L234 form. KH/TDS not verified.",
+    "waterAndStability": "Freshwater. For the São Francisco L234 form, Seriously Fish reports 20–30°C, pH 6.0–7.5 and GH 2–12 dGH. Do not apply these values to an unverified M. parananus trade specimen.",
     "flowOxygenSubstrate": "Requires an aquarium at least 2 m long according to Seriously Fish, with powerful filtration, strong structure and extensive floor space. This is beyond ordinary home setups.",
     "socialBehaviour": "Can be highly aggressive in confined surroundings; only robust, similarly sized tankmates in exceptional space.",
     "dietAndHealth": "Varied omnivorous/carnivorous sinking diet including dried foods, frozen invertebrates and suitable vegetable matter; exact natural diet remains uncertain.",
@@ -2134,9 +2190,8 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
     },
     "southAfricaLegal": "",
     "unresolved": [
-      "Resolve L234 identity by collection locality; distinguish São Francisco form from M. parananus/L113 trade usage.",
-      "Confirm exact adult maximum and husbandry for any locality-specific form.",
-      "Verify captive breeding and lifespan."
+      "Verify locality and specimen identity before assigning the São Francisco form or M. parananus/L113.",
+      "Confirm captive breeding and lifespan for the locality-specific form."
     ],
     "sources": [
       {
@@ -2146,19 +2201,23 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "label": "Aquarium Glaser — L234a and M. parananus confusion",
         "url": "https://www.aquariumglaser.de/en/10-catfishes/10b-catfishes-suckermouths-plecos-and-l-numbers/l234a_a_new_megalancistrus_en/"
+      },
+      {
+        "label": "Seriously Fish — M. parananus L113",
+        "url": "https://www.seriouslyfish.com/species/megalancistrus-parananus"
       }
     ],
     "appliedResearchNotes": [
       {
         "section": "1. Fish identification",
         "notes": [
-          "L234 is taxonomically ambiguous in aquarium literature: the current specialist profile treats L234 from the São Francisco system as an unidentified Megalancistrus sp.; older trade use also applied L234 to M. parananus (L113). Do not merge these without locality/identity evidence."
+          "Dragon Hi-fin Pleco (L234) — locality-dependent trade identity. Seriously Fish treats the São Francisco L234 as an unidentified Megalancistrus sp.; it separates it from M. parananus (L113), native to the Paraná/Paraguay/Uruguay drainages. Some aquarium trade literature still applies L234 to M. parananus. Do not publish L234 as M. parananus unless locality/identity is verified."
         ]
       },
       {
         "section": "2. Physical characteristics",
         "notes": [
-          "Seriously Fish reports 500–600 mm standard length for the São Francisco L234 form and says it is suitable only for public installations or the very largest private aquaria. Do not describe it as a normal home-aquarium pleco."
+          "For the São Francisco L234 form, Seriously Fish reports 50–60 cm standard length and says it is suitable only for public installations or the very largest private aquaria. Do not apply this size to an unverified fish sold under the older M. parananus/L113 trade usage."
         ]
       },
       {
@@ -2170,7 +2229,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "4. Water parameters",
         "notes": [
-          "Freshwater. Seriously Fish gives 20–30°C, pH 6.0–7.5 and GH 2–12 dGH for the São Francisco L234 form. KH/TDS not verified."
+          "Freshwater. For the São Francisco L234 form, Seriously Fish reports 20–30°C, pH 6.0–7.5 and GH 2–12 dGH. Do not apply these values to an unverified M. parananus trade specimen."
         ]
       },
       {
@@ -2240,9 +2299,9 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
     "id": "pleco-l280",
     "status": "research-incomplete",
     "reviewedOn": "2027-01-01",
-    "identification": "Dwarf Spiny Pleco (L280) — Hypancistrus vandragti. L280 was originally described as Micracanthicus vandragti; later taxonomic work transferred it to Hypancistrus vandragti. Retain Micracanthicus vandragti as a searchable synonym.",
-    "adultSizeAndFootprint": "Specialist sources report about 4.5–6 cm; Aquarium Glaser reports it rarely exceeds 5 cm. A reliable minimum footprint has not been established.",
-    "originAndHabitat": "Lower Ventuari River and nearby Orinoco in Venezuela; some trade sources also mention Colombia, but the described type locality is Venezuelan.",
+    "identification": "Dwarf Spiny Pleco (L280) — Hypancistrus vandragti. Originally described as Micracanthicus vandragti in 2011; later taxonomic work transferred it to Hypancistrus. Retain Micracanthicus vandragti as a searchable synonym.",
+    "adultSizeAndFootprint": "ScotCat reports about 4.5 cm; Catfish Codex reports up to about 6 cm. A precise minimum aquarium footprint is not established.",
+    "originAndHabitat": "Known from the lower Ventuari River and the Orinoco near its confluence with the Ventuari in Venezuela. Some hobby sources report Colombian imports, but the confirmed distribution is more restricted.",
     "waterAndStability": "Freshwater. ScotCat reports 25–29°C and pH 6.0–7.5. GH/KH/TDS consensus not established.",
     "flowOxygenSubstrate": "Provide clean, oxygenated water, small secure caves and stable rockwork. Small size does not mean it can be kept without adequate water quality or shelter.",
     "socialBehaviour": "Small loricariid; species-specific social grouping not firmly established. Provide more than one refuge and monitor competition.",
@@ -2255,9 +2314,8 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
     },
     "southAfricaLegal": "",
     "unresolved": [
-      "Confirm accepted taxonomy across current catalogues and distribution.",
-      "Verify minimum footprint, group size and captive breeding.",
-      "Confirm a species-specific captive diet."
+      "Verify a reliable minimum footprint and group size.",
+      "Confirm captive breeding details and a species-specific captive diet."
     ],
     "sources": [
       {
@@ -2271,19 +2329,23 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "label": "Aquarium Glaser",
         "url": "https://www.aquariumglaser.de/en/10-catfishes/micracanthicus-vandragti-l280-2/"
+      },
+      {
+        "label": "Catfish Codex",
+        "url": "https://catfishcodex.com/page-one/hypancistrus/hypancistrus-vandragti-l280/"
       }
     ],
     "appliedResearchNotes": [
       {
         "section": "1. Fish identification",
         "notes": [
-          "L280 was originally described as Micracanthicus vandragti; later taxonomic work transferred it to Hypancistrus vandragti. Retain Micracanthicus vandragti as a searchable synonym."
+          "Dwarf Spiny Pleco (L280) — Hypancistrus vandragti. Originally described as Micracanthicus vandragti in 2011; later taxonomic work transferred it to Hypancistrus. Retain Micracanthicus vandragti as a searchable synonym."
         ]
       },
       {
         "section": "2. Physical characteristics",
         "notes": [
-          "Specialist sources report about 4.5–6 cm; Aquarium Glaser reports it rarely exceeds 5 cm. A reliable minimum footprint has not been established."
+          "ScotCat reports about 4.5 cm; Catfish Codex reports up to about 6 cm. A precise minimum aquarium footprint is not established."
         ]
       },
       {
