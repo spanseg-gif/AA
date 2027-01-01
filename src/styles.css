@@ -1568,3 +1568,12 @@ figure.fish-additional-photo-tile { cursor: default; }
 .plant-thumb-placeholder{padding:4px;text-align:center;font-size:.68rem;line-height:1.2;color:var(--muted,#667085)}
 .plant-organism-list-row .organism-list-copy{display:flex;min-width:0;flex:1;flex-direction:column;gap:3px;text-align:left}
 .plant-organism-list-row .organism-list-copy small{overflow-wrap:anywhere;color:var(--muted,#667085);font-size:.76rem}
+
+
+/* Single-pass, phone-readable water parameter guide: one entry per parameter. */
+.chemistry-parameter-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:18px 0}
+.chemistry-parameter-list article{min-width:0;padding:16px;border:1px solid #dce8e2;border-radius:13px;background:#fbfdfc}
+.chemistry-parameter-list h3{margin:0 0 9px;color:#173b5e;font-size:17px;line-height:1.35}
+.chemistry-parameter-list p{margin:7px 0 0;font-size:14px;line-height:1.65;color:#425b70;overflow-wrap:anywhere}
+.chemistry-parameter-list p strong{color:#214b60}
+@media(max-width:640px){.chemistry-parameter-list{grid-template-columns:1fr;gap:9px}.chemistry-parameter-list article{padding:14px}.chemistry-parameter-list h3{font-size:16px}.chemistry-parameter-list p{font-size:14px;line-height:1.65}}
