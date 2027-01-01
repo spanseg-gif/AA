@@ -153,14 +153,25 @@ These are candidate names to investigate. Scientific names are provisional ident
 
 ### African cichlids
 - Yellow lab — *Labidochromis caeruleus*
-- Electric blue hap — *Sciaenochromis fryeri*
-- Peacock cichlids — *Aulonocara* species (resolve species)
-- Demasoni — *Chindongo demasoni*
-- Red zebra — *Maylandia estherae*
+- Electric blue hap / Electric Blue Ahli — *Sciaenochromis fryeri*
+- Peacock cichlids — *Aulonocara* species (resolve species; do not create a generic species record)
+- Kenyi — *Maylandia lombardoi*
+- Auratus — *Melanochromis auratus*
+- Cobalt Blue Zebra — *Maylandia callainos* (older *Metriaclima callainos*)
+- Red Zebra — *Maylandia estherae* (already in AA)
+- Blue Zebra — *Maylandia zebra*
+- Pindani — *Chindongo socolofi* (older *Pseudotropheus socolofi*)
+- Red Empress — *Protomelas taeniolatus*
+- Afra — *Cynotilapia afra*
+- Johanni — *Pseudotropheus johannii* (older *Melanochromis johannii*)
+- Livingstoni — *Nimbochromis livingstonii*
+- Three-spot Jewel Cichlid — *Rubricatochromis bimaculatus* (older *Hemichromis bimaculatus*; distinguish from other Jewel Cichlids)
+- African butterfly cichlid — *Anomalochromis thomasi*
 - Frontosa — *Cyphotilapia frontosa*
 - Julidochromis — *Julidochromis* species (resolve species)
 - Shell-dwelling cichlids — *Neolamprologus* species (resolve species)
 - Kribensis — *Pelvicachromis pulcher*
+- TF&A-listed species held out following conservation review: Blue Dolphin (*Cyrtocara moorii*, Vulnerable), Demasoni (*Chindongo demasoni*, Vulnerable), Maingano (*Pseudotropheus cyaneorhabdos*, Critically Endangered), Spothead Hap (*Nimbochromis fuscotaeniatus*, Vulnerable), Yellow Peacock (*Aulonocara baenschi*, Critically Endangered), Obliquidens (TF&A's *Astatotilapia latifasciata* label maps to Critically Endangered *Haplochromis latifasciatus*), and Menarambo (*Paretroplus menarambo*, Endangered).
 
 ### Corydoradine catfish, other catfish and loaches
 - Bronze cory — *Corydoras aeneus* (existing preview; taxonomic combination review)
