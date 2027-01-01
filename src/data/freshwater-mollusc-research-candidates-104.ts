@@ -55,6 +55,7 @@ export const FRESHWATER_MOLLUSC_RESEARCH_CANDIDATES_104: CatalogueResearchCandid
       'https://www.aqua-imports.com/product/orange-rabbit-snail/',
       'https://www.blackwaterbotanicalaquariums.co.uk/knowledge/rabbit-snail-tylomelania-gemmifera-habitat-and-care/',
       'https://www.fishi-pedia.com/molluscs/tylomelania-patriarchalis',
+      'https://www.heldereef.co.za/freshwater-livestock/shrimp/yellow-spotted-giant-sulawesi-rabbit-snails-tylomelania-patriarchalis/',
       'https://sulawesikeepers.org/do-you-know-sulawesi-snails/'
     ],
     researchNotes: [
@@ -63,6 +64,7 @@ export const FRESHWATER_MOLLUSC_RESEARCH_CANDIDATES_104: CatalogueResearchCandid
       'Some overseas sources identify particular orange forms as Tylomelania gemmifera, but that species-level identification cannot be transferred to the South African listing without specimen-level evidence.',
       'Use Tylomelania sp. for this research candidate. Do not create separate entries for Orange Rabbit, Orange Rock or Orange Volcano names unless evidence establishes distinct taxa.',
       'Sulawesi Keepers describes the commonly traded orange form as Tylomelania sp. “Poso 1 – Orange”, associated with Lake Poso. The South African Wazeers listing does not state this locality or designation, so it remains a comparison lead rather than a confirmed identity.' ,
+      'Fishipedia has a separate species sheet for Tylomelania patriarchalis, describing a dark black/brown/white animal around 6–10 cm. HeldeReef also lists T. patriarchalis explicitly in South Africa. These are distinct evidence for a named species and do not identify the orange-bodied Wazeers trade form; keep the existing orange candidate at Tylomelania sp. and create no synonym or duplicate link.',
       'No South African species-specific care consensus, adult size, tank minimum, breeding details or captive-bred provenance is established in this intake.'
     ]
   }
