@@ -106,11 +106,13 @@ function ProductPreviewCard({ product }: { product: AquariumProductPreview }) {
 
 function isCatalogueRecordVisibleInWaterType(record: CanonicalCatalogueRecord, waterType: WaterType | null) {
   if (!waterType) return false;
-  // A fish may have secondary habitat records, but it should have one clear
-  // primary browsing home unless a future reviewed mapping says otherwise.
+  // Unresolved fish stay in the Freshwater "to confirm" list only; do not
+  // silently cross-list them as confirmed Brackish or Marine aquarium fish.
+  if (record.mainCategory === 'Fish' && record.waterTypeAssignmentPending === true) return waterType === 'Freshwater';
+  // A researched fish has one clear primary browsing home; secondary habitat
+  // tolerance remains in the profile instead of creating another directory listing.
   if (record.primaryWaterType) return record.primaryWaterType === waterType;
-  if (record.waterTypes.includes(waterType)) return true;
-  return record.mainCategory === 'Fish' && record.waterTypeAssignmentPending === true && waterType === 'Freshwater';
+  return record.waterTypes.includes(waterType);
 }
 
 function fishDirectoryCountLabel(records: CanonicalCatalogueRecord[]) {
