@@ -3,10 +3,10 @@
 ## Outcome
 
 - Revisited **15 existing marine mollusc records**; no new species identities were created.
-- Added **nine populated care profiles**: Stomatella Snail (*Stomatella auricula*), Radiate Top Shell (*Trochus radiatus*), Spiny Star Snail (*Lithopoma phoebium*), Lightning Dove Snail (*Pictocolumbella ocellata*), Spinose Cerith (*Cerithium echinatum*), Bumblebee Snail (*Engina mendicaria*), Tapestry Turban Snail (*Turbo petholatus*), Money Cowrie (*Monetaria moneta*) and Rough Turban Snail (*Turbo setosus*).
-- Updated six other records with species-specific natural-history information and clear evidence limits: Margarite Nassarius (*Nassarius margaritifer*), Orange Marble Snail (*Babylonia formosae*), Needle Snail (*Cerithium egenum*), Checkered Nerite (*Nerita tessellata*), Dotted Dove Shell (*Euplica scripta*) and Ringed Money Cowrie (*Monetaria annulus*).
+- Added **eight populated care profiles**: Stomatella Snail (*Stomatella auricula*), Radiate Top Shell (*Trochus radiatus*), Spiny Star Snail (*Lithopoma phoebium*), Lightning Dove Snail (*Pictocolumbella ocellata*), Spinose Cerith (*Cerithium echinatum*), Bumblebee Snail (*Engina mendicaria*), Tapestry Turban Snail (*Turbo petholatus*) and Rough Turban Snail (*Turbo setosus*).
+- Updated seven other records with species-specific natural-history information and clear evidence limits: Margarite Nassarius (*Nassarius margaritifer*), Orange Marble Snail (*Babylonia formosae*), Needle Snail (*Cerithium egenum*), Checkered Nerite (*Nerita tessellata*), Dotted Dove Shell (*Euplica scripta*), Money Cowrie (*Monetaria moneta*) and Ringed Money Cowrie (*Monetaria annulus*).
 - **0 new identities, 0 duplicate records and 0 images assigned.**
-- All 15 records marked `researchUpdateBatch: 105`; the type union was extended to include batch 105.
+- All 15 records marked `researchUpdateBatch: 105`.
 
 ## Species decisions
 
@@ -24,6 +24,8 @@
 
 ### Evidence-limited records
 
+- **Money Cowrie — *Monetaria moneta*.** Aquarium references describe algae, biofilm and detritus grazing, while natural-history sources also report sponge feeding. The existing record remains a research candidate because the diet and reef-safety evidence do not support an unqualified stocking recommendation.
+
 - **Margarite Nassarius — *Nassarius margaritifer*.** Confirmed sand-burrowing scavenger, not an algae eater. Meaty food and substrate access are required; shell records are around 20–35 mm. One-source temperature and minimum-volume figures remain unconfirmed.
 - **Orange Marble Snail — *Babylonia formosae*.** Carnivorous/scavenging whelk. Adult-size reports conflict (about 3.5–6 cm in shell references versus around 8 cm in aquarium listings). May prey on smaller snails and bivalves; not treated as a general cleanup snail.
 - **Needle Snail — *Cerithium egenum*.** Field sources establish Indo-Pacific distribution and intertidal/shallow sand-and-rock habitat, but do not provide dependable species-specific aquarium diet, adult size or long-term care.
@@ -34,7 +36,7 @@
 ## Implementation
 
 - Updated `src/data/catalogue-research.ts` directly; no separate research-only holding file was used.
-- Added nine profiles and six evidence-limited updates; no generic genus-level care values were substituted for species-specific data.
+- Added eight populated profiles and seven evidence-limited updates; no generic genus-level care values were substituted for species-specific data.
 - No image was attached because this pass concentrated on husbandry and identity evidence rather than visual rights verification.
 - No prices, suppliers or unrelated topics were added to the app content.
 
@@ -56,4 +58,4 @@
 - Saltcorner — *Monetaria annulus*: https://www.saltcorner.com/AquariumLibrary/browsespecies.php?CritterID=2781
 - Abyss Aquatics — Orange Marble Snail: https://www.abyssaquatics.co.uk/product/orange-marble-snail/
 
-**Batch 105 result:** 15 existing records reviewed · 9 care profiles applied · 6 evidence-limited records updated · 0 new identities · 0 duplicates · 0 images.
+**Batch 105 result:** 15 existing records reviewed · 8 care profiles applied · 7 evidence-limited records updated · 0 new identities · 0 duplicates · 0 images.
