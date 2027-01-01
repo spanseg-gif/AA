@@ -1013,7 +1013,7 @@ function App() {
                       {!selectedOrganism && <div className="selection-title"><div><h2>{selectedOrganism ? 'Individual profile' : activeDirectoryGroup}</h2><p>{currentCategory.label} · {WATER_TYPE_LABELS[currentWaterType]}</p></div></div>}
                       {!selectedOrganism && <label className="directory-search" aria-label="Search species in this group"><Search size={17}/><input value={directorySearch} onChange={event => setDirectorySearch(event.target.value)} placeholder={`Search ${selectedSubcategory.toLowerCase()} by common or scientific name…`} /></label>}
                       {selectedOrganism && <button className="back-button" onClick={() => setSelectedOrganism(null)}><ArrowLeft size={15}/> Back to {activeDirectoryGroup}</button>}
-                      {currentCategory.id === 'fish' && nestedGroups.length > 0 && !selectedGroup && !selectedOrganism ? (
+                      {currentCategory.id === 'fish' && nestedGroups.length > 0 && !selectedGroup && !selectedOrganism ? (<>
                         <div className="group-dashboard">
                           <div className="fish-directory-heading"><div><h3>{selectedSubcategory === 'Livebearers' ? 'Guppy and livebearer groups' : selectedSubcategory === 'Catfish' ? 'Catfish groups' : selectedSubcategory === 'Cichlids' ? 'Cichlid groups' : selectedSubcategory === 'Loaches' ? 'Loach groups' : `${selectedSubcategory} groups`}</h3><p>{selectedSubcategory === 'Livebearers' ? 'Guppies and Endler Guppies belong in this livebearer directory. Keep the common guppy (Poecilia reticulata) and Endler Guppy (Poecilia wingei) distinct; varieties and hybrids are labelled separately.' : selectedSubcategory === 'Catfish' ? 'Other catfish groups are listed here. Corydoras and Aspidoras are grouped here; plecos have their own separate group in Fish. Whiptails are separate from plecos; bristlenose are a pleco subgroup. Whiptails are separate from plecos; bristlenose are a pleco subgroup.' : selectedSubcategory === 'Cichlids' ? 'African and Central American cichlids are organised within Cichlids.' : selectedSubcategory === 'Loaches' ? 'Hillstream and river loaches are grouped within Loaches.' : 'Choose a group below.'}</p></div><span>{selectedSubcategory === 'Livebearers' ? 'Livebearer directory' : `${selectedSubcategory} directory`}</span></div>
                           <label className="directory-search" aria-label={`Search ${selectedSubcategory.toLowerCase()} groups`}><Search size={17}/><input value={directorySearch} onChange={event => setDirectorySearch(event.target.value)} placeholder={selectedSubcategory === 'Livebearers' ? 'Find a guppy or livebearer group…' : `Find a ${selectedSubcategory.toLowerCase()} group…`} /></label>
@@ -1041,7 +1041,7 @@ function App() {
                              </div>
                            </section>
                          )}
-                      ) : false ? (
+                      </>) : false ? (
                         <div className="livebearer-directory">
                           <div className="fish-directory-heading"><div><h3>Livebearers</h3><p>Each livebearer is listed separately so species and trade groups are easy to find.</p></div><span>Group directory</span></div>
                           <div className="species-card-grid">
