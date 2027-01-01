@@ -2390,3 +2390,14 @@ Batch 91 contains 15 unique Freshwater-only fish: Glowlight Danio, Three-spot Go
 - Kept Red Neon Blue-eye, Paskai, Celebes, Yellow, Madagascar, Millennium and Red Rainbowfish out of the active catalogue following conservation review. Iranian Red remains unresolved because its trade identity is unclear. The generic Pseudomugil row was not treated as a species.
 - Kept Australian Rainbowfish (*M. fluviatilis*) separate from *M. duboulayi*; kept former *M. splendida inornata* within *M. splendida*; recorded locality-form and hybridisation cautions for *M. splendida* and *M. trifasciata*.
 - Full comparison: `research/catalogue/fish/TFA_RAINBOWFISH_CROSSCHECK_2027-01-01.md`.
+
+
+## 2027-01-01 — Tropical Fish & Aquariums killifish and ricefish comparison batch 06
+
+- Compared the ten TF&A killifish guide entries plus the Nothobranchius genus guide and species explicitly named within it.
+- Added five missing species: Medaka (*Oryzias latipes*), Lyretail Killifish (*Aphyosemion australe*), Variable Lampeye (*Procatopus similis*), Turquoise Killifish (*Nothobranchius furzeri*) and Bluefin Notho (*N. rachovii*).
+- Applied group-level TF&A guidance to nine active AA killifish, lampeye and ricefish profiles.
+- Kept Medaka under Ricefish, not Killifish; kept *Procatopus similis* as a lampeye; kept annual Nothobranchius peat incubation separate from plant/mop spawning.
+- Blue Gularis (*Fundulopanchax sjoestedti*) and Redtail Notho (*Nothobranchius guentheri*) remain held out following conservation review.
+- Recorded the N. furzeri lifespan disagreement between TF&A and FishBase rather than averaging it.
+- Full comparison: `research/catalogue/fish/TFA_KILLIFISH_CROSSCHECK_2027-01-01.md`.
