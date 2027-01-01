@@ -489,6 +489,9 @@ test('Mixed-water gobies use evidence-led primary homes and leave unresolved aqu
     'mugilogobius-notospilus',
     'brachygobius-sp',
   ];
+  assert.ok(catalogue.includes("'pseudomugil-inconspicuus': 'Freshwater'"), 'Inconspicuous Blue-eye should browse under Freshwater');
+  assert.ok(catalogue.includes("'ariopsis-seemanni': 'Brackish'"), 'Colombian Shark Catfish should browse under Brackish for adult care');
+  assert.ok(catalogue.includes("'butis-butis': 'Brackish'"), 'Duckbill Sleeper should browse under Brackish');
   for (const [id, water] of Object.entries(primaryOverrides)) {
     assert.ok(catalogue.includes("'" + id + "': '" + water + "'"), id + ' must have an evidence-led primary browse home');
     const rows = register.split('\n').filter(line => line.startsWith('- **') && line.includes(' · ') && line.includes('`' + id + '`'));
