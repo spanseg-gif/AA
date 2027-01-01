@@ -2,18 +2,18 @@
 
 **Scope:** Fishipedia freshwater crustacean index cross-checked against South African aquarium-trade evidence and the current AA research registry.
 
-## Added research candidate
+## Reconciled with existing catalogue record
 
 ### Tiger Shrimp — *Caridina mariae*
 
-- **Decision:** Add one research-only candidate, ID `caridina-mariae`.
+- **Decision:** Do not create a second candidate. Merge the batch 105 supplier and taxonomy evidence into the existing `caridina-tiger` record in `src/data/catalogue-research.ts`.
 - **South African evidence:** McMerwe explicitly lists Orange Eye Red Tiger as *Caridina mariae*. FishHub identifies Aura Blue Tiger as *C. mariae* var. “Aura Blue”. Saturn Shrimp lists Orange Eye Red Tiger and Orange Eye Blonde Tiger forms.
 - **Fishipedia cross-check:** Separate pages exist for *C. mariae* “Tiger”, “Blue Tiger”, “Super Tiger”, “Black Tiger” and “Royal Tiger OE”. Treat these as selected colour forms under one species, not multiple species.
 - **Taxonomy:** Klotz & von Rintelen (2014) formally described *C. mariae* from southern China and Hong Kong within the *C. serrata* species group.
 - **Trade-name caution:** Aqua Atlantis and Saturn Shrimp label Tangerine Tiger as *Caridina serrata*. Do not merge that trade form into *C. mariae* based only on the word “Tiger”.
 - **Profile status:** Research candidate only. Fishipedia marks its profile as still being prepared; its husbandry values are leads, not final AA consensus.
 
-## Reconciled, not added
+## Other taxa reconciled, not added
 
 - *Caridina cf. babaulti* forms — already represented in batch 101.
 - *Caridina dennerli* — already represented in batch 101.
