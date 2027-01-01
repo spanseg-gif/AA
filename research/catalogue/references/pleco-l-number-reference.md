@@ -609,3 +609,16 @@ Sources:
 - DATZ 11/2010 summary — L446/L447 separate bycatch: https://www.suedamerikafans.de/datz-112010-wels-presseschau/
 - L-Welse — L446 / Villavicencio III: https://www.l-welse.com/reviewpost/showproduct.php/product/1612
 - Welsfans — L447: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=1166
+
+
+## 2027-01-01 — L224/L388 species reconciliation
+
+- **Merge L224 and L388 under one *Hypostomus latirostris* record.** Zawadzki et al.'s 2018 redescription cites the older L224 and L388 photographs as records of *H. latirostris*. L-Welse explicitly states L388 is identical to *H. latirostris*, despite some colour variation. Keep L224 as the canonical catalogue ID and make L388 a searchable alias; display both codes together. The species is formally described, so replace the provisional *Hypostomus* sp. label with *Hypostomus latirostris*.
+- **Keep L389 separate.** It remains an undescribed Rio Cuiabá *Hypostomus* allocation; specialist sources mention a possible relationship to *H. renestoi* but do not establish identity with L224/L388.
+- **Do not merge L233.** *Hypostomus fuscomaculatus* is a distinct described species; the L224/L233 historical confusion has already been corrected.
+
+Sources:
+- Zawadzki et al. (2018), *Redescription of Hypostomus latirostris (Regan, 1904) with the recognition of a new species of Hypostomus from the upper rio Paraguay basin*: https://www.scielo.br/j/ni/a/jgvrs355wrWH8kCRTbsqGkG/
+- L-Welse — L388, identity with *H. latirostris*: https://www.l-welse.com/reviewpost/showproduct.php/product/404
+- Welsfans — *Hypostomus latirostris*: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=1541
+- Welsfans — L389, possible *H. renestoi* similarity: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=480
