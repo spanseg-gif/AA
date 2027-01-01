@@ -3,7 +3,7 @@
 **Date:** 30 December 2026  
 **Candidate:** Nile topsnail — *Rochia nilotica* (Linnaeus, 1767)  
 **Canonical ID:** `za-marine-rochia-nilotica`  
-**Status:** Research candidate — not verified for stocking advice
+**Status:** Research candidate — husbandry profile completed in Batch 101
 
 ## Identity and duplicate check
 
@@ -23,18 +23,6 @@ ORA describes captive-raised specimens as active algae grazers that can right th
 
 No generic minimum tank volume is assigned. Its adult size and strength make it unsuitable for small aquariums; secure rockwork and coral frags are important. It must not be presented as a small cleanup snail.
 
-## Pre-add South African legal screen
-
-The AA exclusion register and current candidate source were checked for *Rochia nilotica*, *Trochus niloticus*, *Tectus niloticus*, trade names and Tegulidae.
-
-- **NEMBA 2020 List 10:** no exact species or synonym match found.
-- **MLRA Annexure 9:** no match; its listed aquarium groups include hard corals, sea fans, sea pens, sand dollars, giant clams, abalone, rock lobsters, syngnathids, coelacanth and specified fish/mammal groups.
-- **Marine TOPS Notice 476/2017:** the official Gazette PDF was inspected. No gastropod, mollusc or Tegulidae entry was found; the accepted name and earlier combinations were not listed.
-- **CITES:** no current Appendix listing was identified in the available search. This is not a substitute for checking the current CITES Species+ entry and the exporting country's national rules at the time of trade.
-- **MLRA Regulation 55(1):** marine molluscs fall within the Act's broad definition of “fish”. The regulation requires a permit for fishing, collecting, disturbing, keeping, controlling, selling or possessing any invertebrate fish. How this applies to imported, retailer-sourced and captive-bred aquarium specimens still requires written DFFE clarification. Do not label ordinary home possession as cleared.
-
-No candidate is excluded by the checked species schedules, but no private home-keeping, import, collection, purchase, sale or transport permission is implied.
-
 ## Sources
 
 - GBIF / WoRMS-linked taxonomy: https://www.gbif.org/dataset/2d59e5db-57ad-41ff-97d6-11f5fb264527/taxon/urn:lsid:marinespecies.org:taxname:1251282
@@ -44,9 +32,5 @@ No candidate is excluded by the checked species schedules, but no private home-k
 - Saltcorner aquarium profile: https://www.saltcorner.com/AquariumLibrary/browsespecies.php?CritterID=2766
 - ORA captive-raised Trochus: https://www.orafarm.com/product/trochus-snail/
 - Frontiers peer-reviewed habitat/growth study: https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2020.00223/full
-- MLRA Regulation 55(1): https://www.dffe.gov.za/sites/default/files/legislations/mlra_regulations_gnr1111.pdf
-- MLRA Annexure 9: https://fbyc.co.za/wp-content/uploads/2024/11/MLRA-Regulations-2024.pdf
-- NEMBA List 10: https://www.dffe.gov.za/sites/default/files/gazetted_notices/nemba_invasivespecieslist_g43726gon1003.pdf
-- Marine TOPS Notice 476/2017: https://www.gov.za/sites/default/files/gcis_document/201705/40875gon476.pdf
 
-No image is assigned in this batch. The entry remains research-only, and no minimum tank size, stocking ratio or ordinary home-keeping clearance is asserted.
+No image was assigned in this intake. The individual husbandry profile was completed and applied to the app in Batch 101; the remaining limitations are documented in that updated profile.
