@@ -99,23 +99,30 @@ const sameLabel = (left: string, right: string) => slug(left) === slug(right);
  * brackish assignments are used for mangrove, tidal-creek and estuary-centred species.
  */
 const REGISTERED_FISH_PRIMARY_WATER_OVERRIDES: Record<string, 'Freshwater' | 'Brackish' | 'Marine'> = {
-  'glossogobius-callidus': 'Freshwater',
-  'croilia-mossambica': 'Freshwater',
-  'pseudogobius-olorum': 'Freshwater',
-  'stenogobius-genivittatus': 'Freshwater',
-  'psammogobius-biocellatus': 'Freshwater',
-  'awaous-ocellaris': 'Freshwater',
-  'mugilogobius-notospilus': 'Freshwater',
+  // The Knight goby is more often recorded in freshwater; hard alkaline freshwater
+  // aquarium keeping is documented. Low-brackish guidance is optional, not mandatory.
   'stigmatogobius-sadanundio': 'Freshwater',
-  'mangarinus-waterousi': 'Brackish',
-  'acentrogobius-viridipunctatus': 'Brackish',
-  'mugilogobius-wilsoni': 'Brackish',
-  'mugilogobius-rivulus': 'Brackish',
-  'redigobius-bikolanus': 'Brackish',
-  'redigobius-balteatus': 'Brackish',
-  'redigobius-chrysosoma': 'Brackish',
+  // Identified B. doriae trade stock is commonly recommended for brackish setups;
+  // some populations can also be maintained in hard alkaline freshwater.
   'brachygobius-doriae': 'Brackish',
 };
+
+const REGISTERED_FISH_WATER_TYPE_PENDING = new Set([
+  'mangarinus-waterousi',
+  'acentrogobius-viridipunctatus',
+  'glossogobius-callidus',
+  'croilia-mossambica',
+  'mugilogobius-wilsoni',
+  'mugilogobius-rivulus',
+  'pseudogobius-olorum',
+  'stenogobius-genivittatus',
+  'redigobius-bikolanus',
+  'redigobius-balteatus',
+  'redigobius-chrysosoma',
+  'psammogobius-biocellatus',
+  'awaous-ocellaris',
+  'mugilogobius-notospilus',
+]);
 function resolveOrganismPath(category: string, rawSubcategory: string, waterTypes: string[] = [], primaryWaterType?: string) {
   const categoryAliases: Record<string, string[]> = {
     'Fish': ['fish'],
@@ -640,7 +647,8 @@ const registeredFishAliasOverrides: Record<string, string[]> = {
 
 const registeredFishRecords: CanonicalCatalogueRecord[] = fishRegisterEntries.map(entry => {
   const existing = existingFishRecordById.get(entry.id);
-  const primaryWaterType = REGISTERED_FISH_PRIMARY_WATER_OVERRIDES[entry.id] || (entry.waterTypes.includes('Freshwater') ? 'Freshwater' : entry.waterTypes.includes('Brackish') ? 'Brackish' : entry.waterTypes.includes('Marine') ? 'Marine' : undefined);
+  const waterTypeAssignmentPending = entry.waterTypes.length === 0 || REGISTERED_FISH_WATER_TYPE_PENDING.has(entry.id);
+  const primaryWaterType = waterTypeAssignmentPending ? undefined : REGISTERED_FISH_PRIMARY_WATER_OVERRIDES[entry.id] || (entry.waterTypes.includes('Freshwater') ? 'Freshwater' : entry.waterTypes.includes('Brackish') ? 'Brackish' : entry.waterTypes.includes('Marine') ? 'Marine' : undefined);
   const placement = resolveOrganismPath('Fish', entry.subcategory, entry.waterTypes, primaryWaterType);
   const source = existing?.sourceRecord && typeof existing.sourceRecord === 'object'
     ? existing.sourceRecord as Record<string, unknown>
@@ -784,7 +792,7 @@ const registeredFishRecords: CanonicalCatalogueRecord[] = fishRegisterEntries.ma
     waterTypes: entry.waterTypes,
     // Species-specific overrides take precedence; secondary habitats remain in waterTypes.
     primaryWaterType,
-    waterTypeAssignmentPending: entry.waterTypes.length === 0,
+    waterTypeAssignmentPending,
     summary: '',
     imageUrl: selectedImage?.imageUrl,
     imageSourceUrl: selectedImage?.imageSourceUrl,
