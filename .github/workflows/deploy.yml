@@ -396,6 +396,19 @@ jobs:
 
 
 
+            // Genus-level Bumblebee Goby identity remains unresolved; the app must not infer a salinity home.
+            await page.goto('https://spanseg-gif.github.io/AA/', { waitUntil: 'domcontentloaded', timeout: 60000 });
+            await page.locator('.nav-item').filter({ hasText: 'Brackish Water' }).first().click();
+            await page.locator('.topbar-search').click();
+            const bumblebeeGobySearch = page.locator('.search-box input[placeholder^="Search all fish"]');
+            await bumblebeeGobySearch.fill('Brachygobius sp.');
+            const unidentifiedBumblebeeRow = page.locator('.organism-list-row').filter({ hasText: 'Bumblebee goby (unidentified species)' }).first();
+            await unidentifiedBumblebeeRow.waitFor({ state: 'visible', timeout: 20000 });
+            const unidentifiedWaterType = unidentifiedBumblebeeRow.locator('.water-type-pending');
+            await unidentifiedWaterType.waitFor({ state: 'visible', timeout: 10000 });
+            if (!(await unidentifiedWaterType.innerText()).includes('Water type to confirm')) throw new Error('Unidentified Bumblebee Goby must remain water-type pending.');
+            console.log('PASS: Genus-level Bumblebee Goby remains searchable and explicitly water-type pending.');
+
             // Marine coral batch 107: verify all four researched species render in the correct Soft/LPS/SPS groups.
             const coralDirectoryChecks = [
               { group: 'Soft corals', name: 'Flexible Leather Coral', scientificName: 'Sinularia flexibilis' },
@@ -469,7 +482,8 @@ jobs:
               } else if (await compatibilityNote.count()) {
                 throw new Error('Brackish-primary fish must not show a Freshwater compatibility note: ' + check.name);
               }
-              console.log('PASS: Batch 18 rendered ' + check.name + ' (' + check.scientificName + ') in ' + check.water + ' with the expected compatibility note.');
+              const waterTypeResult = check.waterTypePending ? 'with water type pending' : check.brackishCompatible ? 'with a brackish-compatibility note' : 'without a brackish-compatibility note';
+              console.log('PASS: Batch 18 rendered ' + check.name + ' (' + check.scientificName + ') in ' + check.water + ' ' + waterTypeResult + '.');
             }
             // Verify the corrected nine-heading Feeding template and the legacy diet/health split.
             await page.goto('https://spanseg-gif.github.io/AA/', { waitUntil: 'domcontentloaded', timeout: 60000 });
