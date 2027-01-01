@@ -534,6 +534,14 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Sveni eartheater** — *Geophagus sveni* · Cichlids · Freshwater · `geophagus-sveni`
 - **Threadfin acara** — *Acarichthys heckelii* · Cichlids · Freshwater · `geophagus-heckelii`
 - **Viejita dwarf cichlid** — *Apistogramma viejita* · Cichlids · Freshwater · `apistogramma-viejita`
+- **Cupid Cichlid** — *Biotodoma cupido* · Cichlids · Freshwater · `biotodoma-cupido`
+- **Festivum / Flag Cichlid** — *Mesonauta festivus* · Cichlids · Freshwater · `mesonauta-festivus`
+- **Banded Severum** — *Heros severus* · Cichlids · Freshwater · `heros-severus`
+- **Efasciatus Severum** — *Heros efasciatus* · Cichlids · Freshwater · `heros-efasciatus`
+- **Uaru / Triangle Cichlid** — *Uaru amphiacanthoides* · Cichlids · Freshwater · `uaru-amphiacanthoides`
+- **Chocolate Cichlid** — *Hypselecara temporalis* · Cichlids · Freshwater · `hypselecara-temporalis`
+- **Green Terror Cichlid** — *Andinoacara rivulatus* · Cichlids · Freshwater · `andinoacara-rivulatus`
+- **Lyretail Checkerboard Cichlid** — *Dicrossus filamentosus* · Cichlids · Freshwater · `dicrossus-filamentosus`
 - **Winemiller's eartheater** — *Geophagus winemilleri* · Cichlids · Freshwater · `geophagus-winemilleri`
 - **Guppy** — *Poecilia reticulata* · Common Guppy · Freshwater · `poecilia-reticulata`
 - **Adolfo's cory** — *Hoplisoma adolfoi* · Corydoras & Aspidoras · Freshwater · `corydoras-adolfoi`
