@@ -2332,3 +2332,10 @@ Batch 91 contains 15 unique Freshwater-only fish: Glowlight Danio, Three-spot Go
 - L389 remains separate because its possible *Hypostomus renestoi* relationship is unresolved. L233 remains separate as *H. fuscomaculatus*.
 - Inventory change: **927 → 926** total canonical fish; pleco listings **523 → 522**. Freshwater assignments **856 → 855**; total habitat memberships **1086 → 1085**. The freshwater-primary count decreases **771 → 770**.
 - Updated the register, runtime alias map, L224 profile, image backlog, references and regression tests. Deployment verification is pending.
+
+
+## 2027-01-01 — L152 common-name disambiguation
+
+- Corrected the public title to **Orinoco Pinecone Pleco (L152)** using the specialist L152 record from the Río Apure, Venezuela. “Pineapple Pleco” remains a search alias only.
+- Kept L152 separate from L095 (Demini/Rio Negro form) and from L197/L269 (*Spectracanthicus* trade forms). Shared hobby labels are not evidence of shared species identity.
+- Updated the active register, app alias map, image backlog, references and regression coverage. No inventory-count change.
