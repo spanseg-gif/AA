@@ -255,6 +255,15 @@ test('TF&A livebearer and marine-invertebrate additions are connected once to th
   assert.ok(catalogueProfiles.includes("'poeciliopsis-gracilis': {"));
 
 
+  const whisker = byId.get('macrobrachium-lanchesteri');
+  assert.ok(whisker, 'Whisker Shrimp must be present in the active freshwater invertebrate catalogue');
+  assert.equal(whisker.mainCategory, 'Crustaceans');
+  assert.equal(whisker.primaryWaterType, 'Freshwater');
+  assert.equal(whisker.commonName, 'Whisker Shrimp');
+  assert.ok(researchCandidates.includes("id: 'macrobrachium-lanchesteri'"));
+  assert.ok(researchCandidates.includes('TF&A identifies its Whisker Shrimp care sheet as Macrobrachium lanchesteri'));
+  assert.ok(researchCandidates.includes("batch: 111"));
+
   const marineCrustaceans = fs.readFileSync(path.join(root, 'src/data/marine-crustacean-research-candidates-110.ts'), 'utf8');
   assert.ok(catalogue.includes('MARINE_CRUSTACEAN_RESEARCH_CANDIDATES_110'));
   assert.equal((marineCrustaceans.match(/id: 'percnon-gibbesi'/g) || []).length, 1);
