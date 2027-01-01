@@ -1,6 +1,6 @@
 import { AQUARIUM_CATALOG, type FishPreviewRecord } from '../data/aquarium-catalog';
 
-export type CompatibilitySubject = { name: string; group?: string; quantity?: number; catalogueId?: string };
+export type CompatibilitySubject = { name: string; group?: string; quantity?: number; catalogueId?: string; isProposedAddition?: boolean };
 export type CompatibilityTank = {
   name?: string; waterType?: string; volume?: string; length?: string; width?: string; height?: string;
   parameters?: Record<string, string>;
@@ -49,6 +49,7 @@ export function assessCompatibility(subjects: CompatibilitySubject[], tank?: Com
   const add = (finding: CompatibilityFinding) => findings.push(finding);
 
   for (let i=0;i<records.length;i++) for(let j=i+1;j<records.length;j++) {
+    if (!records[i].subject.isProposedAddition && !records[j].subject.isProposedAddition) continue;
     const a=records[i], b=records[j];
     if(!a.record || !b.record) continue;
     const left=a.record, right=b.record;
