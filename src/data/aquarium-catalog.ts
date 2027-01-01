@@ -70,7 +70,7 @@ export interface CanonicalCatalogueRecord {
   scientificName?: string;
   aliases: string[];
   waterTypes: string[];
-  /** Preferred browsing location; secondary habitat records remain in waterTypes. */
+  /** The single water-type category assigned to this catalogue item. */
   primaryWaterType?: string;
   summary: string;
   imageUrl?: string;
@@ -93,10 +93,8 @@ const slug = (value: string) => value.toLowerCase().replace(/[^a-z0-9]+/g, '-').
 const sameLabel = (left: string, right: string) => slug(left) === slug(right);
 
 /**
- * Primary browse home for researched multi-water gobies.
- * Secondary natural habitats remain in each record's waterTypes array.
- * Freshwater assignments are used where river/stream/lake use is central;
- * brackish assignments are used for mangrove, tidal-creek and estuary-centred species.
+ * Single water-type category overrides for species whose adult aquarium home
+ * must take precedence over temporary or secondary habitat use.
  */
 const REGISTERED_FISH_PRIMARY_WATER_OVERRIDES: Record<string, 'Freshwater' | 'Brackish' | 'Marine'> = {
   // Knight goby: freshwater aquarium keeping is documented; low-brackish tolerance is secondary.
@@ -146,6 +144,15 @@ const REGISTERED_FISH_PRIMARY_WATER_OVERRIDES: Record<string, 'Freshwater' | 'Br
   // Specialist aquarium guidance prefers brackish water; freshwater entry is tidal.
   'butis-butis': 'Brackish',
 };
+
+function selectExclusiveWaterType(waterTypes: string[] = [], preferredWaterType?: string): string | undefined {
+  const allowed = ['Freshwater', 'Brackish', 'Marine'];
+  if (preferredWaterType && allowed.includes(preferredWaterType) && waterTypes.includes(preferredWaterType)) {
+    return preferredWaterType;
+  }
+  // Freshwater-capable fish remain in Freshwater; brackish compatibility is not a second category.
+  return allowed.find(waterType => waterTypes.includes(waterType));
+}
 
 const REGISTERED_FISH_WATER_TYPE_PENDING = new Set([
   'mangarinus-waterousi',
@@ -305,7 +312,9 @@ const researchRecords: CanonicalCatalogueRecord[] = mergeResearchCandidatesByIde
     const primaryWaterType = record.primaryWaterType && record.waterTypes?.includes(record.primaryWaterType)
       ? record.primaryWaterType
       : inferredPrimaryWaterType;
-    const placement = resolveOrganismPath(record.category, record.subcategory, record.waterTypes || [], primaryWaterType);
+    const assignedWaterType = selectExclusiveWaterType(record.waterTypes || [], primaryWaterType);
+    const assignedWaterTypes = assignedWaterType ? [assignedWaterType] : [];
+    const placement = resolveOrganismPath(record.category, record.subcategory, assignedWaterTypes, assignedWaterType);
     const candidate = (researchImageCandidates as Record<string, {
       imageUrl?: string; imageSourceUrl?: string; imageCredit?: string; imageLicense?: string;
       imageStatus?: string; imageReviewedAt?: string; imageIdentityStatus?: string;
@@ -331,8 +340,8 @@ const researchRecords: CanonicalCatalogueRecord[] = mergeResearchCandidatesByIde
       commonName: resolvedRecord.commonName,
       scientificName: resolvedRecord.scientificName,
       aliases: resolvedRecord.aliases || [],
-      waterTypes: resolvedRecord.waterTypes || [],
-      primaryWaterType,
+      waterTypes: assignedWaterTypes,
+      primaryWaterType: assignedWaterType,
       waterTypeAssignmentPending: resolvedRecord.category === 'Fish' && !(resolvedRecord.waterTypes?.length),
       summary: resolvedRecord.summary || '',
       imageUrl: resolvedRecord.imageUrl,
@@ -344,7 +353,7 @@ const researchRecords: CanonicalCatalogueRecord[] = mergeResearchCandidatesByIde
       imageNotes: resolvedRecord.imageNotes,
       evidenceUrl: resolvedRecord.sourceUrl,
       status: 'research-candidate',
-      sourceRecord: resolvedRecord,
+      sourceRecord: { ...resolvedRecord, waterTypes: assignedWaterTypes, primaryWaterType: assignedWaterType },
     };
   });
 
@@ -744,8 +753,9 @@ const registeredFishAliasOverrides: Record<string, string[]> = {
 const registeredFishRecords: CanonicalCatalogueRecord[] = fishRegisterEntries.map(entry => {
   const existing = existingFishRecordById.get(entry.id);
   const waterTypeAssignmentPending = entry.waterTypes.length === 0 || REGISTERED_FISH_WATER_TYPE_PENDING.has(entry.id);
-  const primaryWaterType = waterTypeAssignmentPending ? undefined : REGISTERED_FISH_PRIMARY_WATER_OVERRIDES[entry.id] || (entry.waterTypes.includes('Freshwater') ? 'Freshwater' : entry.waterTypes.includes('Brackish') ? 'Brackish' : entry.waterTypes.includes('Marine') ? 'Marine' : undefined);
-  const placement = resolveOrganismPath('Fish', entry.subcategory, entry.waterTypes, primaryWaterType);
+  const primaryWaterType = REGISTERED_FISH_PRIMARY_WATER_OVERRIDES[entry.id] || selectExclusiveWaterType(entry.waterTypes);
+  const assignedWaterTypes = primaryWaterType ? [primaryWaterType] : [];
+  const placement = resolveOrganismPath('Fish', entry.subcategory, assignedWaterTypes, primaryWaterType);
   const source = existing?.sourceRecord && typeof existing.sourceRecord === 'object'
     ? existing.sourceRecord as Record<string, unknown>
     : {};
@@ -800,7 +810,7 @@ const registeredFishRecords: CanonicalCatalogueRecord[] = fishRegisterEntries.ma
     category: 'Fish',
     group: typeof source.group === 'string' ? source.group : placement.parentSubcategory || entry.subcategory,
     subcategory: placement.subcategory,
-    waterTypes: entry.waterTypes,
+    waterTypes: assignedWaterTypes,
     primaryWaterType,
     summary: '',
     caution: '',
@@ -885,8 +895,8 @@ const registeredFishRecords: CanonicalCatalogueRecord[] = fishRegisterEntries.ma
     commonName: entry.commonName,
     scientificName: entry.scientificName,
     aliases,
-    waterTypes: entry.waterTypes,
-    // Species-specific overrides take precedence; secondary habitats remain in waterTypes.
+    waterTypes: assignedWaterTypes,
+    // Exactly one browse category is assigned; secondary habitat compatibility belongs in profile notes.
     primaryWaterType,
     waterTypeAssignmentPending,
     summary: '',
@@ -1168,7 +1178,16 @@ export const AQUARIUM_CATALOG: CanonicalCatalogueRecord[] = [
   ...chemistryTopicRecords,
   ...feedingGuildRecords,
   ...learningSourceRecords,
-];
+.map(record => {
+  if (record.domain !== 'Organisms' || !record.waterTypes.length) return record;
+  const waterType = selectExclusiveWaterType(record.waterTypes, record.primaryWaterType);
+  if (!waterType) return record;
+  const waterTypes = [waterType];
+  const sourceRecord = record.sourceRecord && typeof record.sourceRecord === 'object'
+    ? { ...(record.sourceRecord as Record<string, unknown>), waterTypes, primaryWaterType: waterType }
+    : record.sourceRecord;
+  return { ...record, waterTypes, primaryWaterType: waterType, sourceRecord };
+});
 
 
 /** Public read collections are derived from the canonical catalogue, never read independently from seed modules. */
