@@ -4953,8 +4953,7 @@ const MARINE_ANEMONE_RESEARCH_CANDIDATES_106: CatalogueResearchCandidate[] = [
   researchUpdateBatch: 108,
   reviewedOn: '2027-01-01',
   status: 'Research candidate — not verified for stocking advice'
-}
-
+},
   {
     id: 'macrobrachium-lanchesteri',
     commonName: 'Whisker Shrimp',
