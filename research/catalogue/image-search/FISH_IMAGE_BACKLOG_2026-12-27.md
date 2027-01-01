@@ -411,7 +411,7 @@ A record with a URL is not automatically visually verified, identity-confirmed o
 - [ ] **Ucayali Peckoltia** — `pleco-l205` — Peckoltia sp.
 - [ ] **Red Tiger Peckoltia (L209)** — `pleco-l209` — Peckoltia sp.
 - [ ] **Arapiuns Peckoltia (L214)** — `pleco-l214` — Peckoltia sp.
-- [ ] **L358 Peckoltia** — `pleco-l358` — Peckoltia sp.
+- [ ] **Jamanxim Peckoltia (L358)** — `pleco-l358` — Peckoltia sp.
 - [ ] **Peckoltoides Hypostomus** — `pleco-l390` — Hypostomus peckoltoides
 - [ ] **Penedo Bristlenose** — `pleco-l521` — Ancistrus sp.
 - [ ] **Peppermint Bristlenose** — `pleco-l071` — Ancistrus sp.
