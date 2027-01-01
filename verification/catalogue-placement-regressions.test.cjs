@@ -25,8 +25,8 @@ const rows = [...inventory.matchAll(rowPattern)].map(match => ({
 const byId = new Map(rows.map(row => [row.id, row]));
 
 test('canonical fish inventory has one row per fish identity and searchable title', () => {
-  assert.equal(rows.length, 922);
-  assert.equal(new Set(rows.map(row => row.id)).size, 922);
+  assert.equal(rows.length, 926);
+  assert.equal(new Set(rows.map(row => row.id)).size, 926);
   assert.equal(new Set(rows.map(row => row.commonName.toLowerCase())).size, 922);
 });
 
