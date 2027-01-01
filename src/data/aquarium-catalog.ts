@@ -634,6 +634,7 @@ const registeredFishAliasOverrides: Record<string, string[]> = {
   'pleco-l052': ['Atabapo Butterfly Pleco', 'Butterfly Pleco', 'Flounder Pleco', 'L052'],
   'pleco-l168': ['Rio Negro Butterfly Pleco', 'Butterfly Plec', 'Chameleon Plec', 'L168'],
   'pleco-l154': ['Orinoco Sailfin Pleco', 'Orinoco Sailfin Catfish', 'Sailfin Pleco', 'L154'],
+  'pleco-l152': ['Orinoco Pinecone Pleco', 'Pineapple Pleco', 'Orinoco Pinecone', 'L152'],
   'pleco-l197': ['Pineapple Pleco', 'Non-spot Pleco', 'L197'],
   'pleco-l269': ['Pineapple Pleco', 'Non-spot Pleco', 'L269'],
   'pleco-l078': ['Parnaíba Hypostomus', 'L078'],
