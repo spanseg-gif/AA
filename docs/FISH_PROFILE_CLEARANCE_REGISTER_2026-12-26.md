@@ -657,7 +657,6 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Yellowfin chalceus** — *Chalceus erythrurus* · Other freshwater fish · Freshwater · `chalceus-erythrurus`
 - **Yellowtail tetra** — *Alestopetersius caudalis* · Tetras · Freshwater · `alestopetersius-caudalis`
 - **Abacaxis Bristlenose (L481)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l481`
-- **Adonis pleco** — *Acanthicus adonis* · Plecos & suckermouth catfish · Freshwater · `acanthicus-adonis`
 - **Amapari Rubbernose Pleco (LDA91)** — *Chaetostoma sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda91`
 - **Amaya Bristlenose (L524)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l524`
 - **Anapu Cactus Pleco (L375)** — *Pseudacanthicus cf. spinosus* · Plecos & suckermouth catfish · Freshwater · `pleco-l375`
@@ -2441,3 +2440,4 @@ References include L-Welse, Welsfans, Welse.net, ScotCat and Aquarist Atlas. See
 - **Bahian Pareiorhaphis (LDA17), *Pareiorhaphis bahianus*** — removed from the active aquarium inventory. The available evidence does not establish aquarium-hobby husbandry or a recognised ornamental aquarium population; retain only as a research exclusion, not as a stocked aquarium species.
 - **Garbei Stream Pleco (LDA90), *Pareiorhaphis garbei*** — removed from the active aquarium inventory. The reviewed specialist aquarium reference explicitly describes it as unsuitable for hobbyist keeping, with no established captive husbandry record.
 - These removals are not based on adult size. Large plecos and specialist stream plecos remain eligible where aquarium husbandry is documented or realistically supportable.
+- **Adonis Pleco (*Acanthicus adonis*)** — removed from the active aquarium inventory. Specialist sources describe an adult footprint around 600 × 200 cm and approximately 24,000 L; the fish is not realistically supportable in a private home aquarium. Keep its existing research record as excluded evidence only; do not publish it as an active fish.
