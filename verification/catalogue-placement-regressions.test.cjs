@@ -144,6 +144,8 @@ test('L020 and L354 resolve to one canonical Spectracanthicus zuanoni record', (
   assert.equal(zuanoni[0].id, 'pleco-l020');
   assert.ok(catalogue.includes("'pleco-l020': ['Polka-dot Pleco', 'Brick Pleco', 'L020', 'L20', 'L354', 'Oligancistrus zuanoni']"));
   assert.ok(!catalogue.includes("'pleco-l354':"));
+  assert.ok(!register.includes('pleco-l354'), 'Research register must not present L354 as a canonical ID');
+  assert.ok(register.includes('Polka-dot Pleco (L020/L354)'), 'L354/Brick Pleco must be documented under canonical L020');
   assert.ok(catalogue.includes("'pleco-l379': ['Gurupi Hypostomus', 'Hypostomus sp. L379', 'L379']"));
   assert.ok(!catalogue.includes("'pleco-l381': ['Gurupi Cochliodon', 'Gurupi Hypostomus'"), 'Do not give L381 the duplicate Gurupi Hypostomus alias');
 });
