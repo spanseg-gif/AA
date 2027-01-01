@@ -5250,6 +5250,37 @@ const MARINE_ANEMONE_RESEARCH_CANDIDATES_106: CatalogueResearchCandidate[] = [
     status: 'Research candidate — not verified for stocking advice'
   },
 
+  {
+    id: 'anabas-testudineus',
+    commonName: 'Climbing Perch',
+    scientificName: 'Anabas testudineus (Bloch, 1792)',
+    category: 'Fish',
+    subcategory: 'Climbing perches',
+    waterTypes: ['Freshwater'],
+    aliases: ['Climbing Gourami', 'Asian Climbing Perch'],
+    summary: 'A robust, air-breathing Asian freshwater fish that grows much larger than most gouramis. It is predatory, highly adaptable and needs a large, securely covered aquarium.',
+    caution: 'This is not a true gourami; Tropical Fish & Aquariums includes it as a close labyrinth-fish relative. It is primarily freshwater but occurs in brackish coastal habitats, so keep it under Fresh Water with a brackish-compatible note rather than duplicating it in two categories. It jumps, can move across damp land and may eat smaller tankmates.',
+    sourceUrl: 'https://tropicalfishandaquariums.com/gouramis/',
+    references: [
+      'https://tropicalfishandaquariums.com/gouramis/',
+      'https://www.seriouslyfish.com/species/anabas-testudineus/',
+      'https://nas.er.usgs.gov/Queries/FactSheet.aspx?SpeciesID=306',
+      'https://www.fishbase.se/FieldGuide/FieldGuideSummary.php?c_code=608&genusname=Anabas&print=1&speciesname=testudineus'
+    ],
+    researchNotes: [
+      'Tropical Fish & Aquariums lists Climbing Perch among close relatives of gouramis, not as a true member of Osphronemidae. The correct family is Anabantidae. Use Climbing Perch as the primary catalogue name and do not merge it with any Trichogaster or Trichopodus gourami.',
+      'Seriously Fish reports up to 200 mm standard length and a minimum base of 100 × 45 cm even for one specimen. FishBase and USGS give up to about 25 cm total length. Plan for the larger adult size and a large, escape-proof tank.',
+      'Water range in Seriously Fish: 15–30°C, pH 5.5–8.0 and GH 2–25 dGH. FishBase/USGS classify it as freshwater and brackish; it is primarily a lowland freshwater fish but also occurs in brackish coastal habitats. For AA, assign only to Fresh Water and note “brackish-water compatible”.',
+      'Native range extends across tropical South and Southeast Asia, including India, Sri Lanka, Bangladesh, Myanmar, Thailand, southern China, Malaysia and Indonesia. Habitat includes ponds, swamps, canals, rice paddies, pools, streams and some estuaries.',
+      'It is an obligate atmospheric air-breather and a capable jumper. Use a tight-fitting lid with a humid air space above the water; Seriously Fish suggests a gap of roughly 10–15 cm. Avoid strong turbulent flow and provide cover, floating vegetation and a soft substrate.',
+      'Diet is opportunistic and predatory: fish, invertebrates, molluscs and some plant material are reported. Offer larger meaty live/frozen foods and suitable sinking pellets; do not assume flakes alone are adequate.',
+      'Unsuitable for a general small-fish community. Smaller fish may be eaten; use robust tankmates of appropriate size and assess conspecific aggression cautiously because reports conflict.',
+      'Breeding: eggs are released into open water at the onset of rainy conditions, are non-adhesive and float near the surface. Seriously Fish reports high fecundity and surface-floating eggs, but a reliable home fry-feeding and grow-out protocol was not confirmed.'
+    ],
+    reviewedOn: '2027-01-01',
+    status: 'Research candidate — not verified for stocking advice'
+  },
+
 ];
 
 export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATALOGUE_RESEARCH_CANDIDATES_BASE.map<CatalogueResearchCandidate>(candidate => ({
