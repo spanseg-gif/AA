@@ -653,5 +653,8 @@ test('Marine mollusc Batch 99/103 Alikreukel has one Marine-only completed care 
   assert.match(record, /scientificName: 'Turbo sarmaticus'/);
   assert.match(record, /waterTypes: \['Marine'\]/);
   assert.match(record, /batch: 99/);
-  assert.match(record, /110 mm/);\n  assert.match(record, /researchUpdateBatch: 103/);\n  assert.match(record, /Gelidium pristoides/);\n  assert.match(record, /communitySuitability/);
+  assert.match(record, /110 mm/);
+  assert.match(record, /researchUpdateBatch: 103/);
+  assert.match(record, /Gelidium pristoides/);
+  assert.match(record, /communitySuitability/);
 });
