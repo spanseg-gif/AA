@@ -2594,6 +2594,7 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
     lifespanGrowthSourcing: 'Maximum size varies by source and measurement (120 mm standard length in Seriously Fish; up to 18 cm total length in FishBase). A dependable lifespan figure was not established in the sources reviewed.',
     breeding: 'Egg-scattering free spawner with no parental care. Condition the adult group, then use a separate spawning tank with a mesh floor, spawning mat, fine-leaved plants or glass marbles to protect eggs. Adults should be removed after spawning. Eggs hatch in roughly 24–48 hours; fry need microscopic foods initially.',
     communitySuitability: { verdict: 'Conditional', reason: 'Suitable for a large, clean, well-oxygenated community with similarly active fish that are too large to be viewed as prey. Avoid small, timid or slow-feeding tankmates.' },
+    southAfricaLegal: '',
     unresolved: ['Confirm lifespan from a reliable species-specific source', 'Confirm whether the 18 cm FishBase record is consistently reported as total length', 'Document population-level variation in brackish tolerance and dorsal filaments'],
     sources: [{label:'Seriously Fish — Dawkinsia filamentosa',url:'https://www.seriouslyfish.com/species/dawkinsia-filamentosa'},{label:'FishBase — Dawkinsia filamentosa',url:'https://www.fishbase.org/summary/4473'}]
   },
@@ -2608,7 +2609,8 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
     dietAndHealth: 'An insect-focused omnivore in nature. It generally accepts quality small flakes or micro-granules; supplement regularly with small live or frozen foods such as Daphnia, Artemia and bloodworm for conditioning and colour. Feed small portions that the group can consume promptly.',
     lifespanGrowthSourcing: 'A reliable species-specific lifespan figure was not confirmed. The approximately 30 mm figure is standard length, not necessarily total length.',
     breeding: 'An egg-scattering free spawner with no parental care. Condition adults with varied small foods and use a mature, densely planted spawning set-up or egg-protective mesh. Adults may eat eggs; remove them after spawning. Newly hatched fry require microscopic foods before progressing to larger live foods.',
-    communitySuitability: { verdict: 'Suitable', reason: 'Generally peaceful and adaptable with similarly sized, compatible community fish. Avoid very large or predatory tankmates and maintain a group of at least 8–10.' },
+    communitySuitability: { verdict: 'Conditional', reason: 'Generally peaceful and adaptable with similarly sized, compatible community fish. Avoid very large or predatory tankmates and maintain a group of at least 8–10.' },
+    southAfricaLegal: '',
     unresolved: ['Confirm a reliable lifespan range', 'Verify any population-specific temperature variation beyond published aquarium ranges'],
     sources: [{label:'Seriously Fish — Danio choprae',url:'https://www.seriouslyfish.com/species/danio-choprae'},{label:'Aquarium Glaser — Danio choprae / choprai',url:'https://www.aquariumglaser.de/en/fisharchive/danio-choprae-danio-choprai-2/'}]
   },
@@ -2624,8 +2626,9 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
     lifespanGrowthSourcing: 'A reliable species-specific lifespan range was not confirmed. Confirm trade identity because it was sold under provisional Dario names before its formal description in 2022.',
     breeding: 'Egg-scattering spawner that deposits small eggs among moss or fine vegetation. Males may defend a spawning patch, but there is no sustained parental care. Fry are tiny and need infusoria or other microscopic foods initially.',
     communitySuitability: { verdict: 'Conditional', reason: 'Best in a species-focused aquarium or with very small, peaceful tankmates that will not outcompete it for live foods. Avoid fast, boisterous feeders and do not assume shrimplets are safe.' },
+    southAfricaLegal: '',
     unresolved: ['Confirm a reliable lifespan range', 'Confirm routine acceptance of prepared foods in captive-bred individuals', 'Verify detailed fry development and first-food timeline'],
-    sources: [{label:'Seriously Fish — Dario tigris',url:'https://www.seriouslyfish.com/species/dario-tigris'},{label:'Britz, Kullander & Rüber (2022) — species description (taxonomic source)'}]
+    sources: [{label:'Seriously Fish — Dario tigris',url:'https://www.seriouslyfish.com/species/dario-tigris'},{label:'Seriously Fish — Dario tigris taxonomic and care summary',url:'https://www.seriouslyfish.com/species/dario-tigris'}]
   },
 
   'desmopuntius-pentazona': {
