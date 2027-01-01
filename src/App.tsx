@@ -1825,11 +1825,6 @@ function App() {
                         <li><strong>Maintain a steady routine.</strong> Test water according to the animals and system, remove uneaten food and waste, and make partial water changes as needed. Match replacement water temperature and condition it before use. Clean filter media gently in removed aquarium water when needed; never replace all biological media at once.</li>
                       </ol>
                       <p className="beginner-water-note"><strong>Freshwater reminder:</strong> Do not add marine salt to a freshwater aquarium as a routine treatment. “Aquarium salt” is not a substitute for marine salt mix, and neither should be added unless the exact species or treatment protocol calls for it.</p>
-                      <div className="beginner-reading-links">
-                        <strong>Further reading</strong>
-                        <a href="https://www.aquariumcoop.com/blogs/aquarium/how-to-set-up-a-fish-tank" target="_blank" rel="noreferrer">Aquarium Co-Op — New fish checklist and freshwater tank setup</a>
-                        <a href="https://ornamentalfish.org/what-we-do/advice-information/care-sheets/caresheets-tropical-freshwater-fish/how-to-set-up-and-look-after-a-freshwater-tank-aquarium/" target="_blank" rel="noreferrer">OATA — How to set up and look after a freshwater aquarium</a>
-                      </div>
                     </section></>)}
                     {beginnerTopic === 'marine' && (<><section className="beginner-brackish-guide" aria-labelledby="beginner-marine-title">
                       <span className="eyebrow">MARINE BEGINNER GUIDE</span>
@@ -1846,12 +1841,6 @@ function App() {
                         <li><strong>Add livestock slowly and maintain stability.</strong> Begin with a small, suitable first addition only after the system is ready. Acclimate each animal using a method appropriate to its transport time and sensitivity. Quarantine where practical. Make measured water changes, clean equipment and monitor salinity and water chemistry consistently; avoid sudden corrections.</li>
                       </ol>
                       <p className="beginner-water-note"><strong>Marine reminder:</strong> Use a proper marine salt mix, not table salt or freshwater aquarium salt. Never pour dry salt directly into an aquarium containing animals. Prepare and measure replacement saltwater before it is added.</p>
-                      <div className="beginner-reading-links">
-                        <strong>Further reading</strong>
-                        <a href="https://www.practicalfishkeeping.co.uk/features/beginners-guide-to-reef-tanks-filling-testing-and-maintaining/" target="_blank" rel="noreferrer">Practical Fishkeeping — Beginner's guide to reef tanks: filling, testing and maintaining</a>
-                        <a href="https://avlf.com/aquarium-keeping/marine-saltwater-aquariums/first-aquarium-guide/" target="_blank" rel="noreferrer">Aquatic Visual Library of Fish — Your first marine aquarium</a>
-                        <a href="https://www.chewy.com/education/fish/saltwater-fish/how-to-set-up-a-saltwater-aquarium" target="_blank" rel="noreferrer">Chewy — How to set up a saltwater aquarium</a>
-                      </div>
                     </section></>)}
                     <div className="beginner-step-list">
 {beginnerTopic === 'tank' && (                      <article><b>01</b><div><h3>Choose the right tank and location</h3><p>Decide whether you want freshwater, marine or brackish water. Choose a stable, level location away from direct sunlight and heat sources. Tank size and footprint affect which species can live comfortably.</p><strong>Why it matters:</strong><span>A larger, appropriately stocked volume is generally more stable and gives animals room; a small tank is not automatically easier.</span></div></article>)}
@@ -1878,12 +1867,6 @@ function App() {
                         <li><strong>Monitor after introduction.</strong> Watch breathing, swimming, posture, appetite and interactions with tankmates. Check ammonia and nitrite if behaviour changes or the aquarium is newly stocked. Add livestock gradually and allow the filter to adjust between additions.</li>
                       </ol>
                       <p className="beginner-water-note"><strong>Important:</strong> There is no single acclimation time or method for every fish, shrimp, snail or marine animal. The best method depends on the species, the difference between source and receiving water, the length of transport and the condition of the animal.</p>
-                      <div className="beginner-reading-links">
-                        <strong>Further reading</strong>
-                        <a href="https://tropicalfishandaquariums.com/aquarium-setup/how-to-acclimate-fish/" target="_blank" rel="noreferrer">Tropical Fish &amp; Aquariums — How to Acclimate New Fish</a>
-                        <a href="https://ornamentalfish.org/what-we-do/advice-information/care-sheets/caresheets-tropical-freshwater-fish/how-to-set-up-and-look-after-a-freshwater-tank-aquarium/" target="_blank" rel="noreferrer">OATA — Acclimating newly purchased freshwater fish</a>
-                        <a href="https://www.saia.fish/attachment/50-saia-acclimation-procedures-en-pdf/" target="_blank" rel="noreferrer">Sustainable Aquarium Industry Association — Acclimation procedures</a>
-                      </div>
                     </section> </>)}
 {beginnerTopic === 'brackish' && (<><section className="beginner-brackish-guide" aria-labelledby="beginner-brackish-title">
                       <span className="eyebrow">BRACKISH BEGINNER GUIDE</span>
@@ -1901,13 +1884,6 @@ function App() {
                       </ol>
                       <p className="beginner-water-note"><strong>Remember:</strong> Low, medium and high brackish are useful descriptions, not universal care targets. Follow verified species-specific evidence, especially for fish that move from brackish juvenile habitats to more marine adult conditions.</p>
                       <p className="beginner-water-note"><strong>Local listing caution:</strong> Wazeer's brackish category explicitly labels the Arrowhead Puffer and Dwarf Pea Puffer as 100% freshwater. This is why a category heading must never replace checking the individual species' actual water requirements.</p>
-                      <div className="beginner-reading-links">
-                        <strong>Further reading</strong>
-                        <a href="https://www.tropicalaquarium.co.za/threads/brackish-water-an-introduction-and-guide.5546/" target="_blank" rel="noreferrer">Tropical Aquariums SA — Brackish water introduction (community guide, 2010)</a>
-                        <a href="https://www.wazeersaquariums.co.za/tropical/brackish-water-fish" target="_blank" rel="noreferrer">Wazeer's Aquariums — Brackish fish category (check individual species notes)</a>
-                        <a href="https://www.aquariumcoop.com/blogs/aquarium/brackish-aquarium" target="_blank" rel="noreferrer">Aquarium Co-Op — Brackish aquarium setup and maintenance</a>
-                        <a href="https://ornamentalfish.org/what-we-do/advice-information/care-sheets/brackish-fish/how-to-look-after-monos-scats-archerfish/" target="_blank" rel="noreferrer">OATA — Species-specific guidance for monos, scats and archerfish</a>
-                      </div>
                     </section> </>)}
                     <div className="chemistry-caution"><AlertCircle size={18}/><span><strong>Beginner rule:</strong> Do not add medicine, salt, pH adjusters or algae treatment “just in case”. Identify the problem, test the water and check whether the product is safe for every fish, plant, shrimp and snail in the aquarium.</span></div>
                     <div className="tank-tools-grid">
