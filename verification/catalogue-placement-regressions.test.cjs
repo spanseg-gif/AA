@@ -10,6 +10,9 @@ const taxonomy = fs.readFileSync(path.join(root, 'src/domain/taxonomy.ts'), 'utf
 const app = fs.readFileSync(path.join(root, 'src/App.tsx'), 'utf8');
 const catalogueProfiles = fs.readFileSync(path.join(root, 'src/data/catalogue-profiles.ts'), 'utf8');
 const imageCandidates = JSON.parse(fs.readFileSync(path.join(root, 'src/data/research-image-candidates.json'), 'utf8'));
+const tanganyikaCandidates = fs.readFileSync(path.join(root, 'src/data/tanganyika-fish-research-candidates-01.ts'), 'utf8');
+const tanganyikaProfiles = fs.readFileSync(path.join(root, 'src/data/freshwater-fish-research-batch-34.ts'), 'utf8');
+const researchProfiles = fs.readFileSync(path.join(root, 'src/data/fish-research-profiles.ts'), 'utf8');
 
 const start = register.indexOf('## Complete fish inventory');
 const end = register.indexOf('## Verification status', start);
@@ -187,4 +190,29 @@ test('directory counts and group visibility use the same visible-record exclusio
   assert.match(app, /getHomeKeepingLegalSummary\(record\.researchProfile\?\.southAfricaLegal\) !== 'No'/);
   assert.match(app, /fish · \$\{childGroupCount\} \$\{childGroupCount === 1 \? 'subgroup' : 'subgroups'\}/);
   assert.match(app, /fishDirectoryCountLabel\(visibleFishGroupRecords\)/);
+});
+
+
+test('TF&A Tanganyika species are present once in the active inventory with research profiles connected', () => {
+  const ids = [
+    'altolamprologus-calvus',
+    'altolamprologus-compressiceps',
+    'neolamprologus-tretocephalus',
+    'cyathopharynx-furcifer',
+    'callochromis-macrops',
+    'gnathochromis-pfefferi',
+    'eretmodus-cyanostictus',
+    'neolamprologus-buescheri',
+  ];
+  for (const id of ids) {
+    assert.ok(byId.has(id), id + ' must exist in the canonical fish inventory');
+    assert.ok(tanganyikaCandidates.includes("id: '" + id + "'"), id + ' must have a catalogue research candidate');
+    assert.ok(tanganyikaProfiles.includes("'" + id + "': profile({"), id + ' must have a species research profile');
+  }
+  assert.ok(catalogue.includes("TANGANYIKA_FISH_RESEARCH_CANDIDATES_01"));
+  assert.ok(catalogue.includes("...ALL_RESEARCH_CANDIDATES"));
+  assert.ok(catalogue.includes("ALL_RESEARCH_CANDIDATES.find(candidate => candidate.id === record.id)"));
+  assert.ok(researchProfiles.includes("FRESHWATER_FISH_RESEARCH_BATCH_34"));
+  assert.ok(researchProfiles.includes("FISH_RESEARCH_PROFILES[id] = { ...createPendingFishResearchProfile(id), ...draft, id };"));
+  assert.ok(researchProfiles.includes("Tropical Fish & Aquariums — Lake Tanganyika comparison"));
 });
