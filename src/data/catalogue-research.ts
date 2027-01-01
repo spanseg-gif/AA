@@ -5345,6 +5345,69 @@ const MARINE_ANEMONE_RESEARCH_CANDIDATES_106: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'
 }
 
+,
+{
+  id: 'poecilia-wingei',
+  commonName: "Endler's Livebearer",
+  scientificName: 'Poecilia wingei',
+  category: 'Fish',
+  subcategory: 'Livebearers',
+  waterTypes: ['Freshwater'],
+  primaryWaterType: 'Freshwater',
+  aliases: ['Endler Guppy', 'Endler Livebearer', 'Endler’s Guppy'],
+  summary: 'A tiny, active Venezuelan livebearer distinct from the common guppy. It is best maintained in a planted species-focused group with moderately hard, alkaline freshwater.',
+  caution: 'Do not mix with guppies (Poecilia reticulata) if maintaining pure species lines: the two hybridise and produce fertile offspring. Small size does not make it suitable for a cramped aquarium.',
+  sourceUrl: 'https://www.seriouslyfish.com/species/poecilia-wingei',
+  references: [
+    'Tropical Fish & Aquariums — Livebearers: https://tropicalfishandaquariums.com/livebearers/',
+    'Seriously Fish — Poecilia wingei: https://www.seriouslyfish.com/species/poecilia-wingei',
+    'FishBase — Poecilia wingei: https://www.fishbase.se/summary/Poecilia-wingei',
+    'Fluval — Endler’s Guppy species spotlight: https://fluvalaquatics.com/us/wp-content/uploads/2026/12/Species-Spotlight_Endler-Guppy_EN.pdf',
+    'Fishkeeper — Endler’s Guppy: https://www.fishkeeper.co.uk/fish/freshwater/livebearers/endlers-guppy',
+    'INJAF — Beginners Guide to Livebearers: https://injaf.org/aquarium-fish/beginners-guide-to-livebearers/'
+  ],
+  researchNotes: [
+    'Identity: Poecilia wingei Poeser, Kempkes & Isbrücker, 2005, Endler’s Livebearer. It is a valid species distinct from the common guppy P. reticulata, despite close relationship and hybridisation.',
+    'Adult size: Seriously Fish gives a maximum of 25 mm standard length; Fishkeeper reports about 2.5 cm; Fluval gives up to 4 cm, likely a total-length or trade measurement. Keep standard and total length separate.',
+    'Range and habitat: endemic to the Campoma and Buena Vista lagoon systems near Carúpano in northeastern Venezuela. These are freshwater lagoons; the original Laguna de Patos was historically brackish but had become freshwater by the time the population was studied.',
+    'Water: Seriously Fish gives 24–30°C, pH 7.0–8.5 and GH 15–35 dGH. Fluval gives 23–26°C, pH 7.0–8.0 and hardness 10–18 dH; Fishkeeper gives 24–28°C, pH 7.2–8.5 and 12–25 dH. A practical shared starting range is 24–28°C, pH 7.2–8.5 and GH about 15–25 dGH; KH/TDS not established.',
+    'Aquarium footprint: Seriously Fish gives 45 × 30 cm (about 41 L); Fluval gives 40 L; INJAF recommends at least 50 L. A 40–50 L base aquarium is a reasonable starting point for a small group; increase space for breeding colonies.',
+    'Aquarium setup: planted aquarium with floating plants, open swimming space, moderate filtration and stable hard water. Avoid a cramped nano tank despite the fish’s small body size.',
+    'Social behaviour: active and peaceful within a group. Males display frequently; provide more females than males and several females per male to distribute courtship. Females may be territorial toward one another, so avoid keeping only one or two females.',
+    'Diet: omnivore taking zoobenthos and detritus in nature. Offer small flakes or micro-pellets with vegetable/algal matter and small live/frozen foods such as baby brine shrimp and Daphnia.',
+    'Compatibility: best in a species-focused group if maintaining a pure line. Small peaceful fish such as dwarf Corydoras, tiny rainbowfish and selected tetras may work, but larger fish can eat them. Do not keep with P. reticulata if avoiding hybrids.',
+    'Breeding: livebearer; specialist sources report broods every 23–24 days, typically 5–25 fry depending on female size and age. Other general livebearer references give around four weeks. Fry accept powdered flake and Artemia nauplii; several small meals daily support growth.',
+    'Conservation context: FishBase lists the species as Endangered (assessment dated 8 March 2021). Captive breeding is common in the hobby, but the aquarium trade has lost much of the natural genetic variability through inbreeding; do not imply that commercial strains represent wild genetic diversity.',
+    'Tropical Fish & Aquariums lists Endler’s Livebearer at 22–28°C and pH 7.0–8.0, with a 10 US gallon editorial estimate and notes its ability to hybridise with guppies. This overlaps the broader specialist ranges but does not replace the species-specific footprint and hardness evidence.'
+  ],
+  profile: {
+    identification: 'Very small livebearer with strong sexual dimorphism: males are brightly patterned with orange, black, green and blue markings; females are larger and much plainer.',
+    origin: 'Campoma and Buena Vista lagoons near Carúpano, northeastern Venezuela.',
+    habitat: 'Freshwater lagoons with warm, hard, alkaline water, abundant algae and marginal vegetation.',
+    aquariumRequirements: 'A planted freshwater aquarium with floating cover, open swimming space and stable moderately hard to hard water. A 40–50 L base is a reasonable starting point for a small group; allow more space for a breeding colony.',
+    substrate: 'Fine sand or smooth gravel; substrate is less important than plants, cover and open swimming space.',
+    filtration: 'Mature biological filtration with gentle-to-moderate flow and stable water quality.',
+    lighting: 'Moderate lighting with floating plants and areas of shade.',
+    waterParameters: 'Practical shared starting range pH 7.2–8.5 and GH about 15–25 dGH. KH and TDS targets are not established.',
+    temperature: '24–28°C practical shared starting range; specialist sources report a broader 23–30°C.',
+    feeding: 'Omnivorous. Offer small flakes or micro-pellets with algae/vegetable matter and small live or frozen foods such as baby brine shrimp and Daphnia. Feed small portions that the fish can finish, remove leftovers and ensure all females feed.',
+    suitableTankmates: 'Best in a species-focused group. If mixed, choose only very small peaceful fish such as dwarf Corydoras, tiny rainbowfish or suitable small tetras that will not prey on them.',
+    incompatibleSpecies: 'Do not mix with common guppies if maintaining pure species lines; they hybridise. Avoid larger predators, aggressive fish and fast feeders that outcompete them.',
+    commonProblems: 'Hybridisation with guppies; loss of natural genetic variability in heavily inbred commercial strains; harassment of females by males; stress in cramped tanks; fry predation.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Peaceful but very small. Best in a species-focused planted group; mixed communities must use tiny, peaceful tankmates and avoid guppies if pure lines matter.' },
+    reproduction: {
+      breedingConditions: 'Keep several females per male in a mature planted aquarium with floating cover and dense refuge.',
+      eggsOrYoung: 'Livebearing. Specialist references report broods every 23–24 days, usually around 5–25 fry. Fry accept powdered flake and Artemia nauplii from birth.',
+      parentalCare: 'No parental care after birth; dense plants improve fry survival.'
+    },
+    southAfricaStatus: '',
+    researchStatus: 'Species identity, native range, water values, footprint, hybridisation and breeding researched from specialist and aquarium sources. KH/TDS and strain-specific captive lifespan remain unresolved.'
+  },
+  researchUpdateBatch: 108,
+  reviewedOn: '2027-01-01',
+  status: 'Researched profile — care guidance available'
+}
+
 ];
 
 export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATALOGUE_RESEARCH_CANDIDATES_BASE.map<CatalogueResearchCandidate>(candidate => ({
