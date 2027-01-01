@@ -4291,6 +4291,65 @@ const MARINE_ANEMONE_RESEARCH_CANDIDATES_106: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'
 }
 
+,
+{
+  id: 'bumblebee-shrimp-trade-form',
+  commonName: 'Bumblebee Shrimp',
+  scientificName: 'Caridina cf. breviata (aquarium-trade identity provisional; some trade animals may be C. venusta or Paracaridina zijinica)',
+  category: 'Crustaceans',
+  subcategory: 'Freshwater shrimp',
+  waterTypes: ['Freshwater'],
+  primaryWaterType: 'Freshwater',
+  aliases: ['Bumble Bee Shrimp', 'Bumblebee Dwarf Shrimp', 'Panda Shrimp (trade label; verify identity)'],
+  summary: 'A small, banded freshwater dwarf shrimp sold under the Bumblebee name. The aquarium-trade identity is not consistently resolved to Caridina breviata, so this is retained as a provisional trade-form record.',
+  caution: 'Do not assume every shrimp sold as Bumblebee is Caridina breviata. Specialist trade research reports that the label may cover C. venusta or Paracaridina zijinica as well. Do not merge with Bee/Crystal shrimp or assign a species-level identity without diagnostic evidence.',
+  sourceUrl: 'https://www.theshrimpfarm.com/blog/index.php/dwarf-shrimp-scientific-names',
+  references: [
+    'Tropical Fish & Aquariums — Freshwater Shrimp: https://tropicalfishandaquariums.com/shrimp/',
+    'The Shrimp Farm — Dwarf Shrimp Scientific Names: https://www.theshrimpfarm.com/blog/index.php/dwarf-shrimp-scientific-names',
+    'ITIS — Caridina breviata: https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=1173904',
+    'Flowgrow — Caridina cf. breviata Bumblebee: https://www.flowgrow.de/db/shrimp/caridina-cf-breviata-hummel',
+    'Aqualog — Caridina sp. Bumble Bee: https://www.aqualog.de/en/lexikon/caridina-sp-bumble-bee-cf-breviata-2/'
+  ],
+  researchNotes: [
+    'The Tropical Fish & Aquariums shrimp comparison lists Bumblebee Shrimp as Caridina breviata and gives 20–24°C and pH 6.2–7.2.',
+    'ITIS recognises Caridina breviata Ng & Cai, 2000 as a valid species. This confirms the taxon exists, not that all aquarium-trade Bumblebee shrimp belong to it.',
+    'Flowgrow uses the cautious identification Caridina cf. breviata and describes a cool-water freshwater shrimp from southern China; its values are hobby guidance and the page states that detailed husbandry information is limited.',
+    'The Shrimp Farm reports that the Bumblebee trade name may be applied to C. venusta or Paracaridina zijinica and questions whether true C. breviata is commonly present in the hobby. This conflicts with the website’s confident assignment to C. breviata.',
+    'Aqualog also labels the aquarium animal Caridina sp. Bumble Bee (= cf. breviata), supporting provisional rather than definitive identification.',
+    'Keep as one trade-form research record until a specimen or reliable breeder provenance establishes the species. Do not create separate C. venusta or Paracaridina zijinica records solely from this common name.',
+    'Provisional care: cool, clean freshwater; Flowgrow reports 14–25°C, pH 5–7, GH 0–8 dGH and KH 0–3 dKH. These values should not be treated as confirmed species-wide requirements because the trade identity is unresolved.',
+    'Diet: graze biofilm and aufwuchs; supplement with small amounts of suitable shrimp foods, blanched vegetables and leaf litter. Avoid excess animal-protein feeding and overfeeding.',
+    'Breeding: Flowgrow describes a specialised freshwater development with relatively developed juveniles, but this remains trade-form guidance rather than a verified protocol for all animals sold as Bumblebee Shrimp.'
+  ],
+  profile: {
+    identification: 'Small, dark-and-light banded dwarf shrimp sold under the common name Bumblebee Shrimp. Trade specimens may not all represent the same species.',
+    origin: 'Trade-form sources associate Caridina cf. breviata with southern China; exact origin depends on the identity of the individual stock.',
+    habitat: 'If correctly identified as C. breviata, reported from cool, clean freshwater streams in southern China. Trade animals may represent other taxa.',
+    aquariumRequirements: 'A mature, clean freshwater aquarium with stable cool-to-moderate temperatures, fine plants, moss, leaf litter and abundant biofilm. Treat species-level husbandry as provisional until stock identity is confirmed.',
+    substrate: 'Fine sand or smooth gravel with moss, leaf litter and surfaces for biofilm.',
+    filtration: 'Gentle but effective filtration with good oxygenation; protect shrimplets from intakes.',
+    lighting: 'Moderate lighting with mosses and plants; maintain grazing surfaces.',
+    waterParameters: 'Provisional trade-form guidance: pH 5.0–7.2, GH 0–8 dGH and KH 0–3 dKH. Do not treat these as confirmed for every Bumblebee-labelled shrimp.',
+    temperature: 'Provisional trade-form guidance 14–25°C; Tropical Fish & Aquariums gives 20–24°C.',
+    feeding: 'Biofilm and aufwuchs grazer. Supplement sparingly with quality shrimp foods, blanched vegetables and leaf litter. Remove leftovers and avoid excessive protein-rich foods.',
+    suitableTankmates: 'Best with similarly small, peaceful freshwater invertebrates and very small non-predatory fish only after confirming stock identity and temperature needs.',
+    incompatibleSpecies: 'Avoid fish or invertebrates that prey on shrimp, including larger cichlids, bettas, goldfish, crayfish and crabs. Do not mix with other Caridina trade forms if hybridisation or lineage confusion is a concern.',
+    commonProblems: 'Trade-name misidentification; temperature mismatch; copper exposure; poor moulting in unstable water; predation and competition for biofilm.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Potentially suitable for a carefully planned freshwater shrimp aquarium, but exact identity must be confirmed before species-specific care or compatibility is published.' },
+    reproduction: {
+      breedingConditions: 'Trade sources describe freshwater reproduction, but the breeding identity and protocol are not consistent across Bumblebee-labelled stock.',
+      eggsOrYoung: 'Some sources report relatively developed juveniles rather than a marine larval phase; confirm this for identified stock before publishing a definitive schedule.',
+      parentalCare: 'No parental care beyond egg carrying by the female.'
+    },
+    southAfricaStatus: '',
+    researchStatus: 'Added as a provisional trade-form record because the common name is used for more than one taxon. Exact identity, optimal parameters and breeding details remain unresolved.'
+  },
+  researchUpdateBatch: 108,
+  reviewedOn: '2027-01-01',
+  status: 'Research candidate — not verified for stocking advice'
+}
+
 ];
 
 export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATALOGUE_RESEARCH_CANDIDATES_BASE.map<CatalogueResearchCandidate>(candidate => ({
