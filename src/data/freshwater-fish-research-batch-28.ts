@@ -1,0 +1,272 @@
+import type { FishResearchProfile } from './fish-research-profiles';
+
+/**
+ * Freshwater research batch 28 — TF&A African cichlid comparison.
+ * Species with Vulnerable, Endangered or Critically Endangered status are held out.
+ */
+export const FRESHWATER_FISH_RESEARCH_BATCH_28: Record<string, FishResearchProfile> = {
+  "maylandia-lombardoi": {
+    id: "maylandia-lombardoi",
+    status: "research-incomplete",
+    reviewedOn: "2027-01-01",
+    identification: "Kenyi Cichlid — Maylandia lombardoi (Burgess, 1976). Older trade literature uses Metriaclima lombardoi or Pseudotropheus lombardoi; retain these as synonyms. Males are yellow and females/juveniles blue, an unusual reversed colour pattern.",
+    adultSizeAndFootprint: "About 12–13 cm total length. TFA recommends at least 55 US gallons; use a long base of 120 × 45 cm for a group and rockwork territories.",
+    originAndHabitat: "Endemic to Lake Malawi, especially rocky areas around Mbenji Island and nearby reefs. Feeds by grazing algae and biofilm from rocks.",
+    waterAndStability: "Freshwater. TFA gives 24–28°C, pH 7.5–8.5 and GH 10–20 dGH. FishBase confirms alkaline, hard Lake Malawi water. Keep stable, highly oxygenated water.",
+    flowOxygenSubstrate: "Use a Malawi mbuna aquarium with abundant stable rockwork, caves and broken sightlines, open swimming space and strong filtration. Provide high oxygen and regular partial water changes.",
+    socialBehaviour: "Highly aggressive mbuna. Keep one male with at least 3–4 females in a large, structured tank; multiple males can be extremely hostile. Do not use a small community aquarium.",
+    dietAndHealth: "Primarily herbivorous grazer. Use spirulina/algae-based flakes or pellets and vegetable matter; keep animal-protein foods limited to avoid digestive problems and Malawi bloat.",
+    lifespanGrowthSourcing: "FishBase lists Least Concern. Sex and colour change with maturity; do not create separate male and female records.",
+    breeding: "Maternal mouthbrooder. The female incubates eggs and fry in her mouth for several weeks; provide refuge for released fry and do not confuse mouthbrooding with egg laying on rocks.",
+    communitySuitability: { verdict: "Conditional", reason: "Only in a large, carefully stocked Malawi mbuna aquarium with robust, similarly aggressive herbivores. Avoid peacocks, gentle haps, small fish and shrimp." },
+    southAfricaLegal: "",
+    unresolved: [
+      "Confirm local trade specimens against the reversed male/female colour pattern.",
+      "Confirm exact adult size from an additional specialist source."
+    ],
+    sources: [
+      { label: "Tropical Fish & Aquariums — African Cichlids", url: "https://tropicalfishandaquariums.com/african-cichlids/" },
+      { label: "FishBase — Maylandia lombardoi", url: "https://www.fishbase.org/summary/Maylandia-lombardoi" }
+    ]
+  },
+  "nimbochromis-livingstonii": {
+    id: "nimbochromis-livingstonii",
+    status: "research-incomplete",
+    reviewedOn: "2027-01-01",
+    identification: "Livingstoni Cichlid — Nimbochromis livingstonii (Günther, 1894). Also called Livingstone's Cichlid or Kalingono.",
+    adultSizeAndFootprint: "Can reach about 25 cm total length. TFA recommends at least 125 US gallons; use a long aquarium around 150 × 50 cm or larger for adult fish.",
+    originAndHabitat: "Endemic to Lake Malawi. Occurs in sheltered bays and vegetated or muddy margins as well as rocky habitats.",
+    waterAndStability: "Freshwater. Use Malawi lake conditions: approximately 24–28°C, pH 7.5–8.5 and GH 10–20 dGH. Maintain high oxygen, strong biological filtration and stable alkaline water.",
+    flowOxygenSubstrate: "Large, mature aquarium with open swimming room, sandy areas, rockwork and visual barriers. Powerful filtration and regular water changes are essential.",
+    socialBehaviour: "Large predatory hap, often solitary and territorial outside breeding. A male with several females requires a very large aquarium; do not crowd it with small tankmates.",
+    dietAndHealth: "Piscivore. Feed quality carnivore pellets and varied meaty foods such as prawns, fish-based foods and suitable frozen invertebrates. Do not use feeder fish as a routine diet.",
+    lifespanGrowthSourcing: "FishBase lists Least Concern. Adult fish are much larger and more predatory than juvenile shop specimens suggest.",
+    breeding: "Maternal mouthbrooder. The female incubates eggs and fry; provide space and hiding areas for released juveniles.",
+    communitySuitability: { verdict: "Conditional", reason: "Only for a very large Malawi hap aquarium with robust, similarly sized fish. It ambushes and eats smaller fish; not suitable for nano fish or shrimp." },
+    southAfricaLegal: "",
+    unresolved: [
+      "Confirm exact adult footprint with another specialist source.",
+      "Confirm captive breeding and lifespan details."
+    ],
+    sources: [
+      { label: "Tropical Fish & Aquariums — African Cichlids", url: "https://tropicalfishandaquariums.com/african-cichlids/" },
+      { label: "FishBase — Nimbochromis livingstonii", url: "https://www.fishbase.se/Fieldguide/FieldGuideSummary.php?c_code=454&genusname=Nimbochromis&speciesname=livingstonii" }
+    ]
+  },
+  "rubricatochromis-bimaculatus": {
+    id: "rubricatochromis-bimaculatus",
+    status: "research-incomplete",
+    reviewedOn: "2027-01-01",
+    identification: "Three-spot Jewel Cichlid — Rubricatochromis bimaculatus (Gill, 1862). TF&A and older aquarium literature use Hemichromis bimaculatus; the genus was revised in 2022. “Jewel Cichlid” alone is ambiguous across several species.",
+    adultSizeAndFootprint: "FishBase reports a captive maximum around 12 cm and recommends an aquarium at least 100 cm long. TFA gives 10–13 cm and 30 US gallons; use a 100–120 cm footprint for a pair.",
+    originAndHabitat: "West African coastal basins, including forest streams, canals and slow-flowing waters with mud or sand substrates and marginal vegetation.",
+    waterAndStability: "Freshwater. TFA gives 22–28°C, pH 6.0–7.5 and GH 4–15 dGH. Use stable neutral-to-slightly acidic water; this West African species is not a Malawi hard-water cichlid.",
+    flowOxygenSubstrate: "Use sand or fine gravel, driftwood, plants and robust cover with gentle-to-moderate flow. Leave open floor space for a breeding pair.",
+    socialBehaviour: "Pair-forming and aggressive, especially during breeding. Keep a compatible pair; avoid several adults in a small aquarium.",
+    dietAndHealth: "Omnivorous predator. Offer quality cichlid pellets plus live/frozen insect larvae, worms, crustaceans and some vegetable matter. Feed measured portions and remove leftovers.",
+    lifespanGrowthSourcing: "FishBase lists Least Concern. The common name Jewel Cichlid is used for multiple Hemichromis/Rubricatochromis species; verify the three-spot identity before attaching a photo.",
+    breeding: "Substrate spawner. The pair cleans a flat stone or similar surface, lays eggs and guards eggs and fry together. Parents can become very aggressive while protecting young.",
+    communitySuitability: { verdict: "Conditional", reason: "Best as a species-focused pair or with robust fish in a large aquarium. It is not a peaceful community cichlid during breeding and may kill smaller tankmates." },
+    southAfricaLegal: "",
+    unresolved: [
+      "Confirm species identity in local trade because the Jewel Cichlid common name is ambiguous.",
+      "Confirm detailed incubation and fry-first-food schedule."
+    ],
+    sources: [
+      { label: "Tropical Fish & Aquariums — African Cichlids", url: "https://tropicalfishandaquariums.com/african-cichlids/" },
+      { label: "FishBase — Rubricatochromis bimaculatus", url: "https://fishbase.org/summary/2389" }
+    ]
+  },
+  "melanochromis-auratus": {
+    id: "melanochromis-auratus",
+    status: "research-incomplete",
+    reviewedOn: "2027-01-01",
+    identification: "Auratus Cichlid — Melanochromis auratus (Boulenger, 1897). Also called Golden Mbuna. Adult male and female colours differ strongly; they are one species.",
+    adultSizeAndFootprint: "About 11 cm total length. FishBase records a 100 cm minimum aquarium; TFA recommends 55 US gallons. Use a 120 × 45 cm base for a harem and rockwork territories.",
+    originAndHabitat: "Endemic to Lake Malawi, where it inhabits rocky shorelines and grazes algae and biofilm from the rocks.",
+    waterAndStability: "Freshwater. FishBase gives pH 7.0–8.5 and GH 10–15 dGH; TFA gives 24–28°C and pH 7.5–8.5. Use 24–28°C, pH 7.5–8.5 and GH 10–15 dGH.",
+    flowOxygenSubstrate: "Malawi mbuna setup with abundant rockwork, caves, strong filtration, high oxygen and regular partial water changes.",
+    socialBehaviour: "Very aggressive. Keep one male with at least 3–4 females in a large aquarium; avoid multiple males and similarly coloured Melanochromis species.",
+    dietAndHealth: "Herbivorous grazer. Use spirulina/algae-based foods and vegetable matter; limit rich animal-protein foods to reduce Malawi bloat risk.",
+    lifespanGrowthSourcing: "FishBase lists Least Concern. Males darken with maturity while females remain yellow; do not catalogue the sexes separately.",
+    breeding: "Maternal mouthbrooder. The female carries eggs and fry; provide refuge for juveniles after release.",
+    communitySuitability: { verdict: "Conditional", reason: "Only with robust Malawi mbuna in a large, carefully planned tank. Avoid peacocks, gentle haps, small fish and shrimp." },
+    southAfricaLegal: "",
+    unresolved: [
+      "Confirm exact adult footprint for a breeding group.",
+      "No reliable TDS target established."
+    ],
+    sources: [
+      { label: "Tropical Fish & Aquariums — African Cichlids", url: "https://tropicalfishandaquariums.com/african-cichlids/" },
+      { label: "FishBase — Melanochromis auratus", url: "https://www.fishbase.org/summary/2343" }
+    ]
+  },
+  "maylandia-callainos": {
+    id: "maylandia-callainos",
+    status: "research-incomplete",
+    reviewedOn: "2027-01-01",
+    identification: "Cobalt Blue Zebra — Maylandia callainos (Stauffer & Hert, 1992). Older trade name Metriaclima callainos. Cobalt Blue, Orange Blotch and Pearl Zebra are colour/locality forms, not separate species entries.",
+    adultSizeAndFootprint: "About 8–10 cm standard length. FishBase reports about 8 cm SL; TFA recommends 55 US gallons. Use a 120 × 45 cm base for a stable mbuna group.",
+    originAndHabitat: "Endemic to Lake Malawi, originally around Nkhata Bay and rocky shore habitats.",
+    waterAndStability: "Freshwater. FishBase gives pH 7.5–8.3 and GH 5–30 dGH. TFA gives 24–28°C, pH 7.5–8.5 and GH 10–20 dGH. Use the narrower TFA aquarium range.",
+    flowOxygenSubstrate: "Rocky mbuna aquarium with many caves, strong filtration, high oxygen and open swimming space. Use stable hard alkaline water.",
+    socialBehaviour: "Territorial mbuna. Keep one male with at least 3 females; provide multiple caves and broken sightlines. Avoid mixing with similar Maylandia species that may hybridise.",
+    dietAndHealth: "Algae and biofilm grazer. Feed spirulina/algae-based foods and vegetable matter; keep high-protein animal foods limited.",
+    lifespanGrowthSourcing: "FishBase lists Least Concern. The colour forms are variable; do not create separate catalogue entries for Cobalt, OB or Pearl forms.",
+    breeding: "Maternal mouthbrooder. Females carry eggs and fry; provide rock crevices and refuge for juveniles.",
+    communitySuitability: { verdict: "Conditional", reason: "Suitable only in a large Malawi mbuna setup with compatible robust species. Avoid peacocks, gentle haps and similar-looking species that may hybridise." },
+    southAfricaLegal: "",
+    unresolved: [
+      "Confirm adult size for local captive-bred forms.",
+      "Keep locality/colour-line information where known."
+    ],
+    sources: [
+      { label: "Tropical Fish & Aquariums — African Cichlids", url: "https://tropicalfishandaquariums.com/african-cichlids/" },
+      { label: "FishBase — Maylandia callainos", url: "https://fishbase.org/FieldGuide/FieldGuideSummary.php?GenusName=Maylandia&SpeciesName=callainos&print=&sps=" }
+    ]
+  },
+  "maylandia-estherae": {
+    id: "maylandia-estherae",
+    status: "research-incomplete",
+    reviewedOn: "2027-01-01",
+    identification: "Red Zebra Cichlid — Maylandia estherae (Konings, 1995). Older literature uses Metriaclima estherae or Pseudotropheus estherae. Blue male, orange/red female and Orange Blotch forms remain one species.",
+    adultSizeAndFootprint: "About 8–10 cm standard length. FishBase reports males up to about 7.9 cm SL and females smaller; TFA recommends 55 US gallons. Use a 120 × 45 cm base for a group.",
+    originAndHabitat: "Endemic to the eastern rocky coast of Lake Malawi, Mozambique.",
+    waterAndStability: "Freshwater. TFA gives 24–28°C, pH 7.5–8.5 and GH 10–20 dGH. FishBase confirms hard alkaline Lake Malawi conditions.",
+    flowOxygenSubstrate: "Rocky mbuna setup with abundant caves, strong filtration, high oxygen and stable alkaline water.",
+    socialBehaviour: "Territorial but generally less aggressive than Auratus or Kenyi. Keep one male with 3–4 females; do not mix with similar Maylandia species or colour forms intended for breeding.",
+    dietAndHealth: "Primarily herbivorous grazer. Use spirulina/algae-based foods and vegetable matter; limit rich animal protein to reduce Malawi bloat risk.",
+    lifespanGrowthSourcing: "FishBase lists Least Concern. Males and females can look very different; do not create separate sex entries.",
+    breeding: "Maternal mouthbrooder. The female carries eggs and fry; provide rock crevices and hiding places for released juveniles.",
+    communitySuitability: { verdict: "Conditional", reason: "Suitable with robust Malawi mbuna in a large, carefully planned aquarium. Avoid peacocks, gentle haps and similar species that may hybridise." },
+    southAfricaLegal: "",
+    unresolved: [
+      "Confirm adult size and colour-form identification for local stock.",
+      "No reliable TDS target established."
+    ],
+    sources: [
+      { label: "Tropical Fish & Aquariums — African Cichlids", url: "https://tropicalfishandaquariums.com/african-cichlids/" },
+      { label: "FishBase — Maylandia estherae", url: "https://fishbase.se/Fieldguide/FieldGuideSummary.php?c_code=508&genusname=Maylandia&speciesname=estherae" }
+    ]
+  },
+  "chindongo-socolofi": {
+    id: "chindongo-socolofi",
+    status: "research-incomplete",
+    reviewedOn: "2027-01-01",
+    identification: "Pindani Cichlid — Chindongo socolofi (Johnson, 1974). Older trade name Pseudotropheus socolofi. Albino forms are colour variants, not separate species.",
+    adultSizeAndFootprint: "About 6.7 cm standard length; larger total lengths are reported in aquarium sources. TFA recommends 55 US gallons. Use a 120 × 45 cm base for a group.",
+    originAndHabitat: "Lake Malawi, Mozambique, especially shallow sandy areas near rocky territories.",
+    waterAndStability: "Freshwater. TFA gives 24–28°C, pH 7.5–8.5 and GH 10–20 dGH. FishBase confirms a shallow Lake Malawi habitat.",
+    flowOxygenSubstrate: "Use sand with rock piles and caves, strong filtration and high oxygen. Keep the water hard, alkaline and stable.",
+    socialBehaviour: "Moderately territorial mbuna. Keep one male with 3–4 females and provide several caves. It is less aggressive than some mbuna but still defends a territory.",
+    dietAndHealth: "Grazes algae and biofilm. Feed spirulina/algae-based foods and vegetable matter; avoid a meat-heavy diet.",
+    lifespanGrowthSourcing: "FishBase lists Least Concern. Pindani and Albino Pindani are forms of the same species.",
+    breeding: "Maternal mouthbrooder. Females incubate eggs and fry; provide refuge for released juveniles.",
+    communitySuitability: { verdict: "Conditional", reason: "Suitable with compatible Malawi mbuna in a large rocky aquarium. Avoid peacocks, gentle haps, small fish and shrimp." },
+    southAfricaLegal: "",
+    unresolved: [
+      "Confirm adult total length from another specialist source.",
+      "Keep albino and normal forms as one species entry."
+    ],
+    sources: [
+      { label: "Tropical Fish & Aquariums — African Cichlids", url: "https://tropicalfishandaquariums.com/african-cichlids/" },
+      { label: "FishBase — Chindongo socolofi", url: "https://www.fishbase.net.br/FieldGuide/FieldGuideSummary.php?GenusName=Chindongo&SpeciesName=socolofi&print=&sps=" }
+    ]
+  },
+  "protomelas-taeniolatus": {
+    id: "protomelas-taeniolatus",
+    status: "research-incomplete",
+    reviewedOn: "2027-01-01",
+    identification: "Red Empress Cichlid — Protomelas taeniolatus (Trewavas, 1935). Colour forms such as Super Red remain within the species; do not create separate entries.",
+    adultSizeAndFootprint: "TFA gives 13–15 cm total length and recommends 75 US gallons. FishBase records a smaller maximum in one dataset; plan for a long 120 × 45 cm aquarium to accommodate adult size and activity.",
+    originAndHabitat: "Endemic to Lake Malawi, widely distributed over shallow rocky and sediment-free habitats.",
+    waterAndStability: "Freshwater. TFA gives 24–28°C, pH 7.5–8.5 and GH 10–20 dGH. Maintain stable hard alkaline water and high oxygen.",
+    flowOxygenSubstrate: "Large Malawi hap aquarium with open swimming space, rockwork and sand. Use strong filtration and regular partial water changes.",
+    socialBehaviour: "Moderately territorial hap. Keep one male with several females in a large aquarium; avoid multiple males and small timid tankmates.",
+    dietAndHealth: "Omnivorous grazer. Natural diet includes aufwuchs, algae and small invertebrates. Use quality cichlid pellets with vegetable matter and varied frozen/live foods; avoid a meat-only diet.",
+    lifespanGrowthSourcing: "FishBase lists Least Concern. Adult males develop stronger colour with maturity; juvenile appearance is not a reliable sex indicator.",
+    breeding: "Maternal mouthbrooder. The female incubates eggs and fry; provide cover and calm areas for released juveniles.",
+    communitySuitability: { verdict: "Conditional", reason: "Suitable with similarly sized Malawi haps and compatible peacocks in a large aquarium. Avoid small fish, shrimp and aggressive mbuna." },
+    southAfricaLegal: "",
+    unresolved: [
+      "Resolve the TFA vs FishBase adult-size difference with additional specialist measurements.",
+      "Confirm exact group ratio for captive-bred adults."
+    ],
+    sources: [
+      { label: "Tropical Fish & Aquariums — African Cichlids", url: "https://tropicalfishandaquariums.com/african-cichlids/" },
+      { label: "FishBase — Protomelas taeniolatus", url: "https://www.fishbase.se/summary/2123" }
+    ]
+  },
+  "cynotilapia-afra": {
+    id: "cynotilapia-afra",
+    status: "research-incomplete",
+    reviewedOn: "2027-01-01",
+    identification: "Afra Cichlid — Cynotilapia afra (Günther, 1894). Also called Dogtooth Cichlid. Locality colour forms differ; retain locality labels and do not mix forms intended for breeding.",
+    adultSizeAndFootprint: "FishBase reports up to about 10.1 cm standard length. TFA recommends 55 US gallons; use a 120 × 45 cm base for a group and multiple rock territories.",
+    originAndHabitat: "Lake Malawi, especially rocky upper zones in central and northern parts of the lake.",
+    waterAndStability: "Freshwater. FishBase gives pH 8.0–8.5 and GH around 15 dGH. TFA gives 24–28°C and pH 7.5–8.5. Keep hard, alkaline, oxygen-rich water.",
+    flowOxygenSubstrate: "Rocky mbuna aquarium with strong water movement, high oxygen, stable rock piles and many crevices. Avoid sharp unstable rockwork.",
+    socialBehaviour: "Territorial males defend rock patches; keep one male with several females in a large tank. Different locality forms may interbreed, so keep lines separate.",
+    dietAndHealth: "Feeds on biofilm and algae as well as plankton. Use spirulina/algae-based foods with occasional small protein-rich foods; avoid a high-meat diet.",
+    lifespanGrowthSourcing: "FishBase lists Least Concern. Males may be highly territorial; local forms vary in colour and pattern.",
+    breeding: "Maternal mouthbrooder. The female carries eggs and fry; provide rock crevices and cover for juveniles.",
+    communitySuitability: { verdict: "Conditional", reason: "Suitable with robust Malawi mbuna in a large rocky aquarium. Avoid similar Cynotilapia locality forms, peacocks and gentle haps." },
+    southAfricaLegal: "",
+    unresolved: [
+      "Confirm local trade locality forms and keep identity labels where known.",
+      "Confirm detailed fry-release timing."
+    ],
+    sources: [
+      { label: "Tropical Fish & Aquariums — Afra Cichlid", url: "https://tropicalfishandaquariums.com/african-cichlids/afra-cichlid/" },
+      { label: "FishBase — Cynotilapia afra", url: "https://www.fishbase.org/summary/2323" }
+    ]
+  },
+  "pseudotropheus-johannii": {
+    id: "pseudotropheus-johannii",
+    status: "research-incomplete",
+    reviewedOn: "2027-01-01",
+    identification: "Johanni Cichlid — Pseudotropheus johannii Eccles, 1973. Older trade literature uses Melanochromis johannii. Males are blue; females and juveniles are yellow-orange.",
+    adultSizeAndFootprint: "Up to about 10 cm total length. TFA recommends 55 US gallons; use a 120 × 45 cm base for a group.",
+    originAndHabitat: "Endemic to Lake Malawi, especially rocky shoreline habitat around Masinje Rocks and Cape Ngombo.",
+    waterAndStability: "Freshwater. FishBase gives pH 8.0 and GH 9–19 dGH. TFA gives 24–28°C, pH 7.5–8.5 and GH 10–20 dGH. Keep stable hard alkaline water.",
+    flowOxygenSubstrate: "Rocky mbuna setup with caves, high oxygen and strong filtration. Provide broken sightlines and multiple retreat areas.",
+    socialBehaviour: "Territorial mbuna. Keep one male with 3–4 females; males can be aggressive toward similar-looking blue species. Do not mix with Maingano or other close lookalikes.",
+    dietAndHealth: "Omnivorous, taking both plant and animal matter. Use a quality algae-based staple with some small invertebrate foods; avoid a meat-heavy diet.",
+    lifespanGrowthSourcing: "FishBase lists Least Concern. Female yellow-orange and male blue colour patterns are sexual dimorphism, not separate species.",
+    breeding: "Maternal mouthbrooder. The female carries eggs and fry; provide caves and cover for juveniles.",
+    communitySuitability: { verdict: "Conditional", reason: "Suitable with compatible Malawi mbuna in a large rocky tank. Avoid other similar Melanochromis/Pseudotropheus species, peacocks and small fish." },
+    southAfricaLegal: "",
+    unresolved: [
+      "Confirm local identity because the older Melanochromis name remains common in trade.",
+      "Confirm exact adult footprint and group ratio."
+    ],
+    sources: [
+      { label: "Tropical Fish & Aquariums — African Cichlids", url: "https://tropicalfishandaquariums.com/african-cichlids/" },
+      { label: "FishBase — Pseudotropheus johannii", url: "https://www.fishbase.se/Fieldguide/FieldGuideSummary.php?c_code=454&genusname=Pseudotropheus&speciesname=johannii" }
+    ]
+  },
+  "maylandia-zebra": {
+    id: "maylandia-zebra",
+    status: "research-incomplete",
+    reviewedOn: "2027-01-01",
+    identification: "Blue Zebra Cichlid — Maylandia zebra (Boulenger, 1899). Older aquarium references use Metriaclima zebra or Pseudotropheus zebra. Keep separate from Cobalt Blue Zebra (*M. callainos*) and Red Zebra (*M. estherae*).",
+    adultSizeAndFootprint: "FishBase reports up to about 11.3 cm standard length. TFA recommends 55 US gallons; use a 120 × 45 cm base for a group.",
+    originAndHabitat: "Endemic to Lake Malawi, including rocky areas around Likoma and Chizumulu Islands.",
+    waterAndStability: "Freshwater. FishBase gives pH around 8.0 and GH 9–19 dGH, with natural temperatures about 22–28°C. TFA gives 24–28°C and pH 7.5–8.5. Use stable hard alkaline water.",
+    flowOxygenSubstrate: "Rocky mbuna aquarium with stable caves, strong filtration, high oxygen and multiple territories. Provide open swimming space and regular water changes.",
+    socialBehaviour: "Territorial mbuna. Keep one male with several females in a large tank. Similar blue-barred Maylandia species can be difficult to distinguish and may hybridise; avoid mixing them.",
+    dietAndHealth: "Grazes algae and biofilm, with some plankton. Use spirulina/algae-based foods and vegetable matter; keep animal protein limited.",
+    lifespanGrowthSourcing: "FishBase lists Least Concern. Colour varies with sex, age and locality; use the scientific name to distinguish it from Cobalt Blue Zebra and Red Zebra.",
+    breeding: "Maternal mouthbrooder. Females incubate eggs and fry; provide rock crevices and cover for juveniles.",
+    communitySuitability: { verdict: "Conditional", reason: "Suitable only with compatible Malawi mbuna in a large rocky aquarium. Avoid similar Maylandia species, peacocks and gentle haps." },
+    southAfricaLegal: "",
+    unresolved: [
+      "Confirm local trade identity; Blue Zebra and Cobalt Blue Zebra are often confused.",
+      "Confirm locality line where available."
+    ],
+    sources: [
+      { label: "Tropical Fish & Aquariums — African Cichlids", url: "https://tropicalfishandaquariums.com/african-cichlids/" },
+      { label: "FishBase — Maylandia zebra", url: "https://www.fishbase.org/summary/SpeciesSummary.php?id=8345&lang=English" }
+    ]
+  }
+};
