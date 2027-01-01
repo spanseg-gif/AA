@@ -4175,7 +4175,7 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATAL
     subcategory: 'Ramshorn snails',
     waterTypes: ['Freshwater'],
     summary: 'A small, air-breathing freshwater snail with a flat, coiled shell. It grazes algae, biofilm and detritus in aquariums.',
-    caution: 'Research-only candidate, not a stocking approval. South African shops list this species by name. Adults are usually around 2–3 cm; one South African listing gives 1–2 cm sale size. Aquarium guidance commonly falls around 20–28°C and pH 6.5–8.0, but these are broad retailer ranges, not a verified multi-source optimum. It eats soft algae, biofilm, leftover food and decaying plant matter; excess feeding can drive population growth. It lays egg masses and does not reproduce by self-fertilisation, so do not claim that a single snail will establish a breeding population. It is an introduced North American species recorded in South Africa through the aquarium trade; research reports it as established but not invasive in the country. Prevent escape and never release aquarium snails, eggs, plants or water into natural waters. South African home keeping remains NOT YET CHECKED across all provinces.',
+    caution: 'Research-only candidate, not a stocking approval. South African shops list this species by name. Adults are usually around 2–3 cm; one South African listing gives 1–2 cm sale size. Aquarium guidance commonly falls around 20–28°C and pH 6.5–8.0, but these are broad retailer ranges, not a verified multi-source optimum. It eats soft algae, biofilm, leftover food and decaying plant matter; excess feeding can drive population growth. It lays egg masses. Although cross-fertilisation is the usual reproductive route, self-fertilisation has been observed and can produce viable offspring in some strains; success varies, so do not assume a lone snail cannot reproduce. It is an introduced North American species recorded in South Africa through the aquarium trade. Prevent escape and never release aquarium snails, eggs, plants or water into natural waters.',
     sourceUrl: 'https://nathab.co.za/product/ramshorn-snail/',
     batch: 99,
     references: [
@@ -4185,15 +4185,13 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATAL
       'https://onlinelibrary.wiley.com/doi/10.1111/aje.70146',
       'https://nathab.co.za/product/ramshorn-snail/',
       'https://valleyaquariums.co.za/product/ramshorn-snail/',
-      'https://www.dffe.gov.za/sites/default/files/legislations/nemba_invasivespecieslist_g43726gon1003.pdf#page=43',
       'https://www.iucngisd.org/gisd/pdf.php?sc=1920#page=1'
     ],
     researchNotes: [
       'NCBI Taxonomy lists Planorbella duryi as the current species name and Helisoma duryi as a homotypic synonym. The Water Research Commission Freshwater Invertebrate Guide 6 treats Helisoma duryi as an alien species introduced into southern Africa via the aquarium industry; the former name is therefore retained as a searchable alias.',
       'Nathab identifies its Ramshorn Snail as Planorbella duryi and showed stock during this review. Valley Aquariums separately lists Ramshorn Snails but only identifies them as freshwater Planorbidae, so that second listing supports the general trade presence, not species identity.',
-      'The Water Research Commission describes Helisoma duryi as rare in natural wetland systems despite being common in aquaria and ornamental ponds. It suggests inability to reproduce by self-fertilisation may limit establishment; do not claim that a lone snail can breed by itself.',
+      'The Water Research Commission describes Helisoma duryi as rare in natural wetland systems despite being common in aquaria and ornamental ponds. A 1988 experimental study found self-fertilisation in isolated Helisoma duryi, with viable egg production varying markedly between strains and individuals. Therefore, do not state that a single snail is incapable of reproducing; the likelihood and success are variable.',
       'A 2015 South African study of introduced freshwater snails classifies Helisoma duryi as established but not invasive in South Africa. A 2025 KwaZulu-Natal natural-history collections study also identifies Planorbella duryi as non-invasive in its KZN records. These findings do not remove the need to prevent escape or release.',
-      'The 2020 NEMBA List 9 of invasive freshwater invertebrates was checked by current name and synonym; Planorbella duryi and Helisoma duryi are not listed. Absence from List 9 is not blanket permission to import, keep, sell or move the species.',
       'The IUCN Global Invasive Species Database records alien-range information for Planorbella duryi in southern Africa, while its entry does not provide a detailed risk assessment. This is treated as an additional alien-range signal, not proof that the species is invasive in South Africa.'
     ],
     reviewedOn: '2026-12-31',
