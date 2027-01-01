@@ -1,6 +1,6 @@
 import type { FishResearchProfile } from './fish-research-profiles';
 
-type Draft = Omit<FishResearchProfile, 'status' | 'appliedResearchNotes'>;
+type Draft = Omit<FishResearchProfile, 'appliedResearchNotes'>;
 
 const feed = (
   adult: string, juvenile: string, fry: string, breeding: string,
