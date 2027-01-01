@@ -145,8 +145,8 @@ A record with a URL is not automatically visually verified, identity-confirmed o
 - [ ] **Brook Pleco** — `pleco-l238` — Delturus sp.
 - [ ] **Brown Dot Peckoltia** — `pleco-l006` — Peckoltia oligospila
 - [ ] **Bruno Pleco** — `pleco-l077` — Hypostomus sp.
-- [ ] **Butterfly Pleco (L052)** — `pleco-l052` — Dekeyseria sp.
-- [ ] **Butterfly Pleco (L168)** — `pleco-l168` — Dekeyseria brachyura
+- [ ] **Atabapo Butterfly Pleco (L052)** — `pleco-l052` — Dekeyseria picta
+- [ ] **Rio Negro Butterfly Pleco (L168)** — `pleco-l168` — Dekeyseria picta
 - [ ] **Cacao Bristlenose (L045)** — `pleco-l045` — Ancistrus sp.
 - [ ] **Caenosa Peckoltia** — `pleco-lda20` — Peckoltia caenosa
 - [ ] **Candy Stripe Peckoltia** — `pleco-l015` — Peckoltia vittata
@@ -368,8 +368,8 @@ A record with a URL is not automatically visually verified, identity-confirmed o
 - [ ] **Nhamundá Peckoltia (L477)** — `pleco-l477` — Peckoltia sp.
 - [ ] **Nhamundá Peckoltia (L478)** — `pleco-l478` — Peckoltia sp.
 - [ ] **Night Sky Pleco** — `pleco-l353` — Spectracanthicus sp.
-- [ ] **Non-spot Pleco (L197)** — `pleco-l197` — Spectracanthicus cf. immaculatus
-- [ ] **Non-spot Pleco (L269)** — `pleco-l269` — Spectracanthicus immaculatus
+- [ ] **Portel Pineapple Pleco (L197)** — `pleco-l197` — Spectracanthicus cf. immaculatus
+- [ ] **Tapajós Pineapple Pleco (L269)** — `pleco-l269` — Spectracanthicus immaculatus
 - [ ] **Northeastern Parancistrus** — `pleco-lda46` — Parancistrus sp.
 - [ ] **Nudiceps Bristlenose** — `pleco-l304` — Ancistrus nudiceps
 - [ ] **Oligancistrus Pleco** — `pleco-l086` — Oligancistrus sp.
@@ -431,7 +431,7 @@ A record with a URL is not automatically visually verified, identity-confirmed o
 - [ ] **Tocantins Cactus Pleco (L079)** — `pleco-l079` — Pseudacanthicus sp.
 - [ ] **Tocantins Cactus Pleco (L179)** — `pleco-l179` — Pseudacanthicus sp.
 - [ ] **Black Scarlet Cactus Pleco (L186)** — `pleco-l186` — Pseudacanthicus sp.
-- [ ] **Pterygoplichthys Pleco (L154)** — `pleco-l154` — Pterygoplichthys sp.
+- [ ] **Orinoco Sailfin Pleco (L154)** — `pleco-l154` — Pterygoplichthys multiradiatus
 - [ ] **Pucallpa Cochliodon (L227)** — `pleco-l227` — Cochliodon sp.
 - [ ] **Purus Bristlenose (LDA93)** — `pleco-lda93` — Ancistrus sp.
 - [ ] **Putumayo Ancistrus** — `pleco-l237` — Ancistrus sp.
