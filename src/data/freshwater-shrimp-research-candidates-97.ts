@@ -20,6 +20,7 @@ export const FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_97: CatalogueResearchCandidat
       'https://www.wrc.org.za/wp-content/uploads/mdocs/TT-141-01.pdf',
       'https://www.ajol.info/index.php/az/article/view/153349',
       'https://freshwaterbiodiversity.org.bd/species/caridina-nilotica_prawn/',
+      'https://www.nhm.ac.uk/our-science/research/projects/shrimp-taxonomy.html',
     ],
     researchNotes: [
       'The Southern African Freshwater Invertebrate Guide records the species from rivers and standing waters in Mozambique and eastern/northern South Africa, extending south to the Gamtoos River and west to the lower Orange River.',
@@ -27,6 +28,7 @@ export const FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_97: CatalogueResearchCandidat
       'Feeds principally on periphyton scraped from aquatic plants and plant detritus, but also scavenges animal remains.',
       'Females carry eggs beneath the abdomen. The regional guide reports hatching to juvenile shrimps, with egg-development time varying with temperature; larval/juvenile stages differ among populations.',
       'A slight-salinity upper-estuary record is not enough to assign the species to the Brackish category for aquarium placement.',
+      'The Natural History Museum notes that African Caridina taxonomy is confused, with high intraspecific variation and several historical species assignments needing revision. Keep regional specimen identification provisional where no diagnostic characters or expert determination are available.'
       'Species-specific aquarium care, reliable local captive breeding and South African ornamental-trade availability remain unverified.'
     ]
   },
@@ -42,19 +44,21 @@ export const FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_97: CatalogueResearchCandidat
     reviewedOn: '2026-12-31',
     status: 'Research candidate — not verified for stocking advice',
     summary: 'A widely distributed Indo-West Pacific freshwater shrimp recorded from mainland South Africa and other western Indian Ocean and Pacific regions.',
-    caution: 'Research candidate only. Coastal and estuarine records mean the complete life-cycle salinity requirement needs species- and population-specific confirmation. No reliable South African aquarium-trade evidence, captive breeding protocol or multi-source aquarium-care standard was established. Do not invent a brackish life-stage requirement or aquarium parameter range. ',
+    caution: 'Research candidate only. Adults occur in freshwater rivers and coastal streams, including estuarine reaches; published work describes planktonic larvae and salinity tolerance, but the exact larval salinity requirement and complete captive life cycle are not established for South African populations. Keep Freshwater as the adult habitat category and do not infer a Brackish category from estuary records alone. No reliable South African aquarium-trade evidence or multi-source aquarium-care standard was established.',
     sourceUrl: 'https://www.vliz.be/imisdocs/publications/ocrd/424179.pdf#page=17',
     references: [
       'https://www.gbif.org/taxon/8VKGK',
       'https://www.vliz.be/imisdocs/publications/ocrd/424179.pdf#page=17',
       'https://academic.oup.com/zoolinnean/article-abstract/186/1/200/5045534',
+      'https://www.nature.com/articles/s41598-017-08494-w',
       'https://www.wrc.org.za/wp-content/uploads/mdocs/TT-141-01.pdf',
     ],
     researchNotes: [
       'GBIF/Checklist Bank accepts Caridina typus H. Milne Edwards, 1837 and records synonyms including C. exilirostris, C. siamensis and C. spencebatei.',
       'Recent taxonomic treatment records a wide Indo-West Pacific distribution including mainland South Africa, Madagascar, Seychelles, Japan, Malaysia, the Philippines and western Pacific islands.',
       'Recent records include estuaries and lowland coastal rivers; the Southern African regional guide also records it from east-coast rivers as far south as the Keiskamma River.',
-      'A 2018 phylogeographic study found C. typus genetically more homogeneous across its South African distribution than C. africana; this does not eliminate the need to verify individual specimen identity.',
+      'A 2017 phylogeographic study recovered three deeply divergent lineages within the current broad C. typus morphospecies and suggested cryptic allopatric species may be present. Do not assume all geographically separated populations are identical or assign an aquarium specimen from appearance alone.',
+      'The 2026 southern Thailand taxonomic review still records C. typus from mainland South Africa and describes it from estuaries and lowland coastal rivers. Its regional habitat description supports freshwater adult placement but does not establish a full aquarium breeding protocol.'
       'The reviewed sources do not establish a complete aquarium life-cycle protocol, exact salinity needs for larvae, local captive-bred availability or practical husbandry.'
     ]
   },
