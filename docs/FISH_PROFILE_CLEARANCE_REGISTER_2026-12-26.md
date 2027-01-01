@@ -656,18 +656,18 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Uberis betta** — *Betta uberis* · Bettas · Freshwater · `betta-uberis`
 - **Yellowfin chalceus** — *Chalceus erythrurus* · Other freshwater fish · Freshwater · `chalceus-erythrurus`
 - **Yellowtail tetra** — *Alestopetersius caudalis* · Tetras · Freshwater · `alestopetersius-caudalis`
-- **Abacaxis Bristlenose** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l481`
+- **Abacaxis Bristlenose (L481)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l481`
 - **Adonis pleco** — *Acanthicus adonis* · Plecos & suckermouth catfish · Freshwater · `acanthicus-adonis`
-- **Amapari Rubbernose Pleco** — *Chaetostoma sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda91`
-- **Amaya Bristlenose** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l524`
-- **Anapu Cactus Pleco** — *Pseudacanthicus cf. spinosus* · Plecos & suckermouth catfish · Freshwater · `pleco-l375`
-- **Anapu Oligancistrus** — *Oligancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l373`
-- **Anapu Panaqolus** — *Panaqolus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l403`
-- **Anapu Tiger Pleco** — *Panaqolus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l374`
+- **Amapari Rubbernose Pleco (LDA91)** — *Chaetostoma sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda91`
+- **Amaya Bristlenose (L524)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l524`
+- **Anapu Cactus Pleco (L375)** — *Pseudacanthicus cf. spinosus* · Plecos & suckermouth catfish · Freshwater · `pleco-l375`
+- **Anapu Oligancistrus (L373)** — *Oligancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l373`
+- **Anapu Panaqolus (L403)** — *Panaqolus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l403`
+- **Anapu Tiger Pleco (L374)** — *Panaqolus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l374`
 - **Lujan's Peckoltia (L127 / L207)** — *Peckoltia lujani* · Plecos & suckermouth catfish · Freshwater · `pleco-l127`
 - **Orange-fin False Shield Pleco (L208)** — *Ancistomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l208`
 - **Rondônia False Shield Pleco (L210)** — *Ancistomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l210`
-- **Ancistrus Aguaboensis** — *Ancistrus aguaboensis* · Plecos & suckermouth catfish · Freshwater · `pleco-l032`
+- **Ancistrus Aguaboensis (L032)** — *Ancistrus aguaboensis* · Plecos & suckermouth catfish · Freshwater · `pleco-l032`
 - **Mana Bristlenose (L043)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l043`
 - **Cacao Bristlenose (L045)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l045`
 - **Amapá Grande Whiptail** — *Loricaria sp.* · Whiptails & twig catfish · Freshwater · `pleco-l062`
@@ -683,507 +683,507 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Altamira Ancistrus (L159)** — *Ancistrus luzia* · Plecos & suckermouth catfish · Freshwater · `pleco-l159`
 - **Flat white-spot Bristlenose (L180)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l180`
 - **Tapajós Ancistrus (L213 / L370)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l213`
-- **Aripuaña White-spot Bristlenose** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l292`
-- **Aripuanã Bristlenose** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l293`
-- **Jari Spotted Bristlenose** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l325`
-- **Brilliant Dwarf Bristlenose** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l327`
-- **Marajó Bristlenose** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l357`
+- **Aripuaña White-spot Bristlenose (L292)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l292`
+- **Aripuanã Bristlenose (L293)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l293`
+- **Jari Spotted Bristlenose (L325)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l325`
+- **Brilliant Dwarf Bristlenose (L327)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l327`
+- **Marajó Bristlenose (L357)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l357`
 - **Angelicus Pleco (L004 / L005)** — *Hypancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l004`
 - **Demini Angelicus Pleco (L136 group)** — *Hypancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l136`
-- **Apure Tiger Pleco** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l278`
-- **Aranio Lasiancistrus** — *Lasiancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda49`
+- **Apure Tiger Pleco (L278)** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l278`
+- **Aranio Lasiancistrus (LDA49)** — *Lasiancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda49`
 - **Araza Bristlenose (L510)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l510`
-- **Araza Large-mouth Bristlenose** — *Ancistrus cf. megalostomus* · Plecos & suckermouth catfish · Freshwater · `pleco-l509`
-- **Argentine Hemiancistrus** — *Hemiancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l522`
-- **Aripuanã Hypostomus** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l308`
-- **Aripuanã Royal Panaque** — *Panaque cf. armbrusteri* · Plecos & suckermouth catfish · Freshwater · `pleco-l488`
-- **Atabapo Debilittera Hypancistrus** — *Hypancistrus cf. debilittera* · Plecos & suckermouth catfish · Freshwater · `pleco-l454`
-- **Atabapo Vampire Pleco** — *Leporacanthicus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l473`
-- **Bahia Hypostomus** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l311`
-- **Bahian Pareiorhaphis** — *Pareiorhaphis bahianus* · Plecos & suckermouth catfish · Freshwater · `pleco-lda17`
-- **Banded Pancake Pleco** — *Pseudolithoxus kelsorum* · Plecos & suckermouth catfish · Freshwater · `pleco-l189`
-- **Baryancistrus Hadrostomus** — *Baryancistrus hadrostomus* · Plecos & suckermouth catfish · Freshwater · `pleco-l219`
-- **Baryancistrus Niveatus Pleco** — *Baryancistrus niveatus* · Plecos & suckermouth catfish · Freshwater · `pleco-l026`
-- **Xingu Baryancistrus** — *Baryancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l019`
-- **Araguari Baryancistrus** — *Baryancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l057`
-- **Nova Marabá Baryancistrus** — *Baryancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l084`
-- **Belém Cactus Pleco** — *Pseudacanthicus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda85`
-- **Belém Hypostomus** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda83`
-- **Big White-spot Bulldog Pleco** — *Dolichancistrus setosus* · Plecos & suckermouth catfish · Freshwater · `pleco-l225`
+- **Araza Large-mouth Bristlenose (L509)** — *Ancistrus cf. megalostomus* · Plecos & suckermouth catfish · Freshwater · `pleco-l509`
+- **Argentine Hemiancistrus (L522)** — *Hemiancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l522`
+- **Aripuanã Hypostomus (L308)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l308`
+- **Aripuanã Royal Panaque (L488)** — *Panaque cf. armbrusteri* · Plecos & suckermouth catfish · Freshwater · `pleco-l488`
+- **Atabapo Debilittera Hypancistrus (L454)** — *Hypancistrus cf. debilittera* · Plecos & suckermouth catfish · Freshwater · `pleco-l454`
+- **Atabapo Vampire Pleco (L473)** — *Leporacanthicus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l473`
+- **Bahia Hypostomus (L311)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l311`
+- **Bahian Pareiorhaphis (LDA17)** — *Pareiorhaphis bahianus* · Plecos & suckermouth catfish · Freshwater · `pleco-lda17`
+- **Banded Pancake Pleco (L189)** — *Pseudolithoxus kelsorum* · Plecos & suckermouth catfish · Freshwater · `pleco-l189`
+- **Baryancistrus Hadrostomus (L219)** — *Baryancistrus hadrostomus* · Plecos & suckermouth catfish · Freshwater · `pleco-l219`
+- **Baryancistrus Niveatus Pleco (L026)** — *Baryancistrus niveatus* · Plecos & suckermouth catfish · Freshwater · `pleco-l026`
+- **Xingu Baryancistrus (L019)** — *Baryancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l019`
+- **Araguari Baryancistrus (L057)** — *Baryancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l057`
+- **Nova Marabá Baryancistrus (L084)** — *Baryancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l084`
+- **Belém Cactus Pleco (LDA85)** — *Pseudacanthicus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda85`
+- **Belém Hypostomus (LDA83)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda83`
+- **Big White-spot Bulldog Pleco (L225)** — *Dolichancistrus setosus* · Plecos & suckermouth catfish · Freshwater · `pleco-l225`
 - **Big White-spot Pleco (L142)** — *Baryancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l142`
-- **Big-spot Peckoltia** — *Ancistomus cf. feldbergae* · Plecos & suckermouth catfish · Freshwater · `pleco-l163`
-- **Black Cactus Pleco** — *Pseudacanthicus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l320`
-- **Black Wing Pleco** — *Guyanancistrus niger* · Plecos & suckermouth catfish · Freshwater · `pleco-l039`
-- **Black-eyed Yellow Bristlenose** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l144`
-- **Black-spotted Hypostomus** — *Hypostomus nigromaculatus* · Plecos & suckermouth catfish · Freshwater · `pleco-lda12`
-- **Bolivian Frog-headed Bristlenose** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l514`
-- **Blizzard Cactus Pleco** — *Pseudacanthicus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l065`
+- **Big-spot Peckoltia (L163)** — *Ancistomus cf. feldbergae* · Plecos & suckermouth catfish · Freshwater · `pleco-l163`
+- **Black Cactus Pleco (L320)** — *Pseudacanthicus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l320`
+- **Black Wing Pleco (L039)** — *Guyanancistrus niger* · Plecos & suckermouth catfish · Freshwater · `pleco-l039`
+- **Black-eyed Yellow Bristlenose (L144)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l144`
+- **Black-spotted Hypostomus (LDA12)** — *Hypostomus nigromaculatus* · Plecos & suckermouth catfish · Freshwater · `pleco-lda12`
+- **Bolivian Frog-headed Bristlenose (L514)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l514`
+- **Blizzard Cactus Pleco (L065)** — *Pseudacanthicus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l065`
 - **Blonde Rubbernose Bulldog Pleco (L187b / L444)** — *Chaetostoma formosae* · Plecos & suckermouth catfish · Freshwater · `pleco-l187b`
-- **Bloodfin Bulldog Pleco** — *Chaetostoma lineopunctatum* · Plecos & suckermouth catfish · Freshwater · `pleco-l276`
-- **Blue Panaque** — *Iriancistrus beggini* · Plecos & suckermouth catfish · Freshwater · `pleco-l239`
-- **Blue Phantom Pleco** — *Hemiancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l128`
-- **Blue-eyed Red-fin Pleco** — *Hypostomus soniae* · Plecos & suckermouth catfish · Freshwater · `pleco-l137`
-- **Blue-spotted Pleco** — *Spectracanthicus punctatissimus* · Plecos & suckermouth catfish · Freshwater · `pleco-l016`
-- **Bodoquero Tiger Panaqolus** — *Panaqolus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l515`
-- **Bola Pleco** — *Peckoltichthys cf. bachi* · Plecos & suckermouth catfish · Freshwater · `pleco-l146`
-- **El Fuerte Mountain Pleco** — *Ancistrini sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l461`
-- **Las Cascadas Mountain Pleco** — *Ancistrini sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l462`
-- **Bolivian Sailfin Pleco** — *Pterygoplichthys cf. gibbiceps* · Plecos & suckermouth catfish · Freshwater · `pleco-l472`
-- **Mato Grosso Bulldog Pleco** — *Chaetostoma sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda41`
-- **Spotted Peckoltia** — *Peckoltia brevis* · Plecos & suckermouth catfish · Freshwater · `pleco-lda78`
-- **Brilliant Bristlenose** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l107`
-- **Broad-tail Cactus Pleco** — *Pseudacanthicus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l064`
-- **Brook Pleco** — *Delturus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l238`
-- **Brown Dot Peckoltia** — *Peckoltia oligospila* · Plecos & suckermouth catfish · Freshwater · `pleco-l006`
-- **Brown-finned Cactus Pleco** — *Pseudacanthicus cf. serratus* · Plecos & suckermouth catfish · Freshwater · `pleco-l063`
-- **Bruno Pleco** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l077`
+- **Bloodfin Bulldog Pleco (L276)** — *Chaetostoma lineopunctatum* · Plecos & suckermouth catfish · Freshwater · `pleco-l276`
+- **Blue Panaque (L239)** — *Iriancistrus beggini* · Plecos & suckermouth catfish · Freshwater · `pleco-l239`
+- **Blue Phantom Pleco (L128)** — *Hemiancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l128`
+- **Blue-eyed Red-fin Pleco (L137)** — *Hypostomus soniae* · Plecos & suckermouth catfish · Freshwater · `pleco-l137`
+- **Blue-spotted Pleco (L016)** — *Spectracanthicus punctatissimus* · Plecos & suckermouth catfish · Freshwater · `pleco-l016`
+- **Bodoquero Tiger Panaqolus (L515)** — *Panaqolus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l515`
+- **Bola Pleco (L146)** — *Peckoltichthys cf. bachi* · Plecos & suckermouth catfish · Freshwater · `pleco-l146`
+- **El Fuerte Mountain Pleco (L461)** — *Ancistrini sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l461`
+- **Las Cascadas Mountain Pleco (L462)** — *Ancistrini sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l462`
+- **Bolivian Sailfin Pleco (L472)** — *Pterygoplichthys cf. gibbiceps* · Plecos & suckermouth catfish · Freshwater · `pleco-l472`
+- **Mato Grosso Bulldog Pleco (LDA41)** — *Chaetostoma sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda41`
+- **Spotted Peckoltia (LDA78)** — *Peckoltia brevis* · Plecos & suckermouth catfish · Freshwater · `pleco-lda78`
+- **Brilliant Bristlenose (L107)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l107`
+- **Broad-tail Cactus Pleco (L064)** — *Pseudacanthicus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l064`
+- **Brook Pleco (L238)** — *Delturus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l238`
+- **Brown Dot Peckoltia (L006)** — *Peckoltia oligospila* · Plecos & suckermouth catfish · Freshwater · `pleco-l006`
+- **Brown-finned Cactus Pleco (L063)** — *Pseudacanthicus cf. serratus* · Plecos & suckermouth catfish · Freshwater · `pleco-l063`
+- **Bruno Pleco (L077)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l077`
 - **Atabapo Butterfly Pleco (L052)** — *Dekeyseria picta* · Plecos & suckermouth catfish · Freshwater · `pleco-l052`
 - **Rio Negro Butterfly Pleco (L168)** — *Dekeyseria picta* · Plecos & suckermouth catfish · Freshwater · `pleco-l168`
-- **Caenosa Peckoltia** — *Peckoltia caenosa* · Plecos & suckermouth catfish · Freshwater · `pleco-lda20`
-- **Candy Stripe Peckoltia** — *Peckoltia vittata* · Plecos & suckermouth catfish · Freshwater · `pleco-l015`
-- **Catalán Grande Pleco** — *Hemiancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l523`
-- **Cauca Rubbernose Pleco** — *Chaetostoma sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l409`
-- **Caura Spotted Bristlenose** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l486`
-- **Chaquimayo Mountain Bristlenose** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l504`
-- **Chipiriri Bristlenose** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l463`
-- **Chocolate Zebra Pleco** — *Hypancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l270`
-- **Cinaruco Debilittera Pleco** — *Hypancistrus cf. debilittera* · Plecos & suckermouth catfish · Freshwater · `pleco-l474`
-- **Claro Bristlenose** — *Ancistrus claro* · Plecos & suckermouth catfish · Freshwater · `pleco-lda08`
+- **Caenosa Peckoltia (LDA20)** — *Peckoltia caenosa* · Plecos & suckermouth catfish · Freshwater · `pleco-lda20`
+- **Candy Stripe Peckoltia (L015)** — *Peckoltia vittata* · Plecos & suckermouth catfish · Freshwater · `pleco-l015`
+- **Catalán Grande Pleco (L523)** — *Hemiancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l523`
+- **Cauca Rubbernose Pleco (L409)** — *Chaetostoma sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l409`
+- **Caura Spotted Bristlenose (L486)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l486`
+- **Chaquimayo Mountain Bristlenose (L504)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l504`
+- **Chipiriri Bristlenose (L463)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l463`
+- **Chocolate Zebra Pleco (L270)** — *Hypancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l270`
+- **Cinaruco Debilittera Pleco (L474)** — *Hypancistrus cf. debilittera* · Plecos & suckermouth catfish · Freshwater · `pleco-l474`
+- **Claro Bristlenose (LDA08)** — *Ancistrus claro* · Plecos & suckermouth catfish · Freshwater · `pleco-lda08`
 - **Clown Pleco (L104 / L162 / LDA22)** — *Panaqolus maccus* · Plecos & suckermouth catfish · Freshwater · `pleco-l104`
-- **Coal Pleco** — *Peckoltia pankimpuju* · Plecos & suckermouth catfish · Freshwater · `pleco-l350`
-- **Coffee-and-cream Pleco** — *Pseudacanthicus spinosus* · Plecos & suckermouth catfish · Freshwater · `pleco-l096`
+- **Coal Pleco (L350)** — *Peckoltia pankimpuju* · Plecos & suckermouth catfish · Freshwater · `pleco-l350`
+- **Coffee-and-cream Pleco (L096)** — *Pseudacanthicus spinosus* · Plecos & suckermouth catfish · Freshwater · `pleco-l096`
 - **Colombian Ancistrus (LDA72)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda72`
 - **Colombian Bristlenose (LDA94)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda94`
-- **Colombian Dolichancistrus** — *Dolichancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda88`
+- **Colombian Dolichancistrus (LDA88)** — *Dolichancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda88`
 - **Colombian Hypostomus (LDA95)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda95`
-- **Colombian Lasiancistrus** — *Lasiancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda59`
+- **Colombian Lasiancistrus (LDA59)** — *Lasiancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda59`
 - **Colombian Rubbernose Pleco (LDA92)** — *Chaetostoma sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda92`
-- **Colombian Snowball Pleco** — *Hypancistrus sp. L201* · Plecos & suckermouth catfish · Freshwater · `pleco-l201`
-- **Colombian Zebra Pleco** — *Hypancistrus debilittera* · Plecos & suckermouth catfish · Freshwater · `pleco-l129`
-- **Columbia Brown Lasiancistrus** — *Lasiancistrus caucanus* · Plecos & suckermouth catfish · Freshwater · `pleco-l312`
-- **Common Pleco** — *Pterygoplichthys pardalis* · Plecos & suckermouth catfish · Freshwater · `pleco-l021`
-- **Copper Pleco** — *Ancistrini sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l198`
-- **Cotton-spotted Pleco** — *Ancistrini sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l068`
-- **Cuiabá Cochliodon Pleco** — *Hypostomus cochliodon* · Plecos & suckermouth catfish · Freshwater · `pleco-l310`
+- **Colombian Snowball Pleco (L201)** — *Hypancistrus sp. L201* · Plecos & suckermouth catfish · Freshwater · `pleco-l201`
+- **Colombian Zebra Pleco (L129)** — *Hypancistrus debilittera* · Plecos & suckermouth catfish · Freshwater · `pleco-l129`
+- **Columbia Brown Lasiancistrus (L312)** — *Lasiancistrus caucanus* · Plecos & suckermouth catfish · Freshwater · `pleco-l312`
+- **Common Pleco (L021)** — *Pterygoplichthys pardalis* · Plecos & suckermouth catfish · Freshwater · `pleco-l021`
+- **Copper Pleco (L198)** — *Ancistrini sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l198`
+- **Cotton-spotted Pleco (L068)** — *Ancistrini sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l068`
+- **Cuiabá Cochliodon Pleco (L310)** — *Hypostomus cochliodon* · Plecos & suckermouth catfish · Freshwater · `pleco-l310`
 - **Cuiabá Hypostomus (L224)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l224`
 - **Cuiabá Hypostomus (L388)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l388`
 - **Cuiabá Hypostomus (L389)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l389`
-- **Cumina Pseudancistrus** — *Pseudancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l251`
-- **Curuá Cactus Pleco** — *Pseudacanthicus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l520`
+- **Cumina Pseudancistrus (L251)** — *Pseudancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l251`
+- **Curuá Cactus Pleco (L520)** — *Pseudacanthicus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l520`
 - **Curuá Hypancistrus (L428)** — *Hypancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l428`
-- **Curuá Lithoxus** — *Lithoxus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l432`
-- **Curuá Peckoltia** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l496`
-- **Curuá Pseudancistrus** — *Pseudancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l437`
-- **Curuá Rubbernose Pleco** — *Chaetostoma sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l414`
-- **Curuá Starry-sky Pleco** — *Spectracanthicus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l391`
+- **Curuá Lithoxus (L432)** — *Lithoxus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l432`
+- **Curuá Peckoltia (L496)** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l496`
+- **Curuá Pseudancistrus (L437)** — *Pseudancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l437`
+- **Curuá Rubbernose Pleco (L414)** — *Chaetostoma sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l414`
+- **Curuá Starry-sky Pleco (L391)** — *Spectracanthicus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l391`
 - **Curuá-Una Ancistrus (L289 / L485)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l289`
 - **Curuá-Una Panaqolus (L483)** — *Panaqolus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l483`
 - **Curuá-Una Panaqolus (L484)** — *Panaqolus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l484`
-- **Curuá-Una Peckoltia** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l288`
-- **Curuá-Una Vampire Pleco** — *Leporacanthicus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l314`
-- **Cute Pleco** — *Aphanotorulus ammophilus* · Plecos & suckermouth catfish · Freshwater · `pleco-l094`
-- **Dotted Snake Pleco** — *Lithoxus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l256`
+- **Curuá-Una Peckoltia (L288)** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l288`
+- **Curuá-Una Vampire Pleco (L314)** — *Leporacanthicus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l314`
+- **Cute Pleco (L094)** — *Aphanotorulus ammophilus* · Plecos & suckermouth catfish · Freshwater · `pleco-l094`
+- **Dotted Snake Pleco (L256)** — *Lithoxus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l256`
 - **Dragon Hi-fin Pleco (L234)** — *Megalancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l234`
-- **Dull-eyed Royal Pleco** — *Panaque sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l191`
-- **Dwarf Spiny Pleco** — *Micracanthicus vandragti* · Plecos & suckermouth catfish · Freshwater · `pleco-l280`
-- **Ecuador Pleco** — *Aphanotorulus cf. unicolor* · Plecos & suckermouth catfish · Freshwater · `pleco-l109`
-- **Fatamorgana Pleco** — *Pterygoplichthys lituratus* · Plecos & suckermouth catfish · Freshwater · `pleco-l196`
-- **Red-fin Cactus Pleco** — *Pseudacanthicus pitanga* · Plecos & suckermouth catfish · Freshwater · `pleco-l024`
+- **Dull-eyed Royal Pleco (L191)** — *Panaque sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l191`
+- **Dwarf Spiny Pleco (L280)** — *Micracanthicus vandragti* · Plecos & suckermouth catfish · Freshwater · `pleco-l280`
+- **Ecuador Pleco (L109)** — *Aphanotorulus cf. unicolor* · Plecos & suckermouth catfish · Freshwater · `pleco-l109`
+- **Fatamorgana Pleco (L196)** — *Pterygoplichthys lituratus* · Plecos & suckermouth catfish · Freshwater · `pleco-l196`
+- **Red-fin Cactus Pleco (L024)** — *Pseudacanthicus pitanga* · Plecos & suckermouth catfish · Freshwater · `pleco-l024`
 - **Flash pleco (L204)** — *Panaqolus albivermis* · Plecos & suckermouth catfish · Freshwater · `panaqolus-albivermis`
 - **Flathead Pleco (L151 / L216)** — *Dekeyseria scaphirhyncha* · Plecos & suckermouth catfish · Freshwater · `pleco-l151`
-- **Flyer Cat** — *Pseudolithoxus anthrax* · Plecos & suckermouth catfish · Freshwater · `pleco-l235`
-- **Fuessli's Stream Pleco** — *Dolichancistrus fuesslii* · Plecos & suckermouth catfish · Freshwater · `pleco-l442`
+- **Flyer Cat (L235)** — *Pseudolithoxus anthrax* · Plecos & suckermouth catfish · Freshwater · `pleco-l235`
+- **Fuessli's Stream Pleco (L442)** — *Dolichancistrus fuesslii* · Plecos & suckermouth catfish · Freshwater · `pleco-l442`
 - **Gainsboro Pleco (L012 / L013)** — *Ancistomus feldbergae* · Plecos & suckermouth catfish · Freshwater · `pleco-l012`
 - **Galaxy Pleco (L007 / L029)** — *Leporacanthicus cf. galaxias* / *L. galaxias* · Plecos & suckermouth catfish · Freshwater · `pleco-l007`
-- **Galaxy Vampire Pleco** — *Leporacanthicus cf. galaxias* · Plecos & suckermouth catfish · Freshwater · `pleco-l294`
-- **Garbei Stream Pleco** — *Pareiorhaphis garbei* · Plecos & suckermouth catfish · Freshwater · `pleco-lda90`
+- **Galaxy Vampire Pleco (L294)** — *Leporacanthicus cf. galaxias* · Plecos & suckermouth catfish · Freshwater · `pleco-l294`
+- **Garbei Stream Pleco (LDA90)** — *Pareiorhaphis garbei* · Plecos & suckermouth catfish · Freshwater · `pleco-lda90`
 - **Ghost Pleco (L141 / L215)** — *Ancistomus snethlageae* · Plecos & suckermouth catfish · Freshwater · `pleco-l141`
-- **Giant Hystrix Cactus Pleco** — *Acanthicus sp. aff. hystrix* · Plecos & suckermouth catfish · Freshwater · `pleco-l407`
-- **Gold Nugget Pleco** — *Baryancistrus xanthellus* · Plecos & suckermouth catfish · Freshwater · `pleco-l018`
-- **Gold Spot Pleco** — *Pterygoplichthys joselimaianus* · Plecos & suckermouth catfish · Freshwater · `pleco-l001`
-- **Gold Star Bristlenose** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l392`
-- **Gold-stripe Panaque** — *Panaque sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l169`
+- **Giant Hystrix Cactus Pleco (L407)** — *Acanthicus sp. aff. hystrix* · Plecos & suckermouth catfish · Freshwater · `pleco-l407`
+- **Gold Nugget Pleco (L018)** — *Baryancistrus xanthellus* · Plecos & suckermouth catfish · Freshwater · `pleco-l018`
+- **Gold Spot Pleco (L001)** — *Pterygoplichthys joselimaianus* · Plecos & suckermouth catfish · Freshwater · `pleco-l001`
+- **Gold Star Bristlenose (L392)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l392`
+- **Gold-stripe Panaque (L169)** — *Panaque sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l169`
 - **Golden Cloud Pleco (L133)** — *Scobinancistrus pariolispos* · Plecos & suckermouth catfish · Freshwater · `pleco-l133`
 - **Xingu Golden Cloud Pleco (L048)** — *Scobinancistrus cf. pariolispos* · Plecos & suckermouth catfish · Freshwater · `pleco-l048`
-- **Goldie Pleco** — *Scobinancistrus aureatus* · Plecos & suckermouth catfish · Freshwater · `pleco-l014`
-- **Green Broad-lip Pleco** — *Paralithoxus planquettei* · Plecos & suckermouth catfish · Freshwater · `pleco-l044`
+- **Goldie Pleco (L014)** — *Scobinancistrus aureatus* · Plecos & suckermouth catfish · Freshwater · `pleco-l014`
+- **Green Broad-lip Pleco (L044)** — *Paralithoxus planquettei* · Plecos & suckermouth catfish · Freshwater · `pleco-l044`
 - **Paru Flathead Pleco (L221 / L223)** — *Guyanancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l221`
 - **Green Flyer Pleco (L385 / L492)** — *Pseudolithoxus kinja* · Plecos & suckermouth catfish · Freshwater · `pleco-l385`
 - **Green Phantom Pleco** — *Hemiancistrus subviridis* · Plecos & suckermouth catfish · Freshwater · `pleco-l200-b`
-- **Green-spotted Plane Pleco** — *Pseudolithoxus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l328`
-- **Grey-spotted Hook Pleco** — *Hopliancistrus xikrin* · Plecos & suckermouth catfish · Freshwater · `pleco-l171`
+- **Green-spotted Plane Pleco (L328)** — *Pseudolithoxus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l328`
+- **Grey-spotted Hook Pleco (L171)** — *Hopliancistrus xikrin* · Plecos & suckermouth catfish · Freshwater · `pleco-l171`
 - **Guamá Angelicus Pleco (L028)** — *Hypancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l028`
-- **Guamá Lasiancistrus** — *Lasiancistrus saetiger* · Plecos & suckermouth catfish · Freshwater · `pleco-l322`
-- **Gurupi Ancistrus** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l378`
-- **Gurupi Cactus Pleco** — *Pseudacanthicus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l380`
+- **Guamá Lasiancistrus (L322)** — *Lasiancistrus saetiger* · Plecos & suckermouth catfish · Freshwater · `pleco-l322`
+- **Gurupi Ancistrus (L378)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l378`
+- **Gurupi Cactus Pleco (L380)** — *Pseudacanthicus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l380`
 - **Gurupi Hypostomus (L379)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l379`
 - **Gurupi Cochliodon (L381)** — *Cochliodon sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l381`
-- **Gurupi Peckoltia** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l382`
-- **Harttia Surinamensis** — *Harttia surinamensis* · Plecos & suckermouth catfish · Freshwater · `pleco-l040`
+- **Gurupi Peckoltia (L382)** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l382`
+- **Harttia Surinamensis (L040)** — *Harttia surinamensis* · Plecos & suckermouth catfish · Freshwater · `pleco-l040`
 - **Hi-fin Green Phantom Pleco** — *Baryancistrus demantoides* · Plecos & suckermouth catfish · Freshwater · `pleco-l200-a`
 - **Honeycomb Bristlenose Pleco (L519)** — *Ancistrus sp. (L519; Rio Iténez form)* · Plecos & suckermouth catfish · Freshwater · `ancistrus-sp-l519`
 - **Honeycomb Pleco (L037 / L161)** — *Hypostomus faveolus* · Plecos & suckermouth catfish · Freshwater · `pleco-l037`
-- **Hooked Pleco** — *Hopliancistrus tricornis* · Plecos & suckermouth catfish · Freshwater · `pleco-l212`
-- **Huacamayo Dwarf Ancistrus** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l279`
-- **Huallaga Ancistrus** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l349`
-- **Huallaga Chaetostoma** — *Chaetostoma sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l348`
-- **Huallaga Panaqolus** — *Panaqolus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l351`
-- **Huallaga Titan Panaque** — *Panaque cf. titan* · Plecos & suckermouth catfish · Freshwater · `pleco-l418`
-- **Hypancistrus Furunculus Pleco** — *Hypancistrus furunculus* · Plecos & suckermouth catfish · Freshwater · `pleco-l199`
+- **Hooked Pleco (L212)** — *Hopliancistrus tricornis* · Plecos & suckermouth catfish · Freshwater · `pleco-l212`
+- **Huacamayo Dwarf Ancistrus (L279)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l279`
+- **Huallaga Ancistrus (L349)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l349`
+- **Huallaga Chaetostoma (L348)** — *Chaetostoma sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l348`
+- **Huallaga Panaqolus (L351)** — *Panaqolus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l351`
+- **Huallaga Titan Panaque (L418)** — *Panaque cf. titan* · Plecos & suckermouth catfish · Freshwater · `pleco-l418`
+- **Hypancistrus Furunculus Pleco (L199)** — *Hypancistrus furunculus* · Plecos & suckermouth catfish · Freshwater · `pleco-l199`
 - **Demini Angelicus Pleco (L158)** — *Hypancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l158`
-- **Aripuanã Hypancistrus** — *Hypancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l297`
-- **Yellow Zebra Pleco** — *Hypancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l401`
-- **Araguari Hypostomus** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l054`
-- **Filament Pleco** — *Hypostomus cf. nematopterus* · Plecos & suckermouth catfish · Freshwater · `pleco-l060`
-- **Parnaíba Hypostomus** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l078`
+- **Aripuanã Hypancistrus (L297)** — *Hypancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l297`
+- **Yellow Zebra Pleco (L401)** — *Hypancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l401`
+- **Araguari Hypostomus (L054)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l054`
+- **Filament Pleco (L060)** — *Hypostomus cf. nematopterus* · Plecos & suckermouth catfish · Freshwater · `pleco-l060`
+- **Parnaíba Hypostomus (L078)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l078`
 - **Iron-faced Pleco (L087)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l087`
 - **Goiás Pleco (L101)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l101`
 - **Trombetas Pleco (L112)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l112`
 - **Guyana Hypostomus (L117)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l117`
 - **Guyana Hypostomus (L118)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l118`
 - **Guyana Hypostomus (L119)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l119`
-- **Itaituba Pleco** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l130`
+- **Itaituba Pleco (L130)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l130`
 
-- **Cupari Pleco** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l132`
+- **Cupari Pleco (L132)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l132`
 - **Red-eyed Cochliodon (L138)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l138`
-- **Itaituba Cochliodon** — *Cochliodon sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l139`
+- **Itaituba Cochliodon (L139)** — *Cochliodon sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l139`
 - **Pará Cochliodon (L145)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l145`
 - **Rio Negro Pleco (L166)** — *Hypostomus carinatus* · Plecos & suckermouth catfish · Freshwater · `pleco-l166`
-- **Guárico Hypostomus** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l192`
+- **Guárico Hypostomus (L192)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l192`
 - **Aripuanã Hypostomus (L298)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l298`
-- **Magdalena Hypostomus** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l331`
-- **Marajó Hypostomus** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l356`
-- **Lyretail Cactus Pleco** — *Pseudacanthicus cf. hystrix* · Plecos & suckermouth catfish · Freshwater · `pleco-l406`
+- **Magdalena Hypostomus (L331)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l331`
+- **Marajó Hypostomus (L356)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l356`
+- **Lyretail Cactus Pleco (L406)** — *Pseudacanthicus cf. hystrix* · Plecos & suckermouth catfish · Freshwater · `pleco-l406`
 - **Inambari Bristlenose (L505)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l505`
 - **Inambari Bristlenose (L506)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l506`
-- **Inambari Dwarf Bristlenose** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l508`
-- **Inexspectatum Dwarf Suckermouth** — *Hypoptopoma inexspectatum* · Plecos & suckermouth catfish · Freshwater · `pleco-lda13`
-- **Inhuçu Bristlenose** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l421`
-- **Ipixuna Tiger Panaqolus** — *Panaqolus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l482`
-- **Iquitos Hypostomus** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l342`
-- **Iquitos Spectracanthicus** — *Spectracanthicus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda47`
-- **Iquitos Tiger Pleco** — *Panaqolus changae* · Plecos & suckermouth catfish · Freshwater · `pleco-l226`
+- **Inambari Dwarf Bristlenose (L508)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l508`
+- **Inexspectatum Dwarf Suckermouth (LDA13)** — *Hypoptopoma inexspectatum* · Plecos & suckermouth catfish · Freshwater · `pleco-lda13`
+- **Inhuçu Bristlenose (L421)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l421`
+- **Ipixuna Tiger Panaqolus (L482)** — *Panaqolus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l482`
+- **Iquitos Hypostomus (L342)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l342`
+- **Iquitos Spectracanthicus (LDA47)** — *Spectracanthicus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda47`
+- **Iquitos Tiger Pleco (L226)** — *Panaqolus changae* · Plecos & suckermouth catfish · Freshwater · `pleco-l226`
 - **Iriri Ancistrus (L352)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l352`
-- **Iriri Hypancistrus** — *Hypancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l250`
+- **Iriri Hypancistrus (L250)** — *Hypancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l250`
 - **Iriri Hypostomus (LDA80)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda80`
-- **Iriri Parancistrus** — *Parancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l258`
-- **Itaituba Ancistrus** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l369`
+- **Iriri Parancistrus (L258)** — *Parancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l258`
+- **Itaituba Ancistrus (L369)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l369`
 - **Itaya Tiger Panaqolus (L458)** — *Panaqolus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l458`
 - **Itaya Tiger Panaqolus (L459)** — *Panaqolus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l459`
-- **Jaguaribe Hypostomus** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda96`
-- **Jamanxim Ancistrus** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l359`
-- **Jamanxim Baryancistrus** — *Baryancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l364`
-- **Jamanxim Cactus Pleco** — *Pseudacanthicus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda105`
-- **Jamanxim Lasiancistrus** — *Lasiancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l365`
-- **Jamanxim Oligancistrus** — *Oligancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l363`
-- **Jari Ancistrus** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l344`
-- **Jari Arabesque Pleco** — *Hypancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l318`
+- **Jaguaribe Hypostomus (LDA96)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda96`
+- **Jamanxim Ancistrus (L359)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l359`
+- **Jamanxim Baryancistrus (L364)** — *Baryancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l364`
+- **Jamanxim Cactus Pleco (LDA105)** — *Pseudacanthicus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda105`
+- **Jamanxim Lasiancistrus (L365)** — *Lasiancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l365`
+- **Jamanxim Oligancistrus (L363)** — *Oligancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l363`
+- **Jari Ancistrus (L344)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l344`
+- **Jari Arabesque Pleco (L318)** — *Hypancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l318`
 - **Jari Baryancistrus (L319)** — *Baryancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l319`
 - **Jari Baryancistrus (L323)** — *Baryancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l323`
 - **Jari Baryancistrus (L324)** — *Baryancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l324`
-- **Jari Cactus Pleco** — *Pseudacanthicus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l343`
-- **Jari Hypancistrus** — *Hypancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l410`
-- **Monte Dourado Pleco** — *Hypancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l411`
-- **Jari Leporacanthicus** — *Leporacanthicus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l326`
+- **Jari Cactus Pleco (L343)** — *Pseudacanthicus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l343`
+- **Jari Hypancistrus (L410)** — *Hypancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l410`
+- **Monte Dourado Pleco (L411)** — *Hypancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l411`
+- **Jari Leporacanthicus (L326)** — *Leporacanthicus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l326`
 - **Jari Peckoltia (L493)** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l493`
-- **Jari Zebra Pleco** — *Hypancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l316`
-- **Jatapu Guyanancistrus** — *Guyanancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l490`
+- **Jari Zebra Pleco (L316)** — *Hypancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l316`
+- **Jatapu Guyanancistrus (L490)** — *Guyanancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l490`
 - **Jatapu Hypancistrus (L429)** — *Hypancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l429`
 - **Jatapu Hypancistrus (L489)** — *Hypancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l489`
-- **Jatapu Leopard Cactus Pleco** — *Pseudacanthicus cf. leopardus* · Plecos & suckermouth catfish · Freshwater · `pleco-l427`
-- **Jatapu Lithoxus** — *Lithoxus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l431`
-- **Jatapu Peckoltia** — *Ancistomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l430`
-- **Jatapu Pseudancistrus** — *Pseudancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l440`
-- **Jauaperi Pseudancistrus (L439)** — *Pseudancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l439`
-- **Jauaperi Pseudancistrus (L491)** — *Pseudancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l491`
-- **Jauari Lithoxus** — *Lithoxus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l434`
-- **Jauari Rubbernose Pleco** — *Chaetostoma sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l412`
-- **Joropo Rubbernose Pleco** — *Chaetostoma joropo* · Plecos & suckermouth catfish · Freshwater · `pleco-l445`
-- **Juma Bristlenose** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l480`
-- **Juma Lasiancistrus** — *Lasiancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l479`
-- **Jumbo Pitbull Pleco** — *Parotocinclus jumbo* · Plecos & suckermouth catfish · Freshwater · `pleco-lda25`
-- **Kieser Pleco** — *Baryancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l003`
-- **King Galaxy Cactus Pleco** — *Pseudacanthicus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l282`
+- **Jatapu Leopard Cactus Pleco (L427)** — *Pseudacanthicus cf. leopardus* · Plecos & suckermouth catfish · Freshwater · `pleco-l427`
+- **Jatapu Lithoxus (L431)** — *Lithoxus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l431`
+- **Jatapu Peckoltia (L430)** — *Ancistomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l430`
+- **Jatapu Pseudancistrus (L440)** — *Pseudancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l440`
+- **Leaf Stream Pleco (L439)** — *Pseudancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l439`
+- **Jauperi Stream Pleco (L491)** — *Pseudancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l491`
+- **Jauari Lithoxus (L434)** — *Lithoxus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l434`
+- **Jauari Rubbernose Pleco (L412)** — *Chaetostoma sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l412`
+- **Joropo Rubbernose Pleco (L445)** — *Chaetostoma joropo* · Plecos & suckermouth catfish · Freshwater · `pleco-l445`
+- **Juma Bristlenose (L480)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l480`
+- **Juma Lasiancistrus (L479)** — *Lasiancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l479`
+- **Jumbo Pitbull Pleco (LDA25)** — *Parotocinclus jumbo* · Plecos & suckermouth catfish · Freshwater · `pleco-lda25`
+- **Kieser Pleco (L003)** — *Baryancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l003`
+- **King Galaxy Cactus Pleco (L282)** — *Pseudacanthicus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l282`
 - **King Tiger Pleco (L333)** — *Hypancistrus seideli* · Plecos & suckermouth catfish · Freshwater · `hypancistrus-seideli-l333`
-- **Large-snouted Pleco** — *Lithoxancistrus orinoco* · Plecos & suckermouth catfish · Freshwater · `pleco-l126`
+- **Large-snouted Pleco (L126)** — *Lithoxancistrus orinoco* · Plecos & suckermouth catfish · Freshwater · `pleco-l126`
 
 - **Large-spotted Hypostomus (L233 / LDA09)** — *Hypostomus fuscomaculatus* · Plecos & suckermouth catfish · Freshwater · `pleco-l233`
-- **White-spotted Delta-tail Catfish** — *Lasiancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l033`
-- **Altamira Pseudancistrus** — *Pseudancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l143`
-- **Lajeado Lasiancistrus** — *Lasiancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l337`
-- **Lemon-spotted Pleco** — *Pseudancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l220`
-- **Leopard Cactus Pleco** — *Pseudacanthicus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l114`
+- **White-spotted Delta-tail Catfish (L033)** — *Lasiancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l033`
+- **Altamira Pseudancistrus (L143)** — *Pseudancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l143`
+- **Lajeado Lasiancistrus (L337)** — *Lasiancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l337`
+- **Lemon-spotted Pleco (L220)** — *Pseudancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l220`
+- **Leopard Cactus Pleco (L114)** — *Pseudacanthicus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l114`
 - **Leopard frog pleco (L134)** — *Peckoltia compta* · Plecos & suckermouth catfish · Freshwater · `peckoltia-compta`
-- **Leopard Peckoltia** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l008`
-- **Light Rubbernose Pleco** — *Chaetostoma nudirostre* · Plecos & suckermouth catfish · Freshwater · `pleco-l188`
-- **Long-spined Stream Pleco** — *Colossimystax pectegenitor* · Plecos & suckermouth catfish · Freshwater · `pleco-l261`
-- **Luetkeni Hypostomus** — *Hypostomus cf. luetkeni* · Plecos & suckermouth catfish · Freshwater · `pleco-lda35`
-- **Lunaorum Hypancistrus** — *Hypancistrus lunaorum* · Plecos & suckermouth catfish · Freshwater · `pleco-l339`
-- **Lyretail Pleco** — *Acanthicus hystrix* · Plecos & suckermouth catfish · Freshwater · `pleco-l155`
-- **Macrophthalmus Bristlenose** — *Ancistrus macrophthalmus* · Plecos & suckermouth catfish · Freshwater · `pleco-lda74`
-- **Macushi Pleco** — *Hypostomus macushi* · Plecos & suckermouth catfish · Freshwater · `pleco-l303`
-- **Madeira Hypostomus** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l441`
-- **Madeira Panaqolus** — *Panaqolus nix* · Plecos & suckermouth catfish · Freshwater · `pleco-l395`
+- **Leopard Peckoltia (L008)** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l008`
+- **Light Rubbernose Pleco (L188)** — *Chaetostoma nudirostre* · Plecos & suckermouth catfish · Freshwater · `pleco-l188`
+- **Long-spined Stream Pleco (L261)** — *Colossimystax pectegenitor* · Plecos & suckermouth catfish · Freshwater · `pleco-l261`
+- **Luetkeni Hypostomus (LDA35)** — *Hypostomus cf. luetkeni* · Plecos & suckermouth catfish · Freshwater · `pleco-lda35`
+- **Lunaorum Hypancistrus (L339)** — *Hypancistrus lunaorum* · Plecos & suckermouth catfish · Freshwater · `pleco-l339`
+- **Lyretail Pleco (L155)** — *Acanthicus hystrix* · Plecos & suckermouth catfish · Freshwater · `pleco-l155`
+- **Macrophthalmus Bristlenose (LDA74)** — *Ancistrus macrophthalmus* · Plecos & suckermouth catfish · Freshwater · `pleco-lda74`
+- **Macushi Pleco (L303)** — *Hypostomus macushi* · Plecos & suckermouth catfish · Freshwater · `pleco-l303`
+- **Madeira Hypostomus (L441)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l441`
+- **Madeira Panaqolus (L395)** — *Panaqolus nix* · Plecos & suckermouth catfish · Freshwater · `pleco-l395`
 - **Madeira Peckoltia (L405)** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l405`
 - **Madeira Peckoltia (L498)** — *Peckoltia cf. brevis* · Plecos & suckermouth catfish · Freshwater · `pleco-l498`
 
 - **Madre de Dios Ancistrus (L393)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l393`
-- **Madre de Dios Hypostominae** — *Hypostominae sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l394`
-- **Magdalena Lasiancistrus** — *Lasiancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l386`
-- **Magnum Pleco** — *Baryancistrus chrysolomus* · Plecos & suckermouth catfish · Freshwater · `pleco-l047`
-- **Maicuru Lithoxus** — *Lithoxus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l433`
-- **Maicuru Peckoltia** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l495`
-- **Maicuru Pseudancistrus** — *Pseudancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l436`
+- **Madre de Dios Hypostominae (L394)** — *Hypostominae sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l394`
+- **Magdalena Lasiancistrus (L386)** — *Lasiancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l386`
+- **Magnum Pleco (L047)** — *Baryancistrus chrysolomus* · Plecos & suckermouth catfish · Freshwater · `pleco-l047`
+- **Maicuru Lithoxus (L433)** — *Lithoxus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l433`
+- **Maicuru Peckoltia (L495)** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l495`
+- **Maicuru Pseudancistrus (L436)** — *Pseudancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l436`
 - **Snowflake Bristlenose (L530)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l530`
 - **Purus Bristlenose (LDA93)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda93`
 - **Manaus Peckoltia (LDA81)** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda81`
-- **Maquía Tiger Panaqolus** — *Panaqolus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l425`
-- **Marabá Cactus Pleco** — *Pseudacanthicus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l420`
-- **Marabá Hypostomus** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l419`
-- **Marañón Spotted Panaqolus** — *Panaqolus cf. albomaculatus* · Plecos & suckermouth catfish · Freshwater · `pleco-l426`
-- **Margarita Pleco** — *Hypancistrus margaritatus* · Plecos & suckermouth catfish · Freshwater · `pleco-l404`
-- **Mazaruni Stream Pleco** — *Hypostominae sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l376`
-- **Mazaruni Unplaced Hypostominae** — *Hypostominae sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda50`
-- **Mazaruni-Rio Branco Paralithoxus** — *Paralithoxus cf. raso* · Plecos & suckermouth catfish · Freshwater · `pleco-l435`
-- **Maze Pleco** — *Pterygoplichthys sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l164`
-- **Medusa Pleco** — *Ancistrus ranunculus* · Plecos & suckermouth catfish · Freshwater · `pleco-l034`
-- **Mega Clown Pleco** — *Hypancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l340`
+- **Maquía Tiger Panaqolus (L425)** — *Panaqolus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l425`
+- **Marabá Cactus Pleco (L420)** — *Pseudacanthicus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l420`
+- **Marabá Hypostomus (L419)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l419`
+- **Marañón Spotted Panaqolus (L426)** — *Panaqolus cf. albomaculatus* · Plecos & suckermouth catfish · Freshwater · `pleco-l426`
+- **Margarita Pleco (L404)** — *Hypancistrus margaritatus* · Plecos & suckermouth catfish · Freshwater · `pleco-l404`
+- **Mazaruni Stream Pleco (L376)** — *Hypostominae sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l376`
+- **Mazaruni Unplaced Hypostominae (LDA50)** — *Hypostominae sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda50`
+- **Mazaruni-Rio Branco Paralithoxus (L435)** — *Paralithoxus cf. raso* · Plecos & suckermouth catfish · Freshwater · `pleco-l435`
+- **Maze Pleco (L164)** — *Pterygoplichthys sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l164`
+- **Medusa Pleco (L034)** — *Ancistrus ranunculus* · Plecos & suckermouth catfish · Freshwater · `pleco-l034`
+- **Mega Clown Pleco (L340)** — *Hypancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l340`
 - **Mega Cupu Pleco (L290 / L291)** — *Aphanotorulus horridus* · Plecos & suckermouth catfish · Freshwater · `pleco-l290`
-- **Mega Snowball Pleco** — *Baryancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l115`
+- **Mega Snowball Pleco (L115)** — *Baryancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l115`
 - **Megalancistrus parananus (L113)** — *Megalancistrus parananus* · Plecos & suckermouth catfish · Freshwater · `pleco-l113`
-- **Meta Clown Panaqolus** — *Panaqolus sp. aff. maccus* · Plecos & suckermouth catfish · Freshwater · `pleco-l448`
-- **Meta Dorsale Rubbernose** — *Chaetostoma sp. aff. dorsale* · Plecos & suckermouth catfish · Freshwater · `pleco-l443`
-- **Meta Hypostomus** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l449`
+- **Meta Clown Panaqolus (L448)** — *Panaqolus sp. aff. maccus* · Plecos & suckermouth catfish · Freshwater · `pleco-l448`
+- **Meta Dorsale Rubbernose (L443)** — *Chaetostoma sp. aff. dorsale* · Plecos & suckermouth catfish · Freshwater · `pleco-l443`
+- **Meta Hypostomus (L449)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l449`
 
-- **Meta Rubbernose Pleco (L446)** — *Chaetostoma sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l446`
-- **Meta Rubbernose Pleco (L447)** — *Chaetostoma sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l447`
-- **Microps Neoplecostomus** — *Neoplecostomus microps* · Plecos & suckermouth catfish · Freshwater · `pleco-lda34`
-- **Mindrineti Ancistrus** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l503`
-- **Moa Changa Panaqolus** — *Panaqolus cf. changae* · Plecos & suckermouth catfish · Freshwater · `pleco-l469`
+- **Villavicencio III Rubbernose Pleco (L446)** — *Chaetostoma sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l446`
+- **Rio Meta Rubbernose Pleco (L447)** — *Chaetostoma sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l447`
+- **Microps Neoplecostomus (LDA34)** — *Neoplecostomus microps* · Plecos & suckermouth catfish · Freshwater · `pleco-lda34`
+- **Mindrineti Ancistrus (L503)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l503`
+- **Moa Changa Panaqolus (L469)** — *Panaqolus cf. changae* · Plecos & suckermouth catfish · Freshwater · `pleco-l469`
 - **Moa Panaqolus (L468)** — *Panaqolus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l468`
-- **Moa Tiger Panaqolus** — *Panaqolus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l453`
-- **Moon Pleco** — *Scobinancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l368`
+- **Moa Tiger Panaqolus (L453)** — *Panaqolus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l453`
+- **Moon Pleco (L368)** — *Scobinancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l368`
 - **Napo Tiger Panaqolus (L466)** — *Panaqolus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l466`
 - **Napo Tiger Panaqolus (L467)** — *Panaqolus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l467`
 - **Neoplecostomus (LDA101)** — *Neoplecostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda101`
 - **Neoplecostomus (LDA102)** — *Neoplecostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda102`
-- **Nhamundá Hypancistrus** — *Hypancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l475`
+- **Nhamundá Hypancistrus (L475)** — *Hypancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l475`
 - **Nhamundá Peckoltia (L477)** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l477`
 - **Nhamundá Peckoltia (L478)** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l478`
-- **Night Sky Pleco** — *Spectracanthicus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l353`
+- **Night Sky Pleco (L353)** — *Spectracanthicus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l353`
 - **Pineapple Pleco (L197)** — *Ancistrini sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l197`
 - **Pineapple Pleco (L269)** — *Spectracanthicus immaculatus* · Plecos & suckermouth catfish · Freshwater · `pleco-l269`
-- **Northeastern Parancistrus** — *Parancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda46`
-- **Nudiceps Bristlenose** — *Ancistrus nudiceps* · Plecos & suckermouth catfish · Freshwater · `pleco-l304`
-- **Oligancistrus Pleco** — *Oligancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l086`
-- **Opal-spot Pleco** — *Ancistrini sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l082`
-- **Orange-black Pleco** — *Ancistrini sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l069`
-- **Orange-cheek Pinecone Pleco** — *Pseudorinelepis genibarbis* · Plecos & suckermouth catfish · Freshwater · `pleco-l095`
-- **Orange-fin Bristlenose** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l371`
+- **Northeastern Parancistrus (LDA46)** — *Parancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda46`
+- **Nudiceps Bristlenose (L304)** — *Ancistrus nudiceps* · Plecos & suckermouth catfish · Freshwater · `pleco-l304`
+- **Oligancistrus Pleco (L086)** — *Oligancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l086`
+- **Opal-spot Pleco (L082)** — *Ancistrini sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l082`
+- **Orange-black Pleco (L069)** — *Ancistrini sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l069`
+- **Orange-cheek Pinecone Pleco (L095)** — *Pseudorinelepis genibarbis* · Plecos & suckermouth catfish · Freshwater · `pleco-l095`
+- **Orange-fin Bristlenose (L371)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l371`
 - **Orange-seam Pleco (L076)** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l076`
-- **Orange-spotted Bristlenose** — *Ancistrus hoplogenys* · Plecos & suckermouth catfish · Freshwater · `pleco-l059`
-- **Oriental Rubbernose Pleco** — *Chaetostoma orientale* · Plecos & suckermouth catfish · Freshwater · `pleco-l413`
+- **Orange-spotted Bristlenose (L059)** — *Ancistrus hoplogenys* · Plecos & suckermouth catfish · Freshwater · `pleco-l059`
+- **Oriental Rubbernose Pleco (L413)** — *Chaetostoma orientale* · Plecos & suckermouth catfish · Freshwater · `pleco-l413`
 - **Orinoco Vampire Pleco (L240 / L241)** — *Leporacanthicus cf. galaxias* · Plecos & suckermouth catfish · Freshwater · `pleco-l240`
-- **Pachitea Hypostomus** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l266`
-- **Padauari Hypancistrus** — *Hypancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l499`
-- **Palometilla Bristlenose** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l464`
+- **Pachitea Hypostomus (L266)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l266`
+- **Padauari Hypancistrus (L499)** — *Hypancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l499`
+- **Palometilla Bristlenose (L464)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l464`
 - **Headspotted Stream Pleco (L299)** — *Pseudancistrus cf. nigrescens* · Plecos & suckermouth catfish · Freshwater · `pleco-l299`
-- **Orinoco Clown Pleco** — *Panaqolus cf. maccus* · Plecos & suckermouth catfish · Freshwater · `pleco-l105`
+- **Orinoco Clown Pleco (L105)** — *Panaqolus cf. maccus* · Plecos & suckermouth catfish · Freshwater · `pleco-l105`
 - **Ucayali Tiger Panaque (L206 / LDA26)** — *Panaqolus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l206`
-- **Aripuanã Panaqolus** — *Panaqolus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l296`
-- **Tarapoto Panaqolus** — *Panaqolus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l341`
-- **Papa Panaque** — *Panaque bathyphilus* · Plecos & suckermouth catfish · Freshwater · `pleco-l090`
-- **Para Pleco** — *Peckoltia sabaji* · Plecos & suckermouth catfish · Freshwater · `pleco-l075`
-- **Pará Sailfin Pleco** — *Pterygoplichthys sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l347`
-- **Paraguay Bristlenose** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l528`
+- **Aripuanã Panaqolus (L296)** — *Panaqolus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l296`
+- **Tarapoto Panaqolus (L341)** — *Panaqolus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l341`
+- **Papa Panaque (L090)** — *Panaque bathyphilus* · Plecos & suckermouth catfish · Freshwater · `pleco-l090`
+- **Para Pleco (L075)** — *Peckoltia sabaji* · Plecos & suckermouth catfish · Freshwater · `pleco-l075`
+- **Pará Sailfin Pleco (L347)** — *Pterygoplichthys sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l347`
+- **Paraguay Bristlenose (L528)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l528`
 - **Paraguay Hypostomus (LDA54)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda54`
-- **Paraguay Pleco** — *Hypostomus latifrons* · Plecos & suckermouth catfish · Freshwater · `pleco-l051`
-- **White-rimmed Broadhead Pleco** — *Parancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l332`
-- **Paru Peckoltia** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l494`
-- **Paru Rubbernose Pleco** — *Chaetostoma sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l415`
-- **Patía Rubbernose Pleco** — *Chaetostoma sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l408`
+- **Paraguay Pleco (L051)** — *Hypostomus latifrons* · Plecos & suckermouth catfish · Freshwater · `pleco-l051`
+- **White-rimmed Broadhead Pleco (L332)** — *Parancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l332`
+- **Paru Peckoltia (L494)** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l494`
+- **Paru Rubbernose Pleco (L415)** — *Chaetostoma sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l415`
+- **Patía Rubbernose Pleco (L408)** — *Chaetostoma sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l408`
 - **Pears' Rubbernose Pleco** — *Chaetostoma pearsei* · Plecos & suckermouth catfish · Freshwater · `pleco-l187-b`
-- **Peckoltia Multispinis** — *Peckoltia multispinis* · Plecos & suckermouth catfish · Freshwater · `pleco-l049`
+- **Peckoltia Multispinis (L049)** — *Peckoltia multispinis* · Plecos & suckermouth catfish · Freshwater · `pleco-l049`
 - **Prince Tiger Pleco (L038)** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l038`
-- **Araguari Peckoltia** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l055`
-- **Pantanari Peckoltia** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l061`
+- **Araguari Peckoltia (L055)** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l055`
+- **Pantanari Peckoltia (L061)** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l061`
 - **Yellow Prince Tiger Pleco (L072)** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l072`
-- **Tiger Dwarf Pleco** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l080`
-- **Anapu Peckoltia** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l099`
+- **Tiger Dwarf Pleco (L080)** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l080`
+- **Anapu Peckoltia (L099)** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l099`
 - **Giraffe Peckoltia (L103)** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l103`
 - **White Tiger Peckoltia (L140 / LDA61 / LDA62)** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l140`
 - **Ancistomus L147** — *Ancistomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l147`
-- **Abacaxis Peckoltia** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l170`
-- **Ucayali Peckoltia** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l205`
+- **Abacaxis Peckoltia (L170)** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l170`
+- **Ucayali Peckoltia (L205)** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l205`
 - **Red Tiger Peckoltia (L209)** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l209`
 - **Rondônia Tiger Peckoltia (L211 / L295)** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l211`
 - **Arapiuns Peckoltia (L214)** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l214`
 - **Trombetas Rapids Peckoltia (L218 / L247)** — *Peckoltia kahxi* · Plecos & suckermouth catfish · Freshwater · `pleco-l218`
 - **Jamanxim Peckoltia (L358)** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l358`
-- **Peckoltoides Hypostomus** — *Hypostomus peckoltoides* · Plecos & suckermouth catfish · Freshwater · `pleco-l390`
-- **Penedo Bristlenose** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l521`
-- **Peppermint Pleco** — *Parancistrus nudiventris* · Plecos & suckermouth catfish · Freshwater · `pleco-l031`
-- **Peru Orange Longtail Pleco** — *Panaque sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l329`
+- **Peckoltoides Hypostomus (L390)** — *Hypostomus peckoltoides* · Plecos & suckermouth catfish · Freshwater · `pleco-l390`
+- **Penedo Bristlenose (L521)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l521`
+- **Peppermint Pleco (L031)** — *Parancistrus nudiventris* · Plecos & suckermouth catfish · Freshwater · `pleco-l031`
+- **Peru Orange Longtail Pleco (L329)** — *Panaque sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l329`
 - **Peruvian Panaque (LDA29)** — *Panaque sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda29`
-- **Pineapple Pleco** — *Pseudorinelepis sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l152`
-- **Pirareta Bristlenose** — *Ancistrus pirareta* · Plecos & suckermouth catfish · Freshwater · `pleco-lda53`
-- **Plecostomoides Hypostomus** — *Hypostomus plecostomoides* · Plecos & suckermouth catfish · Freshwater · `pleco-lda38`
-- **Polka-dot Cactus Pleco** — *Pseudacanthicus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l097`
+- **Pineapple Pleco (L152)** — *Pseudorinelepis sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l152`
+- **Pirareta Bristlenose (LDA53)** — *Ancistrus pirareta* · Plecos & suckermouth catfish · Freshwater · `pleco-lda53`
+- **Plecostomoides Hypostomus (LDA38)** — *Hypostomus plecostomoides* · Plecos & suckermouth catfish · Freshwater · `pleco-lda38`
+- **Polka-dot Cactus Pleco (L097)** — *Pseudacanthicus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l097`
 - **Portel Angelicus Pleco (L073)** — *Hypancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l073`
-- **Portel Baryancistrus** — *Baryancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda82`
+- **Portel Baryancistrus (LDA82)** — *Baryancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda82`
 - **Portel Bristlenose (L423)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l423`
 - **Starry Night Dwarf Bristlenose (L531)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l531`
-- **Portel Peckoltia** — *Ancistomus cf. feldbergae* · Plecos & suckermouth catfish · Freshwater · `pleco-l424`
-- **Prince Tiger Pleco** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l377`
+- **Portel Peckoltia (L424)** — *Ancistomus cf. feldbergae* · Plecos & suckermouth catfish · Freshwater · `pleco-l424`
+- **Prince Tiger Pleco (L377)** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l377`
 - **Tocantins Cactus Pleco (L079)** — *Pseudacanthicus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l079`
 - **Tocantins Cactus Pleco (L179)** — *Pseudacanthicus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l179`
 - **Black Scarlet Cactus Pleco (L186)** — *Pseudacanthicus major* · Plecos & suckermouth catfish · Freshwater · `pleco-l186`
 - **Orinoco Sailfin Pleco (L154)** — *Pterygoplichthys multiradiatus* · Plecos & suckermouth catfish · Freshwater · `pleco-l154`
-- **Putumayo Ancistrus** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l237`
-- **Putumayo Peckoltia** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l230`
-- **Quebrada Amazonas Bristlenose** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l507`
-- **Queen Arabesque Pleco** — *Hypancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l260`
+- **Putumayo Ancistrus (L237)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l237`
+- **Putumayo Peckoltia (L230)** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l230`
+- **Quebrada Amazonas Bristlenose (L507)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l507`
+- **Queen Arabesque Pleco (L260)** — *Hypancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l260`
 - **Recife Hypostomus (LDA11)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda11`
 - **Recife Hypostomus (LDA24)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda24`
-- **Red-fin Lasiancistrus** — *Lasiancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l178`
+- **Red-fin Lasiancistrus (L178)** — *Lasiancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l178`
 - **Red-spotted Bristlenose (L110 / L157)** — *Ancistrus maximus* · Plecos & suckermouth catfish · Freshwater · `pleco-l110`
-- **Rio Branco Pseudancistrus** — *Pseudancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l438`
-- **Rio de Janeiro Aphanotorulus** — *Aphanotorulus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda100`
+- **Rio Branco Pseudancistrus (L438)** — *Pseudancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l438`
+- **Rio de Janeiro Aphanotorulus (LDA100)** — *Aphanotorulus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda100`
 - **Rio de Janeiro Hypostomus (LDA98)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda98`
 - **Rio de Janeiro Hypostomus (LDA99)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda99`
-- **Rio do Pará Hypostomus** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l346`
-- **Rio do Pará Zebra Pleco** — *Hypancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l345`
-- **Rio Paru Hypostomus** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l222`
-- **Roundhead Rubbernose Pleco** — *Chaetostoma sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l277`
-- **Royal Pleco** — *Panaque nigrolineatus* · Plecos & suckermouth catfish · Freshwater · `pleco-l190`
-- **Royal Pleco – locality forms** — *Panaque cf. armbrusteri* · Plecos & suckermouth catfish · Freshwater · `pleco-l027`
-- **Rubber Pleco** — *Pseudancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l056`
-- **Rurópolis Hypostomus** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l367`
+- **Rio do Pará Hypostomus (L346)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l346`
+- **Rio do Pará Zebra Pleco (L345)** — *Hypancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l345`
+- **Rio Paru Hypostomus (L222)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l222`
+- **Roundhead Rubbernose Pleco (L277)** — *Chaetostoma sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l277`
+- **Royal Pleco (L190)** — *Panaque nigrolineatus* · Plecos & suckermouth catfish · Freshwater · `pleco-l190`
+- **Royal Pleco – locality forms (L027)** — *Panaque cf. armbrusteri* · Plecos & suckermouth catfish · Freshwater · `pleco-l027`
+- **Rubber Pleco (L056)** — *Pseudancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l056`
+- **Rurópolis Hypostomus (L367)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l367`
 - **Sacramento Rubbernose Pleco (L455 / L456 / L457)** — *Chaetostoma sacramento* · Plecos & suckermouth catfish · Freshwater · `pleco-l455`
-- **Sailfin Pleco** — *Pterygoplichthys gibbiceps* · Plecos & suckermouth catfish · Freshwater · `pleco-l165`
-- **San Alejandro Spotted Panaqolus** — *Panaqolus cf. albomaculatus* · Plecos & suckermouth catfish · Freshwater · `pleco-lda31`
-- **San Juan Hypostomus** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l525`
-- **San Pedro Lasiancistrus** — *Lasiancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l516`
-- **Santarém Hypancistrus** — *Hypancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l450`
-- **Santarém Hypostomus** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda104`
-- **Santarém Peckoltia** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l451`
-- **São Félix Spectracanthicus** — *Spectracanthicus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l254`
+- **Sailfin Pleco (L165)** — *Pterygoplichthys gibbiceps* · Plecos & suckermouth catfish · Freshwater · `pleco-l165`
+- **San Alejandro Spotted Panaqolus (LDA31)** — *Panaqolus cf. albomaculatus* · Plecos & suckermouth catfish · Freshwater · `pleco-lda31`
+- **San Juan Hypostomus (L525)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l525`
+- **San Pedro Lasiancistrus (L516)** — *Lasiancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l516`
+- **Santarém Hypancistrus (L450)** — *Hypancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l450`
+- **Santarém Hypostomus (LDA104)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda104`
+- **Santarém Peckoltia (L451)** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l451`
+- **São Félix Spectracanthicus (L254)** — *Spectracanthicus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l254`
 - **São Francisco Hypostomus (L245)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l245`
 - **São Francisco Hypostomus (L246)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l246`
 - **São Francisco Hypostomus (L284)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l284`
 - **São Francisco Hypostomus (L285)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l285`
 - **São Francisco Hypostomus (L286)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l286`
-- **São Francisco Megalancistrus** — *Megalancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda97`
+- **São Francisco Megalancistrus (LDA97)** — *Megalancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda97`
 - **Blue-eyed Mountain Bristlenose (L511)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l511`
 - **Saucipata Bristlenose (L512)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l512`
-- **Scarlet Cactus Pleco** — *Pseudacanthicus pirarara* · Plecos & suckermouth catfish · Freshwater · `pleco-l025`
-- **Schomburgk's Lasiancistrus** — *Lasiancistrus schomburgkii* · Plecos & suckermouth catfish · Freshwater · `pleco-l302`
-- **Short-lined Peckoltia** — *Peckoltia lineola* · Plecos & suckermouth catfish · Freshwater · `pleco-l202`
-- **Shortspined Wing Pleco** — *Guyanancistrus brevispinis* · Plecos & suckermouth catfish · Freshwater · `pleco-l041`
-- **Sipaliwini Peckoltia** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l502`
-- **Sipapo Pseudancistrus** — *Pseudancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l526`
-- **Slate Bristlenose** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l372`
-- **Smoky Peckoltia** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l009`
-- **Snowball Pleco** — *Hypancistrus cf. inspector* · Plecos & suckermouth catfish · Freshwater · `pleco-l102`
-- **Polka-dot Pleco** — *Spectracanthicus zuanoni* · Plecos & suckermouth catfish · Freshwater · `pleco-l020`
-- **Xingu Oligancistrus** — *Oligancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l175`
-- **Spilomma Pleco** — *Ancistomus spilomma* · Plecos & suckermouth catfish · Freshwater · `pleco-l036`
-- **Spotted Baleen Pleco** — *Paralithoxus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l217`
-- **Spotted Cochliodon Pleco** — *Hypostomus cf. cochliodon* · Plecos & suckermouth catfish · Freshwater · `pleco-l050`
-- **Spotted Hook Pleco** — *Hopliancistrus munduruku* · Plecos & suckermouth catfish · Freshwater · `pleco-l361`
-- **Spotted Jari Pleco** — *Guyanancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l317`
-- **Spotted Mato Grosso Hypostomus** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda10`
-- **Spotted Medusa Pleco** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l255`
+- **Scarlet Cactus Pleco (L025)** — *Pseudacanthicus pirarara* · Plecos & suckermouth catfish · Freshwater · `pleco-l025`
+- **Schomburgk's Lasiancistrus (L302)** — *Lasiancistrus schomburgkii* · Plecos & suckermouth catfish · Freshwater · `pleco-l302`
+- **Short-lined Peckoltia (L202)** — *Peckoltia lineola* · Plecos & suckermouth catfish · Freshwater · `pleco-l202`
+- **Shortspined Wing Pleco (L041)** — *Guyanancistrus brevispinis* · Plecos & suckermouth catfish · Freshwater · `pleco-l041`
+- **Sipaliwini Peckoltia (L502)** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l502`
+- **Sipapo Pseudancistrus (L526)** — *Pseudancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l526`
+- **Slate Bristlenose (L372)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l372`
+- **Smoky Peckoltia (L009)** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l009`
+- **Snowball Pleco (L102)** — *Hypancistrus cf. inspector* · Plecos & suckermouth catfish · Freshwater · `pleco-l102`
+- **Polka-dot Pleco (L020)** — *Spectracanthicus zuanoni* · Plecos & suckermouth catfish · Freshwater · `pleco-l020`
+- **Xingu Oligancistrus (L175)** — *Oligancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l175`
+- **Spilomma Pleco (L036)** — *Ancistomus spilomma* · Plecos & suckermouth catfish · Freshwater · `pleco-l036`
+- **Spotted Baleen Pleco (L217)** — *Paralithoxus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l217`
+- **Spotted Cochliodon Pleco (L050)** — *Hypostomus cf. cochliodon* · Plecos & suckermouth catfish · Freshwater · `pleco-l050`
+- **Spotted Hook Pleco (L361)** — *Hopliancistrus munduruku* · Plecos & suckermouth catfish · Freshwater · `pleco-l361`
+- **Spotted Jari Pleco (L317)** — *Guyanancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l317`
+- **Spotted Mato Grosso Hypostomus (LDA10)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda10`
+- **Spotted Medusa Pleco (L255)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l255`
 - **Spotted Orange-seam Pleco (L106)** — *Hemiancistrus guahiborum* · Plecos & suckermouth catfish · Freshwater · `pleco-l106`
 - **Spotted Orange-seam Pleco (L122)** — *Pseudancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l122`
-- **Spotted Sawdust Pleco** — *Scobinancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l362`
-- **Spotted Zebra Pleco** — *Hypancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l174`
+- **Spotted Sawdust Pleco (L362)** — *Scobinancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l362`
+- **Spotted Zebra Pleco (L174)** — *Hypancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l174`
 - **Gold-spot Giant Bristlenose (L120 / L182)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l120`
-- **Starlight Bristlenose Catfish** — *Ancistrus dolichopterus* · Plecos & suckermouth catfish · Freshwater · `pleco-l183`
-- **Sucunduri Peckoltia** — *Ancistomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l487`
-- **Sultan Pleco** — *Leporacanthicus joselimai* · Plecos & suckermouth catfish · Freshwater · `pleco-l264`
-- **Takutu Tiger Panaque** — *Panaqolus claustellifer* · Plecos & suckermouth catfish · Freshwater · `pleco-l306`
-- **Tambopata Ancistrus** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l396`
-- **Tangerine Tiger Panaqolus** — *Panaqolus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l397`
-- **Tangerine Tiger Pleco** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l387`
-- **Tanke Tiger Pleco** — *Panaqolus tankei* · Plecos & suckermouth catfish · Freshwater · `pleco-l398`
-- **Tapajós Ancistrini Pleco** — *Ancistrini sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l268`
+- **Starlight Bristlenose Catfish (L183)** — *Ancistrus dolichopterus* · Plecos & suckermouth catfish · Freshwater · `pleco-l183`
+- **Sucunduri Peckoltia (L487)** — *Ancistomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l487`
+- **Sultan Pleco (L264)** — *Leporacanthicus joselimai* · Plecos & suckermouth catfish · Freshwater · `pleco-l264`
+- **Takutu Tiger Panaque (L306)** — *Panaqolus claustellifer* · Plecos & suckermouth catfish · Freshwater · `pleco-l306`
+- **Tambopata Ancistrus (L396)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l396`
+- **Tangerine Tiger Panaqolus (L397)** — *Panaqolus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l397`
+- **Tangerine Tiger Pleco (L387)** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l387`
+- **Tanke Tiger Pleco (L398)** — *Panaqolus tankei* · Plecos & suckermouth catfish · Freshwater · `pleco-l398`
+- **Tapajós Ancistrini Pleco (L268)** — *Ancistrini sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l268`
 - **Tapajós Ancistrus (L309)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l309`
 - **Tapajós Cactus Pleco (L283)** — *Pseudacanthicus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l283`
 - **Tapajós Hypancistrus (L262)** — *Hypancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l262`
 - **Tapajós Hypancistrus (L518)** — *Hypancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l518`
 - **Tapajós Hypostomus (L366)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l366`
-- **Tapajós Leporacanthicus** — *Leporacanthicus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l263`
-- **Tapajós Panaqolus** — *Panaqolus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l271`
+- **Tapajós Leporacanthicus (L263)** — *Leporacanthicus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l263`
+- **Tapajós Panaqolus (L271)** — *Panaqolus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l271`
 - **Orange-fringed Tapajós Peckoltia (L265 / LDA84)** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l265`
 - **Tapajós Peckoltia (LDA87)** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda87`
-- **Tapajós Peppermint Hypostomus** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda36`
-- **Tapajós Pseudacanthicus** — *Pseudacanthicus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l275`
+- **Tapajós Peppermint Hypostomus (LDA36)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda36`
+- **Tapajós Pseudacanthicus (L275)** — *Pseudacanthicus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l275`
 - **Tapajós Stream Pleco (L321)** — *Pseudancistrus zawadzkii* · Plecos & suckermouth catfish · Freshwater · `pleco-l321`
 - **Tapajós Stream Pleco (LDA89)** — *Pseudancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda89`
-- **Tapiche Cactus Pleco** — *Pseudacanthicus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l452`
-- **Teles Pires Hypostomus** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l517`
+- **Tapiche Cactus Pleco (L452)** — *Pseudacanthicus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l452`
+- **Teles Pires Hypostomus (L517)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l517`
 - **Temminck's bristlenose** — *Ancistrus temminckii* · Plecos & suckermouth catfish · Freshwater · `ancistrus-temminckii`
-- **Ternetzi Hypostomus** — *Hypostomus ternetzi* · Plecos & suckermouth catfish · Freshwater · `pleco-lda55`
-- **Thin-striped Zebra Pleco** — *Hypancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l173b`
-- **Thousand-spots Pleco** — *Scobinancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l253`
-- **Three Beacon Pleco** — *Leporacanthicus triactis* · Plecos & suckermouth catfish · Freshwater · `pleco-l091`
+- **Ternetzi Hypostomus (LDA55)** — *Hypostomus ternetzi* · Plecos & suckermouth catfish · Freshwater · `pleco-lda55`
+- **Thin-striped Zebra Pleco (L173B)** — *Hypancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l173b`
+- **Thousand-spots Pleco (L253)** — *Scobinancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l253`
+- **Three Beacon Pleco (L091)** — *Leporacanthicus triactis* · Plecos & suckermouth catfish · Freshwater · `pleco-l091`
 - **Red-fin Thresher Pleco (L011 / L035 / L108 / L116 / L131)** — *Aphanotorulus cf. emarginatus* · Plecos & suckermouth catfish · Freshwater · `pleco-l011`
 - **Tiger Pleco (L002 / L074)** — *Panaqolus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l002`
-- **Tiger Pseudolithoxus** — *Pseudolithoxus tigris* · Plecos & suckermouth catfish · Freshwater · `pleco-l257`
-- **Tigre Panaqolus** — *Panaqolus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l460`
-- **Titanic Pleco** — *Panaque schaeferi* · Plecos & suckermouth catfish · Freshwater · `pleco-l203`
-- **Titanicus Cactus Pleco** — *Pseudacanthicus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l273`
-- **Tocantins Ancistrus** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l355`
-- **Tocantins Baryancistrus** — *Baryancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l274`
-- **Tocantins Bristlenose** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l529`
-- **Tocantins Panaqolus** — *Panaqolus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l272`
-- **Tomo Clown Panaqolus** — *Panaqolus cf. maccus* · Plecos & suckermouth catfish · Freshwater · `pleco-l465`
-- **Trombetas Baryancistrus** — *Baryancistrus quilombola* · Plecos & suckermouth catfish · Freshwater · `pleco-l384`
-- **Trombetas Stream Pleco** — *Pseudancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l383`
-- **Uatumã Hypancistrus** — *Hypancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l500`
-- **Uatumã Peckoltia** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l497`
+- **Tiger Pseudolithoxus (L257)** — *Pseudolithoxus tigris* · Plecos & suckermouth catfish · Freshwater · `pleco-l257`
+- **Tigre Panaqolus (L460)** — *Panaqolus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l460`
+- **Titanic Pleco (L203)** — *Panaque schaeferi* · Plecos & suckermouth catfish · Freshwater · `pleco-l203`
+- **Titanicus Cactus Pleco (L273)** — *Pseudacanthicus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l273`
+- **Tocantins Ancistrus (L355)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l355`
+- **Tocantins Baryancistrus (L274)** — *Baryancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l274`
+- **Tocantins Bristlenose (L529)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l529`
+- **Tocantins Panaqolus (L272)** — *Panaqolus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l272`
+- **Tomo Clown Panaqolus (L465)** — *Panaqolus cf. maccus* · Plecos & suckermouth catfish · Freshwater · `pleco-l465`
+- **Trombetas Baryancistrus (L384)** — *Baryancistrus quilombola* · Plecos & suckermouth catfish · Freshwater · `pleco-l384`
+- **Trombetas Stream Pleco (L383)** — *Pseudancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l383`
+- **Uatumã Hypancistrus (L500)** — *Hypancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l500`
+- **Uatumã Peckoltia (L497)** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l497`
 - **Ucayali Hypostomus (L231)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l231`
 - **Pucallpa Cochliodon (L227)** — *Cochliodon sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l227`
 - **Requena Cochliodon (L229)** — *Cochliodon sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l229`
 - **Unidentified brushmouth bristlenose** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `ancistrus-sp`
-- **Unspecified Ancistrus Trade Form** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l532`
-- **Vaupés Debilittera Hypancistrus** — *Hypancistrus cf. debilittera* · Plecos & suckermouth catfish · Freshwater · `pleco-l527`
-- **Vaupés Green Phantom Pleco** — *Hemiancistrus cf. subviridis* · Plecos & suckermouth catfish · Freshwater · `pleco-l476`
-- **Vaupés Inspector Hypancistrus** — *Hypancistrus cf. inspector* · Plecos & suckermouth catfish · Freshwater · `pleco-l501`
-- **Velour Pleco** — *Acanthicus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l193`
+- **Unspecified Ancistrus Trade Form (L532)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l532`
+- **Vaupés Debilittera Hypancistrus (L527)** — *Hypancistrus cf. debilittera* · Plecos & suckermouth catfish · Freshwater · `pleco-l527`
+- **Vaupés Green Phantom Pleco (L476)** — *Hemiancistrus cf. subviridis* · Plecos & suckermouth catfish · Freshwater · `pleco-l476`
+- **Vaupés Inspector Hypancistrus (L501)** — *Hypancistrus cf. inspector* · Plecos & suckermouth catfish · Freshwater · `pleco-l501`
+- **Velour Pleco (L193)** — *Acanthicus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l193`
 - **Venezuelan Ancistrini (LDA70)** — *Ancistrini sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda70`
 - **Venezuelan Hypancistrus (LDA69)** — *Hypancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda69`
 - **Venezuelan Hypostomus (LDA42)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda42`
-- **Mini Snowball Pleco** — *Hypancistrus sp. L471* · Plecos & suckermouth catfish · Freshwater · `pleco-l471`
-- **Ventuari Hypostomus** — *Hypostomus rhantos* · Plecos & suckermouth catfish · Freshwater · `pleco-l242`
-- **Violet Ancistrus** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l338`
-- **Vittatus Dwarf Suckermouth** — *Otocinclus vittatus* · Plecos & suckermouth catfish · Freshwater · `pleco-lda23`
-- **Watermelon Pleco** — *Panaque nigrolineatus laurafabianae* · Plecos & suckermouth catfish · Freshwater · `pleco-l330`
-- **Wavy Zebra Pleco** — *Hypancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l173`
-- **Weber's Pleco** — *Hypostomus weberi* · Plecos & suckermouth catfish · Freshwater · `pleco-l167`
-- **Werneke's Pleco** — *Peckoltia wernekei* · Plecos & suckermouth catfish · Freshwater · `pleco-l243`
+- **Mini Snowball Pleco (L471)** — *Hypancistrus sp. L471* · Plecos & suckermouth catfish · Freshwater · `pleco-l471`
+- **Ventuari Hypostomus (L242)** — *Hypostomus rhantos* · Plecos & suckermouth catfish · Freshwater · `pleco-l242`
+- **Violet Ancistrus (L338)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l338`
+- **Vittatus Dwarf Suckermouth (LDA23)** — *Otocinclus vittatus* · Plecos & suckermouth catfish · Freshwater · `pleco-lda23`
+- **Watermelon Pleco (L330)** — *Panaque nigrolineatus laurafabianae* · Plecos & suckermouth catfish · Freshwater · `pleco-l330`
+- **Wavy Zebra Pleco (L173)** — *Hypancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l173`
+- **Weber's Pleco (L167)** — *Hypostomus weberi* · Plecos & suckermouth catfish · Freshwater · `pleco-l167`
+- **Werneke's Pleco (L243)** — *Peckoltia wernekei* · Plecos & suckermouth catfish · Freshwater · `pleco-l243`
 - **White-spot Rubbernose Pleco** — *Chaetostoma sp. 'rio zuata' (Orinoco)* · Plecos & suckermouth catfish · Freshwater · `pleco-l187-c`
-- **Wolverine Pleco** — *Hopliancistrus wolverine* · Plecos & suckermouth catfish · Freshwater · `pleco-l017`
-- **Woodeating Lasiancistrus** — *Lasiancistrus tentaculatus* · Plecos & suckermouth catfish · Freshwater · `pleco-l092`
+- **Wolverine Pleco (L017)** — *Hopliancistrus wolverine* · Plecos & suckermouth catfish · Freshwater · `pleco-l017`
+- **Woodeating Lasiancistrus (L092)** — *Lasiancistrus tentaculatus* · Plecos & suckermouth catfish · Freshwater · `pleco-l092`
 - **Worm-line Dwarf Pleco (L121)** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l121`
-- **Xavante Stream Pleco** — *Hopliancistrus xavante* · Plecos & suckermouth catfish · Freshwater · `pleco-l422`
+- **Xavante Stream Pleco (L422)** — *Hopliancistrus xavante* · Plecos & suckermouth catfish · Freshwater · `pleco-l422`
 - **Xingu Ancistrini (LDA39)** — *Ancistrini sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda39`
-- **Xingu Ancistrini Pleco** — *Ancistrini sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l252`
-- **Xingu Hypostomus** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda37`
-- **Xingu Lipbrooder** — *Loricaria birindellii* · Plecos & suckermouth catfish · Freshwater · `pleco-l010`
+- **Xingu Ancistrini Pleco (L252)** — *Ancistrini sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l252`
+- **Xingu Hypostomus (LDA37)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda37`
+- **Xingu Lipbrooder (L010)** — *Loricaria birindellii* · Plecos & suckermouth catfish · Freshwater · `pleco-l010`
 - **Xingu Sailfin Pleco (L083)** — *Pterygoplichthys xinguensis* · Plecos & suckermouth catfish · Freshwater · `pleco-l083`
 - **Xingu Sailfin Pleco (L313)** — *Pterygoplichthys cf. joselimaianus* · Plecos & suckermouth catfish · Freshwater · `pleco-l313`
-- **Xingu Spectracanthicus** — *Spectracanthicus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l417`
-- **Yanesha Bristlenose** — *Ancistrus yanesha* · Plecos & suckermouth catfish · Freshwater · `pleco-l267`
-- **Yavarí Lasiancistrus** — *Lasiancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l228`
-- **Yellow-fin Hypostomus** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l360`
-- **Yellow-seam Flounder Pleco** — *Pseudolithoxus dumus* · Plecos & suckermouth catfish · Freshwater · `pleco-l244`
-- **Yellow-seam Stream Pleco** — *Pseudancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l259`
-- **Yellow-spotted Stream Pleco** — *Pseudancistrus asurini* · Plecos & suckermouth catfish · Freshwater · `pleco-l067`
+- **Xingu Spectracanthicus (L417)** — *Spectracanthicus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l417`
+- **Yanesha Bristlenose (L267)** — *Ancistrus yanesha* · Plecos & suckermouth catfish · Freshwater · `pleco-l267`
+- **Yavarí Lasiancistrus (L228)** — *Lasiancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l228`
+- **Yellow-fin Hypostomus (L360)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l360`
+- **Yellow-seam Flounder Pleco (L244)** — *Pseudolithoxus dumus* · Plecos & suckermouth catfish · Freshwater · `pleco-l244`
+- **Yellow-seam Stream Pleco (L259)** — *Pseudancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l259`
+- **Yellow-spotted Stream Pleco (L067)** — *Pseudancistrus asurini* · Plecos & suckermouth catfish · Freshwater · `pleco-l067`
 - **Zebra pleco (L046)** — *Hypancistrus zebra* · Plecos & suckermouth catfish · Freshwater · `hypancistrus-zebra`
-- **Zombie Pleco** — *Hypancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l070`
-- **Zuata Bulldog Pleco** — *Chaetostoma cf. joropo* · Plecos & suckermouth catfish · Freshwater · `pleco-l402`
+- **Zombie Pleco (L070)** — *Hypancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l070`
+- **Zuata Bulldog Pleco (L402)** — *Chaetostoma cf. joropo* · Plecos & suckermouth catfish · Freshwater · `pleco-l402`
 - **Dwarf pea puffer** — *Carinotetraodon travancoricus* · Puffers · Freshwater · `carinotetraodon-travancoricus`
 - **Figure-eight puffer** — *Dichotomyctere ocellatus* · Puffers · Freshwater, Brackish · `dichotomyctere-ocellatus`
 - **Green spotted puffer** — *Dichotomyctere nigroviridis* · Puffers · Freshwater, Brackish · `dichotomyctere-nigroviridis`
