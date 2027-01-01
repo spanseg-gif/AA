@@ -38,7 +38,6 @@ import { FRESHWATER_FISH_RESEARCH_BATCH_30 } from './freshwater-fish-research-ba
 import { FRESHWATER_FISH_RESEARCH_BATCH_31 } from './freshwater-fish-research-batch-31';
 import { FRESHWATER_FISH_RESEARCH_BATCH_32 } from './freshwater-fish-research-batch-32';
 import { FRESHWATER_FISH_RESEARCH_BATCH_33 } from './freshwater-fish-research-batch-33';
-import { FRESHWATER_FISH_RESEARCH_BATCH_33 } from './freshwater-fish-research-batch-33';
 export type FishResearchProfile = {
   id: string;
   status: 'researched-draft' | 'research-incomplete';
