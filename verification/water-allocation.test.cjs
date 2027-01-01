@@ -414,3 +414,24 @@ test('Attributed provisional freshwater shrimp images reach the catalogue and re
     assert.equal(image.imageStatus, 'needs_review', id + ' must remain visibly provisional until image review');
   }
 });
+
+test('Marine anemones and macroalgae are connected to populated Marine Water browse groups', () => {
+  const taxonomy = fs.readFileSync(path.join(root, 'src/domain/taxonomy.ts'), 'utf8');
+  const marinePlants = fs.readFileSync(path.join(root, 'src/data/marine-plant-catalogue.ts'), 'utf8');
+  const canonicalCatalogue = fs.readFileSync(path.join(root, 'src/data/aquarium-catalog.ts'), 'utf8');
+  const anemoneRecords = [...catalogueResearch.matchAll(/category: 'Anemones'/g)];
+  assert.equal(anemoneRecords.length, 7, 'Seven marine anemone research candidates should be connected');
+  assert.match(taxonomy, /'Clownfish-hosting anemones', 'Other sea anemones'/);
+  for (const id of ['entacmaea-quadricolor', 'heteractis-crispa', 'macrodactyla-doreensis', 'heteractis-magnifica', 'stichodactyla-haddoni', 'stichodactyla-gigantea', 'phymanthus-crucifer']) {
+    const start = catalogueResearch.indexOf("id: '" + id + "'");
+    assert.ok(start >= 0, id + ' must exist in the active research source');
+    assert.match(catalogueResearch.slice(start, start + 1000), /waterTypes: \['Marine'\]/, id + ' must be Marine');
+  }
+  assert.match(taxonomy, /id: 'plants-algae', label: 'Marine plants and algae'/);
+  assert.match(canonicalCatalogue, /import \{ MARINE_PLANT_BATCH_18 \}/);
+  for (const id of ['chaetomorpha-sp', 'gracilaria-parvispora', 'halimeda-opuntia', 'ulva-lactuca']) {
+    const start = marinePlants.indexOf("id: '" + id + "'");
+    assert.ok(start >= 0, id + ' must exist in the marine plant source');
+    assert.match(marinePlants.slice(start, start + 1600), /waterTypes: \['Marine'\]/, id + ' must be Marine');
+  }
+});
