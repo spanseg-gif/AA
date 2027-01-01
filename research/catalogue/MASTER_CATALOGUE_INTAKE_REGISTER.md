@@ -851,3 +851,14 @@ See `docs/GITHUB_MAIN_AUDIT_2026-12-20.md` for the verified GitHub inventory: 63
 - Pre-add duplicate and prohibited-list screening was completed before insertion against the AA exclusion register, NEMBA 2020 List 10, MLRA Annexure 9, Marine TOPS Notice 476/2017 and CITES Appendices. No exact or applicable higher-taxon match was identified in the schedules reviewed; this is not blanket legal clearance.
 - Research status remains incomplete. The species is predatory/carnivorous and is not a reef-safe or general cleanup recommendation. Home keeping/possession remains **NOT CHECKED YET** pending DFFE clarification of MLRA Regulation 55(1).
 - Detailed record: `research/catalogue/invertebrates/marine-mollusc-batch-80.md`.
+
+## Freshwater invertebrate research Batch 107 — 1 January 2027
+
+- Added one exact freshwater research candidate: Yellow-spotted Giant Sulawesi Rabbit Snail, *Tylomelania patriarchalis*, under canonical ID `tylomelania-patriarchalis`.
+- The exact species name is supported by a South African freshwater-livestock listing and Fishipedia's species sheet; a 2026 morphometric study supports an adult shell-length planning range of approximately 6–10 cm.
+- Kept the existing orange-bodied *Tylomelania* trade form at genus level. It is not merged with *T. patriarchalis*.
+- Applied Fishipedia freshwater-snail index findings to existing *Anentome helena*, *Neritina pulligera* and *Vittina variegata* records. Flagged the Batik trade-name ambiguity between *Vittina variegata* and *Neritodryas* sp. “Batik”.
+- Applied Shrimp Nation South African listings to existing *Neocaridina davidi*, Caridina bee-shrimp trade-complex and *Caridina multidentata* records. Sakura Red, 24K Yellow, Blue Dream and Bloody Mary remain *N. davidi* colour lines; Crystal Red, Pure Red Line Crystal, Blue Bolt and Red Panda remain bee-shrimp trade lines rather than separate species.
+- Amano Shrimp remains *Caridina multidentata* despite the seller's overlapping Caridina/Neocaridina category tags.
+- Red Stardust and Mixed Caridina Pack remain unresolved trade labels because the reviewed seller pages do not establish their accepted species or breeder lineage.
+- No duplicate identities were created. Full evidence and remaining research gaps: `research/catalogue/invertebrates/freshwater-invertebrate-batch-107.md`.
