@@ -2688,7 +2688,8 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = ([
       'Golden Bee', 'White Bee Shrimp', 'Wine Red Taiwan Bee Shrimp', 'Wine Red Shrimp',
       'Red Wine Taiwan Bee', 'Red Galaxy Pinto Shrimp', 'Red Galaxy Shrimp',
       'Red Galaxy Fishbone Pinto', 'Red Panda Shrimp', 'Wine Red Panda', 'Black Pinto Shrimp', 'Black Galaxy Pinto',
-      'Black Fishbone Pinto', 'Taiwan Bee Shrimp'
+      'Black Fishbone Pinto', 'Taiwan Bee Shrimp',
+      'Red Stardust Shrimp', 'Red Stardust BOA', 'Red King Kong Shrimp'
     ],
     summary: 'A group of selectively bred freshwater bee-shrimp lines. Crystal Red, Crystal Black, Blue Bolt, King Kong, Panda, Wine Red and Pinto/Galaxy names describe colour, pattern or breeder lines rather than separate catalogue species.',
     caution: 'Commercial bee-shrimp stock is taxonomically inconsistent. Research has linked ornamental lines with Caridina cantonensis, while Caridina logemanni is a separately described species and some aquarium sources assign Crystal Red/Black lines to it. Captive lines may have mixed ancestry. Do not assign a definitive species to an individual colony without breeder provenance or diagnostic evidence. These lines need soft, stable water and should not be given Neocaridina care values. Colour grades do not establish separate care requirements; mixed lines can produce variable offspring.',
@@ -2704,6 +2705,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = ([
       'https://shrimpnation.co.za/product/blue-bolt-shrimp-mixed-grade/',
       'https://shrimpnation.co.za/product/red-panda-shrimp/',
       'https://shrimpnation.co.za/shrimp/caridina/',
+      'https://shrimpnation.co.za/shrimp/caridina/',
       'https://shrimphub.com.sg/2026/10/20/taiwan-bee-shrimp-guide/',
       'https://www.theshrimpfarm.com/posts/dwarf-shrimp-scientific-names/',
       'https://niade.com/critters/tangerine-tiger-shrimp-are-caridina-cantonensis/'
@@ -2717,6 +2719,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = ([
       'Keep Tangerine Tiger as a separate candidate for now: specialist sources treat it as a C. cantonensis-associated tiger-patterned form, while its trade identity has its own unresolved taxonomic discussion.',
       'South African local-trade evidence: Shrimp Nation lists Crystal Red, Pure Red Line Crystal, Blue Bolt and Red Panda under Caridina and gives Caridina cantonensis as the supplier identity for these lines. Its retailer ranges are pH 5.8–6.8, 18–24°C, GH 4–7 and KH 0–3; these are one supplier’s husbandry values, not a multi-source consensus. The seller also notes that TDS is an RO-mineral mixing indicator, not a direct measure of aquarium water quality.',
       'Red Panda / Wine Red Panda is a red-and-white Caridina bee-line trade form, not a separate species. Keep it under this existing bee-shrimp trade-complex record and do not create a duplicate.',
+      'South African trade check, 1 January 2027: Shrimp Nation also lists Red King Kong, Red Stardust and Red Stardust BOA in its Caridina category. These are searchable commercial line names only. The category listing does not establish a species-level identification or prove that all three share one exact genetic lineage; retain them as provisional aliases in this trade-complex record rather than creating extra species entries.',
       'Shrimp Nation also lists Red Stardust / Red Stardust BOA and a Mixed Caridina Pack. The product pages/category identify these only as Caridina trade stock and do not establish an accepted species or exact lineage. Do not assign them to C. cantonensis, C. logemanni or a new species record without breeder or specimen evidence.'
     ],
     reviewedOn: '2027-01-01',
