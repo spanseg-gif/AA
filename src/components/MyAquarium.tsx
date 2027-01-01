@@ -150,7 +150,7 @@ function Inhabitants({tank,onSave}:{tank:TankRecord;onSave:(p:Partial<TankRecord
 function ProposedInhabitantCheck({tankId,onCheck}:{tankId:string;onCheck?:Props['onCheckAddition']}){
  const [query,setQuery]=useState(''),[selectedId,setSelectedId]=useState('');
  const options=AQUARIUM_CATALOG.filter(record=>(record.kind==='species'||record.kind==='research-candidate'||record.kind==='plant')&&record.status!=='legal-review').filter((record,index,all)=>all.findIndex(item=>item.id===record.id)===index).sort((a,b)=>String(a.commonName||a.scientificName||a.id).localeCompare(String(b.commonName||b.scientificName||b.id)));
- const normalise=(value:string)=>value.toLocaleLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').trim();
+ const normalise=(value:string)=>value.toLocaleLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim();
  const needle=normalise(query);
  const results=needle?options.filter(record=>[record.commonName||'',record.scientificName||'',...(record.aliases||[])].some(value=>normalise(value).includes(needle))).slice(0,30):[];
  const selected=options.find(record=>record.id===selectedId);
@@ -160,7 +160,7 @@ function ProposedInhabitantCheck({tankId,onCheck}:{tankId:string;onCheck?:Props[
 function PlantEditor({entries,onSave}:{entries:{id:string;name:string;scientificName?:string;catalogueId?:string;catalogueStatus?:string;quantity?:number;notes?:string}[];onSave:(entries:{id:string;name:string;scientificName?:string;catalogueId?:string;catalogueStatus?:string;quantity?:number;notes?:string}[])=>void}){
  const [catalogueId,setCatalogueId]=useState(''),[query,setQuery]=useState(''),[name,setName]=useState(''),[quantity,setQuantity]=useState('1'),[notes,setNotes]=useState('');
  const options=AQUARIUM_CATALOG.filter(record=>record.kind==='plant'&&record.status!=='legal-review').filter((record,index,all)=>all.findIndex(item=>item.id===record.id)===index).sort((a,b)=>String(a.commonName||a.scientificName||a.id).localeCompare(String(b.commonName||b.scientificName||b.id)));
- const normalise=(value:string)=>value.toLocaleLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').trim();
+ const normalise=(value:string)=>value.toLocaleLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim();
  const needle=normalise(query);
  const results=needle?options.filter(record=>[record.commonName||'',record.scientificName||'',...(record.aliases||[])].some(value=>normalise(value).includes(needle))).slice(0,30):[];
  const selected=options.find(record=>record.id===catalogueId);
