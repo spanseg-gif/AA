@@ -153,6 +153,38 @@ const FISH_PREVIEW_RECORDS_SOURCE: Pick<FishPreviewRecord, 'id' | 'commonName' |
 
   status: 'Research preview — not yet published'
 }
+,{
+  id: 'dawkinsia-filamentosa',
+  waterTypes: ['Freshwater'],
+  commonName: 'Filament Barb',
+  scientificName: 'Dawkinsia filamentosa',
+  imageStatus: 'needs_review',
+  imageNote: 'Image not yet assigned; brackish habitat compatibility is described in the profile, but this fish has one Freshwater catalogue placement.',
+  group: 'Barbs',
+  subcategory: 'Barbs',
+  status: 'Research preview — not yet published'
+},
+{
+  id: 'danio-choprae',
+  waterTypes: ['Freshwater'],
+  commonName: 'Glowlight Danio',
+  scientificName: 'Danio choprae',
+  imageStatus: 'needs_review',
+  group: 'Danios',
+  subcategory: 'Danios',
+  status: 'Research preview — not yet published'
+},
+{
+  id: 'dario-tigris',
+  waterTypes: ['Freshwater'],
+  commonName: 'Tiger Badis',
+  scientificName: 'Dario tigris',
+  formerNames: ['Dario sp. Myanmar', 'Dario sp. pyjamas', 'Black Tiger Dario'],
+  imageStatus: 'needs_review',
+  group: 'Badis',
+  subcategory: 'Badis',
+  status: 'Research preview — not yet published'
+}
 ];
 
 export const FISH_PREVIEW_RECORDS: FishPreviewRecord[] = FISH_PREVIEW_RECORDS_SOURCE.map(record => ({
