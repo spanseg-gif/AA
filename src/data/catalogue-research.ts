@@ -5074,6 +5074,64 @@ const MARINE_ANEMONE_RESEARCH_CANDIDATES_106: CatalogueResearchCandidate[] = [
     status: 'Research candidate — not verified for stocking advice'
   },
 
+  {
+    id: 'sewellia-lineolata',
+    commonName: 'Reticulated Hillstream Loach',
+    scientificName: 'Sewellia lineolata (Valenciennes, 1846)',
+    category: 'Fish',
+    subcategory: 'Hillstream loaches',
+    waterTypes: ['Freshwater'],
+    aliases: ['Tiger Hillstream Loach', 'Vietnamese Hillstream Loach', 'Gold Ring Butterfly Sucker', 'Balitora lineolata'],
+    summary: 'A flattened, striped hillstream loach from fast-flowing Vietnamese headwaters. It requires cool, clean, highly oxygenated water, strong current and mature biofilm-covered surfaces.',
+    caution: 'Not a standard warm community-tank loach. Do not add to a biologically immature aquarium or a warm, low-flow setup. Its high flow and oxygen requirements are central care needs, not optional extras.',
+    sourceUrl: 'https://tropicalfishandaquariums.com/loaches/',
+    references: [
+      'https://tropicalfishandaquariums.com/loaches/',
+      'https://www.seriouslyfish.com/species/sewellia-lineolata/',
+      'https://fluvalaquatics.com/us/wp-content/uploads/2022/02/Species-Spotlight_HillStream-Loach_EN.pdf',
+      'https://www.georgiaaquarium.org/animal/reticulated-hillstream-loach/'
+    ],
+    researchNotes: [
+      'Tropical Fish & Aquariums includes Sewellia lineolata as Hillstream Loach, with 20–24°C and pH 6.5–7.5. Seriously Fish records up to 65 mm standard length, a 75 × 30 cm base, 20–24°C, pH 6.0–7.5 and GH 1–10 dGH. Fluval gives 20–24°C, pH 6.5–7.5, GH 1–12 dH and recommends a larger 120 L tank for the flow system.',
+      'The species is native to Vietnam, especially the Huong, Thu Bon, Tra Khuc, Ve and An Lao river drainages. It inhabits shallow, fast-flowing, oxygen-saturated headwaters with rock, gravel, sand and extensive biofilm.',
+      'Provide very strong circulation: Seriously Fish recommends turnover around 15–20 times per hour, supported by powerheads or air stones as needed. Maintain excellent oxygenation and low organic waste. Do not interpret a standard canister filter turnover rating as sufficient without checking actual flow and oxygenation.',
+      'A mature aquarium with algae-covered rocks and biofilm is essential. The fish grazes benthic algae and associated microorganisms; insect larvae may be taken opportunistically. Supplement with suitable algae-based prepared foods and soft vegetable-rich foods. Do not rely on a sterile clean tank or algae wafers alone.',
+      'Keep a group; Seriously Fish suggests six or more. The species is not generally aggressive to dissimilar fish, but similar-shaped bottom dwellers may compete for grazing surfaces and territory. Tankmates must share the cooler, fast-flowing conditions.',
+      'A tight-fitting lid is needed because the fish can climb glass. Ensure the aquascape has smooth rocks and no trapping gaps.',
+      'Breeding is documented in aquaria and is relatively achievable for a loach. Mature rounded gravel provides egg refuges and microfauna for fry; sponge filtration reduces egg/fry intake. Seriously Fish describes spawning after a cool water change, sometimes following a short warm conditioning period. Exact fry-feeding details need separate validation.'
+    ],
+    reviewedOn: '2027-01-01',
+    status: 'Research candidate — not verified for stocking advice'
+  },
+  {
+    id: 'yaoshania-pachychilus',
+    commonName: 'Panda Loach',
+    scientificName: 'Yaoshania pachychilus (Chen, 1980)',
+    category: 'Fish',
+    subcategory: 'Hillstream loaches',
+    waterTypes: ['Freshwater'],
+    aliases: ['Panda Hillstream Loach'],
+    summary: 'A small, flattened freshwater hillstream loach endemic to headwater streams on Dayaoshan Mountain in Guangxi, China. It clings and crawls over rocks rather than swimming constantly in open water.',
+    caution: 'Despite its small size it is not a nano-tank fish. It needs cool, fast-flowing, oxygen-rich water and a mature biofilm supply. Avoid keeping it with warm-water community fish or bottom dwellers that compete for the same grazing surfaces.',
+    sourceUrl: 'https://tropicalfishandaquariums.com/loaches/',
+    references: [
+      'https://tropicalfishandaquariums.com/loaches/',
+      'https://www.seriouslyfish.com/species/yaoshania-pachychilus/',
+      'https://www.fishbase.se/Fieldguide/FieldGuideSummary.php?c_code=156&genusname=Yaoshania&speciesname=pachychilus'
+    ],
+    researchNotes: [
+      'Tropical Fish & Aquariums lists Yaoshania pachychilus as Panda Loach, about 5–6 cm, at 18–23°C and pH 6.5–7.5. Seriously Fish reports up to 60 mm standard length and a minimum base of 60 × 30 cm; it recommends very clean, oxygen-rich water and turnover above 15–20 times per hour. FishBase records freshwater demersal habitat and a maximum around 5.8 cm standard length.',
+      'The species is restricted to the Meicun, Changtan and Dishui headwater streams on Dayaoshan Mountain, Guangxi, China. It occupies shallow, seasonal, fast-flowing riffles and tributaries with rock, sand, gravel and boulders.',
+      'Its flattened body and horizontally oriented paired fins form a strong attachment surface. It clings to solid surfaces and moves by crawling or hopping; it is not an active open-water swimmer.',
+      'Maintain a mature, highly oxygenated, fast-flowing aquarium with smooth water-worn rocks, algae/biofilm and stable water quality. Seriously Fish suggests turnover exceeding 15–20 times per hour; adjust equipment to achieve actual current and oxygen rather than relying on nominal pump ratings.',
+      'Diet is based on biofilm and associated microorganisms. Provide established grazing surfaces and supplement with suitable algae-based foods. Avoid assuming that ordinary fish flakes or occasional algae wafers alone meet its nutritional needs.',
+      'It is not aggressive but its specialised environment limits compatible tankmates. Seriously Fish recommends a group of at least four to observe natural behaviour; other inhabitants must tolerate cool, fast, oxygen-rich water and not outcompete it for feeding sites.',
+      'Breeding information is limited. No reliable complete home spawning and fry-rearing schedule was confirmed in the consulted sources; leave exact egg and fry protocols unresolved.'
+    ],
+    reviewedOn: '2027-01-01',
+    status: 'Research candidate — not verified for stocking advice'
+  },
+
 ];
 
 export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATALOGUE_RESEARCH_CANDIDATES_BASE.map<CatalogueResearchCandidate>(candidate => ({
