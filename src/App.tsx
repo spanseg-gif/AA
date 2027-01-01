@@ -1418,7 +1418,7 @@ function App() {
                                         </details>;
                                       })}
                                     </section>
-                                    {record.primaryWaterType === 'Freshwater' && record.waterTypes.includes('Brackish') && <p className="fish-water-compatibility-note">Brackish-water compatible.</p>}
+                                    {record.primaryWaterType === 'Freshwater' && (record.sourceRecord as { waterTypes?: string[] })?.waterTypes?.includes('Brackish') && <p className="fish-water-compatibility-note">Brackish-water compatible.</p>}
                                     <small>Reviewed {record.researchProfile.reviewedOn}. Details without reliable supporting information are omitted rather than shown as placeholders.</small>
                                   </>
                                 ) : <p>Species-specific research has not yet been added. No care or compatibility recommendation is implied.</p>}
