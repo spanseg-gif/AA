@@ -28,6 +28,7 @@ import { FRESHWATER_FISH_RESEARCH_BATCH_20 } from './freshwater-fish-research-ba
 import { FRESHWATER_FISH_RESEARCH_BATCH_21 } from './freshwater-fish-research-batch-21';
 import { FRESHWATER_FISH_RESEARCH_BATCH_22 } from './freshwater-fish-research-batch-22';
 import { FRESHWATER_FISH_RESEARCH_BATCH_23 } from './freshwater-fish-research-batch-23';
+import { FRESHWATER_FISH_RESEARCH_BATCH_24 } from './freshwater-fish-research-batch-24';
 export type FishResearchProfile = {
   id: string;
   status: 'researched-draft' | 'research-incomplete';
@@ -11621,6 +11622,7 @@ Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_20);
 Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_21);
 Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_22);
 Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_23);
+Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_24);
 
 // Apply the relevant TF&A catfish-guide research across all existing Corydoras/Aspidoras profiles.
 const TFA_CORYDORAS_CROSSCHECK_IDS = ["corydoras-adolfoi","hoplisoma-axelrodi","hoplisoma-metae","scleromystax-barbatus","osteogaster-aenea","aspidoras-raimundi","brochis-splendens","osteogaster-sp-cw010","hoplisoma-julii","corydoras-septentrionalis","hoplisoma-oiapoquense","osteogaster-cw023","hoplisoma-panda","hoplisoma-paleatum","gastrodermus-pygmaeus","osteogaster-rabauti","hoplisoma-simile","brochis-arcuata","hoplisoma-sterbai","gastrodermus-hastatus","hoplisoma-trilineatum","corydoras-elisae","corydoras-acutus","brochis-agassizii","hoplisoma-armatum","hoplisoma-cruziense","brochis-delphax","hoplisoma-duplicareum","gastrodermus-elegans","hoplisoma-griseum","hoplisoma-guianense","hoplisoma-habrosum","corydoras-ornatus","brochis-robineae","osteogaster-sp-cw009","brochis-haraldschultzi","brochis-imitator","hoplisoma-kanei","brochis-leopardus","hoplisoma-leucomelas","hoplisoma-loxozonum","osteogaster-melanotaenia","hoplisoma-melini","gastrodermus-napoensis","hoplisoma-nattereri","brochis-pantanalensis","hoplisoma-punctatum","brochis-reticulata","hoplisoma-schwartzi","brochis-seussi","corydoras-simulatus","gastrodermus-undulatus","osteogaster-zygata"];
@@ -11760,4 +11762,29 @@ applyTfaGroupCrossCheck(TFA_BARB_CROSSCHECK_IDS, "Tropical Fish & Aquariums — 
   "Feeding: most barbs are omnivores taking insect larvae, worms, small crustaceans, algae and plant matter. Use a complete prepared staple, suitable vegetable/algal foods and small live/frozen foods; feed measured portions once or twice daily and remove leftovers.",
   "Most barbs are egg scatterers with no parental care, but exact spawning conditions, egg counts, hatch times and fry first foods must remain species-specific. Protect eggs from adults where breeding is attempted.",
   "Compatibility is species- and group-dependent. Tiger Barbs are more prone to fin nipping; large barbs can swallow small fish and shrimp; active riverine species can overwhelm slow or timid tankmates."
+]);
+
+
+// TF&A Danio, Rasbora and minnow comparison. Keep family-wide guidance separate
+// from each species' own verified water range, size and aquarium footprint.
+const TFA_DANIO_RASBORA_CROSSCHECK_IDS = [
+  "danio-rerio", "danio-albolineatus", "devario-malabaricus", "devario-aequipinnatus",
+  "danio-margaritatus", "danio-choprae", "danio-kyathit", "danio-tinwini",
+  "devario-sondhii", "danio-erythromicron", "trigonostigma-heteromorpha",
+  "trigonostigma-espei", "trigonostigma-hengeli", "boraras-brigittae", "boraras-naevus",
+  "boraras-merah", "boraras-maculatus", "boraras-urophthalmoides", "microdevario-kubotai",
+  "trigonopoma-pauciperforatum", "rasbora-borapetensis", "rasbora-einthovenii",
+  "rasbora-trilineata", "rasbora-kalochroma", "tanichthys-albonubes", "pimephales-promelas"
+];
+applyTfaGroupCrossCheck(TFA_DANIO_RASBORA_CROSSCHECK_IDS, "Tropical Fish & Aquariums — Danio, Rasbora and minnow comparison", "https://tropicalfishandaquariums.com/danios-rasboras/", [
+  "Do not apply one family-wide temperature range. Many danios and minnows prefer cooler, well-oxygenated water; many rasboras prefer warmer, softer and sometimes acidic water. Tankmates must share the actual species-specific overlap.",
+  "School sizes are species-dependent: use at least 6 for many danios, 8 or more for rasboras, and often 10 or more for tiny Boraras. Do not use the smallest group in the family guide as a universal rule.",
+  "Danios are fast, active swimmers and many are accomplished jumpers; provide open swimming lanes, strong oxygenation and a tight lid. Tiny rasboras need mature, stable aquariums, gentle flow and appropriately fine foods.",
+  "Feeding: use a complete small flake or micro-pellet staple, with small live/frozen foods such as Daphnia, Artemia and cyclops several times weekly. Feed small measured portions once or twice daily; ensure faster danios do not outcompete nano rasboras.",
+  "Breeding differs by genus: many Danio and Devario are egg-scattering free spawners; Trigonostigma deposit adhesive eggs on the underside of broad leaves; Pimephales promelas males guard eggs at a nest. Keep the species-specific method and fry schedule separate.",
+  "Compatibility: larger, fast danios and rasboras may eat tiny fish, shrimplets and small shrimp. Adults of larger shrimp may be safer than juveniles, but do not promise shrimp-breeding safety in a fish community.",
+  "Taxonomy: the TFA Giant Danio sheet uses Devario aequipinnatus, but current specialist evidence identifies the common aquarium Giant Danio as D. malabaricus. Keep true D. aequipinnatus separate as Striped Devario.",
+  "TFA's Leopard Danio and Fluorescent Danio are Danio rerio forms, not additional species. Its Emerald Dwarf Rasbora is Danio erythromicron, so retain AA's Danio placement.",
+  "TFA uses Glowlight Rasbora for Trigonopoma pauciperforatum; the same trade label is also applied to Trigonostigma hengeli. Identify both by scientific name.",
+  "TFA's table includes Exclamation Point Rasbora (Boraras urophthalmoides), but its linked Dwarf Rasbora page opens B. maculatus. Do not copy B. maculatus page-specific care values onto B. urophthalmoides."
 ]);
