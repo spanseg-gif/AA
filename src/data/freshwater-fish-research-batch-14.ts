@@ -30,6 +30,10 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
         "url": "https://www.seriouslyfish.com/species/ancistrus-claro/"
       },
       {
+        "label": "Wikipedia — L-number system overview (numbering context only)",
+        "url": "https://en.wikipedia.org/wiki/L-number"
+      },
+      {
         "label": "ScotCat",
         "url": "https://www.scotcat.com/factsheets/ancistrus_claro.htm"
       },
@@ -175,14 +179,14 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "1. Fish identification",
         "notes": [
-          "Coal Pleco (L350) — Peckoltia pankimpuju (described species; synonym Hemiancistrus pankimpuju). Known from the upper Amazon in Peru, including the Río Marañón type locality.",
+          "Coal Pleco (L350) — Wikipedia lists Peckoltia pankimpuju as the associated name and Coal pleco / Peruvian lyre-tail as common names. This supports the commonly used trade identification but does not settle the disputed identity of black trade specimens; retain P. pankimpuju as commonly used but unresolved, not confirmed for every L350.",
           "Upper Amazon drainage, Peru; type locality is the Río Marañón near Pongo de Manseriche. Reported from deep, fast-flowing main-channel habitat."
         ]
       },
       {
         "section": "2. Physical characteristics",
         "notes": [
-          "ScotCat reports 13 cm. A defensible minimum aquarium footprint was not verified; do not use the conflicting 40 cm figure from a secondary hobby page without stronger evidence."
+          "Size reports conflict: ScotCat gives 13 cm for the formally described P. pankimpuju, while Fauna Tropica and Aquarium Glaser report black L350 trade specimens approaching or around 40 cm; measurement basis may differ. Do not use 13 cm as a safe maximum for the black trade fish."
         ]
       },
       {
@@ -206,22 +210,22 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "6. Feeding and nutrition",
         "notes": [
-          "Omnivorous. Specialist catfish notes include vegetable foods, tablets/pellets, insect larvae, zooplankton and soft wood; do not assume it is a wood-dependent Panaque.",
+          "Diet reports conflict: ScotCat describes P. pankimpuju as omnivorous, with vegetables, tablets/pellets, insect larvae, zooplankton and soft wood; Aquarium Glaser describes the black L350 trade fish as carnivorous. Use varied sinking foods with suitable animal/invertebrate foods and plant-containing prepared foods; do not assume it is a wood-dependent Panaque.",
           "Adult feeding frequency: offer small portions once or twice daily as a starting routine; exact L-number-specific schedules are not established, so adjust to observed intake and body condition.",
           "Juvenile feeding frequency: provide smaller portions more frequently than adults and ensure subordinate fish can reach food; a species-specific schedule remains unverified.",
           "Fry feeding frequency and first foods: no L350-specific hatch, yolk-sac timeline, first-food study or feeding interval has been verified. If fry are present, allow the yolk sac to be absorbed, then offer tiny portions of appropriately sized foods while monitoring intake and water quality. This is cautious general loricariid husbandry, not a proven L350 protocol.",
           "Breeding and recovery feeding: condition adults with a varied, species-appropriate diet before breeding; no measured ration has been verified.",
           "Portion sizes and signs of inadequate or excessive feeding: offer only what is consumed promptly; remove leftovers and monitor belly profile, body condition and waste.",
-          "Food variety, suitable food types, rotation and nutritional balance: Use an omnivorous sinking diet with vegetable matter, quality pellets/tablets and occasional small invertebrate foods; remove uneaten portions.",
+          "Food variety, suitable food types, rotation and nutritional balance: Because published diet reports conflict (omnivorous for P. pankimpuju versus carnivorous for black trade L350), offer varied sinking foods including quality animal/invertebrate foods and plant-containing prepared foods; observe acceptance and body condition, and remove uneaten portions.",
           "Food size, preparation and suitable prepared foods: use sinking foods sized for the fish; soften or break larger pellets/tablets and place food near shelters where needed.",
-          "Natural diet, feeding classification and feeding adaptations: Omnivorous. Specialist catfish notes include vegetable foods, tablets/pellets, insect larvae, zooplankton and soft wood; do not assume it is a wood-dependent Panaque.",
+          "Natural diet, feeding classification and feeding adaptations: Reports conflict between omnivorous P. pankimpuju accounts and a carnivorous description of the black L350 trade fish. Do not treat either classification as settled for every fish sold as L350.",
           "Feeding behaviour, food access and feeding management: observe each fish feeding, distribute food to reduce monopolisation and remove uneaten food."
         ]
       },
       {
         "section": "7. Behaviour and temperament",
         "notes": [
-          "Reported as peaceful in aquaria; observe competition around caves and feeding stations."
+          "Behaviour reports vary from peaceful aquarium behaviour to territorial defence around caves, especially toward other loricariids. Provide multiple shaded retreats and broken sight lines; monitor interactions."
         ]
       },
       {
@@ -246,7 +250,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "11. Special considerations",
         "notes": [
-          "Coal Pleco (L350) — Peckoltia pankimpuju (described species; synonym Hemiancistrus pankimpuju). Known from the upper Amazon in Peru, including the Río Marañón type locality.",
+          "L350 is a trade code, not a formal scientific name. Wikipedia lists P. pankimpuju for L350, but the identity of black trade specimens is disputed; retain the species match as unresolved.",
           "Confirm minimum aquarium footprint, GH/KH/TDS and captive lifespan.",
           "Verify reproductive mode, egg/fry details and a reliable captive breeding record."
         ]
