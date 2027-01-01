@@ -290,3 +290,13 @@ Do not add a candidate first and check legal restrictions later. Each section re
 - Accepted-name updates were identified for *Rochia conus*, *Naria helvola* and *Lyncina vitellus*; none was added as a separate app record.
 - No images were attached because no new candidate passed the suitability gate and no exact live-animal image was verified for this batch.
 - Full review: `research/catalogue/invertebrates/marine-mollusc-batch-97.md`.
+
+## Marine mollusc research batch 98 — 1 January 2027
+
+- Screened 15 marine/estuarine gastropods for accepted identity, AA duplicates, habitat, feeding ecology and species-specific aquarium evidence.
+- Added one research-only candidate: Lightning Dove Snail (*Pictocolumbella ocellata*), canonical ID `za-marine-pictocolumbella-ocellata`.
+- The accepted identity is supported by CSIRO CAAB and the Bangladesh Marine Biodiversity Portal; South African occurrence is included in the regional distribution recorded by Singapore Biodiversity. Aquarium retailers report grazing on film algae, diatoms and algal detritus. Tank-size and reef-compatibility claims remain retailer-level, not universal recommendations.
+- Held 14 candidates: *Telescopium telescopium*, *Puperita pupa*, *Norrisia norrisi*, *Strombus pugilis*, *Oliva sayana*, *Dulcerana granularis* (formerly *Bursa granularis*), *Cymatium muricinum*, *Planaxis sulcatus*, *Littoraria scabra*, *Terebralia palustris*, *Cerithidea obtusa*, *Cerithidea decollata*, *Phyllonotus pomum* and *Fasciolaria tulipa*.
+- Holds reflect mangrove/intertidal specialisation, brackish habitat, temperate ecology, predatory feeding, or insufficient species-specific captive-care evidence. No new record was created from a shell-only or generic trade label.
+- No image was attached to the new record because exact visual identity and reuse terms were not independently cleared in this pass.
+- Full review: `research/catalogue/invertebrates/marine-mollusc-batch-98.md`.
