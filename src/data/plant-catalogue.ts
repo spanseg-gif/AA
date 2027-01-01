@@ -937,15 +937,15 @@ export const FRESHWATER_PLANT_BATCH_02: PlantCatalogueRecord[] = [
 ];
 
 
-type PlantBatchInput = Omit<PlantCatalogueRecord, 'batch' | 'status' | 'waterTypes' | 'imageStatus' | 'evidenceLevel' | 'care'> & { waterTypes?: PlantCatalogueRecord['waterTypes']; imageStatus?: PlantCatalogueRecord['imageStatus'];
+type PlantBatchInput = Omit<PlantCatalogueRecord, 'batch' | 'status' | 'waterTypes' | 'imageStatus' | 'evidenceLevel' | 'care'> & { waterTypes?: PlantCatalogueRecord['waterTypes']; imageStatus?: PlantCatalogueRecord['imageStatus']; batch?: PlantCatalogueRecord['batch'];
   form: string; placement: string; growth: string; light: string; co2: string;
   height: string; planting: string; propagation: string; notes: string[];
 };
-const makePlant = (p: PlantBatchInput, batch: 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17): PlantCatalogueRecord => ({
+const makePlant = (p: PlantBatchInput, batch: 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18): PlantCatalogueRecord => ({
   id:p.id, commonName:p.commonName, scientificName:p.scientificName, aliases:p.aliases,
   subcategory:p.subcategory, summary:p.summary,
   care:{growthForm:p.form,placement:p.placement,growthRate:p.growth,lightDemand:p.light,co2Demand:p.co2,typicalHeight:p.height,plantingOrAttachment:p.planting,propagation:p.propagation,notes:p.notes},
-  waterTypes:p.waterTypes ?? ['Freshwater'], evidenceUrl:p.evidenceUrl, evidenceLabel:p.evidenceLabel,
+  batch, waterTypes:p.waterTypes ?? ['Freshwater'], evidenceUrl:p.evidenceUrl, evidenceLabel:p.evidenceLabel,
   evidenceLevel:'Limited', imageStatus:p.imageStatus ?? 'Not cleared — no image displayed',
   ...(p.imageUrl ? {imageUrl:p.imageUrl}:{}), ...(p.imageSourceUrl ? {imageSourceUrl:p.imageSourceUrl}:{}),
   ...(p.imageCredit ? {imageCredit:p.imageCredit}:{}), ...(p.imageLicense ? {imageLicense:p.imageLicense}:{}),
