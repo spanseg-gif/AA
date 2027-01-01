@@ -123,6 +123,18 @@ test('brackish and mixed-water fish use an appropriate existing group', () => {
   }
 });
 
+test('generic freshwater and brackish fallback groups contain only unresolved oddball identities', () => {
+  const otherFreshwater = rows.filter(row => row.group === 'Other freshwater fish');
+  const otherBrackish = rows.filter(row => row.group === 'Other brackish fish');
+  assert.equal(otherFreshwater.length, 20);
+  assert.deepEqual(otherBrackish.map(row => row.id).sort(), ['anableps-anableps', 'gilchristella-aestuaria']);
+  for (const row of rows) {
+    if (/\\bBetta\\b|\\bDanio\\b|\\bTetra\\b|\\bRasbora\\b|\\bRainbowfish\\b|blue-eye|blue eye/i.test(row.commonName)) {
+      assert.notEqual(row.group, 'Other freshwater fish', row.commonName + ' must not be in Other freshwater fish');
+    }
+  }
+});
+
 test('L020 and L354 resolve to one canonical Spectracanthicus zuanoni record', () => {
   assert.equal(byId.has('pleco-l354'), false, 'L354 must not remain a second catalogue row');
   const zuanoni = rows.filter(row => row.scientificName.toLowerCase() === 'spectracanthicus zuanoni');
