@@ -4288,5 +4288,17 @@
     "imageTargetScientificName": "Caridina caerulea von Rintelen & Cai, 2009",
     "imageReviewedAt": "2026-12-31",
     "imageNotes": "Scientific-name match found through an individual Wikimedia Commons file search. Licence metadata was present; human visual identity review is still required."
+  },
+  "caridina-woltereckae": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Caridina_woltereckae_2019_stamp_of_Indonesia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Caridina_woltereckae_2019_stamp_of_Indonesia.jpg",
+    "imageCredit": "Unknown author Unknown author",
+    "imageLicense": "Public domain",
+    "imageStatus": "needs_review",
+    "imageMatchType": "exact",
+    "imageTargetId": "caridina-woltereckae",
+    "imageTargetScientificName": "Caridina woltereckae Cai, Wowor & Choy, 2009",
+    "imageReviewedAt": "2027-01-01",
+    "imageNotes": "Scientific-name match found through an individual Wikimedia Commons file search. Licence metadata was present; human visual identity review is still required."
   }
 }
