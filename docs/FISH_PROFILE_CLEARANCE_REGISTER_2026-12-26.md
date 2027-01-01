@@ -2434,3 +2434,6 @@ The following names replace labels that were only an L-number plus a genus. Wher
 - L358 is Jamanxim Peckoltia, a locality-based working name from the Rio Jamanxim. No established English trade name was found.
 
 References include L-Welse, Welsfans, Welse.net, ScotCat and Aquarist Atlas. See `research/catalogue/references/pleco-l-number-reference.md` for the source links and the limits of each working name.
+- **L052/L168:** the current 2018 redescription and 2026 Seriously Fish revision place both locality forms within *Dekeyseria picta*. They now use Atabapo Butterfly Pleco and Rio Negro Butterfly Pleco respectively. The two rows remain locality-specific for now; the species-level relationship is no longer described as unresolved.
+- **L197/L269:** both have the specialist trade name Pineapple Pleco, but remain separate catalogue records because L197's identity is still provisional Ancistrini sp. and its relationship to *Spectracanthicus immaculatus* L269 is not settled.
+- **L154:** use Orinoco Sailfin Pleco for *Pterygoplichthys multiradiatus*.
