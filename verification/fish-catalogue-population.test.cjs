@@ -43,11 +43,11 @@ const entries = [...canonicalRegister.matchAll(entryPattern)].map(match => ({
   id: match[5],
 }));
 
-test('fish register contains 924 unique canonical listings', () => {
-  assert.equal(entries.length, 924);
-  assert.equal(new Set(entries.map(entry => entry.id)).size, 924);
-  assert.equal(new Set(entries.map(entry => entry.name)).size, 924);
-  assert.ok(catalogue.includes('fishRegisterEntries.length !== 924') && catalogue.includes('fishRegisterUniqueIdCount !== 924') && catalogue.includes('fishRegisterUniqueNameCount !== 924') && catalogue.includes('expected 924 unique canonical fish listings'), 'Runtime inventory validation must use the same canonical count as the register');
+test('fish register contains 923 unique canonical listings', () => {
+  assert.equal(entries.length, 923);
+  assert.equal(new Set(entries.map(entry => entry.id)).size, 923);
+  assert.equal(new Set(entries.map(entry => entry.name)).size, 923);
+  assert.ok(catalogue.includes('fishRegisterEntries.length !== 923') && catalogue.includes('fishRegisterUniqueIdCount !== 923') && catalogue.includes('fishRegisterUniqueNameCount !== 923') && catalogue.includes('expected 923 unique canonical fish listings'), 'Runtime inventory validation must use the same canonical count as the register');
 });
 
 
@@ -350,9 +350,14 @@ test('Pleco research-profile map count reconciles to canonical Pleco IDs', () =>
   const profileIds = new Set([...initialProfileIds, ...assignedProfileIds]);
   const plecoEntries = entries.filter(entry => entry.group === 'Plecos & suckermouth catfish');
   const profiledPlecos = plecoEntries.filter(entry => profileIds.has(entry.id));
-  assert.equal(plecoEntries.length, 518);
+  assert.equal(plecoEntries.length, 517);
   assert.equal(profiledPlecos.length, 265, 'Count only explicit profile IDs connected to the current canonical Pleco group');
-  assert.equal(plecoEntries.length - profiledPlecos.length, 253, 'Remaining canonical Pleco records still need a research profile');
+  assert.equal(plecoEntries.length - profiledPlecos.length, 252, 'Remaining canonical Pleco records still need a research profile');
+});
+
+test('Adonis Pleco is excluded from the active aquarium inventory while L407 remains a separate specialist record', () => {
+  assert.ok(!entries.some(entry => entry.id === 'acanthicus-adonis'), 'Adonis Pleco must remain excluded from active home-aquarium listings');
+  assert.ok(entries.some(entry => entry.id === 'pleco-l407'), 'Do not remove L407 as part of the separate Adonis exclusion');
 });
 
 test('L062 remains an Amapá Grande Whiptail and is excluded from the Pleco group', () => {
@@ -556,7 +561,7 @@ test('Batch 18 screens fourteen unique fish, applies research profiles and moves
   assert.ok(app.includes('Brackish Batches 17–18 add 30 distinct estuarine fish identities'));
 });
 
-test('all 924 active fish receive the standard 12-category research profile without repeating the field checklist', () => {
+test('all 923 active fish receive the standard 12-category research profile without repeating the field checklist', () => {
   const profiles = fs.readFileSync(path.join(root, 'src/data/fish-research-profiles.ts'), 'utf8');
   assert.match(catalogue, /FISH_RESEARCH_PROFILES\[entry\.id\] \|\| \(placement\.subcategory === 'Corydoras & Aspidoras'[\s\S]*?createPendingFishResearchProfile\(entry\.id\)\)/);
   assert.match(catalogue, /researchChecklist: FISH_RESEARCH_CHECKLIST\.map/);
