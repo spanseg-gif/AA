@@ -464,35 +464,43 @@ test('Marine coral research batch 107 is connected to the three populated coral 
 });
 
 
-test('Mixed-water gobies have species-specific primary homes and canonical Gobies grouping', () => {
+test('Mixed-water gobies use evidence-led primary homes and leave unresolved aquarium salinity pending', () => {
   const primaryOverrides = {
-    'glossogobius-callidus': 'Freshwater',
-    'croilia-mossambica': 'Freshwater',
-    'pseudogobius-olorum': 'Freshwater',
-    'stenogobius-genivittatus': 'Freshwater',
-    'psammogobius-biocellatus': 'Freshwater',
-    'awaous-ocellaris': 'Freshwater',
-    'mugilogobius-notospilus': 'Freshwater',
     'stigmatogobius-sadanundio': 'Freshwater',
-    'mangarinus-waterousi': 'Brackish',
-    'acentrogobius-viridipunctatus': 'Brackish',
-    'mugilogobius-wilsoni': 'Brackish',
-    'mugilogobius-rivulus': 'Brackish',
-    'redigobius-bikolanus': 'Brackish',
-    'redigobius-balteatus': 'Brackish',
-    'redigobius-chrysosoma': 'Brackish',
     'brachygobius-doriae': 'Brackish',
   };
+  const pending = [
+    'mangarinus-waterousi',
+    'acentrogobius-viridipunctatus',
+    'glossogobius-callidus',
+    'croilia-mossambica',
+    'mugilogobius-wilsoni',
+    'mugilogobius-rivulus',
+    'pseudogobius-olorum',
+    'stenogobius-genivittatus',
+    'redigobius-bikolanus',
+    'redigobius-balteatus',
+    'redigobius-chrysosoma',
+    'psammogobius-biocellatus',
+    'awaous-ocellaris',
+    'mugilogobius-notospilus',
+  ];
   for (const [id, water] of Object.entries(primaryOverrides)) {
     assert.ok(catalogue.includes("'" + id + "': '" + water + "'"), id + ' must have an evidence-led primary browse home');
     const rows = register.split('\n').filter(line => line.startsWith('- **') && line.includes(' · ') && line.includes('`' + id + '`'));
     assert.ok(rows.length > 0, id + ' must exist in the canonical fish register');
-    for (const row of rows) {
-      assert.ok(row.includes(' · Gobies · '), id + ' must use the Gobies subcategory');
-    }
+    for (const row of rows) assert.ok(row.includes(' · Gobies · '), id + ' must use the Gobies subcategory');
   }
-  assert.match(catalogue, /primaryWaterType = REGISTERED_FISH_PRIMARY_WATER_OVERRIDES\[entry\.id\]/);
-  assert.match(catalogue, /resolveOrganismPath\('Fish', entry\.subcategory, entry\.waterTypes, primaryWaterType\)/);
+  for (const id of pending) {
+    assert.ok(catalogue.includes("'" + id + "'"), id + ' must be explicitly held for water-type confirmation');
+    assert.ok(catalogue.includes("waterTypeAssignmentPending: true") || catalogue.includes("REGISTERED_FISH_WATER_TYPE_PENDING"), id + ' must not be silently treated as freshwater or brackish');
+    const rows = register.split('\n').filter(line => line.startsWith('- **') && line.includes(' · ') && line.includes('`' + id + '`'));
+    assert.ok(rows.length > 0, id + ' must exist in the canonical fish register');
+    for (const row of rows) assert.ok(row.includes(' · Gobies · '), id + ' must use the Gobies subcategory');
+  }
+  assert.match(catalogue, /REGISTERED_FISH_WATER_TYPE_PENDING/);
+  assert.match(catalogue, /waterTypeAssignmentPending = entry\.waterTypes\.length === 0 \|\| REGISTERED_FISH_WATER_TYPE_PENDING\.has\(entry\.id\)/);
+  assert.match(app, /if \(record\.mainCategory === 'Fish' && record\.waterTypeAssignmentPending === true\) return waterType === 'Freshwater'/);
 });
 
 
