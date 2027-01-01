@@ -150,6 +150,14 @@ These are candidate names to investigate. Scientific names are provisional ident
 - Severum — *Heros* species (resolve species)
 - Geophagus — *Geophagus* species (resolve species)
 - Keyhole cichlid — *Cleithracara maronii*
+- Cupid cichlid — *Biotodoma cupido*
+- Festivum / flag cichlid — *Mesonauta festivus* (verify against *M. insignis* in trade)
+- Banded severum — *Heros severus*
+- Efasciatus severum — *Heros efasciatus* (keep separate from *H. severus*)
+- Uaru / triangle cichlid — *Uaru amphiacanthoides*
+- Chocolate cichlid — *Hypselecara temporalis*
+- Green terror — *Andinoacara rivulatus*
+- Lyretail checkerboard cichlid — *Dicrossus filamentosus*
 
 ### African cichlids
 - Yellow lab — *Labidochromis caeruleus*
