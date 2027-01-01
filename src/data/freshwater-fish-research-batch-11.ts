@@ -417,6 +417,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_11: Record<string, FishResearchProfi
       { label: 'OATA — How to look after goldfish in an aquarium', url: 'https://ornamentalfish.org/what-we-do/advice-information/care-sheets/caresheets-coldwater-fish/how-to-look-after-goldfish-in-an-aquarium-fishtank/' },
       { label: 'Royal Veterinary College — Goldfish care sheet (2024)', url: 'https://www.rvc.ac.uk/Media/Default/Beaumont%20Sainsbury%20Animal%20Hospital/EXOTICS/Animal%20Care%20Factsheets/Goldfish%20care%20sheet%202024%20jh.pdf' },
       { label: 'RSPCA Australia — How should I care for my goldfish?', url: 'https://kb.rspca.org.au/categories/companion-animals/fish/how-should-i-care-for-my-goldfish' }
+      { label: 'Tropical Fish & Aquariums — Goldfish and Coldwater Fish', url: 'https://tropicalfishandaquariums.com/goldfish/' },
     ]
   }, feed(
     'OATA recommends one small daily meal; RSPCA Australia also recommends once daily. Avoid the common mistake of repeatedly feeding because the fish begs.',
@@ -431,7 +432,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_11: Record<string, FishResearchProfi
   ), 'Overfeeding and poor water quality are major preventable problems. Test ammonia, nitrite and nitrate, maintain filtration and quarantine new fish. Fancy body forms may have buoyancy and digestive problems.', 'Common/comet and fancy goldfish differ in swimming ability and adult shape; do not treat all forms as equally competitive feeders.'
   ),
 
-  'parosphromenus-gunawani': profile({
+    // Cross-check from Tropical Fish & Aquariums (2026): goldfish forms are all Carassius auratus, not separate species; its guide gives 16–24°C and pH 7.0–8.0, with a 20–22°C shared range. It distinguishes fancy forms from common/comet/shubunkin forms by swimming ability and adult footprint. Its 20-gallon fancy-fish starting estimate is lower than OATA's 100 L for one adult; retain the more conservative OATA starting recommendation and explain that single-tail forms generally need substantially more space or a pond.\n  'parosphromenus-gunawani': profile({
     id: 'parosphromenus-gunawani', status: 'research-incomplete', reviewedOn: '2027-01-01',
     identification: 'Blue licorice gourami (Parosphromenus gunawani), family Osphronemidae. A small, highly specialised licorice gourami from Sumatra. Correct identity is important because it can be confused with P. bintan and similar trade-labelled forms.',
     adultSizeAndFootprint: 'FishBase records about 2.77 cm standard length; the Parosphromenus Project reports aquarium specimens around 4.5 cm total length. The project cautions that very small tanks may be unsuitable for permanent care; a species-specific minimum footprint is not firmly established.',
