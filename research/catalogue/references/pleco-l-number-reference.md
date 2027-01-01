@@ -588,3 +588,24 @@ A further scan found 32 active pleco records whose public labels were only an L-
 - L-Welse — L446 *Chaetostoma* sp. “Villavicencio III”: https://www.l-welse.com/reviewpost/showproduct.php/product/1612
 - DATZ 11/2010 summary — L446 and L447 are separate bycatch allocations associated with different Meta-region species: https://www.suedamerikafans.de/datz-112010-wels-presseschau/
 - AquaInfo — LDA50 is *Hypostominae* sp. and cannot be assigned to an existing genus: https://aquainfo.nl/en/l-numbers-and-lda-numbers-the-explanation/
+
+
+## 2027-01-01 audit continuation — L089/LDA93, LDA50 and Meta/Jauaperi forms
+
+- **L089 versus LDA93 — keep separate.** Ancistrus.at identifies L089 as the Honeycomb-patterned Ancistrus and LDA93 as the Purus Bristlenose. It explicitly warns that LDA93 has sometimes been misidentified as L089. L089 is recorded by Welsfans as exported via Manaus; its exact natural collection locality is uncertain. Older trade material associates L089 with the Purus, but that is not sufficient to overwrite the separate LDA93 identification. Use **Honeycomb-patterned Ancistrus (L089)** and **Purus Bristlenose (LDA93)**.
+- **LDA50 — remove the unsupported Mazaruni label.** AquaInfo describes LDA50 as *Hypostominae* sp. that cannot be assigned to an existing genus, with Guyana/export-through-Recife provenance; Welsfans instead records a Recife/Brazil locality. Neither source supports a Mazaruni collection locality or an established English common name. Use the neutral identifier-led label **Unplaced Hypostominae (LDA50)** and retain the provenance conflict as unresolved.
+- **L439 versus L491 — likely overlap, not yet a safe merge.** DATZ 10/2016 summary says L491 from the Rio Jauaperi is highly likely identical to L439. Welsfans records both from the same river and flags “identical?”, but also notes a different spotting distribution on L491. Keep both codes provisionally until comparative diagnostic material resolves whether this is one variable species or two forms; make the likely overlap visible in both profiles.
+- **L446 versus L447 — keep separate.** DATZ 11/2010 summary says L446 is bycatch with L445, whereas L447 is bycatch with L443 and L444. L-Welse documents L446 as “Villavicencio III”; Welsfans lists L447 separately from the same broad Rio Meta basin. No established English common name for L447 was located; treat “Rio Meta Rubbernose” as a descriptive working label, not a verified original trade name.
+
+Sources:
+- Ancistrus.at — L089 Honeycomb-patterned Ancistrus: https://www.ancistrus.at/en/ancistrus/ancistrus-sp-l089/
+- Ancistrus.at — LDA93 Purus Bristlenose and misidentification warning: https://www.ancistrus.at/en/ancistrus/ancistrus-sp-lda093/
+- Welsfans — L089 locality/export record: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=177
+- AquaInfo — LDA50 and L-number explanations: https://aquainfo.nl/en/l-numbers-and-lda-numbers-the-explanation/
+- Welsfans — LDA50 record: https://www.suedamerikafans.de/en/wels-datenbank/lda-nummern/
+- DATZ 10/2016 summary — L439/L491 likely identity: https://www.suedamerikafans.de/datz-102016-wels-presseschau/
+- Welsfans — L439: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=978
+- Welsfans — L491: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=2471
+- DATZ 11/2010 summary — L446/L447 separate bycatch: https://www.suedamerikafans.de/datz-112010-wels-presseschau/
+- L-Welse — L446 / Villavicencio III: https://www.l-welse.com/reviewpost/showproduct.php/product/1612
+- Welsfans — L447: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=1166
