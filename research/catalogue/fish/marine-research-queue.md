@@ -382,3 +382,13 @@ Do not add a candidate first and check legal restrictions later. Each section re
 - The source distinguishes retailer care targets from experimentally validated tolerances and does not invent minimum tank volumes, feeding schedules or universal reef-safety claims.
 - No images attached. All 15 records marked `researchUpdateBatch: 105`.
 - Full report: `research/catalogue/invertebrates/marine-mollusc-batch-105.md`.
+
+
+## Marine mollusc research batch 105 — 1 January 2027
+
+- Updated 15 existing marine gastropod records directly in `src/data/catalogue-research.ts`.
+- Added 8 populated care profiles: *Stomatella auricula*, *Trochus radiatus*, *Lithopoma phoebium*, *Cerithium echinatum*, *Engina mendicaria*, *Turbo petholatus*, *Pictocolumbella ocellata* and *Turbo setosus*.
+- Updated 7 evidence-limited candidates: *Nassarius margaritifer*, *Babylonia formosae*, *Cerithium egenum*, *Nerita tessellata*, *Monetaria moneta*, *Monetaria annulus* and *Euplica scripta*.
+- Key distinction: *Engina mendicaria* is a predatory carnivorous whelk, not an algae grazer. *Nerita tessellata* and the two cowries retain explicit evidence caveats because sources conflict about aquarium diet or long-term suitability.
+- No new identities, duplicates or images; all 15 records marked `researchUpdateBatch: 105`.
+- Full report: `research/catalogue/invertebrates/marine-mollusc-batch-105.md`.
