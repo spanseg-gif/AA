@@ -6199,7 +6199,7 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = (CATA
     },
     reviewedOn: '2027-01-01',
     status: 'Researched profile — care guidance available'
-  }) as CatalogueResearchCandidate[]).filter(candidate => !!candidate && !['hyphessobrycon-flammeus', 'hyphessobrycon-erythrostigma', 'pareutropius-buffei'].includes(candidate.id));
+  }) as CatalogueResearchCandidate[]).filter(candidate => !!candidate && !['hyphessobrycon-flammeus', 'hyphessobrycon-erythrostigma', 'pareutropius-buffei', 'ambastaia-sidthimunki', 'sewellia-lineolata', 'yaoshania-pachychilus'].includes(candidate.id));
 
 // Promoted into the canonical fish register and full research profiles; do not show duplicate research-candidate cards.
 export const PROMOTED_FISH_CANDIDATE_IDS = ['hyphessobrycon-flammeus', 'hyphessobrycon-erythrostigma'] as const;
