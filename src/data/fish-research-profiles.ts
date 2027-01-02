@@ -3387,7 +3387,7 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
     communitySuitability: { verdict: "Conditional", reason: "Potentially manageable in a suitable freshwater aquarium, but identity is provisional and full water/space requirements are not established. Provide caves, wood and reliable feeding access." },
     southAfricaLegal: "Current South African import, possession, transport and invasive-species status has not been verified. Check current national and provincial requirements before import, transport, sale or possession.",
     unresolved: ["Formal species identity; retain Ancistrus cf. leucostictus as provisional.","Reconcile 12–13 cm versus approximately 15 cm size reports and 80 cm versus 100 cm aquarium-length references.","Confirm GH/KH/TDS, lifespan, measured feeding portions and a detailed breeding/fry record.","Confirm current South African legal status."],
-    sources: [{"label":"Ancistrus.at — Ancistrus sp. L043","url":"https://www.ancistrus.at/en/ancistrus/ancistrus-sp-l043/"},{"label":"L-Welse — Ancistrus cf. leucostictus L043","url":"https://www.l-welse.com/reviewpost/showproduct.php/product/55"},{"label":"Welsfans — L-number reference list","url":"https://www.suedamerikafans.de/en/wels-datenbank/l-nummern/"},{"label":"Welsfans — Ancistrus cf. leucostictus L043","url":"https://www.suedamerikafans.de/wels-datenbank/welsart/?art=128"},
+    sources: [{"label":"Ancistrus.at — Ancistrus sp. L043","url":"https://www.ancistrus.at/en/ancistrus/ancistrus-sp-l043/"},{"label":"L-Welse — Ancistrus cf. leucostictus L043","url":"https://www.l-welse.com/reviewpost/showproduct.php/product/55"},{"label":"Welsfans — L-number reference list","url":"https://www.suedamerikafans.de/en/wels-datenbank/l-nummern/"},{"label":"Welsfans — Ancistrus cf. leucostictus L043","url":"https://www.suedamerikafans.de/wels-datenbank/welsart/?art=128"}],
     feedingNotes: ["Adult feeding frequency: A small daily feed is a practical starting point; adjust for grazing and body condition.","Juvenile feeding frequency: Provide daily access to small prepared foods and grazing surfaces; no species-specific schedule was found.","Fry feeding frequency: A validated L043 first-food and feeding-frequency protocol was not found.","Suitable food types: Complete sinking foods, vegetable matter, soft wood and suitable supplementary foods.","Feeding behaviour and method: Bottom and surface grazer; provide food near caves and across more than one surface.","Portion sizes: No measured species-specific ration is published; begin modestly and adjust to intake.","Feeding access in community aquariums: Offer food where the bristlenose can reach it without competing directly with fast midwater fish.","Leftover food and removal: Remove uneaten vegetables and prepared food promptly.","Signs of underfeeding: Thin abdomen, sunken eyes, reduced grazing or poor growth.","Signs of overfeeding: Leftovers, bloating, excess waste or deteriorating water quality."]
   }),
   'pleco-l045': createPlecoResearchDraft({
@@ -11459,7 +11459,6 @@ FISH_RESEARCH_PROFILES["pleco-l461"] = createPlecoResearchDraft({
   sources: [
     { label: "L-Welse — Ancistrini sp. L461", url: "https://www.l-welse.com/reviewpost/showproduct.php/product/1921" },
     { label: "Welse.net — L-number list and L461/L462 locality notes", url: "https://www.welse.net/seiten/l_nummern_liste401bis500.htm" },
-    { label: "Welsfans — Ancistrini sp. L462", url: "https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=1614" }
   ],
   feedingNotes: plecoBatchFeeding(
     "Species-specific food is unknown; provisionally offer varied sinking foods and monitor actual acceptance rather than assuming a herbivore-only diet.",
@@ -11487,7 +11486,8 @@ FISH_RESEARCH_PROFILES["pleco-l462"] = createPlecoResearchDraft({
   unresolved: ["Determine the formal genus and species identity of the L461/L462 lineage.", "Measure seasonal and night-time water temperatures and chemistry at the Rio Las Cascadas site.", "Verify diet, lifespan, social behaviour and captive breeding.", "Check current South African import and possession requirements."],
   sources: [
     { label: "L-Welse — Ancistrini sp. L462", url: "https://www.l-welse.com/reviewpost/showproduct.php/product/1922/cat/96" },
-    { label: "Welse.net — L-number list and L461/L462 locality notes", url: "https://www.welse.net/seiten/l_nummern_liste401bis500.htm" }
+    { label: "Welse.net — L-number list and L461/L462 locality notes", url: "https://www.welse.net/seiten/l_nummern_liste401bis500.htm" },
+    { label: "Welsfans — Ancistrini sp. L462", url: "https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=1614" }
   ],
   feedingNotes: plecoBatchFeeding(
     "Species-specific diet is unknown; provisionally offer varied sinking foods and monitor acceptance.",
