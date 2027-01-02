@@ -3055,14 +3055,14 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
   'pleco-l011': createPlecoResearchDraft({
       "id": "pleco-l011",
       "reviewedOn": "2027-01-02",
-      "identification": "Red-fin Thresher Pleco — Aphanotorulus cf. emarginatus (Valenciennes, 1840). L011 (Rio Xingu), L035 (Rio Araguaia), L108 (Rio Napo), L116 (Rio Trombetas) and L131 (Rio Tapajós) are treated as locality forms within the A. cf. emarginatus group. Keep each locality visible; specialist sources note that some numbered forms may represent distinct species or geographic colour forms.",
-      "adultSizeAndFootprint": "Seriously Fish reports up to 400 mm standard length; Welsfans lists about 50 cm total length and a 200 cm aquarium recommendation. Aquarium Glaser reports L011 can reach around 40 cm. Keep standard length and total length separate. Use 200 cm aquarium length as the conservative adult planning recommendation; a 120 × 45 × 45 cm base (about 243 L) is described by Seriously Fish as barely adequate for one fish, not a comfortable universal minimum.",
+      "identification": "Red-fin Thresher Pleco — Aphanotorulus cf. emarginatus / Squaliforma cf. emarginata group (Valenciennes, 1840). L011 (Rio Xingu), L035 (Rio Araguaia), L116 (Rio Trombetas) and L131 (Rio Tapajós) are treated as locality forms by Welsfans and ScotCat, although the 2026 Seriously Fish page lists L011, L035, L108 and L116. L108 (Rio Napo) is disputed: ScotCat/Seriously Fish include it in the emarginatus group, while Welsfans currently identifies it as Aphanotorulus cf. horridus. Keep L108 searchable under this record only as a provisional cross-reference, not a confirmed synonym. Retain each locality code and do not add L153 without a separate identity review.",
+      "adultSizeAndFootprint": "Seriously Fish reports up to 400 mm standard length; Welsfans lists about 50 cm total length and a 200 cm aquarium recommendation. Aquarium Glaser reports L011 can reach around 40 cm. Keep standard length and total length separate. Use 200 cm aquarium length as the conservative adult planning recommendation; a 120 × 45 × 45 cm base (about 243 L) is described by Seriously Fish as barely adequate for one fish, not a comfortable universal minimum. ScotCat reports adult males develop odontodes on the pectoral fins and posterior body scutes, although Seriously Fish lists sex differences as unknown; treat this as a reported feature, not a proven sexing rule.",
       "originAndHabitat": "Amazon region of Brazil, Ecuador, Peru and Bolivia. The L-number forms have distinct river localities. Inhabits flowing, highly oxygenated water over sand, rocks and stones.",
       "waterAndStability": "Use 26–28°C as the practical working range: Seriously Fish reports 25–28°C, Welsfans 25–29°C and Aquarium Glaser gives 26–30°C for the Xingu L011 form. pH sources overlap at 6.4–7.2 (Seriously Fish 6.4–7.2; ScotCat 6.0–7.5). Seriously Fish reports GH 5–10 dGH. No dependable KH or TDS target is established. Maintain clean, stable, well-oxygenated flowing water, ammonia 0, nitrite 0 and low nitrate.",
       "flowOxygenSubstrate": "Strong circulation and high oxygenation; broad sandy bottom, smooth stones, shaded retreats and substantial filtration. Leave open floor and swimming space.",
       "socialBehaviour": "Specialist sources describe the group as peaceful and relatively non-territorial. Group keeping may be possible where the very large footprint and filtration are adequate, but the fish's size can intimidate smaller tankmates. Provide open floor space and avoid overcrowding.",
       "dietAndHealth": "Omnivorous and generally unfussy. Offer suitable vegetables and algae/aufwuchs foods alongside complete sinking foods and appropriate frozen invertebrates. Aquarium Glaser describes L011 as an effective algae grazer in suitable cichlid aquariums, but it still needs a varied deliberate diet. Inspect new imports for a rounded abdomen and non-sunken eyes; emaciation is a recognised concern.",
-      "lifespanGrowthSourcing": "Captive lifespan is not established in a controlled species-specific study; Aquarium Glaser reports aquarium longevity of decades. Adult growth and maximum total length remain uncertain because source measurements differ. Confirm L-code and locality. South African legal status unverified.",
+      "lifespanGrowthSourcing": "Captive lifespan is not established in a controlled species-specific study; Aquarium Glaser reports aquarium longevity of decades. Welsfans records a maximum reported age of 23 years for the Aphanotorulus emarginatus group; Aquarium Glaser reports aquarium longevity of decades, but neither establishes a typical captive lifespan. Adult growth and maximum total length remain uncertain because source measurements differ. Confirm L-code and locality. South African legal status unverified.",
       "breeding": "Captive reproduction is unreported in the reviewed specialist account; do not infer cave spawning from other loricariids.",
       "communitySuitability": {
         "verdict": "Conditional",
@@ -3070,11 +3070,12 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
       },
       "southAfricaLegal": "Current South African import, possession, transport and invasive-species status has not been verified. Check current national and provincial requirements before import, transport, sale or possession.",
       "unresolved": [
-        "Exact adult total length and growth curve; source measurements include 400 mm SL and about 50 cm TL.",
-        "KH/TDS and validated nitrate ceiling.",
-        "Age-specific feeding schedules and measured portions.",
-        "Captive breeding, clutch, incubation and fry details.",
-        "Whether other forms such as L153 belong in the AA locality group; do not add without a separate identity decision.",
+        "Resolve L108: Welsfans currently lists Aphanotorulus cf. horridus, while Seriously Fish and ScotCat include it in the A. emarginatus group.",
+        "Confirm L131 assignment: Welsfans and ScotCat include it, while the 2026 Seriously Fish profile omits it.",
+        "Clarify whether L153 and additional geographic variants belong to this species group; do not add them as aliases without evidence.",
+        "Confirm the reported 23-year maximum age and Aquarium Glaser's decades-long aquarium longevity claim.",
+        "KH/TDS, validated nitrate ceiling, age-specific feeding schedules and measured portions.",
+        "Captive breeding, clutch, incubation and fry details; Seriously Fish reports no hobby breeding.",
         "South African legal status."
       ],
       "sources": [
@@ -3091,6 +3092,22 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
           "url": "https://www.suedamerikafans.de/en/wels-datenbank/arten-gruppe/?artgruppe_name=Aphanotorulus+emarginatus"
         },
         {
+          "label": "Welsfans — L011 Aphanotorulus/Squaliforma cf. emarginatus",
+          "url": "https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=96"
+        },
+        {
+          "label": "Welsfans — L108 Aphanotorulus cf. horridus identity conflict",
+          "url": "https://www.suedamerikafans.de/wels-datenbank/welsart/?art=196"
+        },
+        {
+          "label": "Welsfans — L116 locality record",
+          "url": "https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=200"
+        },
+        {
+          "label": "Welsfans — L131 locality record",
+          "url": "https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=219"
+        },
+        {
           "label": "Aquarium Glaser — Aphanotorulus sp. L011",
           "url": "https://www.aquariumglaser.de/en/10-catfishes/aphanotorulus-sp-l11-2/"
         },
@@ -3098,7 +3115,7 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
           "label": "Ray & Armbruster 2016 — Aphanotorulus revision",
           "url": "https://www.mapress.com/zt/article/view/zootaxa.4072.5.1/4170"
         }
-      ]
+      ],
       "feedingNotes": [
         "Adult feeding frequency: Offer a deliberate daily feed as a practical starting routine; no L011-specific feeding-frequency trial was found. Adjust to actual intake and body condition.",
         "Juvenile feeding frequency: Provide reliable daily access to suitable plant-based and complete sinking foods; a separate validated juvenile schedule is not available.",
