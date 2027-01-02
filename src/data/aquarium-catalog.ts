@@ -433,14 +433,14 @@ function expandShrimpTradeListings(records: CatalogueResearchCandidate[]): Catal
       const id = `${record.id}-${slug(line.name)}`;
       const profile = record.profile ? {
         ...record.profile,
-        identification: `${line.name} is a selectively bred ornamental colour or pattern line of the ${record.commonName} trade group. ${record.profile.identification || ''}`.trim(),
+        identification: `${line.name} is an ornamental trade colour or pattern name or selectively bred line within the ${record.commonName} group. ${record.profile.identification || ''}`.trim(),
       } : record.profile;
       expanded.push({
         ...record,
         id,
         commonName: record.id === 'caridina-bee-shrimp' ? `${line.name} (Bee shrimp)` : record.id === 'caridina-tiger-trade-shrimp' ? `${line.name} (Tiger Caridina)` : `${line.name} (Neocaridina shrimp)`,
         aliases: [...new Set([record.commonName, record.scientificName || '', ...line.aliases].filter(Boolean))],
-        summary: `${line.name} is a recognised ornamental trade colour or pattern line within the ${record.commonName} group. It retains the group's taxonomic identification and care requirements; it is not a separate species.`,
+        summary: `${line.name} is a recognised ornamental trade colour or pattern name or line within the ${record.commonName} group. It retains the group's taxonomic identification and care requirements; it is not a separate species.`,
         profile,
         imageUrl: undefined,
         imageSourceUrl: undefined,
@@ -449,7 +449,7 @@ function expandShrimpTradeListings(records: CatalogueResearchCandidate[]): Catal
         imageStatus: undefined,
         imageReviewedAt: undefined,
         imageNotes: `No variety-specific image assigned. Do not reuse a photograph of a different shrimp colour line as an exact image for this listing.`,
-        researchNotes: [...(record.researchNotes || []), `Catalogue presentation: listed separately as ${line.name} for direct name search. This is a trade colour/pattern line, not a separate species; retain the parent taxonomic uncertainty and shared husbandry evidence.`],
+        researchNotes: [...(record.researchNotes || []), `Catalogue presentation: listed separately as ${line.name} for direct name search. This is a trade colour/pattern name or line, not a separate species; retain the parent taxonomic uncertainty and shared husbandry evidence.`],
       });
     }
   }
