@@ -2481,3 +2481,13 @@ Batch 91 contains 15 unique Freshwater-only fish: Glowlight Danio, Three-spot Go
 - Applied the Tropical Fish & Aquariums glossary cross-check to the existing Gold Nugget Pleco record; added **L081** as a searchable alias alongside L018, L085, L177 and LDA060.
 - Cross-checked the L081 assignment against current specialist references, including Seriously Fish and ScotCat, which identify it as *Baryancistrus xanthellus*. Older hobby references differ on whether L081 should remain a provisional small-spot form, so the historical disagreement is retained in the internal reference note.
 - Updated the runtime alias map and catalogue-population regression expectation. No new fish record or duplicate was created; all five identifiers resolve to the existing Gold Nugget Pleco entry.
+
+
+## 2027-01-02 — Gold Nugget Pleco full-profile completion
+
+- Completed the previously identification-only `pleco-l018` research profile as a full 12-section species dossier, using the Tropical Fish & Aquariums guide/care sheet, Seriously Fish, the 2011 original description, FishBase, Welsfans locality records, Eschmeyer’s Catalog of Fishes, Wikipedia as a secondary cross-check, and the 2025 reproductive research paper.
+- Applied species identity and searchable identifiers: *Baryancistrus xanthellus*; L018, L081, L085 and L177, with LDA060 kept explicitly as a separate identifier system. No duplicate fish record created.
+- Completed adult size and SL/TL distinctions, aquarium footprint/volume comparison, origin and rapids habitat, water parameters with source conflicts preserved, current/oxygen/filtration, substrate and caves, social behaviour, tankmate cautions, diet, detailed feeding practice, lifespan, sex differences, breeding evidence/unknowns, conservation note, South African legal-status caveat and unresolved evidence list.
+- Conflicts were not flattened: TFA’s 15–20 cm typical size is distinguished from the 2011 sample maximum of 224.1 mm SL and FishBase’s 29.7 cm TL; the 208 L TFA tank figure is distinguished from the larger specialist footprint guidance; breeding is marked as exceptionally poorly documented rather than inventing egg counts or fry schedules.
+- Profile content is assigned once to its appropriate field; the feeding list holds operational frequency/portion/access/cleanup/signs, while the diet field holds natural diet and overall nutrition. No duplicate catalogue row, water assignment or photo clearance was added.
+- Commit: `291de622d966eb12445cc52d68173ae9cb4a1f80`. Deployment and production checks pending.
