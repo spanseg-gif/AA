@@ -29,7 +29,7 @@ export const FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_105: CatalogueResearchCandida
       'https://www.abyssaquatics.co.uk/product/snowball-shrimp/',
       'https://www.aquaholicsonline.com.au/snowball-cherry-shrimp-neocaridina-palmata',
       'https://www.tropicalfishandaquariums.com/shrimp/'
-    ],
+    ], 'https://tropicalfishandaquariums.com/shrimp/'],
     researchNotes: [
       'The Shrimp Farm identifies Snowball and Blue Pearl shrimp as Neocaridina palmata, while WoRMS and ITIS list both N. palmata and N. zhangjiajiensis as valid species. Another specialist shrimp retailer retains N. zhangjiajiensis for Blue Pearl because it says the proposed reassignment was unofficial. The aquarium trade-line identity is therefore unresolved; do not present the names as settled synonyms.',
       'AZAqua identifies White Pearl/Snowball shrimp as N. palmata and lists N. zhangjiajiensis as a synonym; this is a specialist aquarium interpretation, not universal taxonomic consensus. GBIF currently accepts N. zhangjiajiensis as a taxon record, demonstrating that taxonomic databases and aquarium-specialist usage are not fully aligned; preserve the discrepancy rather than silently deleting the historical name.',
@@ -60,7 +60,7 @@ export const FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_105: CatalogueResearchCandida
       'https://www.mendeley.com/catalogue/011603316-2/',
       'https://www.tropicalfishandaquariums.com/shrimp/',
       'https://www.ecaac.co.za/freshwater-shrimp-keeping'
-    ],
+    ], 'https://tropicalfishandaquariums.com/shrimp/'],
     researchNotes: [
       'Tropical Fish & Aquariums lists the freshwater Bumblebee Shrimp as Caridina breviata and provides an adult size of 2.3–2.8 cm, 20–24°C, pH 6.2–7.2, GH 4–7 dGH, KH 0–3 dKH, group size 10+ and 5 US gallons as an editorial minimum.',
       'The TFA care sheet recommends a mature planted tank, sponge filtration, moss, dried leaves, low feeding quantities and copper avoidance. Its feeding guide says small daily portions should be consumed within about two hours.',
@@ -91,7 +91,7 @@ export const FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_105: CatalogueResearchCandida
       'https://www.blackwaterbotanicalaquariums.co.uk/knowledge/tiger-shrimp-caridina-mariae-habitat-and-care/',
       'https://mcmerwe.co.za/shop/orange-eye-red-tiger-shrimp/',
       'https://saturnshrimp.co.za/shop/livestock/freshwater-shrimp/caridina-shrimp/orange-eye-blonde-tiger/'
-    ],
+    ], 'https://tropicalfishandaquariums.com/shrimp/'],
     researchNotes: [
       'ECAAC lists Red Fancy Tiger, Tangerine Tiger and Black Galaxy Tiger as Caridina cf. cantonensis trade lines. Do not automatically assign these to Caridina mariae: the 2014 taxonomic revision distinguishes C. mariae from C. cantonensis, and trade lines may have mixed or uncertain ancestry.',
       'Klotz and von Rintelen described Caridina mariae as a distinct species in 2014. The type material came from small freshwater streams and swampy areas in Guangdong, southern China; the paper also examined tiger shrimp from the aquarium trade.',
@@ -121,7 +121,7 @@ export const FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_105: CatalogueResearchCandida
       'https://doi.org/10.11646/zootaxa.3889.2.1',
       'https://www.seriouslyfish.com/articles/new-shrimp-from-hong-kong-and-southern-china/',
       'https://www.tropicalfishandaquariums.com/shrimp/'
-    ],
+    ], 'https://tropicalfishandaquariums.com/shrimp/'],
     researchNotes: [
       'ECAAC identifies Red Fancy Tiger as a red-base Tiger line with irregular fancy markings, Tangerine Tiger as an orange/tangerine-base striped Tiger line, and Black Galaxy Tiger as a black-based Tiger line with scattered galaxy-style white speckling.',
       'ECAAC labels all three Caridina cf. cantonensis. The “cf.” is important: this is a provisional trade identification, not proof that every line is a pure C. cantonensis population.',
@@ -149,7 +149,7 @@ export const FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_105: CatalogueResearchCandida
       'https://tropicalfishandaquariums.com/shrimp/sulawesi-shrimp/',
       'https://www.practicalfishkeeping.co.uk/features/the-jewels-of-sulawesi',
       'https://www.keybiodiversityareas.org/en/site/factsheet/16384/assessment'
-    ],
+    ], 'https://tropicalfishandaquariums.com/shrimp/'],
     researchNotes: [
       'The trade guide describes Snow Zebra as black-and-white banded and states that the exact species behind the name is not settled.',
       'Do not create a scientific species name from the trade label. Retain Caridina sp. only as a provisional genus-level placement.',
