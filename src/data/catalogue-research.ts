@@ -2640,7 +2640,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = ([
     batch: 99,
     reviewedOn: '2027-01-01',
     status: 'Research candidate — not verified for stocking advice',
-    references: [
+    references: ['https://www.ecaac.co.za/freshwater-shrimp-keeping', 
       'https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=1174366',
       'https://nas.er.usgs.gov/queries/factsheet.aspx?SpeciesID=2257',
       'https://www.mdpi.com/1467-3045/46/11/729',
@@ -2656,6 +2656,8 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = ([
     ,
       'https://tropicalfishandaquariums.com/shrimp/cherry-shrimp/', 'https://tropicalfishandaquariums.com/shrimp/blue-dream-shrimp/', 'https://tropicalfishandaquariums.com/shrimp/yellow-shrimp/', 'https://tropicalfishandaquariums.com/shrimp/rili-shrimp/', 'https://tropicalfishandaquariums.com/shrimp/types-of-aquarium-shrimp/', 'https://tropicalfishandaquariums.com/shrimp/shrimp-tank-setup/', 'https://tropicalfishandaquariums.com/shrimp/what-do-shrimp-eat/', 'https://tropicalfishandaquariums.com/shrimp/shrimp-breeding/'],
     researchNotes: [
+      'ECAAC (South African aquarium club) documents Blue Rili, Carbon Rili, Orange Rili, Orange Fire, Yellow Fire, Black Sakura, Red Sakura, Green Rili, Green Jade and Snowhite/Whitepearl as N. davidi lines. Carbon Rili is retained as a searchable trade alias for the dark Black Rili pattern; Snowhite/Whitepearl is kept separate from Snowball/Blue Pearl, whose trade identity is disputed between N. palmata and N. zhangjiajiensis.',
+
       'ITIS currently lists Neocaridina davidi (Bouvier, 1904) as a valid species and gives Caridina davidi, Neocaridina heteropoda and Neocaridina denticulata davidi among its synonyms.',
       'A 2024 integrative-taxonomy paper argues that N. davidi, N. denticulata, N. denticulata sinensis and N. heteropoda should be treated within a single species and proposes retaining the name N. denticulata. This conflicts with ITIS and the prevailing aquarium-trade usage of N. davidi. Preserve the disagreement; use N. davidi as the familiar aquarium-trade identification and flag the species-complex taxonomy as disputed.',
       'USGS describes Neocaridina davidi as a small freshwater shrimp and documents numerous captive-bred colour morphs, including blue, red, yellow, green and orange. It also describes direct development, with females carrying eggs and releasing developed juveniles rather than a free-swimming planktonic larval stage.',
@@ -2702,7 +2704,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = ([
       'Golden Bee', 'White Bee Shrimp', 'Wine Red Taiwan Bee Shrimp', 'Wine Red Shrimp',
       'Red Wine Taiwan Bee', 'Red Galaxy Pinto Shrimp', 'Red Galaxy Shrimp',
       'Red Galaxy Fishbone Pinto', 'Red Panda Shrimp', 'Wine Red Panda', 'Black Pinto Shrimp', 'Black Galaxy Pinto',
-      'Black Fishbone Pinto', 'Taiwan Bee Shrimp',
+      'Black Fishbone Pinto', 'Taiwan Bee Shrimp', 'Taiwan Bee',
       'Red Stardust Shrimp', 'Red Stardust BOA', 'Red King Kong Shrimp',
       'Black Galaxy Zebra Pinto', 'Black Stardust Shrimp', 'Deep Blue Bolt Shrimp',
       'Extreme Black King Kong Shrimp', 'Extreme Red King Kong Shrimp',
@@ -2730,6 +2732,8 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = ([
     ,
       'https://tropicalfishandaquariums.com/shrimp/crystal-red-shrimp/', 'https://tropicalfishandaquariums.com/shrimp/types-of-aquarium-shrimp/', 'https://tropicalfishandaquariums.com/shrimp/shrimp-tank-setup/', 'https://tropicalfishandaquariums.com/shrimp/what-do-shrimp-eat/', 'https://tropicalfishandaquariums.com/shrimp/shrimp-breeding/'],
     researchNotes: [
+      'ECAAC (South African aquarium club) lists Taiwan Bee as the broader family of Caridina lines and identifies Blue Shadow Mosura, Black Panda, Yellow King Kong, Zebra Pinto, Red Wine Taiwan Bee, Red King Kong, Red Galaxy and Red Bee SSSS grades. These are trade lines or grades, not separate species; exact ancestry should remain within the ornamental trade complex unless breeder provenance confirms it.',
+
       'TFA describes Crystal Red grades (C, A, S and SSS) by the amount, opacity and coverage of white banding. These are breeder grades within a trade line, not different species. Do not add grade names as separate species or infer a shrimp’s grade from an unrelated photograph.',
       'The 2014 Klotz and von Rintelen study used morphology and mitochondrial DNA to describe Caridina logemanni, C. mariae and C. conghuensis as distinct species. Its ornamental-shrimp sampling also found trade-line specimens clustering with C. cantonensis; this does not prove that every current commercial colony has the same ancestry.',
       'The 2014 paper’s ornamental samples grouped with C. cantonensis, while The Shrimp Farm’s newer specialist guide argues that captive Bee Shrimp correspond to C. logemanni and may carry mixed ancestry. These interpretations are not fully aligned; neither supports assigning one definitive species name to every current commercial line. Retain the trade-complex identification until breeder provenance or specimen-level evidence is available.',
