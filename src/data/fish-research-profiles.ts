@@ -3265,14 +3265,15 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
 
   'pleco-l017': createPlecoResearchDraft({
       "id": "pleco-l017",
+      "reviewedOn": "2027-01-02",
       "identification": "Wolverine Pleco — Hopliancistrus wolverine Oliveira et al., 2021. L017 was first used for a different Pseudancistrus fish now assigned L067, then reassigned to this species. Do not merge with L067 or automatically add LDA15.",
-      "adultSizeAndFootprint": "Approximately 15 cm total length. Provide a long aquarium with broad bottom area, secure caves and strong circulation; no species-specific minimum volume established.",
+      "adultSizeAndFootprint": "ScotCat and L-Welse report about 15 cm total length; FishBase records 18.2 cm standard length; the Welsfans Hopliancistrus table lists up to about 22 cm total length for H. wolverine L017/LDA15. Keep SL and TL distinct and plan conservatively for a fish approaching 22 cm TL. L-Welse lists 120 cm aquarium length and Welsfans lists 150 cm; use 150 cm as the conservative adult planning length with a broad bottom area, strong filtration and several caves. No reliable minimum volume in litres is established.",
       "originAndHabitat": "Middle Rio Xingu, Volta Grande and nearby Rio Iriri, Pará, Brazil; flowing oxygen-rich river habitat.",
-      "waterAndStability": "Published temperature 26–30°C; pH 6.0–7.0. GH/KH/TDS unverified. Maintain warm stable water, good oxygenation and regular maintenance.",
-      "flowOxygenSubstrate": "Noticeable current, high oxygenation, reliable filtration, smooth rocks, wood and secure shaded caves; retain calmer resting pockets.",
+      "waterAndStability": "Temperature references overlap at 27–30°C (ScotCat 26–30°C; L-Welse 27–30°C). pH sources overlap at approximately 6.0–7.0 (ScotCat 6.0–7.0; L-Welse 5.5–7.5). L-Welse reports GH 0–20 dGH and KH 0–5 dKH; these are broad single-source ranges, not confirmed optima. No reliable TDS target is established. Maintain stable warm water, strong oxygenation and regular maintenance.",
+      "flowOxygenSubstrate": "Occurs in rapids of the middle and lower Rio Xingu and tributaries. Provide noticeable current, high oxygenation and reliable filtration, with smooth rocks, wood and secure shaded caves; retain calmer resting pockets. Keep heavy décor stable and leave open swimming space.",
       "socialBehaviour": "Described as peaceful. Males have broader heads and more prominent bristles along snout edge. Provide multiple caves and monitor interactions.",
       "dietAndHealth": "Omnivorous; vegetables, complete sinking tablets and suitable live/frozen Cyclops, Daphnia and brine shrimp. Do not rely on algae alone.",
-      "lifespanGrowthSourcing": "Captive lifespan/growth unknown; formal description dates to 2021. Verify L017 identity due historical code reassignment. South African legal status unverified.",
+      "lifespanGrowthSourcing": "Captive lifespan and growth rate are unknown; the formal description dates to 2021. FishBase reports a maximum 18.2 cm standard length. IUCN status is Not Evaluated. Verify L017 identity because the code was historically used for a Pseudancistrus later assigned L067. Some sources also pair LDA15 with H. wolverine, but the AA catalogue does not add LDA15 as an alias pending its separate code audit. South African legal status remains unverified.",
       "breeding": "Species-specific captive breeding and fry details not established; do not infer a generic Hopliancistrus spawning protocol.",
       "communitySuitability": {
         "verdict": "Conditional",
@@ -3280,31 +3281,33 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
       },
       "southAfricaLegal": "Current South African import, possession, transport and invasive-species status has not been verified. Check current national and provincial requirements before import, transport, sale or possession.",
       "unresolved": [
-        "Lifespan/growth; footprint; GH/KH/TDS.",
-        "Feeding schedules/portions; captive breeding/fry.",
-        "LDA15 relation; South African legal status."
+        "Reliable captive lifespan, growth rate and age at maturity.",
+        "Confirm the upper adult total-length report of about 22 cm against standard-length measurements.",
+        "Species-specific minimum footprint width and litre volume.",
+        "Independent GH/KH confirmation and any reliable TDS target.",
+        "Validated adult/juvenile feeding frequencies, portions and fry first foods.",
+        "Captive breeding and fry-care evidence.",
+        "Whether LDA15 should be searchable under L017; current AA catalogue keeps it separate pending its own audit.",
+        "Current South African import, possession and invasive-species rules."
       ],
       "sources": [
-        {
-          "label": "ScotCat — Hopliancistrus wolverine",
-          "url": "https://www.scotcat.com/loricariidae/hopliancistrus_wolverine.htm"
-        },
-        {
-          "label": "Oliveira et al. (2021) — Hopliancistrus revision",
-          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0244894"
-        }
+        { "label": "ScotCat — Hopliancistrus wolverine", "url": "https://www.scotcat.com/loricariidae/hopliancistrus_wolverine.htm" },
+        { "label": "Oliveira et al. 2021 — Taxonomic revision of Hopliancistrus", "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0244894" },
+        { "label": "Welsfans — Hopliancistrus genus table and L017/LDA15 size/tank data", "url": "https://www.suedamerikafans.de/en/wels-datenbank/welsgattung/?gattung=22" },
+        { "label": "L-Welse — Hopliancistrus wolverine L017", "url": "https://www.l-welse.com/reviewpost/showproduct.php/product/26/cat/39" },
+        { "label": "FishBase — Hopliancistrus wolverine", "url": "https://www.fishbase.se/summary/69951" },
+        { "label": "Eschmeyer's Catalog of Fishes — Hopliancistrus wolverine", "url": "https://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatget.asp?spid=76441" }
       ],
       "feedingNotes": [
-        "Adult feeding frequency: A deliberate daily feed is a practical husbandry baseline; no species-specific frequency trial was found.",
-        "Juvenile feeding frequency: Offer suitable food daily and monitor body condition and access; no separate validated juvenile schedule was found.",
-        "Fry feeding frequency: Species-specific fry frequency and first foods are not established; do not copy a generic pleco schedule.",
-        "Suitable food types: Vegetable matter, sinking tablets and suitable live/frozen Cyclops, Daphnia and brine shrimp.",
-        "Feeding behaviour and method: Omnivorous bottom-forager; place food near sheltered rockwork and caves.",
-        "Portion sizes: No measured species-specific portion is published; begin modestly and adjust to intake and body condition.",
-        "Feeding access in community aquariums: Use multiple feeding points where other bottom-dwellers compete and confirm that each fish reaches the food.",
-        "Leftover food and removal: Remove uneaten fresh or frozen food promptly, including food trapped in caves or rockwork.",
-        "Signs of underfeeding: Progressive thinning, hollow abdomen, sunken eyes, poor growth or failure to reach food.",
-        "Signs of overfeeding: Persistent leftovers, excess waste, rising nitrate, bloating or deteriorating water quality."
+        "Adult feeding frequency: Offer a deliberate daily feeding routine and observe intake and body condition; no controlled L017-specific frequency trial was found.",
+        "Juvenile feeding frequency: Provide daily access to appropriately sized sinking foods and vegetable matter; no validated L017-specific juvenile schedule was found.",
+        "Fry feeding frequency and first foods: No dependable L017-specific fry-rearing or first-food schedule was found; do not copy an unverified generic Hopliancistrus protocol.",
+        "Breeding and recovery feeding: During conditioning or recovery, maintain the normal varied omnivorous diet with suitable prepared and frozen foods; no L017-specific schedule is documented.",
+        "Portion sizes and signs of inadequate or excessive feeding: Offer modest portions consumed during the feeding period and adjust to body condition. Underfeeding signs include progressive thinning, hollow abdomen, poor growth or failure to reach food. Overfeeding signs include persistent leftovers, excess waste and deteriorating water quality.",
+        "Food variety, suitable food types, rotation and nutritional balance: Omnivorous. Rotate complete sinking catfish foods and vegetable matter such as lettuce, spinach and cucumber with suitable live/frozen Cyclops, Daphnia and brine shrimp.",
+        "Food size, preparation and suitable prepared foods: Use appropriately sized sinking tablets or pellets; wash and cut vegetables into manageable pieces and thaw frozen foods before offering.",
+        "Natural diet, feeding classification and feeding adaptations: ScotCat and L-Welse classify H. wolverine as omnivorous; detailed species-specific gut-content studies were not established. Do not rely on algae alone.",
+        "Feeding behaviour, food access and feeding management: Place food near sheltered rockwork and caves. In groups, use several feeding points and confirm subordinate fish receive food. Remove uneaten fresh or frozen foods promptly."
       ]
     }),
 
