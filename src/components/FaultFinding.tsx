@@ -172,6 +172,19 @@ export default function FaultFinding({ tanks = [] }: Props) {
           <details className="fault-library-item" key={item.id} open={index === 0 && Boolean(needle)}>
             <summary><span><strong>{item.title}</strong><small>Equipment, circulation and biological filtration</small></span></summary>
             <p>{item.whatItMeans}</p>
+            {item.visualComparison && <section className="fault-visual-comparison" aria-label="Visual appearance comparison">
+              <h4>Visual appearance guide</h4>
+              <p>Compare colour, texture and where the growth is attached. These are identification clues, not a confirmed species diagnosis.</p>
+              <div className="fault-visual-grid">
+                {item.visualComparison.map((visual, index) => <article className="fault-visual-card" key={visual.label}>
+                  <div className={`fault-visual-swatch fault-visual-swatch-${index + 1}`} aria-hidden="true" />
+                  <strong>{visual.label}</strong>
+                  <p>{visual.appearance}</p>
+                  <small><b>Common location:</b> {visual.usualLocation}</small>
+                  <small><b>Key clue:</b> {visual.distinguishingClue}</small>
+                </article>)}
+              </div>
+            </section>}
             <h4>Checks and investigation</h4>
             <ul>{item.firstSteps.map((step, index) => <li key={index}>{step}</li>)}</ul>
             {item.correctiveActions && <><h4>Corrective actions</h4><ul>{item.correctiveActions.map((step, index) => <li key={index}>{step}</li>)}</ul></>}
