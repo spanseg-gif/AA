@@ -297,6 +297,10 @@ test('760-row historical inventory reconciles to 762 after nine duplicate alloca
   assert.ok(catalogue.includes("'pleco-l385': ['Green Flyer Pleco', 'Branquinho Green Flyer Pleco', 'L385', 'L492']"));
   assert.ok(catalogue.includes("'pleco-l413': ['Oriental Rubbernose Pleco', 'Maicuru Rubbernose Pleco', 'Xingu Rubbernose Pleco', 'L413', 'L416']"));
   assert.ok(catalogue.includes("'pleco-l240': ['Orinoco Vampire Pleco', 'L240', 'L241']"));
+  assert.ok(catalogue.includes("'pleco-l219': ['Baryancistrus Hadrostomus', 'L219', 'L323', 'L324']"), 'L323/L324 must be searchable aliases of canonical L219');
+  assert.ok(catalogue.includes("'pleco-l319': ['Small-spotted Snowball Pleco', 'L319']"), 'L319 must be separately searchable as Baryancistrus micropunctatus');
+  assert.ok(canonicalRegister.includes('Small-spotted Snowball Pleco (L319)'), 'L319 must have its own canonical catalogue row');
+  assert.ok(!canonicalRegister.includes('`pleco-l323`') && !canonicalRegister.includes('`pleco-l324`'), 'L323/L324 must not remain duplicate canonical catalogue rows');
   assert.ok(catalogue.includes("'pleco-l218': ['Trombetas Rapids Peckoltia', 'L218', 'L247']"));
   assert.ok(catalogue.includes("'pleco-l211': ['Rondônia Tiger Peckoltia', 'Tiger Rondonia', 'L211', 'L295']"));
   assert.ok(catalogue.includes("'pleco-l221': ['Paru Flathead Pleco', 'L221', 'L223']"));
