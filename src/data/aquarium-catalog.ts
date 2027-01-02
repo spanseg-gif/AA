@@ -776,7 +776,7 @@ const registeredFishAliasOverrides: Record<string, string[]> = {
   'pleco-l028': ['Guamá Angelicus Pleco', 'L028'],
   'pleco-l073': ['Portel Angelicus Pleco', 'L073'],
   'pleco-l007': ['Galaxy Pleco', 'Galaxy Vampire Pleco', 'Tusken Pleco', 'L007', 'L029'],
-  'pleco-l018': ['Gold Nugget Pleco', 'L018', 'L085', 'L177', 'LDA060'],
+  'pleco-l018': ['Gold Nugget Pleco', 'L018', 'L081', 'L085', 'L177', 'LDA060'],
   'pleco-l031': ['Peppermint Pleco', 'L031', 'L176', 'L300', 'LDA04', 'LDA48'],
   'pleco-l051': ['L051', 'L281'],
   'pleco-l075': ['Para Pleco', 'L075', 'L124', 'L301', 'LDA02'],
