@@ -858,8 +858,8 @@ function App() {
           <button className={`nav-item ${active === 'Plant Health' ? 'selected' : ''}`} onClick={() => navigate('Plant Health')}><Leaf size={18} /><span>Plant Health</span></button>
           <button className={`nav-item ${active === 'Compatibility Checker' ? 'selected' : ''}`} onClick={() => navigate('Compatibility Checker')}><HeartPulse size={18} /><span>Compatibility Checker</span></button>
           <div className="nav-divider" />
-          <div className="nav-label">MEDICAL</div>
-          <button className={`nav-item ${active === 'Medical' ? 'selected' : ''}`} onClick={() => navigate('Medical Care')}><HeartPulse size={18} /><span>Medical</span></button>
+          <div className="nav-label">MEDICAL CARE</div>
+          <button className={`nav-item ${active === 'Medical Care' ? 'selected' : ''}`} onClick={() => navigate('Medical Care')}><HeartPulse size={18} /><span>Medical Care</span></button>
           <div className="sidebar-foot"><span className="status-dot" /> GitHub development preview</div>
         </aside>
 
