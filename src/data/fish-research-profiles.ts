@@ -2873,10 +2873,11 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
 
   'pleco-l009': createPlecoResearchDraft({
       "id": "pleco-l009",
+      "reviewedOn": "2027-01-02",
       "identification": "Smoky Peckoltia — Peckoltia sp. L009, an undescribed loricariid from the Rio do Pará basin near Oeiras do Pará, Brazil. Some trade listings use Peckoltia arenaria, but that identification is not established; keep L009 distinct from L008 unless evidence supports synonymy.",
-      "adultSizeAndFootprint": "Approximately 15 cm total length is reported. A 100 cm aquarium length is a published starting reference, not a universal minimum; provide a broad bottom area and several caves.",
+      "adultSizeAndFootprint": "Approximately 14–15 cm total length is reported by L-Welse and about 15 cm by Welsfans. Tank-length guidance ranges from 100 cm (Welsfans) to 100–120 cm (L-Welse). Use 100–120 cm as a planning range, with a broad floor area, wood, multiple caves and secure retreats; this is not a universal minimum for every stocking combination.",
       "originAndHabitat": "Rio do Pará basin near Oeiras do Pará, Pará, Brazil. Exact microhabitat and seasonal use are poorly documented.",
-      "waterAndStability": "Published guidance: 25–29°C and pH 5.5–7.5. Species-specific GH/KH/TDS limits are not established; maintain stable, clean, oxygen-rich water, ammonia 0, nitrite 0 and low nitrate.",
+      "waterAndStability": "Welsfans and L-Welse both report 25–29°C. pH guidance spans 5.5–7.5 (Welsfans) and 6.0–7.5 (L-Welse); use 6.0–7.5 as the narrower shared working range. L-Welse lists GH 0–15 dGH and KH 0–7 dKH; these are single-source broad ranges, not confirmed optima. TDS is not established. Maintain stable, clean, oxygen-rich water, ammonia 0, nitrite 0 and low nitrate.",
       "flowOxygenSubstrate": "Good filtration and steady circulation with calmer resting areas. Use smooth sand or fine gravel, wood, rocks and multiple secure caves; keep the substrate clean.",
       "socialBehaviour": "Individual or small-group keeping is reported where enough shelters exist. Monitor cave and feeding-site competition; no species-specific schooling requirement is established.",
       "dietAndHealth": "Omnivorous bottom-forager. Offer complete sinking foods, suitable vegetables and appropriate frozen/live invertebrates. Do not rely on algae or leftovers as the staple.",
@@ -2901,21 +2902,33 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
           "url": "https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=94"
         },
         {
+          "label": "L-Welse — Peckoltia sp. L009",
+          "url": "https://www.l-welse.com/reviewpost/showproduct.php/product/18/cat/32"
+        },
+        {
           "label": "ScotCat — Peckoltia sp. L009",
           "url": "https://www.scotcat.com/loricariidae/peckoltia_sp_l009_3.htm"
+        },
+        {
+          "label": "Welse.net — L-number list 1–100",
+          "url": "https://www.welse.net/seiten/l_nummern_liste1bis100.htm"
+        },
+        {
+          "label": "Akvaforum — Peckoltia sp. L009",
+          "url": "https://akvaforum.no/lex/fish.cfm/3892/Peckoltia-sp-L009"
         }
       ],
       "feedingNotes": [
-        "Adult feeding frequency: A deliberate daily feed is a practical husbandry baseline; no species-specific frequency trial was found.",
-        "Juvenile feeding frequency: Offer suitable food daily and monitor body condition and access; no separate validated juvenile schedule was found.",
-        "Fry feeding frequency: Species-specific fry frequency and first foods are not established; do not copy a generic pleco schedule.",
-        "Suitable food types: Complete sinking omnivore foods, vegetables and appropriately sized frozen/live invertebrates.",
-        "Feeding behaviour and method: Bottom-foraging omnivore; offer food near caves and sheltered areas, especially as lighting dims.",
-        "Portion sizes: No measured species-specific portion is published; begin modestly and adjust to intake and body condition.",
-        "Feeding access in community aquariums: Use multiple feeding points where other bottom-dwellers compete and confirm that each fish reaches the food.",
-        "Leftover food and removal: Remove uneaten fresh or frozen food promptly, including food trapped in caves or rockwork.",
-        "Signs of underfeeding: Progressive thinning, hollow abdomen, sunken eyes, poor growth or failure to reach food.",
-        "Signs of overfeeding: Persistent leftovers, excess waste, rising nitrate, bloating or deteriorating water quality."
+        "Adult feeding frequency: Offer a planned daily feeding routine; split into smaller meals if needed to ensure food reaches the fish without persistent leftovers. No L009-specific feeding-frequency trial was found.",
+        "Juvenile feeding frequency: Provide daily access to small, varied meals and monitor growth and body condition; no separate validated juvenile schedule is available.",
+        "Fry feeding frequency and first foods: Species-specific fry frequency and first foods are not established; do not copy a generic Peckoltia or pleco schedule.",
+        "Breeding and recovery feeding: During conditioning or recovery, provide a varied omnivorous diet with complete sinking foods and suitable frozen/live invertebrates. No L009-specific conditioning schedule is published.",
+        "Portion sizes and signs of inadequate or excessive feeding: Offer modest portions that are eaten promptly and adjust to body condition. Underfeeding signs include progressive thinning, hollow abdomen, poor growth or failure to reach food. Overfeeding signs include persistent leftovers, excess waste and deteriorating water quality.",
+        "Food variety, suitable food types, rotation and nutritional balance: Omnivorous. Rotate complete sinking foods with suitable vegetable matter and frozen/live invertebrates; do not rely on algae, leftovers or one food type as the staple.",
+        "Food size, preparation and suitable prepared foods: Use sinking omnivore wafers, tablets or pellets sized for the fish; thaw frozen foods and chop larger items to manageable pieces. Offer vegetables in manageable portions and secure them near the bottom.",
+        "Natural diet, feeding classification and feeding adaptations: Specialist sources classify L009 as mostly omnivorous. Exact wild diet proportions are not documented; keep the captive diet varied rather than assuming it is a strict herbivore or carnivore.",
+        "Feeding behaviour, food access and feeding management: A bottom-foraging Peckoltia. Place food near caves and sheltered areas, provide multiple feeding points in community tanks, confirm subordinate fish eat, and remove uneaten fresh/frozen food promptly."
+      ]
       ]
     }),
 
