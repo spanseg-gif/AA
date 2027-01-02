@@ -1184,3 +1184,26 @@ Sources:
 - FishBase — Ancistomus feldbergae: https://fishbase.se/Fieldguide/FieldGuideSummary.php?c_code=076&genusname=Ancistomus&speciesname=feldbergae
 - Catfish Codex — Ancistomus feldbergae L012/L013/L163: https://catfishcodex.com/page-one/ancistomus/ancistomus-feldbergae/
 - ZooPet — Ancistomus feldbergae: https://www.zoopet.com/fiskar/fisk.php?NR=1081
+
+
+## 2027-01-02 — Goldie Pleco L014 combined audit
+
+- **Identity:** *Scobinancistrus aureatus* (Burgess, 1994), L014; Goldie Pleco and Sunshine Pleco are common-name variants. No synonym confirmed.
+- **Adult size and tank:** FishBase 29 cm TL; ScotCat 30 cm TL and 300 mm SL; Fauna Tropica 30–35 cm TL; Welsfans/L-Welse up to about 40 cm TL. Plan for 35–40 cm. Welsfans lists 150 cm, Fauna Tropica 180–200 cm, and ScotCat 48 × 24 × 24 in (~454 L); use 180–200 cm and about 450 L or more as conservative adult planning.
+- **Water:** practical overlap 26–29°C and pH 5.8–7.0 (ScotCat 25–29°C/pH 5.8–7.2; Welsfans 26–30°C/pH 5.0–7.0; Fauna Tropica 26–32°C). GH and KH reports conflict across Welsfans, L-Welse and Akvaportalen; do not publish a narrow hardness optimum. TDS remains unknown.
+- **Habitat and flow:** Xingu/Iriri system, clear water, normal-to-strong current, rocky substrate, roots and wood. High oxygen and reliable filtration are essential; avoid pump/filter failure.
+- **Diet:** carnivore-leaning omnivore; natural observations include small crustaceans, sponge fragments, algae and snails. Use protein-rich sinking foods and suitable invertebrates; vegetables are supplementary.
+- **Behaviour:** adults become territorial and may injure one another; multiple adults require a very large aquarium and many retreats. Welsfans says small groups are possible and individual keeping is possible.
+- **Breeding:** later sources document cave spawning, male brood care and clutches around 150 eggs; L-Welse reports one breeding with 81 juveniles. ScotCat's 2006 statement that breeding had not been documented is historical and superseded by later reports. Detailed fry feeding remains incomplete.
+- **Conservation:** Vulnerable (IUCN assessment 2018/2022); the Xingu recovery plan identifies habitat pressure from hydroelectric development.
+- **Feeding structure:** profile now uses exactly the nine approved feeding categories.
+- **Legal:** current South African legal status remains unverified.
+
+Sources:
+- ScotCat — https://www.scotcat.com/loricariidae/scobinancistrus_aureatus.htm
+- ScotCat factsheet — https://www.scotcat.com/factsheets/scobiancistrus_aureatus.htm
+- Welsfans — https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=99
+- L-Welse — https://www.l-welse.com/reviewpost/showproduct.php/product/23/cat/37
+- Fauna Tropica — https://www.faunatropica.eu/animals/fish/loricariidae/scobinancistrus-aureatus-l14/
+- FishBase — https://www.fishbase.org/summary/Scobinancistrus-aureatus
+- Akvaportalen — https://akvaportalen.no/scobinancistrus-aureatus-l014/
