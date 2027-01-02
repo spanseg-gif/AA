@@ -43,3 +43,9 @@ test('Fault Finding exposes equipment, corrective and preventative sections', ()
   assert.match(component, /MEDICAL_PREVENTION_ACTIONS/);
   assert.match(component, /EQUIPMENT_GUIDES/);
 });
+
+test('Fault Finding keeps separate observations searchable in one description', () => {
+  assert.match(component, /const searchGroups = normaliseSearch\(needle\)/);
+  assert.match(component, /searchGroups\.some\(group => group\.every\(term => all\.includes\(term\)\)\)/);
+  assert.match(component, /describe one problem or several things happening together/i);
+});
