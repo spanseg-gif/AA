@@ -27,6 +27,7 @@ test('public research-candidate cards do not expose source references, raw legal
   assert.doesNotMatch(app, /candidate\.references/);
   assert.doesNotMatch(app, /candidate\.originalResearch/);
   assert.doesNotMatch(app, /candidate-references/);
+  assert.doesNotMatch(app, /organism-profile-references/);
 });
 
 test('internal prohibited-species safeguards remain active without public legal labels', () => {
