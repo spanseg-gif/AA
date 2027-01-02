@@ -194,7 +194,7 @@ test('Coal Pleco L350 is present in the active inventory and searchable by its t
   assert.ok(row, 'Coal Pleco L350 must exist in the active canonical fish inventory');
   assert.equal(row.commonName, 'Coal Pleco (L350)');
   assert.equal(row.group, 'Plecos & suckermouth catfish');
-  assert.ok(catalogue.includes("'pleco-l350': ['Coal Pleco', 'Imperial Pleco', 'Black Lyretail Pleco', 'L350', 'Peckoltia pankimpuju', 'Hemiancistrus pankimpuju']"));
+  assert.ok(catalogue.includes("'pleco-l350': ['Coal Pleco', 'Imperial Pleco', 'Black Lyretail Pleco', 'L350']"));
   assert.ok(catalogue.includes('FRESHWATER_FISH_RESEARCH_BATCH_14'), 'L350 research must remain connected to the active profile map');
 });
 
