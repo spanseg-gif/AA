@@ -424,8 +424,8 @@ export const CATALOGUE_SHRIMP_PROFILES: Partial<Record<string, FishDetailedProfi
     southAfricaStatus: 'South African suppliers list C. mariae tiger morphs, including Orange Eye Red Tiger and Orange Eye Blonde Tiger. Supplier listings establish trade presence, not legal import clearance or verified pure lineage.',
     researchStatus: 'Taxonomic description, specialist care references and South African trade listings support separate C. mariae identity. Numeric water targets remain provisional and should not be copied from all Bee lines.'
   },
-  'neocaridina-palmata': {
-    identification: 'Snowball Shrimp and Blue Pearl Shrimp are commonly associated with Neocaridina palmata. Older aquarium and supplier lists often use Neocaridina zhangjiajiensis; retain that name as a searchable historical trade identification, not a separate entry. Do not merge this species into Cherry Shrimp (N. davidi).',
+  'neocaridina-snowball-shrimp': {
+    identification: 'Snowball and Blue Pearl are trade names variably assigned to Neocaridina palmata or Neocaridina zhangjiajiensis. WoRMS and ITIS list both as valid species, while some specialist aquarium sources apply N. palmata to the Snowball/Blue Pearl trade form and the supplier list uses N. zhangjiajiensis. Individual stock identity is unresolved; do not claim the names are confirmed synonyms or merge this trade entry into Cherry Shrimp (N. davidi).',
     origin: 'East Asia; aquarium white and blue pearl lines are selectively bred ornamental forms.',
     habitat: 'Freshwater streams and vegetated margins; aquarium shrimp graze biofilm and detritus on plants, wood and substrate.',
     aquariumRequirements: 'A mature planted freshwater aquarium with stable mineral content, gentle filtration and fine cover. Specialist retailers give 10–20 L as a lower size, while 38 L is a more stable recommendation for a small colony.',
@@ -441,6 +441,6 @@ export const CATALOGUE_SHRIMP_PROFILES: Partial<Record<string, FishDetailedProfi
     communitySuitability: { verdict: 'Conditional', reason: 'Peaceful dwarf shrimp, but best kept in a colony with compatible small tankmates and no predators.' },
     reproduction: { breedingConditions: 'Breeds in freshwater in mature stable tanks; avoid mixing with other Neocaridina species/lines if maintaining stock identity.', eggsOrYoung: 'Females carry eggs under the abdomen and release miniature benthic shrimp; exact incubation time varies with temperature and source.', parentalCare: 'Female carries and fans eggs until hatching; no post-hatching care.' },
     southAfricaStatus: 'Aquamarindo lists Snowball under the historical name N. zhangjiajiensis. Supplier naming is not a definitive specimen identification; verify breeder/source information.',
-    researchStatus: 'The Shrimp Farm, AZAqua and specialist aquarium sources support N. palmata as the Snowball/Blue Pearl identity and N. zhangjiajiensis as a legacy trade name. Care values remain provisional pending stronger species-specific studies.'
+    researchStatus: 'Taxonomic sources (WoRMS/ITIS) recognise N. palmata and N. zhangjiajiensis separately, while specialist aquarium sources disagree over which name applies to Snowball/Blue Pearl trade stock. Retain unresolved trade identity until the breeder or specimen can be verified. Care values remain provisional pending stronger species-specific studies.'
   }
 };
