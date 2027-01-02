@@ -1107,3 +1107,22 @@ Sources:
 - L-Welse — Peckoltia sp. L009: https://www.l-welse.com/reviewpost/showproduct.php/product/18/cat/32
 - ScotCat — Peckoltia sp. L009 image/gallery record: https://www.scotcat.com/loricariidae/peckoltia_sp_l009_3.htm
 - Welsfans — Peckoltia genus records: https://www.suedamerikafans.de/en/wels-datenbank/welsgattung/?gattung_name=peckoltia
+
+
+## 2027-01-02 — L011 Red-fin Thresher Pleco locality-group audit
+
+- **Identity and aliases:** retain one Red-fin Thresher Pleco record as *Aphanotorulus cf. emarginatus* (also treated as *Squaliforma cf. emarginata* in some specialist sources). L011 (Rio Xingu), L035 (Rio Araguaia), L108 (Rio Napo), L116 (Rio Trombetas) and L131 (Rio Tapajós) are supported locality codes within the current group treatment by Seriously Fish, ScotCat and Welsfans. L131 is included in the catalogue and is supported; remove the old contradictory unresolved note saying it was not added. Keep L153 and the Río Palacio form outside the current AA group pending a separate decision.
+- **Taxonomy:** Ray & Armbruster (2016) place the group in *Aphanotorulus*; Aquarium Glaser notes that some specialists/trade sources still use *Squaliforma*. Retain *Aphanotorulus cf. emarginatus* as the AA profile identity and record the alternate genus usage, without implying every locality form is formally confirmed as *A. emarginatus*.
+- **Adult size and footprint:** Seriously Fish reports 400 mm standard length; Welsfans lists about 50 cm total length and a 200 cm aquarium recommendation; Aquarium Glaser reports around 40 cm. Do not mix SL and TL. Use 200 cm aquarium length as the conservative adult planning recommendation. Seriously Fish says 120 × 45 × 45 cm (about 243 L) is barely adequate for one fish, not a comfortable universal recommendation.
+- **Water:** use 26–28°C as a practical overlap of Seriously Fish (25–28°C), Welsfans (25–29°C) and Aquarium Glaser's L011-specific 26–30°C. pH overlap is 6.4–7.2 (Seriously Fish 6.4–7.2; ScotCat 6.0–7.5). Seriously Fish reports GH 5–10 dGH. No dependable KH/TDS target was found.
+- **Habitat and behaviour:** flowing, highly oxygenated water over sand, rocks and stones. This is a peaceful, relatively non-territorial but very large fish; provide strong filtration, broad open floor space, shaded retreats and stable décor. Smaller tankmates may be intimidated by its size.
+- **Diet and feeding:** omnivorous and generally unfussy; provide vegetables/algae-grazing opportunities, complete sinking foods and suitable frozen invertebrates. Aquarium Glaser reports strong algae-grazing behaviour for L011, but do not assume aquarium algae alone is sufficient. The app profile now uses exactly the nine approved feeding categories, including portions, access, leftovers and under/overfeeding signs.
+- **Breeding and other gaps:** captive breeding, clutch, incubation and fry care remain unresolved. Aquarium Glaser reports that L011 may live for decades, but a controlled species-specific lifespan estimate is unavailable. South African legal status remains unverified.
+- **Image status:** no L011 image assignment was confirmed in the current image-candidate registry during this audit; verify an exact locality form and rights before attaching a photo.
+
+Sources:
+- Seriously Fish — *Aphanotorulus emarginatus* and L011/L035/L108/L116: https://www.seriouslyfish.com/species/aphanotorulus-emarginatus
+- ScotCat — *Aphanotorulus emarginatus* locality forms: https://www.scotcat.com/loricariidae/aphanotorulus_emarginatus.htm
+- Welsfans — *Aphanotorulus emarginatus* group: https://www.suedamerikafans.de/en/wels-datenbank/arten-gruppe/?artgruppe_name=Aphanotorulus+emarginatus
+- Aquarium Glaser — L011 identity and locality forms: https://www.aquariumglaser.de/en/10-catfishes/aphanotorulus-sp-l11-2/
+- Ray & Armbruster 2016 — *Aphanotorulus* revision: https://www.mapress.com/zt/article/view/zootaxa.4072.5.1/4170
