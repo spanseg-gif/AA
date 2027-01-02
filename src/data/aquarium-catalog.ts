@@ -641,6 +641,7 @@ const registeredFishAliasOverrides: Record<string, string[]> = {
   'copadichromis-borleyi': ['Kadango', 'Red Kadango (trade name)'],
   'cyprichromis-leptosoma-kitumba': ['Brilliant Jumbo Kitumba', 'Kitumba Jumbo Sardine Cichlid', 'Jumbo Kitumba', 'Leptosoma Kitumba (trade name)'],
   'amphilophus-lyonsi': ["Lyons' cichlid"],
+  'apistogramma-panduro-trade-pandurini': ['Panduro Dwarf Cichlid', 'Blue Panda Cichlid', 'Blue-Sky Dwarf Cichlid', 'Azure Dwarf Cichlid', 'Pandurini', 'A183'],
   'dimidiochromis-compressiceps': ['Malawi eye-biter', 'Malawi eyebiter'],
   'pleco-l009': ['Smoky Peckoltia', 'L009'],
   'pleco-l350': ['Coal Pleco', 'Imperial Pleco', 'Black Lyretail Pleco', 'L350', 'Peckoltia pankimpuju', 'Hemiancistrus pankimpuju'],
