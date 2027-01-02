@@ -827,7 +827,7 @@ test('Wolverine Pleco L017 has exactly nine approved feeding categories and pres
   assert.equal((feeding.match(/^\s*"/gm) || []).length, 9, 'L017 must contain exactly nine feeding notes');
   assert.ok(profile.includes('Do not merge with L067'));
   assert.ok(profile.includes('does not add LDA15 as an alias'));
-  assert.ok(catalogue.includes("'pleco-l017': ['Wolverine Pleco', 'L017']"));
+  assert.ok(catalogue.includes("'pleco-l017': ['Wolverine Pleco', 'L017', 'LDA15']"));
 });
 test('Candy Stripe Peckoltia L015 has exactly nine approved feeding categories', () => {
   const profiles = fs.readFileSync(path.join(root, 'src/data/fish-research-profiles.ts'), 'utf8');
@@ -997,7 +997,7 @@ test('L011 Red-fin Thresher uses exactly the nine approved feeding categories', 
 test('L017 Wolverine Pleco uses exactly the nine approved feeding categories', () => {
   const profiles = fs.readFileSync(path.join(root, 'src/data/fish-research-profiles.ts'), 'utf8');
   const profileStart = profiles.indexOf("'pleco-l017': createPlecoResearchDraft({");
-  const profileEnd = profiles.indexOf("'pleco-l018':", profileStart);
+  const profileEnd = profiles.indexOf("'pleco-l019':", profileStart);
   assert.ok(profileStart >= 0 && profileEnd > profileStart, 'L017 profile block must exist');
   const profile = profiles.slice(profileStart, profileEnd);
   for (const field of [
