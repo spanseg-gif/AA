@@ -178,6 +178,7 @@ export const TREATMENT_GUIDES: TreatmentGuide[] = [
   },
   {
     id: 'algae-identification',
+    searchTerms: ['white algae', 'white fluff', 'white slime', 'biofilm', 'black beard algae', 'black brush algae', 'BBA', 'green hair algae', 'filamentous algae'],
     title: 'White growth, black algae or other algae — identify what it looks like',
     whatItMeans: '“White algae” is not a precise identification. White or translucent fluff on new driftwood is often biofilm; hard white crust may be mineral deposits; growth on fish or wounds is a separate health concern. Black beard or black brush algae commonly forms short, dense, dark grey, black, purple or sometimes reddish tufts firmly attached to plant edges, wood, rocks or equipment. Other dark growths can look similar, so colour alone is not enough to confirm the type.',
     firstSteps: [
@@ -220,6 +221,7 @@ export const TREATMENT_GUIDES: TreatmentGuide[] = [
   },
   {
     id: 'air-pump-not-working',
+    searchTerms: ['air pump', 'no bubbles', 'not bubbling', 'air stone', 'airline', 'no aeration', 'pump noise'],
     category: 'Equipment & filtration',
     title: 'Air pump stopped working or is not bubbling',
     whatItMeans: 'An air pump that stops, becomes unusually noisy or no longer produces bubbles may have lost power, failed mechanically, become disconnected, or be affected by a blocked, kinked or leaking airline, faulty check valve or clogged air stone. Bubbles are not the same as oxygen level: surface movement and gas exchange, filter circulation, stocking and temperature also matter.',
