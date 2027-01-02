@@ -96,9 +96,9 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_05: Record<string, Draft> = {
     )
   }),
   'pangio-myersi': profile('pangio-myersi', {
-    reviewedOn: '2026-12-28',
+    reviewedOn: '2027-01-02',
     identification: 'Giant kuhli loach — Pangio myersi (Harry, 1949), family Cobitidae. Formerly known as Acanthophthalmus myersi. Native to the lower Mekong basin. The broad dark bars and caudal-fin pattern help distinguish it from P. kuhlii and P. semicincta; juvenile or undernourished imports can be difficult to identify.',
-    adultSizeAndFootprint: 'Maximum about 10 cm standard length. A specialist aquarium profile recommends a base around 60 × 30 cm for a group; provide additional floor area and cover as group size increases.',
+    adultSizeAndFootprint: 'Maximum about 10 cm standard length (about 4 in); an aquarium supplier also reports an adult size around 10 cm overall. Seriously Fish recommends a minimum base of 60 × 30 cm (about 54 L) for a group. Keep 5 or more together and increase floor area for larger groups. TFA’s 76 L minimum applies to the smaller, separate species Pangio kuhlii; its guide identifies P. myersi as the larger Giant/Myers loach, so do not transfer the P. kuhlii tank minimum as if it were species-specific.',
     originAndHabitat: 'Native to Laos, Cambodia and Thailand in the lower Mekong basin. Found in shallow, slow-flowing forest streams, swamps, oxbows and backwaters. Substrates may include peat, mud or sand with abundant leaf litter; both blackwater and clearer habitats occur.',
     waterAndStability: 'Published specialist range: 21–26°C, pH 3.5–7.0 and GH 0–8 dGH. This is a broad reported range, not a target to chase. KH and TDS targets are not established; avoid abrupt chemistry changes.',
     flowOxygenSubstrate: 'Use soft sand, leaf litter, roots and shaded hiding spaces. Keep current gentle and filtration safe for small fish. A tight-fitting lid is essential because loaches may jump, particularly after introduction.',
@@ -110,7 +110,9 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_05: Record<string, Draft> = {
     southAfricaLegal: legalPending,
     unresolved: ['Confirm captive lifespan and reliable growth rate.', 'Verify captive breeding, egg incubation and fry first-food details for P. myersi specifically.', 'Establish whether KH/TDS targets are useful for captive maintenance.', 'Check current South African import and possession requirements.'],
     sources: [
-      { label: 'Seriously Fish — Pangio myersi', url: 'https://www.seriouslyfish.com/species/pangio-myersi' }
+      { label: 'Seriously Fish — Pangio myersi', url: 'https://www.seriouslyfish.com/species/pangio-myersi' },
+      { label: 'Aqua Imports — Giant Kuhli Loach (Pangio myersi)', url: 'https://www.aqua-imports.com/product/giant-kuhlii-loach/' },
+      { label: 'Tropical Fish & Aquariums — Kuhli Loach guide (distinguishes P. myersi from P. kuhlii)', url: 'https://tropicalfishandaquariums.com/loaches/kuhli-loach/' }
     ],
     appliedResearchNotes: notes(
       'Giant kuhli loach — Pangio myersi (Harry, 1949), formerly Acanthophthalmus myersi. Broad dark bars and caudal-fin markings help separate it from similar Pangio species.',
