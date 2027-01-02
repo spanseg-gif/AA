@@ -86,3 +86,8 @@ Family guide: `https://tropicalfishandaquariums.com/plecos/`
 - GBIF — *Chaetostoma milesi*: `https://www.gbif.org/taxon/5Y2FN`
 - ScotCat — *Chaetostoma milesi* and L187a trade reference: `https://www.scotcat.com/loricariidae/chaetostoma_milesi.htm`
 - Aquarium Glaser — *Parotocinclus jumbo* LDA25: `https://www.aquariumglaser.de/en/10-catfishes/10b-catfishes-suckermouths-plecos-and-l-numbers/parotocinclus_jumbo_lda_25_pitbull_pleco_en/`
+
+
+## Gold Nugget Pleco profile completion — 2 January 2027
+
+The existing `pleco-l018` record has now been upgraded from identification-only to a full 12-section research draft in `src/data/fish-research-profiles.ts`. TFA husbandry content has been integrated alongside specialist and primary taxonomic evidence. Adult size measurements (typical aquarium size, standard length and total length) are kept distinct; tank-volume and footprint disagreements remain visible; breeding information is limited to the single reported L081 captive-breeding record, with clutch, incubation and fry details explicitly unresolved. Feeding details are kept in the feeding field rather than repeated in the diet overview. No duplicate fish entry was created.
