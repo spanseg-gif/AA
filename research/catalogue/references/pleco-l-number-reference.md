@@ -972,3 +972,26 @@ Sources:
 - Fishkeeping — Gold Spot Pleco L001/L022: https://www.fishkeeping.co.uk/modules/caresheets/caresheet.php?caresheetID=94
 - AquaInfo — *Pterygoplichthys joselimaianus* L001/L022: https://aquainfo.nl/artikel/pterygoplichthys-joselimaianus-l001/
 - TFA — Adonis Pleco identity cross-check: https://tropicalfishandaquariums.com/plecos/adonis-pleco/
+
+
+## 2027-01-02 — L002 Tiger Pleco combined audit
+
+- **Canonical identity:** retain one Tiger Pleco record as undescribed *Panaqolus* sp. L002 from the Rio Tocantins basin near Cametá, Pará, Brazil. Do not assign *Panaqolus tankei*; that is the described L398 from the Rio Xingu. Do not use *Panaqolus vermiculata* or *Peckoltia vermiculata*, which Aquarium Glaser identifies as misapplied names for another fish.
+- **L074 locality conflict:** ScotCat calls L074 an additional L-number for L002; Catfish Codex describes L074 as a likely related variety/locality form; Welsfans lists L002 separately from L074 and gives L074's origin as the Rio do Pará near Portel. Keep L074 searchable as a provisional linked trade code, but do not claim the two locality forms are definitively identical. Preserve the L074 locality distinction.
+- **Other similar Panaqolus:** keep L169 (Rio Demini), L271 (Rio Tapajós), L374 (upper Rio Anapu), L403 (lower Rio Anapu) and L398 (*P. tankei*, Rio Xingu) separate. Similar banding or a shared genus does not establish synonymy. The TFA Tiger Pleco page assigns L002 to *P. tankei*; this conflicts with the L002 Tocantins identity and the L398 Xingu description, so do not use that assignment.
+- **Adult size and footprint:** ScotCat and Aquarium Glaser give about 12 cm TL; Welsfans and Catfish Codex give about 13 cm TL. Retain 12–13 cm TL as the source-supported range. Welsfans recommends an 80 cm aquarium length. A breeder's 80 × 40 cm group setup for five to six fish is a source-specific example, not a universal minimum. No reliable L002-specific minimum volume in litres is established; the 60 L single-fish figure is low-end and must not override footprint, filtration and shelter needs.
+- **Water:** ScotCat and Tropical Fish Site report 24–28°C; Welsfans reports 25–29°C. Use 25–28°C as the conservative overlap. pH reports overlap at approximately 6.5–7.0. No reliable L002-specific GH, KH or TDS target was established; do not transfer L074 values as confirmed L002 requirements.
+- **Diet and feeding:** wood is an essential dietary component, not optional decoration. Classify as a xylivorous/wood-eating grazer with a predominantly plant-oriented diet; provide permanent aquarium-safe wood, vegetables and complete sinking plant-rich foods. Aquarium Glaser warns against a meat-heavy diet because of fatty-deposit risk; occasional animal foods described by other sources should remain minor. The app's feeding section now uses exactly the nine approved categories and includes food access, portions, leftover removal and signs of under/overfeeding.
+- **Breeding:** cave-spawner with male brood care; a male guards/fans the eggs in a single-entrance cave. Captive breeding is reported, although not frequent. The one-male-to-two-or-three-females ratio, 80 × 40 cm group footprint and 26–29°C breeding setup are source-specific observations, not universal requirements. Fry remain in the cave while using the yolk sac; exact egg count, incubation and first external foods remain unresolved.
+- **Other profile checks:** males develop stronger odontodes and a slimmer waist; do not invent male/female adult body-size differences. Lifespan, exact fry schedule, disease predispositions and current South African legal status remain unresolved.
+- **Image:** no verified L002 image assignment was confirmed during this audit pass; retain the current image state and do not attach a lookalike without a verified species match and rights metadata.
+
+Sources:
+- Welsfans — L002: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=87
+- Welsfans — L074: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=162
+- ScotCat — L002: https://www.scotcat.com/loricariidae/panaqolus_sp_l002.htm
+- Aquarium Glaser — L002: https://www.aquariumglaser.de/en/10-catfishes/panaqolus-sp-l2-2/
+- Catfish Codex — L002/L074 and similar forms: https://catfishcodex.com/page-one/panaqolus/panaqolus-sp-l2-l74/
+- Tropical Fish Site — L002 care and breeding: https://www.tropicalfishsite.com/tiger-peckoltia-panaque-sp-l002/
+- Tropical Fish & Aquariums — conflicting L002/*P. tankei* assignment: https://tropicalfishandaquariums.com/plecos/tiger-pleco/
+- PLOS ONE — description of *Panaqolus tankei* from the Xingu: https://pmc.ncbi.nlm.nih.gov/articles/PMC5102395/
