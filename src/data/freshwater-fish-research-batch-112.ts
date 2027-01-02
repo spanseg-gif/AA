@@ -245,20 +245,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_112: Record<string, FishResearchProf
     extraSources: [{ label: 'Aquarium Co-Op — Black Ruby Barb overview', url: 'https://www.aquariumcoop.com/blogs/aquarium/top-10-barbs' }],
     caution: 'Generally peaceful in a proper group, but do not place with slow, long-finned fish if the group is undersized; maintain a long planted tank.'
   },
-  {
-    id: 'maylandia-zebra', name: 'Blue Zebra Cichlid', scientific: 'Maylandia zebra',
-    size: 'About 10–14 cm total length',
-    range: '24–28°C; pH 7.8–8.6; hard, alkaline freshwater.',
-    tank: 'TF&A recommends at least 208 L (55 US gal), ideally 284 L (75 US gal) for a group.',
-    origin: 'Endemic to Lake Malawi, East Africa.',
-    habitat: 'Rocky shoreline mbuna habitat; provide stacked rock caves and open swimming space.',
-    social: 'Aggressive, territorial mbuna. TF&A recommends one male with 3–4 females or a larger group; males defend rocks and chase similarly coloured rivals.',
-    diet: 'Omnivore leaning herbivore and algae grazer. Use a spirulina-based pellet as the staple with modest invertebrate foods.',
-    breeding: 'Maternal mouthbrooder. Confirm brood duration and fry first-food schedule with specialist sources.',
-    url: 'https://tropicalfishandaquariums.com/african-cichlids/zebra-cichlid/',
-    caution: 'This is Maylandia zebra, not the Cobalt Blue Zebra (Maylandia callainos) already in AA. They are separate species and must not be merged.'
-  },
-  {
+    {
     id: 'labidochromis-sp-hongi', name: 'Hongi Cichlid', scientific: "Labidochromis sp. 'Hongi'",
     size: 'About 10–12.5 cm total length',
     range: '24–28°C; pH 7.8–8.6; hard, alkaline freshwater.',
