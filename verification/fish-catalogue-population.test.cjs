@@ -2187,6 +2187,33 @@ test('Pleco research batch L407–L417 enriches ten existing records, preserves 
 });
 
 
+test('Peppermint Pleco L031 retains its locality conflict and nine-category helper', () => {
+  const start = data.indexOf('FISH_RESEARCH_PROFILES["pleco-l031"] = createPlecoResearchDraft({');
+  const end = data.indexOf('FISH_RESEARCH_PROFILES["pleco-l033"] = createPlecoResearchDraft({', start);
+  assert.ok(start >= 0 && end > start, 'L031 profile must exist');
+  const profile = data.slice(start, end);
+  assert.ok(profile.includes('reviewedOn: "2027-01-02"'));
+  assert.ok(profile.includes('LDA48/L300 locality allocation is less clear'));
+  assert.ok(profile.includes('Vulnerable (VU A3c)'));
+  assert.match(profile, /feedingNotes:\s*plecoBatchFeeding\(/);
+  const helperStart = data.indexOf('function plecoBatchFeeding(');
+  const helperEnd = data.indexOf('\n}', helperStart) + 2;
+  const helper = data.slice(helperStart, helperEnd);
+  const labels = [
+    'Adult feeding frequency:',
+    'Juvenile feeding frequency:',
+    'Fry feeding frequency and first foods:',
+    'Breeding and recovery feeding:',
+    'Portion sizes and signs of inadequate or excessive feeding:',
+    'Food variety, suitable food types, rotation and nutritional balance:',
+    'Food size, preparation and suitable prepared foods:',
+    'Natural diet, feeding classification and feeding adaptations:',
+    'Feeding behaviour, food access and feeding management:'
+  ];
+  for (const label of labels) assert.ok(helper.includes(label), 'Shared pleco feeding helper missing ' + label);
+  assert.equal((helper.match(/\s+"(?:Adult feeding|Juvenile feeding|Fry feeding|Breeding and recovery|Portion sizes|Food variety|Food size|Natural diet|Feeding behaviour)/g) || []).length, 9);
+  assert.ok(catalogue.includes("'pleco-l031': ['Peppermint Pleco', 'L031', 'L176', 'L300', 'LDA04', 'LDA48']"));
+});
 test('Pleco research batch L428–L437 enriches ten existing records with legacy feeding evidence labels and preserves identity conflicts', () => {
   const ids = ['pleco-l428','pleco-l429','pleco-l430','pleco-l431','pleco-l432','pleco-l433','pleco-l434','pleco-l435','pleco-l436','pleco-l437'];
   const labels = ['Adult feeding frequency:','Juvenile feeding frequency:','Fry feeding frequency:','Suitable food types:','Feeding behaviour and method:','Portion sizes:','Feeding access in community aquariums:','Leftover food and removal:','Signs of underfeeding:','Signs of overfeeding:'];
