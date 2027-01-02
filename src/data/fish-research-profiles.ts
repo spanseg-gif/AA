@@ -3111,13 +3111,14 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
 
   'pleco-l019': createPlecoResearchDraft({
       "id": "pleco-l019",
+      "reviewedOn": "2027-01-02",
       "identification": "Xingu Baryancistrus — Baryancistrus sp. L019, an undescribed trade identification from Rio Xingu near Altamira, Pará, Brazil. Keep separate from L003, L057 and L082; genus-level similarity is not proof of identity.",
-      "adultSizeAndFootprint": "Approximately 30 cm total length is reported. Plan for a large adult with broad floor area, substantial filtration and multiple secure retreats.",
+      "adultSizeAndFootprint": "Adult size reports conflict: ScotCat reports 30 cm, while Welsfans reports approximately 40 cm total length. Neither source provides a directly comparable measurement basis, so retain both figures and plan conservatively for a fish potentially reaching about 40 cm. Welsfans recommends a 250 cm aquarium length; no reliable minimum volume in litres or individual-fish footprint is established. A very large aquarium with broad floor area, substantial filtration and multiple secure retreats is required.",
       "originAndHabitat": "Rio Xingu near Altamira, Pará, Brazil. Exact microhabitat and seasonal use are poorly documented.",
-      "waterAndStability": "Published temperature 25–30°C; pH 6.0–7.2. GH/KH/TDS unknown. Maintain stable warm clean water, ammonia/nitrite 0 and low nitrate.",
-      "flowOxygenSubstrate": "Strong filtration, high oxygenation and current with sheltered resting zones. Use smooth rocks, wood and secure caves; leave broad bottom area.",
-      "socialBehaviour": "Adults can be highly territorial, especially toward conspecifics and other Baryancistrus. A single adult is lower risk unless caves and feeding stations are abundant.",
-      "dietAndHealth": "Mainly vegetarian diet; plant-focused complete sinking foods, courgette and cucumber. Frozen bloodworm, insect larvae and prawn/shrimp foods are supplements, not the staple.",
+      "waterAndStability": "ScotCat reports 25–30°C and pH 6.0–7.2; Welsfans reports 26–30°C and pH 5.0–7.0. The overlapping working range is 26–30°C and pH 6.0–7.0. GH, KH and TDS are not established by these species accounts. Maintain stable, clean, oxygen-rich freshwater, ammonia and nitrite at 0, and low nitrate.",
+      "flowOxygenSubstrate": "A Xingu clearwater Baryancistrus associated with flowing river habitat. Provide strong, continuous but well-distributed current, high dissolved oxygen and powerful filtration, with smooth rocks, secure caves and sheltered resting zones. Welsfans records strong flow; avoid stagnant areas while ensuring the fish can rest out of the strongest current.",
+      "socialBehaviour": "Welsfans recommends keeping small groups but says individual keeping is possible. ScotCat warns that adults can be extremely territorial, particularly toward conspecifics and other Baryancistrus. A single adult is the lower-risk default; groups require the very large published footprint, multiple caves with separate approaches, visual barriers and several feeding stations. Do not treat the group recommendation as proof that adult males will tolerate one another.",
+      "dietAndHealth": "Welsfans classifies the diet as mostly vegetarian, consistent with ScotCat's recommendation of cucumber and courgette. Use a plant-focused complete sinking staple and vegetables; frozen bloodworm, insect larvae and prawn/shrimp foods are supplementary variety, not the staple. No species-specific measured ration or natural-diet study was found.",
       "lifespanGrowthSourcing": "Captive lifespan/growth unknown. Not recommended for inexperienced aquarists in specialist references due to size and territoriality. South African legal status unverified.",
       "breeding": "Species-specific captive breeding details are not established; do not infer cave spawning from other Baryancistrus.",
       "communitySuitability": {
@@ -3126,7 +3127,7 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
       },
       "southAfricaLegal": "Current South African import, possession, transport and invasive-species status has not been verified. Check current national and provincial requirements before import, transport, sale or possession.",
       "unresolved": [
-        "Formal description; adult size/footprint; GH/KH/TDS.",
+        "Formal description; reconcile 30 cm versus approximately 40 cm adult-size reports and confirm a safe adult footprint/volume in litres.",
         "Lifespan; feeding schedules/portions; breeding/fry.",
         "South African legal status."
       ],
@@ -3134,6 +3135,14 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
         {
           "label": "ScotCat — Baryancistrus sp. L019",
           "url": "https://www.scotcat.com/loricariidae/baryancistrus_sp_l19.htm"
+        },
+        {
+          "label": "Welsfans — Baryancistrus sp. L019",
+          "url": "https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=104"
+        },
+        {
+          "label": "Aquarist Atlas — Baryancistrus sp. L019",
+          "url": "https://www.aquaristatlas.com/plecos/baryancistrus-sp-l019/"
         }
       ],
       "feedingNotes": [
