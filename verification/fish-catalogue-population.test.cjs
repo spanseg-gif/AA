@@ -552,7 +552,7 @@ test('L001 Gold Spot Pleco uses exactly the nine approved feeding categories', (
   const feedingStart = profile.indexOf("{ section: '6. Feeding and nutrition', notes: [");
   const feedingEnd = profile.indexOf("\n      ] },", feedingStart);
   assert.ok(feedingStart >= 0 && feedingEnd > feedingStart, 'L001 feeding section must exist');
-  const feeding = profile.slice(feedingStart, feedingEnd);
+  const feeding = profile.slice(feedingStart, feedingEnd).split('\n').slice(1).join('\n');
   const approved = [
     'Adult feeding frequency:',
     'Juvenile feeding frequency:',
