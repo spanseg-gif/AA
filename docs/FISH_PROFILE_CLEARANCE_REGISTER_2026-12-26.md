@@ -641,6 +641,8 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Parvulus licorice gourami** — *Parosphromenus parvulus* · Gouramis · Freshwater · `parosphromenus-parvulus`
 - **Spiketail licorice gourami** — *Parosphromenus filamentosus* · Gouramis · Freshwater · `parosphromenus-filamentosus`
 - **Thick-lipped gourami** — *Trichogaster labiosa (supplier label: Colisa labiosa)* · Gouramis · Freshwater · `trichogaster-labiosa`
+- **Paradise Fish** — *Macropodus opercularis* · Gouramis · Freshwater · `macropodus-opercularis`
+- **Snakeskin Gourami** — *Trichopodus pectoralis* · Gouramis · Freshwater · `trichopodus-pectoralis`
 - **Empire gudgeon** — *Hypseleotris compressa* · Gudgeons · Freshwater · `hypseleotris-compressa`
 - **Tengah halfbeak** — *Hemirhamphodon tengah* · Halfbeaks · Freshwater · `hemirhamphodon-tengah`
 - **African butterflyfish** — *Pantodon buchholzi* · Hatchetfish · Freshwater · `pantodon-buchholzi`
@@ -2665,3 +2667,13 @@ References include L-Welse, Welsfans, Welse.net, ScotCat and Aquarist Atlas. See
 - **Blood Parrot Cichlid** — hybrid trade form; no accepted binomial · Cichlids · Freshwater · `blood-parrot-hybrid`
 - **Blood Dragon Cichlid** — hybrid trade form; no accepted binomial · Cichlids · Freshwater · `blood-dragon-hybrid`
 - **Macaw Cichlid** — hybrid trade form; no accepted binomial · Cichlids · Freshwater · `macaw-hybrid`
+
+
+## Tropical Fish & Aquariums — Gourami additions — 2 January 2027
+
+Two exact-species entries missing from the canonical fish inventory were verified against individual TFA care guides, Seriously Fish and FishBase, then added as separate freshwater profiles:
+
+- **Paradise Fish** — *Macropodus opercularis* · Gouramis · Freshwater · `macropodus-opercularis`
+- **Snakeskin Gourami** — *Trichopodus pectoralis* · Gouramis · Freshwater · `trichopodus-pectoralis`
+
+Important source differences are retained in the profiles: Paradise Fish temperature ranges differ substantially between Seriously Fish (10–22°C), TFA (18–26°C) and FishBase (16–26°C); Snakeskin Gourami adult size differs by source and measurement basis (standard length versus total length), and breeding timelines are not identical. TFA's genus-level Parosphromenus entry was not turned into a generic species record because AA already lists named Parosphromenus species separately. Both new profiles remain marked research-incomplete where independent lifespan, disease or life-stage evidence is limited. South African import and home-keeping status remains unverified.
