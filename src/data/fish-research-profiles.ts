@@ -12722,3 +12722,29 @@ const TFA_PLECO_SPECIES_CROSSCHECKS: Array<{id:string;label:string;url:string;no
 for (const entry of TFA_PLECO_SPECIES_CROSSCHECKS) {
   applyTfaGroupCrossCheck([entry.id], "Tropical Fish & Aquariums — " + entry.label, entry.url, entry.notes);
 }
+
+// 2027-01-02 — Tropical Fish & Aquariums wild Betta species guide comparison.
+// This is genus-level guidance only. Species-specific water, group size, temperament
+// and breeding details remain authoritative in each individual profile.
+const TFA_WILD_BETTA_CROSSCHECK_IDS = [
+  "betta-splendens", "betta-mulyadii", "betta-brownorum", "betta-dimidiata",
+  "betta-edithae", "betta-rutilans", "betta-foerschi", "betta-persephone",
+  "betta-rubra", "betta-coccina", "betta-simorum", "betta-uberis"
+];
+applyTfaGroupCrossCheck(
+  TFA_WILD_BETTA_CROSSCHECK_IDS,
+  "Tropical Fish & Aquariums — wild Betta genus and husbandry comparison",
+  "https://tropicalfishandaquariums.com/betta/wild-betta/",
+  [
+    "1. Identification and classification: The guide separates domestic Betta splendens varieties from wild Betta species. Tail shapes, colour patterns and domestic show strains are not separate species. Keep each wild Betta species as its own identity and do not apply domestic splendens care automatically.",
+    "2. Adult size and sex differences: The guide gives a broad 2–3 in (5–7.5 cm) range for many small wild species, but also notes large mouthbrooding species such as Betta macrostoma and members of the unimaculata/akarensis groups can approach 13 cm. Use the individual species' verified adult size; the genus-wide range is not a universal maximum.",
+    "4. Water parameters and stability: TF&A offers a broad wild-Betta reference of 23–27°C, pH 5.5–7.0, GH 1–8 dGH and KH 0–4 dKH, but explicitly distinguishes peat-swamp species and the splendens complex. Do not copy these group values into every species profile. Retain each AA species' independently researched range; no TDS value is established by this guide.",
+    "5. Substrate, flow, oxygen and aquarium layout: A secure, tight-fitting lid is important because wild Betta species jump. Provide calm or gently moving water, surface access, cover and leaf litter where appropriate; do not impose a peat-swamp blackwater setup on species from different habitats.",
+    "7. Feeding and nutrition: Wild Bettas are carnivorous micro-predators. The guide recommends suitably sized live/frozen invertebrate foods and notes that some wild-caught fish may initially refuse pellets. Offer food in small portions, confirm each fish is eating, and remove leftovers. Its general 1–2 feedings daily is a comparator, not a species-specific rule.",
+    "8. Social behaviour and compatibility: The guide distinguishes bubble-nesting and paternal mouthbrooding species, and reports that pair or group tolerance varies. Do not apply a universal pair recommendation or its generic tankmate list to every Betta; assess species, sex, breeding mode, individual aggression and hybridisation risk separately.",
+    "9. Breeding: Bubble nesting and paternal mouthbrooding are different reproductive strategies. The guide reports mouthbrooding periods of roughly 10–20 days for some small species, but this is not a genus-wide incubation time. Preserve the breeding method and duration supported for each individual species.",
+    "10. Species coverage gap: The guide discusses Betta imbellis, B. smaragdina, B. mahachaiensis, B. albimarginata, B. channoides, B. macrostoma, B. unimaculata, B. pugnax, B. hendra, B. siamorientalis and B. stiktos. These names were not found as canonical IDs in AA's aquarium-catalog.ts during this comparison. Hold them as research candidates; do not add them until taxonomy, aquarium suitability, water type and species-level care are independently checked.",
+    "11. Water-type caution: TF&A describes B. mahachaiensis as coming from brackish palm swamps. If added after verification, keep Freshwater as its primary catalogue category and record brackish compatibility as a note rather than duplicating it under Brackish Water."
+  ]
+);
+
