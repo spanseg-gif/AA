@@ -417,3 +417,16 @@ The profile remains **research-incomplete** because comparable primary adult mor
 - Added benthic invertebrate diet, live/frozen food variety, pellet acceptance, gentle filtration, leaf litter, shaded cover and sensitivity to organic waste. No measured adult ration/frequency or reliable captive lifespan/growth curve was found.
 - Profile remains research-incomplete for the conflicting size series, egg count, precise fry feeding schedule, captive lifespan/growth and KH/TDS/feeding ration data.
 - Sources applied: Seriously Fish, FishBase, Cichlid Room Companion, Nordiska Ciklidsällskapet and GBIF/Catalogue of Life.
+
+
+### South American geophagine — Threadfin Acara (*Acarichthys heckelii*)
+- Expanded the existing active profile; no duplicate species record. Added the historical synonyms Acara heckelii, Acara subocularis and Geophagus thayeri under the single accepted species.
+- Adult size is supported around 20 cm: Seriously Fish gives 200 mm SL, FishBase 195 mm SL and an older 20 cm TL record, and Nordiska reports approximately 20 cm. Measurement types remain distinct.
+- Pair footprint: Seriously Fish 150 × 45 cm, Nordiska 150 cm / 375 L. Group advice is substantially larger; NVC suggests a group only in a very large aquarium. Do not substitute small retailer tank recommendations for this species’ adult needs.
+- Habitat and behaviour clarified: northern Amazon and Essequibo lowland rivers, flooded forest/savannah seasonally; midwater-oriented but a persistent excavator. Fine sand, buried-secure hardscape, wood/root cover, subdued lighting, gentle/moderate flow and high filtration are important.
+- Water sources vary by locality: Seriously Fish 24–30°C, pH 6.0–8.0, GH 1–12 dGH; FishBase field data 23–26°C and hardness 18 dH in one record; Aquariumwereld reports Rio Negro blackwater populations below 1 dH. Nordiska gives 23–30°C and pH 5.7–7.5. The profile retains source/locality differences instead of imposing a single GH target; practical broad overlap is approximately 24–26°C and pH 6.0–7.5.
+- Feeding clarified as omnivorous micropredation with midwater feeding, not routine Geophagus-style sand sifting. Added live/frozen invertebrates, shrimp/mussel, prepared foods and some vegetable matter; no fixed adult ration/frequency claimed.
+- Breeding: specialised burrow/cave spawner; females excavate complex tunnels and lay eggs on the chamber roof/wall; female does most brood care, male defends; both parents contribute. Seriously Fish describes natural behaviour and 2–3 year maturity. Aquariumwereld reports several hundred eggs and 3-day hatch/3-day free-swimming; NVC reports up to 2,000 eggs, about 7-day incubation and 14 further days of brood care. These observations conflict and are retained separately, not averaged.
+- Aqua-Zoo and Tropischevissengids report 8–10 years / about 10 years, treated as husbandry estimates rather than controlled longevity data. No controlled growth curve found.
+- Profile remains research-incomplete for controlled lifespan/growth, resolved breeding clutch/developmental ranges, adult ration/frequency and species-wide KH/TDS.
+- Sources applied: Seriously Fish, FishBase, Nordiska Ciklidsällskapet, Aquariumwereld, NVC, Aqua-Zoo and Tropischevissengids.
