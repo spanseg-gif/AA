@@ -1408,3 +1408,22 @@ Sources:
 - L025 ScotCat — https://www.scotcat.com/loricariidae/pseudacanthicus_pirarara.htm
 - L025 Welsfans — https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=110
 - L025 L-Welse — https://www.l-welse.com/reviewpost/showproduct.php?cat=all&product=34
+
+
+## 2027-01-02 — L028 Guamá Angelicus combined audit
+
+- **Identity and catalogue:** retain L028 as a separate Guamá Angelicus locality record for undescribed *Hypancistrus* sp. from the Rio Guamá near Ourém, Pará, Brazil. It belongs to the broader L004/L005/L028/L073 Angelicus species complex, but L028 is not an alias of L004/L005 or L073. Do not use the incorrect trade name “Peckoltia angelicus” as its scientific identity.
+- **Adult size and footprint:** L-Welse reports 10–12 cm TL and a 100 cm aquarium-length recommendation; Seriously Fish gives a 120 × 30 cm base for the shared undescribed species. Use 120 × 30 cm as the conservative minimum base reference. Mature males have longer odontodes on the gill covers and first pectoral ray and a broader head; females have a fuller abdomen when ripe.
+- **Water:** use 26–30°C and pH 5.5–7.5 as the shared specialist range. L-Welse reports GH 0–20 dGH and KH 0–5 dKH; Seriously Fish gives GH 1–20 dGH. A single L028 breeder reports 27°C, pH 7.4, GH 4–5 dGH, KH 2 dKH and conductivity 140 µS/cm; retain this as one successful tank observation, not a universal target.
+- **Habitat and behaviour:** Rio Guamá near Ourém, distinct from L004/L005 at the Rio Tocantins near Cametá and L073 at the Rio do Pará near Portel. A territorial Hypancistrus; a keeper described separate male territories at opposite ends of a 250 L aquarium. Provide multiple caves, feeding points and broken sightlines. Avoid other *Hypancistrus* species because hybridisation has been reported.
+- **Diet and feeding:** omnivorous with a strong preference for animal-based foods in the observed L028 account. Offer quality sinking foods, bloodworms, Daphnia, mosquito larvae and freshwater shrimp; vegetables/spirulina may be offered but may be less readily accepted. The app profile now uses exactly the nine approved feeding categories.
+- **Breeding:** cave spawner with male brood care. One L028 account reports about 30 eggs (5–6 mm) in one spawn; eggs were gone after roughly two weeks. This is one keeper observation, not a normal clutch or proven incubation time. Fry foods reported for the shared Angelicus group include swollen/decapsulated Artemia eggs, frozen Cyclops or Moina and fine dry foods; exact age-based frequency remains unknown.
+- **Other gaps:** captive lifespan/growth, wild-caught/captive-bred proportions, exact KH/TDS tolerance, long-term nitrate ceiling, repeatable fry protocol and current South African legal status remain unresolved.
+- **Image status:** no L028 image candidate was found in the current image-candidate registry during this audit; do not substitute L004/L005 or L073 imagery without verifying the Guamá locality and rights.
+
+Sources:
+- Seriously Fish — Hypancistrus sp. L004 species account and locality populations (revised 2026): https://www.seriouslyfish.com/species/hypancistrus-sp-l004
+- L-Welse — Hypancistrus sp. L028: https://www.l-welse.com/reviewpost/showproduct.php?product=39
+- L-Welse — Hypancistrus sp. L004/L005: https://www.l-welse.com/reviewpost/showproduct.php?product=13
+- ScotCat — L028 Rio Guamá locality and breeding account: https://www.scotcat.com/articles/article50.htm
+- Catfish Codex — L004/L005/L028/L073 locality forms: https://catfishcodex.com/page-one/hypancistrus/hypancistrus-sp-l4-l5-l28-l73/
