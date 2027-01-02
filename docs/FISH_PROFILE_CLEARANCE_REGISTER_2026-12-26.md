@@ -1114,6 +1114,7 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Royal Pleco (L190)** — *Panaque nigrolineatus* · Plecos & suckermouth catfish · Freshwater · `pleco-l190`
 - **Royal Pleco – locality forms (L027)** — *Panaque cf. armbrusteri* · Plecos & suckermouth catfish · Freshwater · `pleco-l027`
 - **Rubber Pleco (L056)** — *Pseudancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l056`
+- **Rubber Lip Pleco** — *Chaetostoma milesi* · Plecos & suckermouth catfish · Freshwater · `chaetostoma-milesi`
 - **Rurópolis Hypostomus (L367)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l367`
 - **Sacramento Rubbernose Pleco (L455 / L456 / L457)** — *Chaetostoma sacramento* · Plecos & suckermouth catfish · Freshwater · `pleco-l455`
 - **Sailfin Pleco (L165)** — *Pterygoplichthys gibbiceps* · Plecos & suckermouth catfish · Freshwater · `pleco-l165`
