@@ -2411,7 +2411,7 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
       { label: "Armbruster (2003) — Peckoltia sabaji, Zootaxa 344:1–12", url: "https://doi.org/10.11646/zootaxa.344.1.1" },
       { label: "FishBase — Peckoltia sabaji field guide and biology", url: "https://www.fishbase.se/Fieldguide/FieldGuideSummary.php?c_code=862&genusname=Peckoltia&speciesname=sabaji" },
       { label: "ScotCat — Peckoltia sabaji factsheet", url: "https://www.scotcat.com/loricariidae/peckoltia_sabaji.htm" },
-      { label: "Welsfans — L-number database", url: "https://www.suedamerikafans.de/en/wels-datenbank/l-nummern/" }
+      { label: "Welsfans — Hypancistrus genus list, including L429/L489", url: "https://www.suedamerikafans.de/en/wels-datenbank/welsgattung/?gattung_name=hypancistrus" }
     ],
     feedingNotes: [
       "Adult feeding frequency: Provide daily access to varied plant-forward foods; adjust to body condition and grazing opportunity.",
@@ -7667,7 +7667,7 @@ FISH_RESEARCH_PROFILES["pleco-l405"] = createPlecoResearchDraft({
   "identification": "Madeira Peckoltia (L405) — *Peckoltia* sp. L405, an undescribed trade form associated with the Rio Madeira near Porto Velho, Rondônia, Brazil. Keep L405 distinct from the separate L498 catalogue record; no evidence supports merging them.",
   "adultSizeAndFootprint": "Specialist records report about 15 cm. A 100 cm aquarium length is recommended for a pair, with more space for groups. Provide a broad, structured bottom area rather than relying on volume alone.",
   "originAndHabitat": "Recorded from clear-water tributaries of the Rio Madeira around Porto Velho in Rondônia, Brazil. Fine-scale habitat and seasonal water measurements remain limited.",
-  "waterAndStability": "Published temperature guidance is approximately 25–29°C. pH sources differ slightly: L-Welse gives 5.5–7.0, while Welsfans gives 5.5–7.5. GH, KH and TDS are not established. Maintain stable, clean and well-oxygenated water with effective filtration.",
+  "waterAndStability": "Published temperature guidance is approximately 25–29°C. L-Welse gives pH 5.5–7.0. The Welsfans Peckoltia genus table corroborates the temperature range but does not provide an L405-specific pH range, so no second pH range is established. GH, KH and TDS are not established. Maintain stable, clean and well-oxygenated water with effective filtration.",
   "flowOxygenSubstrate": "Provide strong filtration and aeration, steady circulation and sheltered zones. Use sand or fine rounded gravel, wood, slate or rock partitions, and several caves or crevices. Structure the aquarium to establish separate territories.",
   "socialBehaviour": "Described as relatively peaceful and suitable for group keeping when space and retreats are adequate. Males develop stronger odontodes; avoid crowding and provide multiple shelters and feeding locations.",
   "dietAndHealth": "An omnivorous Peckoltia that accepts plant and animal foods. Offer a varied sinking diet with vegetable matter, prepared foods and suitable frozen foods. Do not assume it is a wood specialist; wood can be supplied as structure and grazing surface.",
@@ -10293,7 +10293,7 @@ FISH_RESEARCH_PROFILES["pleco-l319"] = createPlecoResearchDraft({
 FISH_RESEARCH_PROFILES["pleco-l489"] = createPlecoResearchDraft({
   id: "pleco-l489", reviewedOn: "2027-01-02",
   identification: "Jatapu Hypancistrus (L489) — Hypancistrus sp. L489 from the Rio Jatapu, Brazil. It is recorded syntopically with L429 but is retained as a separate L-number and form; resemblance to L404/L136 does not establish synonymy.",
-  adultSizeAndFootprint: "Catfish Codex reports a maximum of about 14 cm total length. No independent aquarium-footprint study was located; provide broad bottom area, secure rockwork and caves sized for adult fish rather than relying on a volume-only rule.",
+  adultSizeAndFootprint: "Published total-length estimates differ: Catfish Codex reports about 14 cm, while Welsfans lists about 15 cm. Retain the source-specific range of approximately 14–15 cm TL. Welsfans gives a 100 cm aquarium-length reference. No independent aquarium-footprint study was located; provide broad bottom area, secure rockwork and caves sized for adult fish rather than relying on a volume-only rule.",
   originAndHabitat: "Discovered in the Rio Jatapu, Brazil, during a 2016 expedition. Catfish Codex reports that it occurs in the same locality as L429. The river system is not connected to the Rio Tacutu or Rio Negro populations associated with similar-looking L404/L136 forms.",
   waterAndStability: "Catfish Codex recommends warm water around 27–30°C, soft and slightly acidic, with clean, well-oxygenated conditions. A verified species-specific pH range and GH/KH/TDS values were not provided; do not invent numeric limits.",
   flowOxygenSubstrate: "Provide strong filtration, high oxygenation, clean water and steady circulation with calmer resting areas. Use smooth rockwork, wood and secure caves; prevent waste accumulation in crevices.",
