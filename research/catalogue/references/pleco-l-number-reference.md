@@ -718,3 +718,40 @@ Sources:
 - Seriously Fish — *Hypancistrus inspector* L102, 160 mm SL and habitat: https://www.seriouslyfish.com/species/hypancistrus-inspector
 - Aquarium Glaser — L102 Rio Negro form: https://www.aquariumglaser.de/en/fisharchive/hypancistrus-inspector-l102-snowball-pleco-2/
 - Aquarium Glaser — L501 Mitu/Cuduari form: https://www.aquariumglaser.de/en/10-catfishes/10b-catfishes-suckermouths-plecos-and-l-numbers/l501-hypanacistrus-sp-mitu-2/
+
+
+
+## 2027-01-02 — L043/L045, L461/L462 and L048/L133 cross-check
+
+### L043 and L045 — Mana and Crique Cacao Ancistrus
+- **Keep L043 and L045 separate.** L043 is from the Mana basin; L045 is from Crique Cacao in the Comté drainage, French Guiana. Specialist L-number lists consistently keep the codes separate.
+- L043 identification is not fully settled. Ancistrus.at uses *Ancistrus* sp.; L-Welse lists *Ancistrus cf. leucostictus*. AA now records *Ancistrus cf. leucostictus* only as a provisional comparison, not a confirmed species identification. Ancistrus.at gives about 12–13 cm and an aquarium length from 80 cm; L-Welse gives about 13 cm and from 80 cm.
+- L045 is *Ancistrus* sp. in specialist references, with a distinctive brown body covered in numerous pale dots and a light reddish-brown caudal-fin seam in juveniles/subadults. Ancistrus.at and Welsfans give about 12–13 cm and an aquarium length from 80 cm. Keep this diagnosis separate from L043.
+- Sexing, feeding, lifespan and captive breeding data remain incomplete at species/L-number level; do not transfer generic Ancistrus assumptions as confirmed species-specific facts.
+
+### L461 and L462 — two Bolivian mountain-stream Ancistrini
+- **Keep L461 and L462 separate.** Welsfans records L461 from Río El Fuerte near Samaipata at about 10 cm TL and L462 from Río Las Cascadas at about 10 cm TL. Both are in Santa Cruz, Bolivia, but they are separate collection localities with distinct L-codes and are not synonyms.
+- Welsfans describes both as undescribed Ancistrini, notes their similarity, and gives 80 cm aquarium-length references. These are specialist reference recommendations, not volume recommendations; AA should express aquarium size in litres only if a researched volume can be justified from footprint and water height.
+- Both have incomplete species-specific husbandry and breeding data. Do not infer that one locality form has the same water chemistry, temperature or breeding response as the other without evidence.
+
+### L048 and L133 — Golden Cloud complex: related species assignment, distinct locality forms
+- **Keep L048 and L133 as separate catalogue records.** L133 is the described *Scobinancistrus pariolispos* type-species trade form associated with the Tocantins/Tapajós/Itacaiúnas region; L048 is the Xingu/Iriri form generally listed as *S. cf. pariolispos* or *Scobinancistrus* sp.
+- The distinction is not a proven separate-species split. The Brazilian Xingu field report says it could not distinguish the commercial L048/L253 forms in the field and that some spot-colour differences may be population variation; a separate Iriri form may also exist. Other sources identify L048 as *S. cf. pariolispos*, while the described *S. pariolispos* type locality is Tocantins.
+- The Catfish Study Group comparison illustrates locality-associated colour patterns: L133 (Tocantins), L048 (Xingu) and L368 (Tapajós). The conservation review reports morphological variation associated with locality and suggests possible genetically distinct subpopulations. Keep locality-coded entries separate in the app even though the species complex may be conspecific or closely related.
+- Size: FishBase reports *S. pariolispos* to 27 cm TL; ScotCat gives 25 cm; Welsfans lists approximately 40 cm for L133 and L048, and a 150 cm aquarium-length reference. Preserve this conflict and measurement basis; do not copy a 40 cm specialist estimate into the typical adult range without further validation.
+
+Sources:
+- Ancistrus.at — L043: https://www.ancistrus.at/en/ancistrus/ancistrus-sp-l043/
+- L-Welse — L043, *Ancistrus cf. leucostictus*: https://www.l-welse.com/reviewpost/showproduct.php/product/55
+- Ancistrus.at — L045: https://www.ancistrus.at/en/ancistrus/ancistrus-sp-l045/
+- Welsfans — L045: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=132
+- Welsfans — L461: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=1613
+- Welsfans — L462: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=1614
+- Welsfans — *Scobinancistrus* genus comparison, L048/L133: https://www.suedamerikafans.de/en/wels-datenbank/welsgattung/?gattung_name=Scobinancistrus
+- Welsfans — L133: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=208
+- Welsfans — L048: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=136
+- IBAMA Xingu field report (2008), L048/L253 population and spot-pattern observations: https://piwik.ibama.gov.br/phocadownload/peixesornamentais/2008/2008-relatorio_xingu.pdf
+- Catfish Study Group Journal, locality comparison of L133/L048/L368: https://www.catfishstudygroup.org/pdf/journal/2016_3.pdf
+- Brazilian recovery plan for Xingu/Tapajós fishes, *S. pariolispos* range and locality-linked colour variation: https://www.gov.br/mma/pt-br/composicao/sbc/dpes/planos-de-recuperacao-para-especies-aquaticas-ameacadas-de-extincao/plano_de_recuperacao_peixes_do_xingu_e_tapajos.pdf
+- FishBase — *S. pariolispos*, 27 cm TL: https://www.fishbase.org/summary/53555
+- ScotCat — *S. pariolispos*, 25 cm: https://www.scotcat.com/loricariidae/scobinancistrus_pariolispos.htm
