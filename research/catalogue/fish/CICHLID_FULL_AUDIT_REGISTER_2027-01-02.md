@@ -53,6 +53,13 @@
 - Added peer-reviewed reproductive/population studies to the profile sources.
 - Kept the genus/species and hybrid identity caution intact.
 
+### Lake Malawi mbuna — Red Zebra Cichlid (*Maylandia estherae*)
+- Reconciled a major adult-size conflict without averaging: FishBase records 7.9 cm SL male/unsexed and 6.3 cm SL female, while Seriously Fish lists 135 mm SL and TF&A gives 10–13 cm without a clear measurement basis. The app profile now labels each measurement basis and leaves the discrepancy open.
+- Added the Seriously Fish 120 × 38 cm base reference and preserved TF&A's separate 55 US gal minimum / 75 US gal preferred group recommendation rather than treating litres and footprint as equivalent.
+- Preserved water differences: Seriously Fish 24–28°C, pH 7.6–8.8, GH 10–25 dGH; TF&A 24–28°C, pH 7.8–8.6, GH 8–15 dGH, KH 8–12 dKH. Species-specific TDS remains unresolved.
+- Expanded sexing cautions for locality-dependent blue/orange/yellow/OB forms and detailed male display, spawning-site preparation, egg collection, egg-spot fertilisation, 3–4 week maternal mouthbrooding, stress-related brood loss and fry first foods.
+- Group remains **open**; the adult-size conflict and local trade-form identity need further verification.
+
 ### Lake Malawi mbuna — Auratus Cichlid (*Melanochromis auratus*)
 - Expanded adult-size reporting to 110 mm standard length (SL), explicitly avoiding an unsupported conversion to total length.
 - Added the specialist 120 × 45 × 38 cm / approximately 205 L absolute-minimum footprint and clarified that a breeding harem needs additional room and escape routes.
