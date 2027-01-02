@@ -24,11 +24,30 @@ export default function FaultFinding({ tanks = [] }: Props) {
   const [problem, setProblem] = useState('');
   const selectedTank = tanks.find(tank => tank.id === selectedTankId);
   const needle = query.trim().toLowerCase();
-
-  const matches = (values: string[]) => !needle || values.join(' ').toLowerCase().includes(needle);
-  const fish = useMemo(() => fishEntries.filter(item => matches([item.name, item.group, item.summary, item.signs, item.cause, item.diagnosis, item.treatment])), [needle]);
-  const plants = useMemo(() => plantEntries.filter(item => matches([item.name, item.group, item.summary, item.signs, item.cause, item.diagnosis, item.treatment])), [needle]);
-  const water = useMemo(() => TREATMENT_GUIDES.filter(item => item.id !== 'white-spots' && matches([item.title, item.whatItMeans, item.firstSteps.join(' '), item.cautions.join(' ')])), [needle]);
+  const stopWords = new Set(['a', 'an', 'and', 'are', 'at', 'for', 'from', 'i', 'in', 'is', 'it', 'me', 'my', 'of', 'on', 'the', 'to', 'with', 'fish', 'tank']);
+  const searchTerms = needle
+    .replace(/\\b(ich|ick|ichthyophthirius)\\b/g, ' white spot ')
+    .replace(/\\bspots\\b/g, 'spot')
+    .split(/[^a-z0-9]+/)
+    .filter(term => term.length > 1 && !stopWords.has(term));
+  const searchable = (values: string[]) => values.join(' ').toLowerCase()
+    .replace(/\\bspots\\b/g, 'spot')
+    .replace(/\\bwhitespot\\b/g, 'white spot');
+  const matches = (values: string[]) => !searchTerms.length || searchTerms.every(term => searchable(values).includes(term));
+  const relevance = (values: string[]) => {
+    const name = searchable([values[0] || '']);
+    const all = searchable(values);
+    return searchTerms.reduce((score, term) => score + (name.includes(term) ? 5 : all.includes(term) ? 1 : 0), 0);
+  };
+  const fish = useMemo(() => fishEntries
+    .filter(item => matches([item.name, item.group, item.summary, item.signs, item.cause, item.diagnosis, item.treatment]))
+    .sort((a, b) => relevance([b.name, b.group, b.summary, b.signs, b.cause, b.diagnosis, b.treatment]) - relevance([a.name, a.group, a.summary, a.signs, a.cause, a.diagnosis, a.treatment])), [needle]);
+  const plants = useMemo(() => plantEntries
+    .filter(item => matches([item.name, item.group, item.summary, item.signs, item.cause, item.diagnosis, item.treatment]))
+    .sort((a, b) => relevance([b.name, b.group, b.summary, b.signs, b.cause, b.diagnosis, b.treatment]) - relevance([a.name, a.group, a.summary, a.signs, a.cause, a.diagnosis, a.treatment])), [needle]);
+  const water = useMemo(() => TREATMENT_GUIDES
+    .filter(item => item.id !== 'white-spots' && matches([item.title, item.whatItMeans, item.firstSteps.join(' '), item.cautions.join(' ')]))
+    .sort((a, b) => relevance([b.title, b.whatItMeans, b.firstSteps.join(' '), b.cautions.join(' ')]) - relevance([a.title, a.whatItMeans, a.firstSteps.join(' '), a.cautions.join(' ')])), [needle]);
 
   const showFish = filter === 'All' || filter === 'Fish health';
   const showPlants = filter === 'All' || filter === 'Plant health';
