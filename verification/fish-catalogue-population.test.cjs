@@ -858,6 +858,44 @@ test('Candy Stripe Peckoltia L015 has exactly nine approved feeding categories',
   for (const label of approved) assert.ok(feeding.includes(label), 'L015 missing approved feeding category ' + label);
   assert.equal((feeding.match(/^\s*"/gm) || []).length, 9, 'L015 must contain exactly nine feeding notes');
 });
+test('Cactus Plecos L024 and L025 retain separate nine-category profiles', () => {
+  const profiles = fs.readFileSync(path.join(root, 'src/data/fish-research-profiles.ts'), 'utf8');
+  const entries = [
+    { id: 'pleco-l024', next: 'pleco-l025' },
+    { id: 'pleco-l025', next: 'pleco-l026' }
+  ];
+  for (const entry of entries) {
+    const start = profiles.indexOf("'" + entry.id + "': createPlecoResearchDraft({");
+    const end = profiles.indexOf("'" + entry.next + "':", start);
+    assert.ok(start >= 0 && end > start, entry.id + ' profile must exist');
+    const profile = profiles.slice(start, end);
+    for (const field of [
+      '"identification":', '"adultSizeAndFootprint":', '"originAndHabitat":',
+      '"waterAndStability":', '"flowOxygenSubstrate":', '"socialBehaviour":',
+      '"dietAndHealth":', '"lifespanGrowthSourcing":', '"breeding":',
+      '"communitySuitability":', '"southAfricaLegal":', '"unresolved":', '"sources":'
+    ]) assert.ok(profile.includes(field), entry.id + ' missing profile field ' + field);
+    const feedingStart = profile.indexOf('"feedingNotes": [');
+    const feedingEnd = profile.indexOf('\n      ]', feedingStart);
+    const feeding = profile.slice(feedingStart, feedingEnd).split('\n').slice(1).join('\n');
+    const approved = [
+      'Adult feeding frequency:',
+      'Juvenile feeding frequency:',
+      'Fry feeding frequency and first foods:',
+      'Breeding and recovery feeding:',
+      'Portion sizes and signs of inadequate or excessive feeding:',
+      'Food variety, suitable food types, rotation and nutritional balance:',
+      'Food size, preparation and suitable prepared foods:',
+      'Natural diet, feeding classification and feeding adaptations:',
+      'Feeding behaviour, food access and feeding management:'
+    ];
+    for (const label of approved) assert.ok(feeding.includes(label), entry.id + ' missing feeding category ' + label);
+    assert.equal((feeding.match(/^\s*"/gm) || []).length, 9, entry.id + ' must contain exactly nine feeding notes');
+  }
+  assert.ok(catalogue.includes("'pleco-l024': ['Red-fin Cactus Pleco', 'Flame Pleco', 'L024', 'LDA118']"));
+  assert.ok(catalogue.includes("'pleco-l025': ['Scarlet Cactus Pleco', 'Scarlet Pleco', 'L025']"));
+  assert.ok(!catalogue.includes("'pleco-l024': ['Red-fin Cactus Pleco', 'Flame Pleco', 'L024', 'LDA118', 'L025']"));
+});
 test('Polka-dot Pleco L020/L354 has one 9-category profile', () => {
   const profiles = fs.readFileSync(path.join(root, 'src/data/fish-research-profiles.ts'), 'utf8');
   const start = profiles.indexOf("'pleco-l020': createPlecoResearchDraft({");
