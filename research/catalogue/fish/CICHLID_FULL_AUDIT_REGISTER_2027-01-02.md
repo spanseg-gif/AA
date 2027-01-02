@@ -365,3 +365,12 @@ The profile remains **research-incomplete** because comparable primary adult mor
 - Profile remains research-incomplete for comparable adult morphometrics, independently confirmed 200 cm footprint, species-specific KH/TDS, captive lifespan and a robust standard growth curve.
 - Sources applied: FishBase/CLOFFA, AquaInfo, Greater Chicago Cichlid Association, Einrichtungsbeispiele and Cichlid Room Companion; TF&A retained as supporting index.
 
+### Lake Malawi hap — Rostratus Cichlid (*Fossorochromis rostratus*)
+- Added the existing Rostratus catalogue ID to the active imported research batch; this enriches the existing species entry and does not create a second catalogue row.
+- Compared Seriously Fish, FishBase/CLOFFA, GCCA, TF&A, AquaInfo and Nordiska. Adult-size records remain separate: 250 mm SL, 24.4 cm TL and hobby estimates of 23–30 cm without a stated basis.
+- Group housing evidence differs materially: Seriously Fish 150 × 38 cm lower footprint, GCCA about 100 US gal for six to eight, and TF&A 681 L. Profile distinguishes the lower specialist reference from the larger group recommendations.
+- Added broad sandy feeding habitat, deep soft sand, open swimming lanes, invertebrate substrate-sifting, possible association with Cyrtocara moorii, group structure and dominant-male territorial behaviour.
+- Water overlap is about 25–26°C, pH 7.8–8.6 and GH 10–18 dGH across field and aquarium sources; it is not a proven optimum. KH/TDS remain unavailable.
+- Added maternal mouthbrooding, flat-rock or sand-pit spawning, approximately three-week holding, female post-release fry protection and Artemia/finely crushed foods. Preserved the different brood estimates rather than averaging egg and fry counts; GCCA stripping account is labelled as one breeder’s technique.
+- Profile remains research-incomplete because comfortable group footprint, comparable morphometrics, KH/TDS, captive lifespan and standard growth curve are not yet firmly established.
+
