@@ -1162,6 +1162,40 @@ test('L031 Peppermint Pleco has one complete nine-category profile', () => {
   assert.ok(catalogue.includes("'pleco-l031': ['Peppermint Pleco', 'L031', 'L31', 'L176', 'L300', 'LDA04', 'LDA004', 'LDA48']"));
 });
 
+test('L037 Honeycomb Pleco has one complete nine-category profile', () => {
+  const profiles = fs.readFileSync(path.join(root, 'src/data/fish-research-profiles.ts'), 'utf8');
+  const start = profiles.indexOf("'pleco-l037': createPlecoResearchDraft({");
+  const end = profiles.indexOf("'pleco-l039':", start);
+  assert.ok(start >= 0 && end > start, 'L037 profile block must exist');
+  const profile = profiles.slice(start, end);
+  for (const field of [
+    'identification:', 'adultSizeAndFootprint:', 'originAndHabitat:',
+    'waterAndStability:', 'flowOxygenSubstrate:', 'socialBehaviour:',
+    'dietAndHealth:', 'lifespanGrowthSourcing:', 'breeding:',
+    'communitySuitability:', 'southAfricaLegal:', 'unresolved:',
+    'sources:', 'feedingNotes:'
+  ]) assert.ok(profile.includes(field), 'L037 missing profile field ' + field);
+  const feedingStart = profile.indexOf('feedingNotes: [');
+  const feedingEnd = profile.indexOf('\n    ]', feedingStart);
+  assert.ok(feedingStart >= 0 && feedingEnd > feedingStart, 'L037 feeding notes must exist');
+  const feeding = profile.slice(feedingStart, feedingEnd);
+  const approved = [
+    'Adult feeding frequency:',
+    'Juvenile feeding frequency:',
+    'Fry feeding frequency and first foods:',
+    'Breeding and recovery feeding:',
+    'Portion sizes and signs of inadequate or excessive feeding:',
+    'Food variety, suitable food types, rotation and nutritional balance:',
+    'Food size, preparation and suitable prepared foods:',
+    'Natural diet, feeding classification and feeding adaptations:',
+    'Feeding behaviour, food access and feeding management:'
+  ];
+  for (const label of approved) assert.ok(feeding.includes(label), 'L037 missing approved feeding category ' + label);
+  assert.equal((feeding.match(/^\s*'/gm) || []).length, 9, 'L037 must contain exactly nine feeding notes');
+  assert.ok(catalogue.includes("'pleco-l037': ['Honeycomb Pleco', 'L037', 'L161']"));
+  assert.ok(!catalogue.includes("'pleco-l037': ['Honeycomb Pleco', 'L037', 'L161', 'L037a']"));
+});
+
 test('every canonical fish is constructed from the register and receives a photo slot', () => {
   assert.match(catalogue, /const registeredFishRecords: CanonicalCatalogueRecord\[\] = fishRegisterEntries\.map/);
   assert.match(catalogue, /export const FISH_CATALOGUE_RECORDS: CanonicalCatalogueRecord\[\] = registeredFishRecords/);
