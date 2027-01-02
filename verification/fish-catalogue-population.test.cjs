@@ -533,7 +533,7 @@ test('L001 and L002 pleco research drafts apply the full 12-section checklist an
     'Signs of underfeeding:',
     'Signs of overfeeding:',
   ]) assert.ok(l002.includes(label), 'Missing L002 feeding field: ' + label);
-  assert.match(l001, /section: '12\\. Overall care assessment'/);
+  assert.ok(l001.includes("section: '12. Overall care assessment'"), 'L001 must retain section 12');
 });
 test('L001 Gold Spot Pleco uses exactly the nine approved feeding categories', () => {
   const profiles = fs.readFileSync(path.join(root, 'src/data/fish-research-profiles.ts'), 'utf8');
