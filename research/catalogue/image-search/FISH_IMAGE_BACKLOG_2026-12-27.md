@@ -210,7 +210,7 @@ A record with a URL is not automatically visually verified, identity-confirmed o
 - [ ] **Goldie Pleco** — `pleco-l014` — Scobinancistrus aureatus
 - [ ] **Green Broad-lip Pleco** — `pleco-l044` — Paralithoxus planquettei
 - [ ] **Green Flyer Pleco (L385 / L492)** — `pleco-l385` — Pseudolithoxus kinja
-- [ ] **Green Phantom Pleco** — `pleco-l200-b` — Hemiancistrus subviridis
+- [ ] **Low-fin Green Phantom Pleco** — `pleco-l200-b` — Iriancistrus subviridis
 - [ ] **Green-spotted Plane Pleco** — `pleco-l328` — Pseudolithoxus sp.
 - [ ] **Grey-spotted Hook Pleco** — `pleco-l171` — Hopliancistrus xikrin
 - [ ] **Guamá Lasiancistrus** — `pleco-l322` — Lasiancistrus saetiger
@@ -220,7 +220,7 @@ A record with a URL is not automatically visually verified, identity-confirmed o
 - [ ] **Gurupi Hypostomus (L379)** — `pleco-l379` — Hypostomus sp.
 - [ ] **Gurupi Peckoltia** — `pleco-l382` — Peckoltia sp.
 - [ ] **Harttia Surinamensis** — `pleco-l040` — Harttia surinamensis
-- [ ] **Hi-fin Green Phantom Pleco** — `pleco-l200-a` — Baryancistrus demantoides
+- [ ] **Hi-fin Green Phantom Pleco** — `pleco-l200-a` — Iriancistrus demantoides
 - [ ] **Honeycomb Bristlenose Pleco (L519)** — `ancistrus-sp-l519` — Ancistrus sp. (L519; Rio Iténez form)
 - [ ] **Honeycomb Pleco** — `pleco-l037` — Hypostomus faveolus
 - [ ] **Hooked Pleco** — `pleco-l212` — Hopliancistrus tricornis
@@ -485,7 +485,7 @@ A record with a URL is not automatically visually verified, identity-confirmed o
 - [ ] **Spotted Jari Pleco** — `pleco-l317` — Guyanancistrus sp.
 - [ ] **Spotted Mato Grosso Hypostomus** — `pleco-lda10` — Hypostomus sp.
 - [ ] **Spotted Medusa Pleco** — `pleco-l255` — Ancistrus sp.
-- [ ] **Spotted Orange-seam Pleco (L106)** — `pleco-l106` — Hemiancistrus guahiborum
+- [ ] **Spotted Orange-seam Pleco (L106)** — `pleco-l106` — Iriancistrus guahiborum
 - [ ] **Spotted Orange-seam Pleco (L122)** — `pleco-l122` — Pseudancistrus sp.
 - [ ] **Spotted Sawdust Pleco** — `pleco-l362` — Scobinancistrus sp.
 - [ ] **Spotted Zebra Pleco** — `pleco-l174` — Hypancistrus sp.
