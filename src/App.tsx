@@ -409,6 +409,7 @@ function CandidateResearchCard({ candidate, compact = false, onOpen }: { candida
       </div></section>}
       {/* Regulatory research remains internal and is not displayed on public candidate cards. */}
       {(candidate.researchNotes?.length ?? 0) > 0 && <ul>{candidate.researchNotes?.filter(note => !/(south african|legal|permit|prohibited|possession|import requirement|nemba|reference|source:|tropical fish|tfa|ecaac|gbif|worms|itis|usgs|fluval|practical fishkeeping|shrimp farm|azaqua|aquarium industries|australian museum|museums victoria|fws|us fish and wildlife|kba|key biodiversity areas|aquagreen|seriously fish|wirbellose|blackwater botanical|ncbi|catalogue of life|iucn red list|world register of marine species)/i.test(note)).map((note, index) => <li key={index}>{note}</li>)}</ul>}
+      {(candidate.references?.length ?? 0) > 0 && <p className="organism-profile-references"><strong>References:</strong> {[...new Set(candidate.references?.map(reference => reference.replace(/^https?:\/\/(www\.)?/, '').split('/')[0].replace(/^www\./, '')).filter(Boolean))].join(' · ')}</p>}
       </details>
     </article>
   );
