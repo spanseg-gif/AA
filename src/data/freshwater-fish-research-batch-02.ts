@@ -1,7 +1,6 @@
 import type { FishResearchProfile } from './fish-research-profiles';
 
 type Draft = Omit<FishResearchProfile, 'researchChecklist'>;
-const legalPending = 'South African import, possession, transport and invasive-species schedules have not been checked for this exact taxon in this research pass. Confirm current national and provincial requirements before acquisition or movement; never release aquarium fish.';
 const feed = (foods: string, method: string, access: string, fry: string) => [
   'Adult feeding frequency: Offer a measured daily ration as a practical starting point; adjust to adult body condition, activity, intake and water quality. No universal measured species-specific ration was verified.',
   'Juvenile feeding frequency: Growing juveniles need regular daily access to suitably sized foods; observe growth and competition rather than applying an unverified fixed meal count.',
@@ -25,7 +24,7 @@ const applied = (identity: string, adult: string, setup: string, water: string, 
   { section: '8. Tankmates and compatibility', notes: [compatibility] },
   { section: '9. Breeding and reproduction', notes: [breeding] },
   { section: '10. Health and common problems', notes: [health, 'Quarantine new arrivals, monitor appetite, respiration, body condition and external damage. Do not diagnose or medicate from appearance alone.'] },
-  { section: '11. Special considerations', notes: [special, legalPending] },
+  { section: '11. Special considerations', notes: [special] },
   { section: '12. Overall care assessment', notes: [compatibility, 'This profile is an evidence-based research draft; do not treat it as blanket stocking approval for every tank or commercial strain.'] }
 ];
 const profile = (id: string, data: Omit<Draft, 'id' | 'status'>): Draft => ({ id, status: 'researched-draft', ...data });
@@ -84,7 +83,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_02: Record<string, Draft> = {
     lifespanGrowthSourcing: 'A dependable captive lifespan range was not verified. Confirm locality form and avoid mixing different colour morphs. The species is moderately demanding because of its specialised social, rock-wall and water requirements.',
     breeding: 'Maternal mouthbrooder. Spawning takes place at a rocky wall or cave territory; the female collects eggs into her mouth. Reported broods contain approximately 5–25 eggs and incubation lasts about 3–4 weeks. The female may not feed while holding the brood; stress can cause premature release or loss. Fry are relatively large and accept newly hatched Artemia.',
     communitySuitability: { verdict: 'Conditional', reason: 'Best maintained as a dedicated shoal or with carefully selected Tanganyika species that occupy different niches and are not boisterous. Avoid mbuna, Cyprichromis and other fish competing for the same open-water zone; do not mix locality morphs.' },
-    southAfricaLegal: legalPending,
+    southAfricaLegal: '',
     unresolved: ['Verify captive lifespan and reliable long-term breeding success data.', 'Confirm sex ratio and stocking density for different aquarium footprints.', 'No universal KH/TDS target established beyond alkaline Tanganyika water guidance.', 'Check South African import requirements for this species and locality forms.'],
     sources: [
       { label: 'Seriously Fish — Paracyprichromis nigripinnis', url: 'https://www.seriouslyfish.com/species/paracyprichromis-nigripinnis' }
@@ -145,7 +144,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_02: Record<string, Draft> = {
     lifespanGrowthSourcing: 'A dependable captive lifespan range was not confirmed. It is an uncommon, large Central American cichlid; confirm adult size and tank capacity before acquisition. Avoid purchasing fish that cannot be housed for life.',
     breeding: 'Substrate-spawning cichlid. A compatible pair uses large flat rocks or other firm surfaces; a very large breeding aquarium is required. Detailed egg count, incubation and fry schedule were not verified in the sources reviewed.',
     communitySuitability: { verdict: 'No', reason: 'Not suitable for ordinary community aquariums. It becomes large, aggressive and territorial; mixed-species housing requires exceptionally large space and careful territory planning.' },
-    southAfricaLegal: legalPending,
+    southAfricaLegal: '',
     unresolved: ['Verify captive lifespan and maximum female size.', 'Confirm detailed egg count, incubation and parental-care sequence.', 'No fixed pH, KH or TDS target is established by the specialist profile.', 'Confirm South African import requirements and adult accommodation before trade.'],
     sources: [
       { label: 'Seriously Fish — Cincelichthys bocourti', url: 'https://www.seriouslyfish.com/species/cincelichthys-bocourti' }
@@ -164,7 +163,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_02: Record<string, Draft> = {
     lifespanGrowthSourcing: 'A dependable captive lifespan and routine trade availability were not verified. Species identification is specialised; use documented provenance and do not substitute a different Guianacara species under this name.',
     breeding: 'No sufficiently detailed species-specific captive breeding protocol was found in the reviewed sources. Do not infer substrate-spawning or mouthbrooding mode from related species without direct evidence.',
     communitySuitability: { verdict: 'Not assessed', reason: 'Species-specific aquarium social and compatibility evidence is too limited to provide a responsible community recommendation. Match water and habitat only after specialist identification and husbandry review.' },
-    southAfricaLegal: legalPending,
+    southAfricaLegal: '',
     unresolved: ['Find the original 2011 description for full morphometrics and sex differences.', 'Confirm adult aquarium footprint, social structure and aggression in captivity.', 'Verify natural diet and captive feeding protocol.', 'Confirm breeding mode and parental care from direct observations.', 'Verify current South African import requirements.'],
     sources: [
       { label: 'FishBase field guide — Guianacara dacrya', url: 'https://www.fishbase.org/FieldGuide/FieldGuideSummary.php?GenusName=Guianacara&SpeciesName=dacrya&print=&sps=' }
@@ -183,7 +182,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_02: Record<string, Draft> = {
     lifespanGrowthSourcing: 'A reliable captive lifespan range was not confirmed. Verify locality and sex before purchase; males and females differ in fin development and colour. This is a specialised Tanganyika species, not a generic community cichlid.',
     breeding: 'Maternal mouthbrooder. The male establishes a display/spawning territory; the female takes fertilised eggs into her mouth and broods them. FishBase confirms female mouthbrooding but a reliable universal egg count and incubation duration were not found.',
     communitySuitability: { verdict: 'Conditional', reason: 'Best kept in a dedicated species group or with carefully selected Tanganyika species occupying different niches. It is not suitable for soft-water community fish. Male aggression and open-water feeding needs must be considered.' },
-    southAfricaLegal: legalPending,
+    southAfricaLegal: '',
     unresolved: ['Confirm minimum footprint and exact male-to-female group ratio from stronger husbandry evidence.', 'Verify pH/GH/KH/TDS recommendations from primary or specialist sources.', 'Confirm captive lifespan, egg count and mouthbrooding duration.', 'Check South African import requirements and locality-form identity.'],
     sources: [
       { label: 'FishBase — Aulonocranus dewindti', url: 'https://www.fishbase.org/summary/8138' },
@@ -203,7 +202,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_02: Record<string, Draft> = {
     lifespanGrowthSourcing: 'A reliable captive lifespan range was not verified. Many aquarium-trade specimens are wild-caught; source locality and acclimation history matter. Confirm exact identity because angelfish are frequently sold under generic names or incorrect labels.',
     breeding: 'Substrate spawner. A bonded pair cleans a vertical surface such as slate, broad-leaved plants or aquarium glass; the female lays adhesive eggs and the male fertilises them. Both parents guard the eggs and fry. Species-specific incubation and wriggler timing were not confirmed in the reviewed sources, so do not copy the exact P. scalare timetable. Fry can receive newly hatched Artemia after yolk absorption; adults may eat fry if stressed or poorly conditioned.',
     communitySuitability: { verdict: 'Conditional', reason: 'Suitable only with calm fish that share soft, acidic water and are not small enough to be eaten. Avoid fin-nippers, boisterous species and hard-water fish. Group size and tank height are important.' },
-    southAfricaLegal: legalPending,
+    southAfricaLegal: '',
     unresolved: ['Verify captive lifespan and sex-specific adult morphology with primary sources.', 'Confirm whether all trade populations are wild-caught and document provenance variations.', 'No universal KH/TDS target established beyond soft, low-mineral water.', 'Confirm exact incubation duration and whether reported water values apply to wild or captive-bred populations.'],
     sources: [
       { label: 'Seriously Fish — Pterophyllum leopoldi', url: 'https://www.seriouslyfish.com/species/pterophyllum-leopoldi' },
