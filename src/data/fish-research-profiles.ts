@@ -11771,7 +11771,7 @@ const TFA_AFRICAN_CICHLID_BATCH_01_IDS = [
   "fossorochromis-rostratus", "steatocranus-casuarius", "ptychochromis-oligacanthus",
   "pseudotropheus-cyaneorhabdos", "paretroplus-menarambo", "aulonocara-hueseri",
   "iodotropheus-sprengerae", "chindongo-saulosi", "nimbochromis-fuscotaeniatus",
-  "aulonocara-maylandi", "aulonocara-baenschi"
+  "aulonocara-maylandi", "aulonocara-baenschi", "maylandia-zebra"
 ];
 applyTfaGroupCrossCheck(
   TFA_AFRICAN_CICHLID_BATCH_01_IDS,
@@ -11823,7 +11823,8 @@ const TFA_BATCH_01_SPECIES_NOTES: Array<{id:string;url:string;notes:string[]}> =
   { id:"dawkinsia-arulius", url:"https://tropicalfishandaquariums.com/barbs/arulius-barb/", notes:["TF&A compares Arulius Barb at about 9–11.5 cm and 20–25°C, with a long tank and a proper group. It is active and may nip slow, long-finned tankmates; its cooler hill-stream temperature should not be replaced with a generic tropical barb range."] },
   { id:"oliotius-oligolepis", url:"https://tropicalfishandaquariums.com/barbs/checker-barb/", notes:["TF&A spells the common name Checker Barb, while AA displays Checkered Barb; both point to Oliotius oligolepis. It reports about 4–5 cm, 22–26°C and pH 6.0–7.5, with six or more fish and a planted aquarium. Retain both common-name spellings as searchable aliases, not duplicate entries."] },
   { id:"puntius-titteya", url:"https://tropicalfishandaquariums.com/barbs/cherry-barb/", notes:["TF&A reports Cherry Barb at about 4–5 cm and 23–26°C, with a peaceful temperament and a group of six or more. Its group-level barb guide recommends measured omnivore feeding and a long planted aquarium."] },
-  { id:"barbodes-everetti", url:"https://tropicalfishandaquariums.com/barbs/clown-barb/", notes:["TF&A reports Clown Barb at about 9–10 cm, 24–28°C and pH 6.0–7.0, recommending a group of six or more and a long aquarium. It may graze soft plants; avoid pairing it with very small shrimp or tiny fish."] }
+  { id:"barbodes-everetti", url:"https://tropicalfishandaquariums.com/barbs/clown-barb/", notes:["TF&A reports Clown Barb at about 9–10 cm, 24–28°C and pH 6.0–7.0, recommending a group of six or more and a long aquarium. It may graze soft plants; avoid pairing it with very small shrimp or tiny fish."] },
+  { id:"maylandia-zebra", url:"https://tropicalfishandaquariums.com/african-cichlids/zebra-cichlid/", notes:["TF&A reports Blue Zebra at about 10–14 cm, 24–28°C and pH 7.8–8.6, with an aggressive, territorial male and a one-male-to-3–4-female group. Keep separate from Cobalt Blue Zebra (Maylandia callainos), which is a different species."] }
 ];
 for (const item of TFA_BATCH_01_SPECIES_NOTES) {
   const current = FISH_RESEARCH_PROFILES[item.id] ?? createPendingFishResearchProfile(item.id);
