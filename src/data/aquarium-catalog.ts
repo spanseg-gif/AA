@@ -361,7 +361,6 @@ function expandShrimpTradeListings(records: CatalogueResearchCandidate[]): Catal
       { name: 'Fire Red Shrimp', aliases: ['Fire Reds', 'Fire Red Neocaridina', 'Red Fire Shrimp'] },
       { name: 'Red Rili Shrimp', aliases: ['Rili Red Shrimp', 'Red Rili Neocaridina'] },
       { name: 'Orange Rili Shrimp', aliases: ['Orange Rili Neocaridina'] },
-      { name: 'Snowball Shrimp', aliases: ['White Neocaridina Shrimp'] },
       { name: 'Black Rose Shrimp', aliases: ['Black Neocaridina Shrimp', 'Black Shrimp', 'Black Sakura', 'Black Chocolate Shrimp', 'Black Diamond Shrimp'] },
       { name: 'Orange Sunkist Shrimp', aliases: ['Orange Pumpkin Shrimp', 'Sunkist Orange Shrimp', 'Pumpkin Shrimp', 'Pumpkin Neocaridina'] },
       { name: 'Black Rili Shrimp', aliases: ['Black Rili Neocaridina'] },
