@@ -373,4 +373,5 @@ The profile remains **research-incomplete** because comparable primary adult mor
 - Water overlap is about 25–26°C, pH 7.8–8.6 and GH 10–18 dGH across field and aquarium sources; it is not a proven optimum. KH/TDS remain unavailable.
 - Added maternal mouthbrooding, flat-rock or sand-pit spawning, approximately three-week holding, female post-release fry protection and Artemia/finely crushed foods. Preserved the different brood estimates rather than averaging egg and fry counts; GCCA stripping account is labelled as one breeder’s technique.
 - Profile remains research-incomplete because comfortable group footprint, comparable morphometrics, KH/TDS, captive lifespan and standard growth curve are not yet firmly established.
+- Follow-up source reconciliation: AquaInfo reports 35–40 cm for aquarium-kept fish and recommends a 200 cm tank. This is substantially above the FishBase 24.4 cm TL and Seriously Fish 250 mm SL field maxima, so it is retained as a separate captive-size claim rather than discarded or averaged. The 200 cm recommendation now informs the safer adult planning footprint, while the exact captive maximum remains uncorroborated.
 
