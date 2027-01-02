@@ -375,3 +375,12 @@ The profile remains **research-incomplete** because comparable primary adult mor
 - Profile remains research-incomplete because comfortable group footprint, comparable morphometrics, KH/TDS, captive lifespan and standard growth curve are not yet firmly established.
 - Follow-up source reconciliation: AquaInfo reports 35–40 cm for aquarium-kept fish and recommends a 200 cm tank. This is substantially above the FishBase 24.4 cm TL and Seriously Fish 250 mm SL field maxima, so it is retained as a separate captive-size claim rather than discarded or averaged. The 200 cm recommendation now informs the safer adult planning footprint, while the exact captive maximum remains uncorroborated.
 
+### Lake Malawi predator — Malawi Hawk / Aristocratic Hap (*Aristochromis christyi*)
+- Updated the existing species profile; no duplicate species entry was created.
+- Cross-checked Seriously Fish against FishBase/CLOFFA, GCCA, Quality Marine and AquaInfo. FishBase confirms 30 cm TL, intermediate rock-sand habitat at 2–10 m, and crevice-hunting on small fish; Seriously Fish gives 300 mm SL. Measurements remain separate.
+- GCCA independently supports a six-foot (about 183 cm) tank length, corroborating the long-footprint requirement; the 60 cm width and 648 L volume remain the specialist recommendation rather than a fully independent minimum.
+- Field and aquarium sources independently support 24–26°C. FishBase field pH/hardness and Seriously Fish aquarium pH/GH broadly overlap; this is not a species-specific optimum. KH/TDS remain unavailable.
+- Added Quality Marine’s captive diet observations (carnivore pellets and frozen meaty foods), powerful filtration/water-change need, and independent description of male colour development, sex differences, mouthbrooding for around a month and rarity of successful home breeding.
+- Removed the previously stated uncertainty about whether the temperature range had a field corroboration. Remaining unknowns: 60 cm footprint width/volume independent confirmation, clutch size, captive lifespan/growth, KH/TDS and measured feeding schedule/portion.
+- Sources applied: FishBase/CLOFFA, Seriously Fish, GCCA, Quality Marine and AquaInfo; Cichlid Room Companion retained as a supporting locality/reference index.
+
