@@ -879,7 +879,7 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Green Broad-lip Pleco (L044)** — *Paralithoxus planquettei* · Plecos & suckermouth catfish · Freshwater · `pleco-l044`
 - **Paru Flathead Pleco (L221 / L223)** — *Guyanancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l221`
 - **Green Flyer Pleco (L385 / L492)** — *Pseudolithoxus kinja* · Plecos & suckermouth catfish · Freshwater · `pleco-l385`
-- **Hi-fin Green Phantom Pleco (L200b)** — *Hemiancistrus subviridis* · Plecos & suckermouth catfish · Freshwater · `pleco-l200-b`
+- **Low-fin Green Phantom Pleco (L200b)** — *Iriancistrus subviridis* · Plecos & suckermouth catfish · Freshwater · `pleco-l200-b`
 - **Green-spotted Plane Pleco (L328)** — *Pseudolithoxus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l328`
 - **Grey-spotted Hook Pleco (L171)** — *Hopliancistrus xikrin* · Plecos & suckermouth catfish · Freshwater · `pleco-l171`
 - **Guamá Angelicus Pleco (L028)** — *Hypancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l028`
@@ -890,7 +890,7 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Gurupi Cochliodon (L381)** — *Cochliodon sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l381`
 - **Gurupi Peckoltia (L382)** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l382`
 - **Harttia Surinamensis (L040)** — *Harttia surinamensis* · Whiptails & twig catfish · Freshwater · `pleco-l040`
-- **Green Phantom Pleco (L200a)** — *Baryancistrus demantoides* · Plecos & suckermouth catfish · Freshwater · `pleco-l200-a`
+- **Hi-fin Green Phantom Pleco (L200a)** — *Iriancistrus demantoides* · Plecos & suckermouth catfish · Freshwater · `pleco-l200-a`
 - **Honeycomb Bristlenose Pleco (L519)** — *Ancistrus sp. (L519; Rio Iténez form)* · Plecos & suckermouth catfish · Freshwater · `ancistrus-sp-l519`
 - **Honeycomb Pleco (L037 / L161)** — *Hypostomus faveolus* · Plecos & suckermouth catfish · Freshwater · `pleco-l037`
 - **Hooked Pleco (L212)** — *Hopliancistrus tricornis* · Plecos & suckermouth catfish · Freshwater · `pleco-l212`
@@ -1163,7 +1163,7 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Spotted Jari Pleco (L317)** — *Guyanancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l317`
 - **Spotted Mato Grosso Hypostomus (LDA10)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda10`
 - **Spotted Medusa Pleco (L255)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l255`
-- **Spotted Orange-seam Pleco (L106)** — *Hemiancistrus guahiborum* · Plecos & suckermouth catfish · Freshwater · `pleco-l106`
+- **Spotted Orange-seam Pleco (L106)** — *Iriancistrus guahiborum* · Plecos & suckermouth catfish · Freshwater · `pleco-l106`
 - **Spotted Orange-seam Pleco (L122)** — *Pseudancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l122`
 - **Spotted Sawdust Pleco (L362)** — *Scobinancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l362`
 - **Spotted Zebra Pleco (L174)** — *Hypancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l174`
@@ -2676,3 +2676,6 @@ Two exact-species entries missing from the canonical fish inventory were verifie
 - **Snakeskin Gourami** — *Trichopodus pectoralis* · Gouramis · Freshwater · `trichopodus-pectoralis`
 
 Important source differences are retained in the profiles: Paradise Fish temperature ranges differ substantially between Seriously Fish (10–22°C), TFA (18–26°C) and FishBase (16–26°C); Snakeskin Gourami adult size differs by source and measurement basis (standard length versus total length), and breeding timelines are not identical. TFA's genus-level Parosphromenus entry was not turned into a generic species record because AA already lists named Parosphromenus species separately. Both new profiles remain marked research-incomplete where independent lifespan, disease or life-stage evidence is limited. South African import and home-keeping status remains unverified.
+
+
+**2026 Iriancistrus taxonomic update:** L200 high-fin/L200a is *Iriancistrus demantoides*; the low-fin L200 form is *Iriancistrus subviridis*; L106 is *Iriancistrus guahiborum*; and L239 is *Iriancistrus beggini*. The L200a/L200b split is retained as AA's internal search distinction: external specialist sources generally use L200 for the low-fin *I. subviridis* and L200a for high-fin *I. demantoides*; L200b is not consistently documented as a standard DATZ code. Do not display L200b as a confirmed universal trade allocation. Source: https://www.ni.bio.br/1982-0224-2026-0004/.
