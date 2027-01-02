@@ -1829,7 +1829,7 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
       { section: '4. Water parameters', notes: [
         'Temperature: A practical overlap is 26–29°C; ScotCat reports 25–29°C, Aquarist Atlas 24–29°C and Welsfans 26–30°C, with some aquarium sheets extending to 23°C.',
         'pH: A common published range is 6.5–7.2; broader tolerance claims exist, so prioritise stable conditions.',
-        'GH: Reports conflict: Fishkeeping gives 3–10 dGH, while Aquarist Atlas reports tolerance up to about 20 dH. No agreed optimum or species-specific limit is established.',
+        'GH: Reports conflict: Fishkeeping gives 3–10 dGH, while Fishkeeper reports acclimatisation up to 20 dH. These are not a verified optimum or agreed species-specific limit.',
         'KH: No reliable species-specific target verified.',
         'TDS: No reliable species-specific target verified.',
         'Ammonia and nitrite: Maintain both at 0.',
@@ -1852,7 +1852,7 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
         'Portion sizes and signs of inadequate or excessive feeding: Start with a modest amount the fish can consume during its active period and adjust to body condition and actual intake, not a fixed pellet count. Underfeeding signs include progressive thinning, a hollow or pinched abdomen, poor growth and reliance on algae alone. Overfeeding signs include persistent uneaten food, decomposing vegetables, excess waste and deteriorating water quality.',
         'Food variety, suitable food types, rotation and nutritional balance: Omnivorous grazer/forager. Rotate suitable vegetables such as courgette, cucumber, lettuce, pumpkin, squash, spinach and sweet potato with complete sinking catfish foods; offer occasional frozen or other animal-protein foods as supplements, not the sole staple. Algae and biofilm are supplementary, not a complete diet.',
         'Food size, preparation and suitable prepared foods: Use appropriately sized sinking wafers, tablets, pellets or granules. Cut vegetables into manageable pieces and anchor them so they remain on the bottom; thaw frozen foods before offering.',
-        'Natural diet, feeding classification and feeding adaptations: Welsfans classifies the species as mostly omnivorous and records detritus in stomach/intestine examination; Aquarist Atlas describes herbivore-detritivore grazing on aufwuchs, algae and periphyton. Algae and biofilm alone do not meet its dietary needs.',
+        'Natural diet, feeding classification and feeding adaptations: Welsfans classifies the species as mostly omnivorous and records detritus in stomach/intestine examination; Aquarist Atlas describes herbivore-detritivore grazing on aufwuchs, algae and periphyton. Treat it as an omnivore with a strong plant/detritus-grazing component; algae and biofilm alone do not meet its dietary needs.',
         'Feeding behaviour, food access and feeding management: Offer food on the bottom when the fish is active. In community tanks, place sinking foods where it cannot be displaced by faster feeders and use multiple feeding points if necessary. Remove uneaten vegetables the following morning and clear persistent debris to protect water quality.'
       ] },
       { section: '7. Behaviour and temperament', notes: [
@@ -1873,7 +1873,7 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
       ] },
       { section: '9. Breeding and reproduction', notes: [
         'Reproductive mode: Egg-layer.',
-        'Natural spawning site: Fishkeeping reports tunnels excavated into muddy riverbanks as the incubation/hatching site; Aquarist Atlas reports male guarding of eggs and fry. ScotCat and Welsfans report commercial pond breeding.',
+        'Natural spawning site: Fishkeeping reports tunnels excavated into muddy riverbanks as the incubation/hatching site. Aquarist Atlas describes male guarding of eggs and fry, but this parental-care detail is not corroborated by the other reviewed specialist sources and remains provisional. ScotCat and Welsfans report commercial pond breeding.',
         'Aquarium breeding: Home-aquarium spawning is considered very difficult because the bank-like burrow is hard to reproduce.',
         'Commercial breeding: Pond breeding is reported for the ornamental trade.',
         'Sexing: Males are reported to have larger fins, especially the dorsal fin; reliable juvenile sexing is not established.',
