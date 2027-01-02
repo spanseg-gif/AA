@@ -1139,3 +1139,26 @@ Sources:
 - Feeding profile now contains exactly the nine approved feeding categories. Diet is omnivorous; vegetables, algae/aufwuchs foods, complete sinking foods and suitable invertebrates are all included.
 - Sources: Seriously Fish — https://www.seriouslyfish.com/species/aphanotorulus-emarginatus/ ; ScotCat — https://www.scotcat.com/loricariidae/aphanotorulus_emarginatus.htm ; Welsfans L011 — https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=96 ; Welsfans L108 conflict — https://www.suedamerikafans.de/wels-datenbank/welsart/?art=196 ; Welsfans locality group — https://www.suedamerikafans.de/en/wels-datenbank/arten-gruppe/?artgruppe_name=Aphanotorulus+emarginatus ; Ray & Armbruster 2016 — https://www.mapress.com/zt/article/view/zootaxa.4072.5.1/4170
 
+
+
+## 2027-01-02 — Gainsboro Pleco L012/L013 combined audit
+
+- **Identity and aliases:** one catalogue entry for *Ancistomus feldbergae*; L012 is the adult trade form and L013 the juvenile form. Keep both codes searchable. L163 remains a separate Rio do Pará form because its locality and pattern remain distinct; Catfish Codex treats it as a variety but recommends not interbreeding the forms, while Seriously Fish distinguishes L163 from L013 by its persistent spots.
+- **Adult size and tank:** ScotCat reports 17 cm; Welsfans reports about 20 cm TL and 131.1 mm SL; FishBase records 17.08 cm SL. Plan for up to 20 cm TL. Welsfans and L-Welse recommend 150 cm aquarium length; ZooPet lists 300 L. The profile uses 150 cm and about 300 L as a conservative planning guide.
+- **Water:** three-source overlap is 26–29°C (ScotCat 25–29°C; Welsfans/L-Welse 26–30°C) and pH 6.0–7.0 (ScotCat 6.0–7.5; Welsfans 5.0–7.0; L-Welse 5.5–7.5). GH/KH/TDS remain unverified.
+- **Habitat and flow:** Xingu/Iriri basin, shallow rapids, strong current, coarse sand, pebbles and flat rocks. FishBase reports daytime sheltering under rocks and night-time epilithon grazing.
+- **Diet:** primarily aufwuchs/epilithon grazer; FishBase reports diatoms dominate gut contents, with sponge fragments/spicules and fine sediment. Catfish Codex describes the captive diet as omnivorous; app guidance keeps a strong grazing component with varied prepared foods and vegetables.
+- **Social and breeding:** generally peaceful, but mature males have stronger odontodes and can be territorial toward other males. L-Welse and ZooPet describe cave spawning and male brood care; clutch and fry details remain incomplete.
+- **Feeding structure:** full profile now uses exactly the nine approved feeding categories. Species-specific fry first foods, measured portions and captive lifespan remain unresolved.
+- **Legal:** current South African import, possession and invasive-species status remains unverified.
+
+Sources:
+- ScotCat — https://www.scotcat.com/loricariidae/ancistomus_feldbergae.htm
+- Welsfans L012 — https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=97
+- Welsfans L013 — https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=98
+- L-Welse L012 — https://www.l-welse.com/reviewpost/showproduct.php?product=21
+- L-Welse L013 — https://www.l-welse.com/reviewpost/showproduct.php/product/22/cat/35
+- FishBase — https://fishbase.se/Fieldguide/FieldGuideSummary.php?c_code=076&genusname=Ancistomus&speciesname=feldbergae
+- Eschmeyer's Catalog — https://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatget.asp?spid=72435
+- Catfish Codex — https://catfishcodex.com/page-one/ancistomus/ancistomus-feldbergae/
+- ZooPet — https://www.zoopet.com/fiskar/fisk.php?NR=1081
