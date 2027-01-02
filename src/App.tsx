@@ -577,6 +577,88 @@ function SearchableOrganismPicker({ records, value, label, onChange }: Searchabl
   );
 }
 
+type ComparisonSortKey = 'commonName' | 'scientificName' | 'adultSizeAndFootprint' | 'waterAndStability' | 'compatibility';
+
+function SearchableComparisonDirectory({ records }: { records: CanonicalCatalogueRecord[] }) {
+  const [query, setQuery] = useState('');
+  const [sortKey, setSortKey] = useState<ComparisonSortKey>('commonName');
+  const [sortDirection, setSortDirection] = useState<'asc' | 'desc'>('asc');
+
+  const results = useMemo(() => {
+    const normalise = (value: string) => value.toLocaleLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g, '');
+    const fish = records.filter(record => record.mainCategory === 'Fish');
+    const term = normalise(query.trim());
+    const filtered = term ? fish.filter(record => {
+      const profile = record.researchProfile;
+      const searchable = [
+        record.commonName, record.scientificName ?? '', ...record.aliases,
+        record.summary, record.subcategory, record.waterTypes.join(' '),
+        profile?.adultSizeAndFootprint ?? '', profile?.waterAndStability ?? '',
+        profile?.communitySuitability?.verdict ?? '', profile?.communitySuitability?.reason ?? ''
+      ].join(' ');
+      return normalise(searchable).includes(term);
+    }) : fish;
+    const value = (record: CanonicalCatalogueRecord) => {
+      const profile = record.researchProfile;
+      if (sortKey === 'commonName') return record.commonName;
+      if (sortKey === 'scientificName') return record.scientificName ?? '';
+      if (sortKey === 'adultSizeAndFootprint') return profile?.adultSizeAndFootprint ?? '';
+      if (sortKey === 'waterAndStability') return profile?.waterAndStability ?? '';
+      return profile?.communitySuitability?.verdict ?? '';
+    };
+    return [...filtered].sort((a,b) => {
+      const comparison = value(a).localeCompare(value(b), undefined, { sensitivity: 'base', numeric: true });
+      return sortDirection === 'asc' ? comparison : -comparison;
+    });
+  }, [records, query, sortKey, sortDirection]);
+
+  const sort = (key: ComparisonSortKey) => {
+    if (sortKey === key) setSortDirection(current => current === 'asc' ? 'desc' : 'asc');
+    else { setSortKey(key); setSortDirection('asc'); }
+  };
+  const heading = (key: ComparisonSortKey, label: string) => (
+    <th aria-sort={sortKey === key ? (sortDirection === 'asc' ? 'ascending' : 'descending') : 'none'}>
+      <button type="button" onClick={() => sort(key)}>{label}{sortKey === key ? (sortDirection === 'asc' ? ' ↑' : ' ↓') : ' ↕'}</button>
+    </th>
+  );
+  const shown = results.slice(0, 40);
+
+  return (
+    <section className="searchable-comparison-directory">
+      <div className="comparison-directory-heading">
+        <div><h3>Fish comparison</h3><p>Search by common name, scientific name, alias, adult size, tank footprint or water needs. Select a column heading to sort.</p></div>
+        <span>{results.length} matches</span>
+      </div>
+      <label className="comparison-directory-search"><Search size={17}/><input type="search" value={query} onChange={event=>setQuery(event.target.value)} placeholder="Search the fish catalogue…" aria-label="Search fish comparison"/></label>
+      <div className="comparison-table-wrap">
+        <table className="fish-comparison-table">
+          <thead><tr>
+            {heading('commonName','Fish')}
+            {heading('scientificName','Scientific name')}
+            {heading('adultSizeAndFootprint','Adult size & tank')}
+            {heading('waterAndStability','Water requirements')}
+            {heading('compatibility','Compatibility')}
+          </tr></thead>
+          <tbody>
+            {shown.map(record => {
+              const profile = record.researchProfile;
+              return <tr key={record.id}>
+                <td><strong>{record.commonName}</strong><small>{record.waterTypes.join(' · ') || 'Water type pending'}</small></td>
+                <td><em>{record.scientificName || 'Not recorded'}</em></td>
+                <td>{profile?.adultSizeAndFootprint || 'Research pending'}</td>
+                <td>{profile?.waterAndStability || 'Research pending'}</td>
+                <td><strong>{profile?.communitySuitability?.verdict || 'Not assessed'}</strong><small>{profile?.communitySuitability?.reason || 'Compatibility evidence is not yet available.'}</small></td>
+              </tr>;
+            })}
+            {!shown.length && <tr><td colSpan={5}>No matching fish. Try a different common name, scientific name or care term.</td></tr>}
+          </tbody>
+        </table>
+      </div>
+      {results.length > shown.length && <p className="comparison-directory-footnote">Showing the first {shown.length} matches. Add another search term to narrow the results.</p>}
+    </section>
+  );
+}
+
 function App() {
   const { user, signOut } = useAuth();
   const [authOpen, setAuthOpen] = useState(false);
@@ -1826,6 +1908,7 @@ function App() {
               {active === 'Compatibility Checker' && (
                 <div className={`selection-block compatibility-panel${compatibilityCandidate ? " tank-context-active" : ""}`}>
                   <h2>Compatibility Checker</h2>
+                  {!compatibilityCandidate && <SearchableComparisonDirectory records={SELECTABLE_CATALOGUE_ORGANISMS} />}
                   {compatibilityCandidate ? (
                     <div className="tank-compatibility-context">
                       <h3>Proposed addition: {compatibilityCandidate}</h3>
