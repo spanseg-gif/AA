@@ -9678,21 +9678,22 @@ FISH_RESEARCH_PROFILES["pleco-l510"] = createPlecoResearchDraft({
 });
 
 FISH_RESEARCH_PROFILES["pleco-l509"] = createPlecoResearchDraft({
-  id: "pleco-l509", reviewedOn: "2026-12-28",
-  identification: "Araza Large-mouth Bristlenose (L509) — unresolved identity conflict. Welsfans lists *Ancistrus cf. megalostomus* from the Rio Araza/Marcapata, Inambari drainage. ScotCat states that L509 is now considered *Ancistrus maldonadoi* (described in 2020) from the Madre de Dios and Inambari drainages. The formal description may explain a taxonomic update, but the mapping of the trade code to the described species is not independently settled here. Keep the existing canonical listing and do not silently replace its identity.",
-  adultSizeAndFootprint: "Welsfans gives approximately 17 cm and a 120 cm aquarium-length reference for *Ancistrus cf. megalostomus* L509. ScotCat gives 13 cm for *A. maldonadoi*. These are conflicting identity-linked reports, not a proven sex difference or growth range.",
-  originAndHabitat: "Welsfans records the L509 trade allocation from the Rio Araza = Rio Marcapata, Inambari drainage, Peru. ScotCat's *A. maldonadoi* account records Madre de Dios and Inambari drainages. Preserve both claims until the code-to-species link is confirmed.",
-  waterAndStability: "Welsfans lists 20–23°C for its *A. cf. megalostomus* L509 allocation. ScotCat lists 18–24°C and pH 7.0–8.5 for *A. maldonadoi*. Do not combine these into a single confirmed range while identity is unresolved. GH, KH and TDS are unknown.",
+  id: "pleco-l509", reviewedOn: "2027-01-02",
+  identification: "Araza Large-mouth Bristlenose (L509) — best-supported identification: *Ancistrus maldonadoi* Bifi & Ortega, 2020. ScotCat explicitly states that L509 is now considered *A. maldonadoi*, and Ancistrus.at lists L509 as a trade identifier for the described species. Welsfans retains the older provisional label *Ancistrus cf. megalostomus* for the Rio Araza allocation; preserve that historical disagreement in the evidence notes rather than treating the older label as equally current.",
+  adultSizeAndFootprint: "Ancistrus.at reports 12–13 cm maximum length (measurement labelled ML) for *A. maldonadoi* L509; Welsfans reports about 17 cm total length for its older L509 allocation and a 120 cm aquarium-length reference. These measurements are not directly comparable. Retain both source-specific figures and plan for the larger footprint until better size data are available.",
+  originAndHabitat: "The L509 allocation is recorded from the Rio Araza = Rio Marcapata, Inambari drainage, Peru. *Ancistrus maldonadoi* is reported from the Madre de Dios and Inambari drainages, which supports the current L509 assignment.",
+  waterAndStability: "Temperature reports overlap: Welsfans lists 20–23°C for the Rio Araza L509 allocation and Ancistrus.at reports 18–24°C for *A. maldonadoi*. Ancistrus.at gives pH 7.0–8.5. GH, KH and TDS remain unverified.",
   flowOxygenSubstrate: "No reliable L509-specific flow, oxygen or substrate profile was verified. Provide clean, stable, well-filtered water and suitable shelter; avoid importing habitat requirements from a different Ancistrus population.",
   socialBehaviour: "L509-specific social behaviour, group size and territoriality are insufficiently documented. Do not infer a sex-specific size difference. Provide multiple retreats and monitor interactions.",
   dietAndHealth: "ScotCat's general Ancistrus guidance includes vegetable foods, tablets and meaty foods, but the exact L509 diet proportions are not established. Offer variety and monitor body condition; species-specific health sensitivities remain unknown.",
-  lifespanGrowthSourcing: "Captive lifespan and growth curve are unknown. *A. maldonadoi* is a formally described species, but the L509 trade-code mapping remains disputed between sources. Verify specimen provenance and identification before applying species-specific care.",
+  lifespanGrowthSourcing: "Captive lifespan and growth curve are unknown. The best-supported specialist identification is *A. maldonadoi*; retain the older Welsfans *cf. megalostomus* label as a source-history conflict.",
   breeding: "General Ancistrus accounts describe cave-laid egg clusters and male guarding, but an L509-specific breeding record was not confirmed. Do not treat genus-level fry timing as a verified L509 schedule.",
-  communitySuitability: { verdict: "Not assessed", reason: "The identity conflict affects adult size and temperature guidance. Until the catalogue specimen is tied to a verified population, compatibility and stocking advice would be unreliable." },
+  communitySuitability: { verdict: "Conditional", reason: "The L509 allocation is best matched to *A. maldonadoi*, but adult-size reports and some care details remain source-dependent. Use the conservative footprint and verify the specimen identity before stocking." },
   southAfricaLegal: legalPending,
-  unresolved: ["Resolve whether the L509 trade allocation is *Ancistrus cf. megalostomus*, *A. maldonadoi*, or a code used for more than one form.", "Verify adult size and measurement basis for the canonical catalogue identity.", "Confirm the correct locality and water parameters.", "Research L509-specific diet, behaviour, health and breeding.", "Verify South African legal status."],
+  unresolved: ["Confirm the size/measurement basis and whether the 17 cm TL report is representative of *A. maldonadoi* L509.", "Research species-specific diet, behaviour, health and breeding beyond genus-level Ancistrus guidance.", "Verify South African legal status."],
   sources: [
     { label: "ScotCat — Ancistrus maldonadoi (L509)", url: "https://www.scotcat.com/loricariidae/ancistrus_maldonadoi.htm" },
+    { label: "Ancistrus.at — Ancistrus maldonadoi (L509)", url: "https://www.ancistrus.at/en/ancistrus/ancistrus-maldonadoi-bifi-ortega-2020/" },
     { label: "Welsfans — L-number allocation list (L509)", url: "https://www.suedamerikafans.de/wels-datenbank/l-nummern/" },
   ],
   feedingNotes: plecoBatchFeeding(
