@@ -7,6 +7,8 @@ export type TreatmentGuide = {
   examples: { name: string; brand: string; url: string; note: string }[];
   cautions: string[];
   sources: { label: string; url: string }[];
+  correctiveActions?: string[];
+  preventativeActions?: string[];
 };
 
 export const TREATMENT_GUIDES: TreatmentGuide[] = [
