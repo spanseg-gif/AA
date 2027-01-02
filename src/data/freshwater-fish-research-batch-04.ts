@@ -116,7 +116,8 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_04: Record<string, Draft> = {
       { label: 'Seriously Fish — Botia almorhae species complex and B. lohachata notes', url: 'https://www.seriouslyfish.com/species/botia-almorhae' },
       { label: 'Aquarium Industries — Reticulate loach care sheet', url: 'https://aquariumindustries.com.au/wp-content/uploads/2015/03/Reticulate-Loach.pdf' },
       { label: 'Aquarium Glaser — Botia lohachata adult size and trade identity', url: 'https://www.aquariumglaser.de/en/07-carp-like-fishes-1-loaches/botia-lohachata-2/' },
-      { label: 'LiveAquaria — Lohachata Botia Loach care details', url: 'https://www.liveaquaria.com/products/lohachata-botia-loach' }
+      { label: 'LiveAquaria — Lohachata Botia Loach care details', url: 'https://www.liveaquaria.com/products/lohachata-botia-loach' },
+      { label: 'J&K Aquatics — Botia lohachata adult size and 120 cm aquarium length', url: 'https://jnk-aquatics.co.uk/products/livestock/yoyo-loach-botia-almorhae-5cm' }
     ],
     appliedResearchNotes: notes(
       'Common name: Reticulate loach. Scientific name: Botia lohachata Chaudhuri, 1912. Pakistani loach and Y-loach are trade names; Pakistani is a misleading geographic label. Do not merge B. lohachata with B. almorhae, Kosi or Teesta forms.',
@@ -283,6 +284,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_04: Record<string, Draft> = {
       { label: 'Seriously Fish — Syncrossus hymenophysa', url: 'https://www.seriouslyfish.com/species/syncrossus-hymenophysa' },
       { label: 'Loaches Online — Syncrossus hymenophysa', url: 'https://www.loaches.com/species-index/syncrossus-hymenophysa' },
       { label: 'FishBase — Syncrossus hymenophysa maximum standard length', url: 'https://www.fishbase.org/summary/10892' },
+      { label: 'The Trop Company — Green Botia adult length', url: 'https://www.tropco.co.uk/product_info.php?cPath=86&products_id=9418' },
       { label: 'Tropical Fish & Aquariums — Tiger Botia guide (S. helodes; identity distinction only)', url: 'https://tropicalfishandaquariums.com/loaches/tiger-botia/' }
     ],
     appliedResearchNotes: notes(
