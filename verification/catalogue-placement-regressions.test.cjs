@@ -300,3 +300,15 @@ test('L062-L064 corrected whiptail and Tocantins cactus identities are present i
   assert.equal(byId.get('pleco-l064')?.commonName, 'Giant Tocantins Cactus Pleco (L064)');
   assert.equal(byId.get('pleco-l064')?.scientificName, 'Pseudacanthicus cf. major');
 });
+
+test('LDA95 keeps its unresolved Hypostomus versus Cochliodon identification distinct from L095', () => {
+  const lda95 = byId.get('pleco-lda95');
+  const l095 = byId.get('pleco-l095');
+  assert.ok(lda95, 'LDA95 must remain an active freshwater catalogue identity');
+  assert.equal(lda95.commonName, 'Colombian LDA95 Pleco');
+  assert.equal(lda95.scientificName, 'Hypostomus sp. / Cochliodon sp.');
+  assert.ok(l095, 'L095 must remain a separate active fish');
+  assert.equal(l095.scientificName, 'Pseudorinelepis genibarbis');
+  const lda95Profile = fs.readFileSync(path.join(root, 'src/data/freshwater-fish-research-batch-14.ts'), 'utf8');
+  assert.match(lda95Profile, /LDA95[\s\S]*?Cochliodon sp\.[\s\S]*?Hypostomus sp\./);
+});
