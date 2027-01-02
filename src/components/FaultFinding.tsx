@@ -57,8 +57,8 @@ export default function FaultFinding({ tanks = [] }: Props) {
     return searchTerms.reduce((score, term) => score + (name.includes(term) ? 10 : all.includes(term) ? 2 : 0), 0);
   };
   const fish = useMemo(() => fishEntries
-    .filter(item => matches([item.name, item.group, item.summary, item.signs, item.cause, item.diagnosis, item.treatment]))
-    .sort((a, b) => relevance([b.name, b.group, b.summary, b.signs, b.cause, b.diagnosis, b.treatment]) - relevance([a.name, a.group, a.summary, a.signs, a.cause, a.diagnosis, a.treatment])), [needle]);
+    .filter(item => matches(['plant', item.name, item.group, item.summary, item.signs, item.cause, item.diagnosis, item.treatment]))
+    .sort((a, b) => relevance([b.name, 'plant', b.group, b.summary, b.signs, b.cause, b.diagnosis, b.treatment]) - relevance([a.name, 'plant', a.group, a.summary, a.signs, a.cause, a.diagnosis, a.treatment])), [needle]);
   const plants = useMemo(() => plantEntries
     .filter(item => matches([item.name, item.group, item.summary, item.signs, item.cause, item.diagnosis, item.treatment]))
     .sort((a, b) => relevance([b.name, b.group, b.summary, b.signs, b.cause, b.diagnosis, b.treatment]) - relevance([a.name, a.group, a.summary, a.signs, a.cause, a.diagnosis, a.treatment])), [needle]);
