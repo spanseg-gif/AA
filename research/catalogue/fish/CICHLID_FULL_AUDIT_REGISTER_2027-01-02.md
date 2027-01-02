@@ -384,3 +384,14 @@ The profile remains **research-incomplete** because comparable primary adult mor
 - Removed the previously stated uncertainty about whether the temperature range had a field corroboration. Remaining unknowns: 60 cm footprint width/volume independent confirmation, clutch size, captive lifespan/growth, KH/TDS and measured feeding schedule/portion.
 - Sources applied: FishBase/CLOFFA, Seriously Fish, GCCA, Quality Marine and AquaInfo; Cichlid Room Companion retained as a supporting locality/reference index.
 
+### Central American cichlid — Nicaragua Cichlid / Moga (*Hypsophrys nicaraguensis*)
+- Updated the existing profile; no duplicate species entry was created. Removed obsolete legal/provenance-check wording from the unresolved list, consistent with AA’s research scope.
+- Reconciled identity and distribution using Seriously Fish, FishBase and the USFWS ecological screening summary. Current accepted name remains *Hypsophrys nicaraguensis*; older Cichlasoma placement is a historical combination, not a second species. Native Atlantic-slope drainages include Lake Nicaragua and Costa Rica’s San Juan-to-Matina systems.
+- Adult size evidence is genuinely inconsistent: Seriously Fish reports 250 mm SL; FishBase reports 16.5 cm SL male/unsexed, 20 cm TL female and also cites a 25 cm TL maximum. These are preserved separately pending comparable specimen morphometrics, not averaged.
+- Aquarium footprint distinguished by use: 120 × 45 cm is the specialist lower reference for an adult male or pair; at least 180 cm length is recommended when keeping a mixed cichlid community.
+- Added aquarium temperature 23–28°C from Seriously Fish; FishBase’s 23–36°C is retained as broad field/environmental data, not a captive target. pH 7–8 and hardness around 9–20 dH overlap between sources.
+- Corrected feeding to the ontogenetic pattern: juveniles consume aquatic insects; adults consume detritus, seeds, leaves, snails and other molluscs. Added practical mixed animal/plant captive diet and leftover management.
+- Added unusual reproductive details: non-adhesive eggs in sand depressions, about 200–400 eggs, cave/tunnel shelter, female brood guarding with male territorial patrol, hatching in 2–3 days, free swimming after a further 3–5 days, cooperative parental defence and reported communal female “creching”. First foods include Artemia nauplii and powdered prepared foods.
+- Profile remains research-incomplete for the conflicting comparable size series, KH/TDS, captive lifespan/growth and a fixed feeding ration/frequency.
+- Sources applied: Seriously Fish, FishBase, US Fish and Wildlife Service ecological risk summary.
+
