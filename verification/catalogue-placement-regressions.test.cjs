@@ -169,7 +169,7 @@ test('L020 and L354 resolve to one canonical Spectracanthicus zuanoni record', (
   const zuanoni = rows.filter(row => row.scientificName.toLowerCase() === 'spectracanthicus zuanoni');
   assert.equal(zuanoni.length, 1);
   assert.equal(zuanoni[0].id, 'pleco-l020');
-  assert.ok(catalogue.includes("'pleco-l020': ['Polka-dot Pleco', 'Brick Pleco', 'L020', 'L20', 'L354', 'Oligancistrus zuanoni']"));
+  assert.ok(catalogue.includes("'pleco-l020': ['Polka-dot Pleco', 'Brick Pleco', 'L020', 'L20', 'L354']"));
   assert.ok(!catalogue.includes("'pleco-l354':"));
   assert.ok(!register.includes('pleco-l354'), 'Research register must not present L354 as a canonical ID');
   assert.ok(register.includes('Polka-dot Pleco (L020/L354)'), 'L354/Brick Pleco must be documented under canonical L020');
