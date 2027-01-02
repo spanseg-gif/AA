@@ -99,7 +99,7 @@ export const FRESHWATER_FISH_RESEARCH_CANDIDATES_91: CatalogueResearchCandidate[
     commonName: 'Discus',
     scientificName: 'Symphysodon aequifasciatus',
     category: 'Fish',
-    subcategory: 'Cichlids',
+    subcategory: 'Discus',
     waterTypes: ['Freshwater'],
     aliases: ['Symphysodon aequifasciata axelrodi', 'Symphysodon aequifasciata haraldi', 'Blue Discus', 'Green Discus', 'Brown Discus'],
     batch: 91,
