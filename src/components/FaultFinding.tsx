@@ -24,7 +24,7 @@ export default function FaultFinding({ tanks = [] }: Props) {
   const [problem, setProblem] = useState('');
   const selectedTank = tanks.find(tank => tank.id === selectedTankId);
   const needle = query.trim().toLowerCase();
-  const stopWords = new Set(['a', 'an', 'and', 'are', 'at', 'for', 'from', 'i', 'in', 'is', 'it', 'me', 'my', 'of', 'on', 'the', 'to', 'with', 'fish', 'tank', 'something', 'got', 'have', 'there', 'around']);
+  const stopWords = new Set(['a', 'an', 'and', 'are', 'at', 'for', 'from', 'i', 'in', 'is', 'it', 'me', 'my', 'of', 'on', 'the', 'to', 'with', 'fish', 'tank', 'something', 'got', 'have', 'there', 'around', 'full', 'suddenly', 'versus', 'vs', 've', 'turning', 'then', 'just', 'now', 'really']);
   const normaliseSearch = (value: string) => value.toLowerCase()
     .replace(/\b(ich|ick|ichthyophthirius multifiliis)\b/g, ' white spot ')
     .replace(/\bwhite\s+spots?\b/g, ' white spot ')
@@ -34,6 +34,10 @@ export default function FaultFinding({ tanks = [] }: Props) {
     .replace(/\b(dying|die|dead|wilting|wilt)\b/g, 'deteriorat')
     .replace(/\byellowing\b/g, 'yellow')
     .replace(/\bgreening\b/g, 'green')
+    .replace(/\b(grew|growing)\b/g, 'growth')
+    .replace(/\bfast\b/g, 'rapid')
+    .replace(/\bnot\s+working\b/g, 'failure')
+    .replace(/\b(failed|failing)\b/g, 'failure')
     .replace(/\bsnails\b/g, 'snail')
     .replace(/\bdriftwood\b/g, 'wood')
     .replace(/\bfluff(y)?\b/g, 'biofilm')
