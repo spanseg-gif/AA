@@ -3115,8 +3115,8 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
       "identification": "Xingu Baryancistrus — Baryancistrus sp. L019, an undescribed trade identification from Rio Xingu near Altamira, Pará, Brazil. Keep separate from L003, L057 and L082; genus-level similarity is not proof of identity.",
       "adultSizeAndFootprint": "Adult size reports conflict: ScotCat reports 30 cm, while Welsfans reports approximately 40 cm total length. Neither source provides a directly comparable measurement basis, so retain both figures and plan conservatively for a fish potentially reaching about 40 cm. Welsfans recommends a 250 cm aquarium length; no reliable minimum volume in litres or individual-fish footprint is established. A very large aquarium with broad floor area, substantial filtration and multiple secure retreats is required.",
       "originAndHabitat": "Rio Xingu near Altamira, Pará, Brazil. Exact microhabitat and seasonal use are poorly documented.",
-      "waterAndStability": "ScotCat reports 25–30°C and pH 6.0–7.2; Welsfans reports 26–30°C and pH 5.0–7.0. The overlapping working range is 26–30°C and pH 6.0–7.0. GH, KH and TDS are not established by these species accounts. Maintain stable, clean, oxygen-rich freshwater, ammonia and nitrite at 0, and low nitrate.",
-      "flowOxygenSubstrate": "A Xingu clearwater Baryancistrus associated with flowing river habitat. Provide strong, continuous but well-distributed current, high dissolved oxygen and powerful filtration, with smooth rocks, secure caves and sheltered resting zones. Welsfans records strong flow; avoid stagnant areas while ensuring the fish can rest out of the strongest current.",
+      "waterAndStability": "Across ScotCat (25–30°C, pH 6.0–7.2), L-Welse (27–30°C, pH 5.5–7.5) and Welsfans (26–30°C, pH 5.0–7.0), the shared working range is 27–30°C and pH 6.0–7.0. L-Welse lists GH 0–20 dGH and KH 0–5 dKH; these are single-source references, not confirmed tolerance limits. TDS is not established. Maintain stable, clean, oxygen-rich freshwater, ammonia and nitrite at 0, and low nitrate.",
+      "flowOxygenSubstrate": "A Xingu clearwater Baryancistrus associated with flowing river habitat. Provide strong, continuous but well-distributed current, high dissolved oxygen and powerful filtration, with smooth rocks, secure caves and sheltered resting zones. Welsfans records strong flow; L-Welse recommends an aquarium length of at least 150 cm while Welsfans recommends 250 cm. Use the more conservative 250 cm length for a potentially 40 cm adult; neither source provides a dependable volume in litres.",
       "socialBehaviour": "Welsfans recommends keeping small groups but says individual keeping is possible. ScotCat warns that adults can be extremely territorial, particularly toward conspecifics and other Baryancistrus. A single adult is the lower-risk default; groups require the very large published footprint, multiple caves with separate approaches, visual barriers and several feeding stations. Do not treat the group recommendation as proof that adult males will tolerate one another.",
       "dietAndHealth": "Welsfans classifies the diet as mostly vegetarian, consistent with ScotCat's recommendation of cucumber and courgette. Use a plant-focused complete sinking staple and vegetables; frozen bloodworm, insect larvae and prawn/shrimp foods are supplementary variety, not the staple. No species-specific measured ration or natural-diet study was found.",
       "lifespanGrowthSourcing": "Captive lifespan/growth unknown. Not recommended for inexperienced aquarists in specialist references due to size and territoriality. South African legal status unverified.",
@@ -3139,6 +3139,10 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
         {
           "label": "Welsfans — Baryancistrus sp. L019",
           "url": "https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=104"
+        },
+        {
+          "label": "L-Welse — Baryancistrus sp. L019",
+          "url": "https://www.l-welse.com/reviewpost/showproduct.php/product/28/cat/31"
         },
         {
           "label": "Aquarist Atlas — Baryancistrus sp. L019",
@@ -3320,7 +3324,17 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
     southAfricaLegal: "Current South African import, possession, transport and invasive-species status has not been verified. Check current national and provincial requirements before import, transport, sale or possession.",
     unresolved: ["Reliable minimum tank footprint and volume.","Species-specific GH/KH/TDS and preferred temperature; published temperature sources differ.","Captive lifespan, growth curve and breeding/fry protocol.","Age-specific feeding schedules, measured portions and South African legal status."],
     sources: [{"label":"ScotCat — Baryancistrus niveatus","url":"https://www.scotcat.com/loricariidae/baryancistrus_niveatus.htm"},{"label":"FishBase — Baryancistrus niveatus","url":"https://www.fishbase.org/summary/50006"}],
-    feedingNotes: ["Adult feeding frequency: A deliberate daily feed is a practical starting point; no species-specific feeding trial establishes an exact schedule.","Juvenile feeding frequency: Provide daily access to appropriately sized foods and adjust to growth and body condition; a separate validated schedule was not found.","Fry feeding frequency: Species-specific first foods and feeding frequency remain undocumented in the reviewed sources.","Suitable food types: Vegetable-based sinking foods, courgette, cucumber and supplementary frozen invertebrate foods such as insect larvae or prawn.","Feeding behaviour and method: Bottom-grazing loricariid; provide food that reaches the bottom and allow undisturbed grazing.","Portion sizes: No measured species-specific ration is published; offer modest portions and adjust to observed intake and body condition.","Feeding access in community aquariums: Territorial adults may defend feeding areas; use separated feeding points and confirm each fish eats.","Leftover food and removal: Remove uneaten fresh or frozen foods promptly and monitor waste load.","Signs of underfeeding: Progressive thinning, hollow abdomen, sunken eyes, poor growth or repeated failure to reach food.","Signs of overfeeding: Persistent leftovers, excess waste, bloating or deteriorating water quality."]
+    feedingNotes: [
+        "Adult feeding frequency: A deliberate daily feed is a practical husbandry baseline; no species-specific feeding trial establishes an exact schedule.",
+        "Juvenile feeding frequency: Offer suitable food daily and monitor body condition and access; no separate validated juvenile schedule was found.",
+        "Fry feeding frequency and first foods: Species-specific fry frequency and first foods are not established; do not copy a generic pleco schedule.",
+        "Breeding and recovery feeding: Captive breeding is not established for L019; no conditioning or post-spawning recovery schedule can be specified.",
+        "Portion sizes and signs of inadequate or excessive feeding: No measured species-specific portion is published; begin modestly and adjust to intake and body condition. Underfeeding signs include thinning, hollow abdomen, sunken eyes or poor growth; overfeeding signs include persistent leftovers, excess waste, rising nitrate or bloating.",
+        "Food variety, suitable food types, rotation and nutritional balance: Plant-focused sinking foods, courgette, cucumber and other vegetables; animal foods such as insect larvae and prawn/shrimp foods are supplementary.",
+        "Food size, preparation and suitable prepared foods: Use appropriately sized sinking foods and prepare vegetables in manageable pieces; no L019-specific preparation protocol is published.",
+        "Natural diet, feeding classification and feeding adaptations: Specialist accounts describe a mainly vegetarian grazer; captive foods should include plant matter, with animal foods as supplements.",
+        "Feeding behaviour, food access and feeding management: Place plant foods on the bottom during its active period, use multiple feeding points where bottom-dwellers compete, confirm each fish reaches food and remove uneaten fresh/frozen food promptly."
+      ]
   }),
   'pleco-l032': createPlecoResearchDraft({
     id: "pleco-l032",
@@ -3388,7 +3402,17 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
     southAfricaLegal: "Current South African import, possession, transport and invasive-species status has not been verified. Check current national and provincial requirements before import, transport, sale or possession.",
     unresolved: ["Formal species identity; retain Ancistrus cf. leucostictus as provisional.","Reconcile 12–13 cm versus approximately 15 cm size reports and 80 cm versus 100 cm aquarium-length references.","Confirm GH/KH/TDS, lifespan, measured feeding portions and a detailed breeding/fry record.","Confirm current South African legal status."],
     sources: [{"label":"Ancistrus.at — Ancistrus sp. L043","url":"https://www.ancistrus.at/en/ancistrus/ancistrus-sp-l043/"},{"label":"L-Welse — Ancistrus cf. leucostictus L043","url":"https://www.l-welse.com/reviewpost/showproduct.php/product/55"},{"label":"Welsfans — L-number reference list","url":"https://www.suedamerikafans.de/en/wels-datenbank/l-nummern/"},{"label":"Welsfans — Ancistrus cf. leucostictus L043","url":"https://www.suedamerikafans.de/wels-datenbank/welsart/?art=128"}],
-    feedingNotes: ["Adult feeding frequency: A small daily feed is a practical starting point; adjust for grazing and body condition.","Juvenile feeding frequency: Provide daily access to small prepared foods and grazing surfaces; no species-specific schedule was found.","Fry feeding frequency: A validated L043 first-food and feeding-frequency protocol was not found.","Suitable food types: Complete sinking foods, vegetable matter, soft wood and suitable supplementary foods.","Feeding behaviour and method: Bottom and surface grazer; provide food near caves and across more than one surface.","Portion sizes: No measured species-specific ration is published; begin modestly and adjust to intake.","Feeding access in community aquariums: Offer food where the bristlenose can reach it without competing directly with fast midwater fish.","Leftover food and removal: Remove uneaten vegetables and prepared food promptly.","Signs of underfeeding: Thin abdomen, sunken eyes, reduced grazing or poor growth.","Signs of overfeeding: Leftovers, bloating, excess waste or deteriorating water quality."]
+    feedingNotes: [
+        "Adult feeding frequency: A small daily feed is a practical starting point; adjust for grazing and body condition.",
+        "Juvenile feeding frequency: Provide daily access to small prepared foods and grazing surfaces; no species-specific schedule was found.",
+        "Fry feeding frequency and first foods: A validated L043 first-food and feeding-frequency protocol was not found.",
+        "Breeding and recovery feeding: Welsfans lists reproduction as unknown; no L043-specific conditioning or recovery schedule is established.",
+        "Portion sizes and signs of inadequate or excessive feeding: No measured species-specific ration is published; begin modestly and adjust to intake. Underfeeding signs include a thin abdomen, sunken eyes, reduced grazing or poor growth; overfeeding signs include persistent leftovers, bloating, excess waste or deteriorating water quality.",
+        "Food variety, suitable food types, rotation and nutritional balance: Plant-forward complete sinking foods, vegetable matter and suitable supplementary foods; Welsfans classifies the diet as mostly vegetarian.",
+        "Food size, preparation and suitable prepared foods: Use sinking foods sized for the fish and soften or break larger prepared foods if needed; no L043-specific preparation method was verified.",
+        "Natural diet, feeding classification and feeding adaptations: Welsfans classifies L043 as mostly herbivorous; Ancistrus.at and L-Welse support a bristlenose-type omnivorous/plant-forward captive diet.",
+        "Feeding behaviour, food access and feeding management: Provide food near caves and across more than one surface; ensure faster tankmates do not monopolise it and remove uneaten vegetables and prepared foods promptly."
+      ]
   }),
   'pleco-l045': createPlecoResearchDraft({
     id: "pleco-l045",
@@ -8872,14 +8896,13 @@ function plecoBatchFeeding(diet: string, adult: string, juvenile: string, fry: s
   return [
     "Adult feeding frequency: " + adult,
     "Juvenile feeding frequency: " + juvenile,
-    "Fry feeding frequency: " + fry,
-    "Suitable food types: " + diet,
-    "Feeding behaviour and method: " + method,
-    "Portion sizes: No measured ration is established; begin with modest portions, observe consumption and body condition, and adjust without persistent leftovers.",
-    "Feeding access in community aquariums: " + access,
-    "Leftover food and removal: Remove uneaten frozen and prepared foods promptly and siphon trapped organic waste from caves, rocks and substrate.",
-    "Signs of underfeeding: Progressive thinning, hollow abdomen, poor growth, reduced activity or repeated failure to reach food.",
-    "Signs of overfeeding: Persistent leftovers, bloating, excess waste, fouled caves or substrate, or deteriorating water quality."
+    "Fry feeding frequency and first foods: " + fry,
+    "Breeding and recovery feeding: No species-specific conditioning, spawning-period or post-spawning recovery schedule is established unless stated in the profile; do not infer one from a related pleco.",
+    "Portion sizes and signs of inadequate or excessive feeding: No measured ration is established; begin with modest portions, observe body condition and intake, and adjust. Underfeeding signs include progressive thinning, hollow abdomen, poor growth, reduced activity or repeated failure to reach food. Overfeeding signs include persistent leftovers, bloating, excess waste, fouled caves or substrate, or deteriorating water quality.",
+    "Food variety, suitable food types, rotation and nutritional balance: " + diet,
+    "Food size, preparation and suitable prepared foods: Use appropriately sized sinking foods; soften, break or chop prepared foods where needed so the fish can swallow them safely. Species-specific preparation requirements are not established unless stated in the profile.",
+    "Natural diet, feeding classification and feeding adaptations: " + diet,
+    "Feeding behaviour, food access and feeding management: " + method + " " + access + " Remove uneaten frozen and prepared foods promptly and siphon trapped organic waste from caves, rocks and substrate."
   ];
 }
 
@@ -9551,12 +9574,12 @@ FISH_RESEARCH_PROFILES["pleco-l127"] = createPlecoResearchDraft({
   identification: "Lujan's Peckoltia — *Peckoltia lujani* (Armbruster, Werneke & Tan, 2015), the described species represented by the L127 and L207 codes. Keep both codes as aliases of this one canonical listing; do not create a separate L207 profile.",
   adultSizeAndFootprint: "Catfish Codex reports about 12 cm; Welsfans reports approximately 16 cm total length and 75.1 mm documented standard length. Keep the measurement bases distinct and plan for up to 16 cm total length. Welsfans recommends a 100 cm aquarium length; the earlier 60 cm pair reference is not a conservative adult recommendation. A precise volume in litres is not established.",
   originAndHabitat: "The Welsfans locality is the Orinoco basin between San Fernando de Atabapo and Puerto Páez in Venezuela. Other sources also report the species from the wider Orinoco drainage in Colombia. Retain the broader distribution as a reported range, while keeping the specific collection locality with each trade specimen where known.",
-  waterAndStability: "Reported guidance is 25–29°C and pH 5.5–7.5. Exact GH, KH and TDS values are not consistently documented; maintain stable, clean water and avoid sudden shifts.",
+  waterAndStability: "Across L-Welse and Welsfans (25–29°C, pH 5.5–7.5) and ScotCat (23–27°C, pH 6.5–7.2), the overlapping working range is 25–27°C and pH 6.5–7.2. Exact GH, KH and TDS values are not consistently documented; maintain stable, clean water and avoid sudden shifts.",
   flowOxygenSubstrate: "Provide fine sand or smooth fine gravel, wood, structured cover and several caves. Maintain effective filtration and good oxygenation; the sources do not establish a need for extreme current.",
   socialBehaviour: "Welsfans recommends small groups but says individual keeping is possible; Catfish Codex describes the species as calm. Provide multiple caves and visual barriers, and monitor males around shelters. Male odontodes are reported on the body and pectoral-fin rays; no sex-specific adult-size difference is established.",
   dietAndHealth: "Welsfans classifies the species as omnivorous, while Catfish Codex describes it as mostly herbivorous. Use a varied, plant-leaning diet with algae/aufwuchs, vegetable matter and quality sinking foods; include suitable animal foods without making the routine excessively protein-heavy. Confirm each fish eats.",
   lifespanGrowthSourcing: "Captive lifespan, growth curve and disease sensitivities are not well quantified. Trade specimens are commonly exported from the Orinoco region; wild-caught versus captive-bred proportions should be checked for each purchase.",
-  breeding: "Cave spawning with male egg guarding is reported by Catfish Codex. Welsfans records captive breeding through PCF, including a reported breeding entry, but does not provide a validated clutch or fry-rearing protocol. Captive breeding is reported but detailed clutch size, incubation and fry schedule remain unresolved.",
+  breeding: "Cave spawning with male egg guarding is reported by Catfish Codex. ScotCat reports the male guarding the eggs for about 10 days. Welsfans records captive breeding through PCF, but does not provide a validated clutch or fry-rearing protocol. Detailed clutch size, incubation and fry schedule remain unresolved.",
   communitySuitability: { verdict: "Yes", reason: "A relatively peaceful, moderate-sized loricariid can suit a carefully stocked community aquarium when water is stable, caves and bottom space are adequate, and tankmates do not outcompete or injure it. Shrimplets and very small invertebrates should not be assumed safe." },
   southAfricaLegal: legalPending,
   unresolved: ["Confirm whether the upper Orinoco localities in Colombia and Venezuela represent one continuous population or distinct trade forms.", "Resolve the 10–16 cm versus approximately 12 cm adult-size reports and measurement basis.", "Verify lifespan, health sensitivities and reliable captive-bred availability.", "Find more detailed clutch, incubation and fry-rearing data.", "Confirm current South African legal status."],
@@ -9578,12 +9601,12 @@ FISH_RESEARCH_PROFILES["pleco-l127"] = createPlecoResearchDraft({
 
 FISH_RESEARCH_PROFILES["pleco-l136"] = createPlecoResearchDraft({
   id: "pleco-l136", reviewedOn: "2027-01-02",
-  identification: "Demini Angelicus Pleco — undescribed *Hypancistrus* sp. L136 from the Rio Demini/Rio Negro basin, Amazonas, Brazil. The L136a, L136b and L136c pattern forms and LDA05/LDA06 labels are included in the L136 allocation group by specialist accounts. Do not merge L158 or other spotted Hypancistrus without stronger taxonomic evidence.",
-  adultSizeAndFootprint: "Seriously Fish reports 90 mm standard length; other specialist sources report approximately 12 cm total length. These are different measurement bases and should not be collapsed into one number. A 90 × 30 cm base is a published minimum planning reference.",
+  identification: "Demini Angelicus Pleco — undescribed *Hypancistrus* sp. L136 from the Rio Demini/Rio Negro basin, Amazonas, Brazil. ScotCat associates L136a with LDA05 (finer spots), L136b with LDA06 (larger spots), and L136c with very large spots. Welsfans maintains L136, LDA05 and LDA06 as separate database entries within the same locality-linked L136 group. Retain the pattern forms and codes as searchable identifiers, but do not treat L158 as a confirmed synonym; it is similar and requires separate identification.",
+  adultSizeAndFootprint: "Seriously Fish reports 90 mm standard length; ScotCat and Welsfans report approximately 12 cm total length. These are different measurement bases and should not be collapsed into one number. Welsfans recommends an 80 cm aquarium length; Seriously Fish gives a 90 × 30 cm base (about 81 L) as its smallest planning reference.",
   originAndHabitat: "Rio Demini, a tributary of the middle Rio Negro in Amazonas, Brazil. Specialist accounts describe clearwater habitat; detailed seasonal measurements should not be treated as universal aquarium targets.",
-  waterAndStability: "Reported aquarium ranges vary: 23–29°C and pH 5.0–7.0, with hardness 1–12 dGH in one account; another gives 26–29°C and pH 5.5–7.5. Keep water stable, clean and well oxygenated; KH/TDS are not established.",
+  waterAndStability: "Across Seriously Fish (23–29°C, pH 5.0–7.0, GH 1–12 dGH), ScotCat (25–29°C, pH 6.0–7.2) and Welsfans (26–29°C, pH 5.5–7.5), the overlapping working range is 26–29°C and pH 6.0–7.0. GH 1–12 dGH is a single-source reference; KH/TDS are not established. Keep water stable, clean and well oxygenated.",
   flowOxygenSubstrate: "Use a mature, well-filtered aquarium with good circulation, oxygenation, smooth rockwork and several secure caves. Provide calmer cave/resting zones within the circulating water.",
-  socialBehaviour: "Generally peaceful and cave-oriented. Social/group needs are not firmly established. Male head breadth and stronger odontodes are reported; no sex-specific adult-size difference is established. Avoid housing with other Hypancistrus because hybridisation has been reported.",
+  socialBehaviour: "Generally peaceful and cave-oriented; Welsfans recommends small groups but says individual keeping is possible. Males are reported to have broader heads and stronger odontodes; females may have a wider waist. No sex-specific adult-size difference is established. Avoid other Hypancistrus if hybridisation is to be prevented; Welsfans records a known hybrid association with H. seideli (L333) for LDA06.",
   dietAndHealth: "Listed as omnivorous, but species-specific dietary proportions are not well quantified. Offer a varied balanced sinking diet with appropriate animal and plant components; confirm intake and avoid assuming algae alone is sufficient.",
   lifespanGrowthSourcing: "Captive lifespan and growth curve are not established. The species is regularly bred in aquaria, but captive-bred status should be confirmed for individual specimens. Keep the undescribed L136 forms distinct in records where pattern/locality evidence matters.",
   breeding: "A cave-spawning species with male brood care; captive breeding is regularly reported. Exact clutch size, incubation duration and fry first-food schedule vary or are not consistently documented.",
@@ -9593,7 +9616,9 @@ FISH_RESEARCH_PROFILES["pleco-l136"] = createPlecoResearchDraft({
   sources: [
     { label: "Seriously Fish — Hypancistrus sp. L136", url: "https://www.seriouslyfish.com/species/hypancistrus-sp-l136" },
     { label: "ScotCat — Hypancistrus sp. L136", url: "https://www.scotcat.com/loricariidae/hypancistrus_sp_l136.htm" },
-    { label: "Welsfans — Hypancistrus sp. L136/LDA05/LDA06", url: "https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=225" }
+    { label: "Welsfans — Hypancistrus sp. L136", url: "https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=226" },
+    { label: "Welsfans — Hypancistrus sp. L136 / LDA05", url: "https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=224" },
+    { label: "Welsfans — Hypancistrus sp. L136 / LDA06", url: "https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=225" }
   ],
   feedingNotes: plecoBatchFeeding(
     "Omnivorous; provide varied balanced sinking foods with appropriate plant and animal components. Exact natural diet proportions are not established.",
@@ -11475,7 +11500,7 @@ FISH_RESEARCH_PROFILES["pleco-l462"] = createPlecoResearchDraft({
   identification: "Las Cascadas Mountain Pleco — undescribed Ancistrini sp. L462 from the Rio Las Cascadas in Santa Cruz, Bolivia. It belongs to the same unnamed, distinctive lineage as L461 but is retained as a separate locality form and L-number. Unlike L461, the cited account describes L462 as more uniformly brown.",
   adultSizeAndFootprint: "Approximately 10 cm total length is reported. L-Welse recommends at least an 80 cm aquarium for a small group. Provide a broad bottom area and several secure resting positions.",
   originAndHabitat: "Collected from the Rio Las Cascadas in Santa Cruz, Bolivia, at approximately 1,300 m elevation. It inhabits very fast, clear Andean streams.",
-  waterAndStability: "L-Welse reports 18–24°C. Field notes describe water around 18°C during the day and suggest possible colder night and winter temperatures, but the lowest values were not measured. pH, GH, KH and TDS are unknown.",
+  waterAndStability: "L-Welse lists 18–24°C, while its field account describes water around 18°C during the day and only speculates that night or winter temperatures could fall below 10°C; those lower values were not measured. Welsfans does not provide a temperature range for L462. Treat 18–24°C as the published aquarium reference, not a confirmed full seasonal tolerance. pH, GH, KH and TDS are unknown.",
   flowOxygenSubstrate: "Requires very strong current and high oxygen in clear water. Provide secure smooth stones and sheltered resting points in a specialised stream aquarium. Do not apply generic warm-water pleco parameters.",
   socialBehaviour: "A small group in an 80 cm aquarium is suggested by L-Welse, but exact group size and territorial thresholds are not established. Provide several resting positions and monitor competition.",
   dietAndHealth: "Species-specific diet remains unknown. Do not infer a fixed algae or vegetable diet from the Ancistrini placement. Offer varied sinking foods provisionally and observe feeding response.",
@@ -11486,7 +11511,6 @@ FISH_RESEARCH_PROFILES["pleco-l462"] = createPlecoResearchDraft({
   unresolved: ["Determine the formal genus and species identity of the L461/L462 lineage.", "Measure seasonal and night-time water temperatures and chemistry at the Rio Las Cascadas site.", "Verify diet, lifespan, social behaviour and captive breeding.", "Check current South African import and possession requirements."],
   sources: [
     { label: "L-Welse — Ancistrini sp. L462", url: "https://www.l-welse.com/reviewpost/showproduct.php/product/1922/cat/96" },
-    { label: "Welse.net — L-number list and L461/L462 locality notes", url: "https://www.welse.net/seiten/l_nummern_liste401bis500.htm" },
     { label: "Welsfans — Ancistrini sp. L462", url: "https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=1614" }
   ],
   feedingNotes: plecoBatchFeeding(
