@@ -154,26 +154,30 @@ The Gold Spot Pleco profile remains **research-incomplete** because several spec
 - Fishkeeping — Gold Spot Pleco L001/L022 care sheet: https://www.fishkeeping.co.uk/modules/caresheets/caresheet.php?caresheetID=94
 - Plazi / Zenodo — taxonomic treatment and type locality: https://zenodo.org/records/12820482
 
-## L002 care-research application — 27 December 2026
+## L002 care-research reconciliation — 2 January 2027
 
-The existing Tiger Pleco record now has a 12-section research draft. L002 and L074 are linked to one canonical app profile; other similar-looking Panaqolus locality forms remain separate until identity evidence supports merging.
+The Tiger Pleco profile remains **research-incomplete** because several species-specific details are not established. The current app profile contains all 12 sections and the approved nine feeding categories.
 
-- **Identification:** Panaqolus sp. L002, an undescribed Tiger Pleco from the Rio Tocantins near Cametá, Pará, Brazil. Older sources use Panaque sp.; current specialist catfish references place it in Panaqolus. Panaqolus/Peckoltia vermiculata is a misapplied name and belongs to a different species.
-- **Size:** Approximately 12–13 cm total length.
-- **Water:** Approximately 24–28°C; published pH recommendations vary, with 6.5–7.0 a conservative overlap. GH, KH and TDS remain unresolved.
-- **Aquarium:** Provide continuous suitable wood, rocks and secure caves, strong filtration and good oxygenation/current. A published 80 × 40 cm footprint is for a particular breeding group, not a universal minimum.
-- **Diet:** Wood is an essential food component. Use a plant-rich diet with vegetables and sinking plant-based tablets. Avoid a meat-heavy or high-protein staple; excessive animal protein is associated with fatty-deposit problems.
-- **Behaviour:** Generally peaceful, but males may quarrel over caves and food. Provide several shelters and feeding points.
-- **Breeding:** Cave-spawner with male brood care. The male guards and fans the eggs; fry remain in the cave while using the yolk sac. Exact egg count, incubation and first external foods remain unresolved.
-- **Legal/conservation:** The reviewed factsheet lists the species as not evaluated by IUCN. Current South African import and possession status remains unverified.
+- **Identity:** *Panaqolus* sp. L002 is an undescribed species-level allocation from the Rio Tocantins near Cametá, Pará, Brazil. Older sources use *Panaque* sp.; specialist references place it in *Panaqolus*. *Panaqolus vermiculata* and *Peckoltia vermiculata* are misapplied names for a different species.
+- **L074 relationship:** ScotCat treats L074 as an alternative code for L002, and Catfish Codex considers L074 a probable related locality variety. Welsfans maintains a separate L074 entry from the Rio do Pará near Portel, distinct from L002's Rio Tocantins locality near Cametá. Keep L074 searchable under the existing canonical record for now, but describe the relationship as provisional rather than a proven synonym.
+- **Similar forms:** L169 (Rio Demini), L271 (Rio Tapajós), L374 (upper Rio Anapu) and L403 (Rio Anapu) are separately allocated locality forms. Do not merge them into L002 based only on similar tiger striping.
+- **Adult size:** Approximately 12–13 cm total length. Welsfans recommends 80 cm aquarium length. One breeding guide describes an 80 × 40 cm footprint for five to six fish; this is a specific breeding-group example, not a universal minimum. A 60 L single-fish recommendation is a low-end secondary guide, not the default for every adult setup.
+- **Water:** Practical overlap is approximately 25–28°C and pH 6.5–7.0. GH, KH and TDS remain unverified.
+- **Diet:** Wood is essential as a digestive food component. Use continuous suitable wood with vegetables and complete sinking plant-rich foods. Algae is not a dependable staple. Avoid a meat-heavy or high-protein staple; some specialist guidance warns of fatty-deposit problems.
+- **Behaviour and breeding:** Generally peaceful, but males may quarrel over caves and food. Cave-spawner; the male guards and fans the eggs. Fry remain in the cave while using the yolk sac. A 1:2–3 male:female ratio and 26–29°C breeding setup are reported by one guide, not established as universal requirements.
+- **Feeding:** The profile now uses exactly nine approved categories. A species-specific fry first-food schedule, measured portions and life-stage feeding frequency remain unresolved.
+- **Lifespan and legal status:** Reliable captive lifespan and current South African import/possession status remain unverified. The reviewed ScotCat factsheet lists IUCN status as Not Evaluated.
 
 ### L002 source list
 
-- ScotCat — *Panaqolus* sp. (L002): https://www.scotcat.com/loricariidae/panaqolus_sp_l002.htm
-- Aquarium Glaser — *Panaqolus* sp. L2: https://www.aquariumglaser.de/en/10-catfishes/panaqolus-sp-l2-2/
-- Catfish Codex — *Panaqolus* sp. L2/L74: https://catfishcodex.com/page-one/panaqolus/panaqolus-sp-l2-l74/
+- Welsfans — *Panaqolus* sp. L002: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=87
+- Welsfans — *Panaqolus* sp. L074: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=162
+- ScotCat — *Panaqolus* sp. L002: https://www.scotcat.com/loricariidae/panaqolus_sp_l002.htm
+- Catfish Codex — *Panaqolus* sp. L2 / L74: https://catfishcodex.com/page-one/panaqolus/panaqolus-sp-l2-l74/
 - Tropical Fish Site — Tiger Peckoltia L002: https://www.tropicalfishsite.com/tiger-peckoltia-panaque-sp-l002/
-
+- Welse.net — L-number list L001–L100: https://www.welse.net/seiten/l_nummern_liste1bis100.htm
+- Aquarium World — Panaques and Panaqolus: https://aquariumworld.nz/forums/fish/articles-guides/tropical-freshwater/the-canoe-eaters-panaques-and-panaqolus-r11/
+- PLOS ONE — Tiger Pleco Panaqolus from the Xingu Basin: https://pmc.ncbi.nlm.nih.gov/articles/PMC5102395/
 
 ## Kieser Pleco L003 — research reconciliation — 27 December 2026
 
