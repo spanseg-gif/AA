@@ -303,7 +303,7 @@ A record with a URL is not automatically visually verified, identity-confirmed o
 - [ ] **Large-spotted Hypostomus (L233 / LDA09)** — `pleco-l233` — Hypostomus fuscomaculatus
 - [ ] **Las Cascadas Ancistrini (L462)** — `pleco-l462` — Ancistrini sp.
 
-- [ ] **White-spotted Delta-tail Catfish** — `pleco-l033` — Lasiancistrus sp.
+- [ ] **Lasiancistrus Pleco** — `pleco-l033` — Lasiancistrus sp.
 - [ ] **Altamira Pseudancistrus** — `pleco-l143` — Pseudancistrus sp.
 - [ ] **Lajeado Lasiancistrus** — `pleco-l337` — Lasiancistrus sp.
 - [ ] **Lemon-spotted Pleco** — `pleco-l220` — Pseudancistrus sp.
