@@ -1234,7 +1234,7 @@ test("Adolfo's Cory size and aquarium footprint guidance is concise and not dupl
 
 test('Smoky Peckoltia L009 has a full 12-section profile and exactly nine approved feeding categories', () => {
   const start = data.indexOf("'pleco-l009': {");
-  const end = data.indexOf("'pleco-l011': {", start);
+  const end = data.indexOf("'pleco-l142': {", start);
   const l009 = data.slice(start, end);
   const approved = [
     'Adult feeding frequency:',
