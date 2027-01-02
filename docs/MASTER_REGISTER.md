@@ -2491,3 +2491,12 @@ Batch 91 contains 15 unique Freshwater-only fish: Glowlight Danio, Three-spot Go
 - Conflicts were not flattened: TFA’s 15–20 cm typical size is distinguished from the 2011 sample maximum of 224.1 mm SL and FishBase’s 29.7 cm TL; the 208 L TFA tank figure is distinguished from the larger specialist footprint guidance; breeding is marked as exceptionally poorly documented rather than inventing egg counts or fry schedules.
 - Profile content is assigned once to its appropriate field; the feeding list holds operational frequency/portion/access/cleanup/signs, while the diet field holds natural diet and overall nutrition. No duplicate catalogue row, water assignment or photo clearance was added.
 - Commit: `291de622d966eb12445cc52d68173ae9cb4a1f80`. Deployment and production checks pending.
+
+
+## Pleco identity audit — L027 versus L488 — 2 January 2027
+
+- Kept **Royal Pleco locality group L027** and **Aripuanã Royal Panaque L488** as separate catalogue identities; L488 is not an L027 alias.
+- L-Welse records L488 as *Panaque* sp. from the Rio Aripuanã and describes diagnostic dentition differences from the *P. armbrusteri* locality forms. Welsfans classifies it more cautiously as *Panaque cf. armbrusteri*. The app retains the provisional identification and records the disagreement rather than forcing a species-level decision.
+- L027 remains a locality-coded group. The formally described *Panaque armbrusteri* is associated with the Tapajós population; other L027-labelled river forms remain qualified as *cf.* where the evidence does not establish conspecificity.
+- Size evidence for the L027 group and L488 differs (including 40 cm versus 60 cm reports for L488). Keep the maximum-size field qualified by source and measurement basis; do not treat a retailer's 35 cm figure as a verified group-wide maximum.
+- Full source comparison and URLs are recorded in `research/catalogue/references/pleco-l-number-reference.md`.
