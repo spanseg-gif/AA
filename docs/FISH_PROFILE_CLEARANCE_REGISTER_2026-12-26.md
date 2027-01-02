@@ -742,7 +742,7 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Orange-fin False Shield Pleco (L208)** — *Ancistomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l208`
 - **Rondônia False Shield Pleco (L210)** — *Ancistomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l210`
 - **Ancistrus Aguaboensis (L032)** — *Ancistrus aguaboensis* · Plecos & suckermouth catfish · Freshwater · `pleco-l032`
-- **Mana Bristlenose (L043)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l043`
+- **Mana Bristlenose (L043)** — *Ancistrus cf. leucostictus* (provisional; species identity unconfirmed) · Plecos & suckermouth catfish · Freshwater · `pleco-l043`
 - **Cacao Bristlenose (L045)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l045`
 - **Amapá Grande Whiptail** — *Loricaria sp.* · Whiptails & twig catfish · Freshwater · `pleco-l062`
 - **Peppermint Bristlenose (L071 / L181 / L249)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l071`
