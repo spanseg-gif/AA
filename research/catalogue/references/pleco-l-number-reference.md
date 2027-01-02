@@ -1332,3 +1332,25 @@ Sources:
 - L-Welse — *Oligancistrus zuanoni* L020: https://www.l-welse.com/reviewpost/showproduct.php?cat=all&product=29
 - Fishkeeper — *Spectracanthicus zuanoni* L020: https://www.fishkeeper.co.uk/fish/freshwater/catfish/polka-dot-plec-l020
 - AquaInfo — *Spectracanthicus zuanoni* L020: https://aquainfo.nl/en/article/spectracanthicus-zuanoni-l020/
+
+
+## 2027-01-02 — Polka-dot Pleco L020/L354 combined audit
+
+- **Identity and aliases:** *Spectracanthicus zuanoni* (also published as *Oligancistrus zuanoni*). The 2014 taxonomic revision treats L020 and L354 as the same species; AA retains one record with both codes searchable while preserving locality and pattern differences.
+- **Locality forms:** L020 — Rio Xingu near Altamira; L354 — Rio Iriri, a tributary of the middle Xingu. L354 has larger white spots and a coarser net-like pattern.
+- **Size and tank:** Welsfans reports 13 cm TL for L020 and 20 cm TL for L354; FishBase reports up to 24 cm TL. Use 150 cm aquarium length as the conservative plan for the larger L354 form; L020 references are around 100 cm. No dependable minimum litre volume established.
+- **Water:** 26–30°C and pH 6.0–7.0 practical working range. L-Welse reports GH 0–20 dGH and KH 0–5 dKH as broad ranges; TDS remains unknown.
+- **Habitat and flow:** clear, shallow, rocky water under stones and boulders, with strong current and high oxygen.
+- **Diet:** omnivorous periphyton grazer; use aufwuchs-based foods, vegetables and complete sinking foods, with animal foods supplementary. Aquarium Glaser warns against an excessively protein-rich long-term diet.
+- **Social and breeding:** small groups are possible with a secure retreat per fish. Captive breeding is reported for L020/L354; L-Welse describes cave spawning, male brood care and fry foods, but schedules and success rates remain variable.
+- **Feeding structure:** profile now uses exactly the nine approved feeding categories.
+- **Legal:** current South African legal status remains unverified.
+
+Sources:
+- Taxonomic revision — https://www.scielo.br/scielo.php?pid=S1679-62252014000100001&script=sci_arttext
+- Welsfans L020 — https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=105
+- Welsfans L354 — https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=445
+- L-Welse — https://www.l-welse.com/reviewpost/showproduct.php?cat=all&product=29
+- FishBase — https://www.fishbase.se/Summary/SpeciesSummary.php?AT=L020&ID=67309
+- AquaInfo — https://aquainfo.nl/en/article/spectracanthicus-zuanoni-l020/
+- Aquarium Glaser — https://www.aquariumglaser.de/en/10-catfishes/spectracanthicus-oligancistrus-zuanoni-l-354-2/
