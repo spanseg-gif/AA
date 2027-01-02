@@ -104,6 +104,15 @@
 - Expanded identity/locality and colour-form cautions, rocky habitat and aufwuchs diet, harem aggression and territory layout, egg-spot fertilisation sequence, approximately three-week maternal mouthbrooding and fry shelter/food. Green Aqua's 10–20 egg claim is not promoted to a verified clutch range because it lacks stronger species-specific corroboration.
 - Audit remains **in progress**; the major size and aquarium-footprint discrepancies remain unresolved pending original morphometric evidence and better-defined tank recommendations.
 
+### Lake Malawi mbuna — Pindani Cichlid (*Chindongo socolofi*)
+- Updated the existing profile in `src/data/freshwater-fish-research-batch-28.ts`; no duplicate entry created.
+- Identity checked against the 2016 revision of the *Pseudotropheus elongatus* group: *Chindongo socolofi* is the current combination; *Pseudotropheus socolofi* remains a common older trade name. Albino Pindani is a colour form, not a separate species.
+- Adult-size conflict confirmed: FishBase records 6.7 cm SL; Seriously Fish lists 115 mm SL; AquaInfo reports males up to 12 cm without identifying SL or TL. The profile retains each basis and does not average or convert. A cautious 10–12 cm aquarium expectation is used for planning, not represented as a verified measured maximum.
+- Aquarium footprint differs: Seriously Fish 90 × 45 cm (~154 L); AquaInfo approximately 120 cm length; TF&A 55 US gal. Profile treats the 90 × 45 cm footprint as a published lower reference and recommends a longer 120 cm setup for a harem or mixed mbuna group.
+- Water comparison expanded: Seriously Fish 24–28°C, pH 7.6–8.8, GH 10–25; AquaInfo 22–26°C, pH 7.5–8.5, GH 12–16; TF&A 24–28°C, pH 7.5–8.5, GH 10–20; FishBase gives field temperature 24–26°C but no species-specific pH/GH range in the cited summary. Practical overlap recorded as approximately 24–26°C, pH 7.6–8.5 and GH 12–16, not a proven optimum.
+- Expanded natural range and sand-rock transition habitat, aufwuchs diet, relatively mild-but-territorial mbuna behaviour, sexing caveats despite similar colouration, harem setup, egg-spot fertilisation and 3–4 week maternal mouthbrooding. AquaInfo's 20–60 egg estimate is retained as a weak hobby-source estimate, not a verified fecundity range.
+- Audit remains **in progress**; the SL maximum discrepancy and suitable group footprint require better primary morphometric and aquarium evidence.
+
 ## Source hierarchy and conflict handling
 
 Use species-specific peer-reviewed work, recognised taxonomic catalogues and specialist species accounts first; use OATA, aquaculture-extension material and reputable aquarium-care sources as supporting husbandry evidence; use TF&A as a comparison source, not the sole authority. A family guide is context only and must never replace an individual species range.
