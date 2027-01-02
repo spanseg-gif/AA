@@ -24,11 +24,33 @@ export default function FaultFinding({ tanks = [] }: Props) {
   const [problem, setProblem] = useState('');
   const selectedTank = tanks.find(tank => tank.id === selectedTankId);
   const needle = query.trim().toLowerCase();
-
-  const matches = (values: string[]) => !needle || values.join(' ').toLowerCase().includes(needle);
-  const fish = useMemo(() => fishEntries.filter(item => matches([item.name, item.group, item.summary, item.signs, item.cause, item.diagnosis, item.treatment])), [needle]);
-  const plants = useMemo(() => plantEntries.filter(item => matches([item.name, item.group, item.summary, item.signs, item.cause, item.diagnosis, item.treatment])), [needle]);
-  const water = useMemo(() => TREATMENT_GUIDES.filter(item => item.id !== 'white-spots' && matches([item.title, item.whatItMeans, item.firstSteps.join(' '), item.cautions.join(' ')])), [needle]);
+  const stopWords = new Set(['a', 'an', 'and', 'are', 'at', 'for', 'from', 'i', 'in', 'is', 'it', 'me', 'my', 'of', 'on', 'the', 'to', 'with', 'fish', 'tank', 'something']);
+  const normaliseSearch = (value: string) => value.toLowerCase()
+    .replace(/\b(ich|ick|ichthyophthirius multifiliis)\b/g, ' white spot ')
+    .replace(/\bwhite\s+spots?\b/g, ' white spot ')
+    .replace(/\bspots\b/g, 'spot')
+    .replace(/\bsalt[- ]grain(s)?\b/g, ' white spot ')
+    .replace(/\bgrains?\s+of\s+salt\b/g, ' white spot ')
+    .replace(/\bwhitespot\b/g, 'white spot');
+  const searchTerms = normaliseSearch(needle)
+    .split(/[^a-z0-9]+/)
+    .filter(term => term.length > 1 && !stopWords.has(term));
+  const searchable = (values: string[]) => normaliseSearch(values.join(' '));
+  const matches = (values: string[]) => !searchTerms.length || searchTerms.every(term => searchable(values).includes(term));
+  const relevance = (values: string[]) => {
+    const name = searchable([values[0] || '']);
+    const all = searchable(values);
+    return searchTerms.reduce((score, term) => score + (name.includes(term) ? 10 : all.includes(term) ? 2 : 0), 0);
+  };
+  const fish = useMemo(() => fishEntries
+    .filter(item => matches([item.name, item.group, item.summary, item.signs, item.cause, item.diagnosis, item.treatment]))
+    .sort((a, b) => relevance([b.name, b.group, b.summary, b.signs, b.cause, b.diagnosis, b.treatment]) - relevance([a.name, a.group, a.summary, a.signs, a.cause, a.diagnosis, a.treatment])), [needle]);
+  const plants = useMemo(() => plantEntries
+    .filter(item => matches([item.name, item.group, item.summary, item.signs, item.cause, item.diagnosis, item.treatment]))
+    .sort((a, b) => relevance([b.name, b.group, b.summary, b.signs, b.cause, b.diagnosis, b.treatment]) - relevance([a.name, a.group, a.summary, a.signs, a.cause, a.diagnosis, a.treatment])), [needle]);
+  const water = useMemo(() => TREATMENT_GUIDES
+    .filter(item => item.id !== 'white-spots' && matches([item.title, item.whatItMeans, item.firstSteps.join(' '), item.cautions.join(' ')]))
+    .sort((a, b) => relevance([b.title, b.whatItMeans, b.firstSteps.join(' '), b.cautions.join(' ')]) - relevance([a.title, a.whatItMeans, a.firstSteps.join(' '), a.cautions.join(' ')])), [needle]);
 
   const showFish = filter === 'All' || filter === 'Fish health';
   const showPlants = filter === 'All' || filter === 'Plant health';
@@ -39,7 +61,7 @@ export default function FaultFinding({ tanks = [] }: Props) {
     <section className="selection-block fault-finding-library">
       <span className="eyebrow">AQUARIUM PROBLEM SOLVING</span>
       <h2>Fault Finding</h2>
-      <p>Find a problem, check the likely causes and follow practical steps. This guide brings together relevant fish health, plant health and water chemistry information.</p>
+      <p>Describe what you can see, what your fish or plants are doing, or what has changed in your aquarium. You do not need to know the diagnosis or technical name. Fault Finding will show possible explanations, checks and practical next steps.</p>
 
       <section className="fault-tank-reference" aria-label="Optional saved tank background">
         <label htmlFor="fault-tank-select">Use saved tank details (optional)</label>
@@ -62,8 +84,8 @@ export default function FaultFinding({ tanks = [] }: Props) {
       </section>
 
       <section className="fault-problem-entry">
-        <label htmlFor="fault-problem-description">What is happening?</label>
-        <textarea id="fault-problem-description" value={problem} onChange={event => setProblem(event.target.value)} placeholder="Describe the problem or symptoms…" rows={3} />
+        <label htmlFor="fault-problem-description">Tell us what you have noticed</label>
+        <textarea id="fault-problem-description" value={problem} onChange={event => setProblem(event.target.value)} placeholder="For example: white spots on my fish, fish rubbing against objects, plants turning yellow, cloudy water…" rows={3} />
         <button type="button" onClick={() => setQuery(problem.trim())} disabled={!problem.trim()}>Find relevant topics</button>
       </section>
 
@@ -83,12 +105,12 @@ export default function FaultFinding({ tanks = [] }: Props) {
         <p><strong>Urgent signs:</strong> Gasping, severe breathing difficulty, loss of balance or rapid deterioration need immediate attention. Check aeration and water quality, and seek qualified aquatic-veterinary help. Do not guess a medication or chemical dose.</p>
       </div>
 
-      <p className="fault-library-count">{resultCount} matching topics</p>
+      <p className="fault-library-count">{resultCount} possible {resultCount === 1 ? 'match' : 'matches'}{needle ? ' for your description' : ''}. These are starting points, not confirmed diagnoses.</p>
 
       {showFish && <section className="fault-library-group">
         <h3>Fish health</h3>
-        {fish.map(item => (
-          <details className="fault-library-item" key={item.id}>
+        {fish.map((item, index) => (
+          <details className="fault-library-item" key={item.id} open={index === 0 && Boolean(needle)}>
             <summary><span><strong>{item.name}</strong><small>{item.kind} · {item.group}</small></span></summary>
             <p>{item.summary}</p>
             <h4>Signs</h4><p>{item.signs}</p>
@@ -99,13 +121,13 @@ export default function FaultFinding({ tanks = [] }: Props) {
             {item.sources.length > 0 && <p className="fault-library-sources">References: {item.sources.map((source, index) => <span key={source.url}>{index > 0 ? ' · ' : ''}<a href={source.url} target="_blank" rel="noreferrer">{source.label}</a></span>)}</p>}
           </details>
         ))}
-        {!fish.length && <p className="fault-library-empty">No matching fish-health topics.</p>}
+        {!fish.length && <p className="fault-library-empty">No fish-health match yet. Try describing one visible sign, such as spots, flashing, clamped fins, swollen belly or fast breathing.</p>}
       </section>}
 
       {showPlants && <section className="fault-library-group">
         <h3>Plant health</h3>
-        {plants.map(item => (
-          <details className="fault-library-item" key={item.id}>
+        {plants.map((item, index) => (
+          <details className="fault-library-item" key={item.id} open={index === 0 && Boolean(needle)}>
             <summary><span><strong>{item.name}</strong><small>{item.kind} · {item.group}</small></span></summary>
             <p>{item.summary}</p>
             <h4>Signs</h4><p>{item.signs}</p>
@@ -116,13 +138,13 @@ export default function FaultFinding({ tanks = [] }: Props) {
             {item.sources.length > 0 && <p className="fault-library-sources">References: {item.sources.map((source, index) => <span key={source.url}>{index > 0 ? ' · ' : ''}<a href={source.url} target="_blank" rel="noreferrer">{source.label}</a></span>)}</p>}
           </details>
         ))}
-        {!plants.length && <p className="fault-library-empty">No matching plant-health topics.</p>}
+        {!plants.length && <p className="fault-library-empty">No plant-health match yet. Try one visible sign, such as yellow leaves, holes, melting or soft stems.</p>}
       </section>}
 
       {showWater && <section className="fault-library-group">
         <h3>Water and chemistry</h3>
-        {water.map(item => (
-          <details className="fault-library-item" key={item.id}>
+        {water.map((item, index) => (
+          <details className="fault-library-item" key={item.id} open={index === 0 && Boolean(needle)}>
             <summary><span><strong>{item.title}</strong><small>Water quality and chemistry</small></span></summary>
             <p>{item.whatItMeans}</p>
             <h4>What to check and do</h4>
@@ -133,10 +155,10 @@ export default function FaultFinding({ tanks = [] }: Props) {
             {item.sources.length > 0 && <p className="fault-library-sources">References: {item.sources.map((source, index) => <span key={source.url}>{index > 0 ? ' · ' : ''}<a href={source.url} target="_blank" rel="noreferrer">{source.label}</a></span>)}</p>}
           </details>
         ))}
-        {!water.length && <p className="fault-library-empty">No matching water and chemistry topics.</p>}
+        {!water.length && <p className="fault-library-empty">No water-quality match yet. Try a reading (ammonia, nitrite, nitrate, pH) or describe the change you can see.</p>}
       </section>}
 
-      {resultCount === 0 && <p className="fault-library-empty">No matching topics. Try a shorter symptom or parameter name.</p>}
+      {resultCount === 0 && <p className="fault-library-empty">No close match was found. Try a shorter description or one symptom at a time. If fish are gasping, losing balance or deteriorating rapidly, act on the urgent guidance above while you investigate.</p>}
     </section>
   );
 }
