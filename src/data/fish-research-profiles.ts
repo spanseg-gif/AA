@@ -2350,6 +2350,125 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
       { label: 'AquariumDomain — Pleco L-number reference, Part 1', url: 'https://www.aquariumdomain.com/blogs/UnderstandingPlecoLNumbersReferenceListPart1.shtml' }
     ]
   },
+  'pleco-l009': {
+    ...createPendingFishResearchProfile('pleco-l009'),
+    reviewedOn: '2027-01-02',
+    identification: 'Smoky Peckoltia — Peckoltia sp. L009, Loricariidae. The species remains undescribed; do not assign a formal binomial. Welsfans notes that it is sometimes sold as Peckoltia arenaria, but this is a trade misidentification, not a verified synonym. Retain L009 as the species-level trade identifier. L-Welse notes a possible relationship with L049, but evidence is insufficient to merge them.',
+    adultSizeAndFootprint: 'Adult size is approximately 14–15 cm total length (Welsfans about 15 cm; L-Welse about 14–15 cm). Welsfans lists a 100 cm aquarium length and L-Welse recommends 100–120 cm. Use a long, broad footprint with open bottom area, stable shelters and good filtration. No reliable species-specific minimum litre volume or exact footprint width has been established; do not invent a volume from tank length alone. No separate male/female adult body-size ranges are established.',
+    originAndHabitat: 'Native to the Rio do Pará basin near Oeiras do Pará, Pará, Brazil. Welsfans classifies the locality water as clear water. The species is a freshwater, bottom-dwelling Peckoltia. Detailed microhabitat, seasonal habitat use, flow measurements and wild diet studies were not found in the reviewed sources.',
+    waterAndStability: 'Temperature sources agree on approximately 25–29°C (Welsfans and L-Welse). Published pH ranges are broader: Welsfans 5.5–7.5, L-Welse 6.0–7.5 and Akvaforum 6.5–7.2; use 6.5–7.2 as the narrower practical overlap, not a proven physiological limit. L-Welse reports GH 0–15 dGH and KH 0–7 dKH; these are broad published ranges from one specialist record, not confirmed optima. No reliable TDS target is established. Maintain ammonia 0 and nitrite 0, keep nitrate low and avoid abrupt parameter changes.',
+    flowOxygenSubstrate: 'The locality is described as clear water, but no dependable L009-specific current speed or oxygen threshold was found. Provide effective filtration, good gas exchange and stable water quality without assuming a torrent-like flow requirement. Use smooth sand or rounded substrate, stable wood and rockwork, shaded retreats and secure caves. Welsfans lists standard Peckoltia cave requirements at genus level; do not treat that as proof of a species-specific breeding protocol.',
+    socialBehaviour: 'Welsfans recommends keeping small groups but says individual keeping is possible. L-Welse describes the fish as generally peaceful, with moderate aggression toward conspecifics and other catfish when hiding places are insufficient. A single adult is the lower-risk default; groups need several separate shelters, broken sightlines and more than one feeding point. It is a bottom-dwelling fish.',
+    dietAndHealth: 'Welsfans classifies L009 as mostly omnivorous. L-Welse and aquarium husbandry accounts describe acceptance of prepared foods, live/frozen foods and vegetables. Use a varied omnivorous diet with complete sinking catfish foods and suitable vegetable matter; occasional live or frozen invertebrate foods can supplement it. Do not assume it is an algae-only cleaner. No L009-specific disease predisposition or medication sensitivity was verified.',
+    lifespanGrowthSourcing: 'A reliable L009-specific captive lifespan and growth rate have not been established. The fish is commonly sold at a much smaller size than its reported 14–15 cm adult length, so plan for the adult from acquisition. Verify the L-code because Welsfans notes the fish may be sold under the incorrect name Peckoltia arenaria. L-Welse reports that Brazilian exports have declined, but this does not establish current South African import or possession legality.',
+    breeding: 'Captive breeding status is listed as unknown by Welsfans. No reliable L009-specific courtship, spawning site, egg count, incubation period, fry development, parental-care or first-food data were found. Do not infer cave spawning from the genus-level cave requirement or from other Peckoltia species.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Generally peaceful, but adults may show moderate aggression toward conspecifics and other bottom-dwelling catfish when shelter is limited. Suitable with peaceful fish that use other aquarium zones and tolerate the same warm freshwater conditions. Provide separate retreats and reliable feeding access; avoid cramped bottom-dweller communities.' },
+    southAfricaLegal: 'Current South African import, possession, transport and invasive-species status for Peckoltia sp. L009 has not been verified. Do not infer legality from historical Brazilian export lists or aquarium-trade availability. Check current national and provincial requirements before import, transport, sale or possession. Never release aquarium fish into natural waterways.',
+    unresolved: [
+      'Formal species description and accepted scientific name.',
+      'Whether L009 and L049 represent the same species or distinct locality forms; current evidence is insufficient to merge them.',
+      'Species-specific minimum footprint width and litre volume beyond the 100–120 cm aquarium-length references.',
+      'A narrower GH range, independent KH confirmation and any reliable TDS target.',
+      'Species-specific current, dissolved-oxygen and detailed microhabitat requirements.',
+      'Reliable captive lifespan, growth rate and age at maturity.',
+      'Validated adult and juvenile feeding frequency, measured portions and fry first foods.',
+      'Confirmed captive breeding reports, spawning site, egg count, incubation and fry care.',
+      'Species-specific disease predispositions and medication sensitivities.',
+      'Current South African import, possession and invasive-species rules.'
+    ],
+    appliedResearchNotes: [
+      { section: '1. Fish identification', notes: [
+        'Common name: Smoky Peckoltia.',
+        'Scientific identification: Peckoltia sp. L009; no formal species epithet verified.',
+        'Family Loricariidae; subfamily Hypostominae; genus Peckoltia.',
+        'Origin: Rio do Pará basin near Oeiras do Pará, Pará, Brazil.',
+        'Welsfans notes that the fish is sometimes sold as Peckoltia arenaria; do not treat this as a confirmed synonym.',
+        'L-Welse mentions a possible relationship with L049; retain separate records until stronger evidence supports a merge.'
+      ] },
+      { section: '2. Physical characteristics', notes: [
+        'Adult size: approximately 14–15 cm total length.',
+        'Body appearance: smoky/dark patterned Peckoltia; use verified L009 images for exact pattern identification.',
+        'Sex differences: genus-level sources describe odontodes on the rear body, caudal peduncle and upper caudal rays; active males may show stronger odontodes on pectoral spines.',
+        'No reliable male/female adult body-size difference established.',
+        'Growth rate and age at maturity remain unknown.'
+      ] },
+      { section: '3. Aquarium size and environment', notes: [
+        'Published aquarium length: Welsfans lists 100 cm; L-Welse recommends 100–120 cm.',
+        'Use a broad, unobstructed bottom area with open foraging space and several secure retreats.',
+        'No reliable species-specific minimum volume in litres or minimum width was established.',
+        'Provide stable wood, rockwork and caves; keep heavy décor secure.',
+        'Use efficient filtration and regular maintenance for a mature bottom-dwelling fish.'
+      ] },
+      { section: '4. Water parameters', notes: [
+        'Temperature: 25–29°C in both Welsfans and L-Welse.',
+        'pH: published ranges 5.5–7.5 (Welsfans), 6.0–7.5 (L-Welse) and 6.5–7.2 (Akvaforum); practical overlap 6.5–7.2.',
+        'GH: L-Welse reports 0–15 dGH; no independent species-specific confirmation found.',
+        'KH: L-Welse reports 0–7 dKH; no independent species-specific confirmation found.',
+        'TDS: no reliable L009-specific target established.',
+        'Ammonia 0; nitrite 0; keep nitrate low and maintain stable conditions.'
+      ] },
+      { section: '5. Substrate and aquarium layout', notes: [
+        'Use smooth sand or rounded substrate; avoid sharp or abrasive material.',
+        'Provide stable wood, rockwork and shaded retreats.',
+        'Offer several separate hiding places and caves; this is a genus-level husbandry reference, not a confirmed breeding protocol.',
+        'Keep open bottom areas for foraging and ensure the fish can reach food.'
+      ] },
+      { section: '6. Feeding and nutrition', notes: [
+        'Adult feeding frequency: establish a deliberate daily feeding routine and observe actual intake; this is practical guidance rather than a measured L009-specific feeding trial.',
+        'Juvenile feeding frequency: provide reliable daily access to suitable sinking foods and vegetable matter; no validated L009-specific schedule was found.',
+        'Fry feeding frequency and first foods: no reliable L009-specific fry-rearing or first-food schedule was found.',
+        'Breeding and recovery feeding: during conditioning or recovery, offer a varied omnivorous diet with complete sinking foods and suitable vegetables; no L009-specific conditioning schedule is established.',
+        'Portion sizes and signs of inadequate or excessive feeding: offer modest portions consumed during the feeding period and adjust to body condition. Underfeeding signs include a sunken abdomen, thinning, poor growth or failure to access food. Overfeeding signs include persistent leftovers, excess waste and deteriorating water quality.',
+        'Food variety, suitable food types, rotation and nutritional balance: omnivorous. Rotate complete sinking catfish pellets, tablets or wafers with suitable vegetables and occasional live/frozen invertebrate foods. Do not rely on tank algae alone.',
+        'Food size, preparation and suitable prepared foods: use appropriately sized sinking foods; wash and cut vegetables into manageable pieces and anchor them at the bottom. Thaw frozen foods before offering.',
+        'Natural diet, feeding classification and feeding adaptations: Welsfans classifies the fish as mostly omnivorous, but no detailed wild-diet or gut-content study was found. Treat the classification as a broad husbandry guide, not a fully described natural diet.',
+        'Feeding behaviour, food access and feeding management: place food on the bottom near sheltered areas. In groups or community tanks, use more than one feeding point and confirm each fish receives food. Remove uneaten vegetables and frozen foods promptly.'
+      ] },
+      { section: '7. Behaviour and temperament', notes: [
+        'Generally peaceful toward appropriately sized tankmates.',
+        'Moderate aggression toward conspecifics and other catfish may occur when hiding places are limited.',
+        'Bottom-dwelling; provide multiple shelters and broken sightlines.',
+        'Small groups are possible according to Welsfans, but individual keeping is also possible.'
+      ] },
+      { section: '8. Tankmates and compatibility', notes: [
+        'Suitable tankmates: peaceful fish using middle or upper aquarium zones and tolerating warm freshwater conditions.',
+        'Other bottom-dwelling catfish are conditional on space, shelter and feeding access.',
+        'Avoid overcrowded bottom-dweller communities or a single contested cave.',
+        'Shrimp, crayfish and snail compatibility has not been verified specifically for L009; do not promise blanket safety.'
+      ] },
+      { section: '9. Breeding and reproduction', notes: [
+        'Welsfans lists captive breeding as unknown.',
+        'No reliable L009-specific spawning site, courtship or cave-spawning observation was verified.',
+        'Egg count, incubation time, fry development, parental care and first foods remain unknown.',
+        'Do not copy breeding details from other Peckoltia species.'
+      ] },
+      { section: '10. Health and common problems', notes: [
+        'No L009-specific disease predisposition or medication sensitivity established.',
+        'Prevent poor water quality through efficient filtration, regular maintenance and removal of uneaten food.',
+        'Monitor body condition and confirm shy individuals are receiving food.',
+        'Quarantine new arrivals and investigate abnormal breathing, appetite or body condition rather than assuming a species-specific disease.'
+      ] },
+      { section: '11. Special considerations', notes: [
+        'Keep the scientific identity at Peckoltia sp. L009; do not assign Peckoltia arenaria.',
+        'L009 may be related to L049, but the evidence does not currently justify merging the catalogue records.',
+        'Welsfans says the L009 form is not on Brazil’s 2012 positive list and not on the 2020 negative list; these historical export lists do not establish South African legal status.',
+        'This is not a verified algae-cleaner; provide a deliberate omnivorous diet.'
+      ] },
+      { section: '12. Overall care assessment', notes: [
+        'Care level: intermediate; adult size, bottom footprint, stable water and feeding access need planning.',
+        'Community suitability: conditional; generally peaceful but may compete with other bottom-dwellers for shelters.',
+        'Main challenges: providing enough hiding places, maintaining clean water and ensuring each fish receives food.',
+        'Before acquiring: confirm the L009 identity, plan for a 14–15 cm adult and a 100–120 cm aquarium length, and do not assume L049 or Peckoltia arenaria is the same fish.'
+      ] }
+    ],
+    sources: [
+      { label: 'Welsfans — Peckoltia sp. L009', url: 'https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=94' },
+      { label: 'L-Welse — Peckoltia sp. L009', url: 'https://www.l-welse.com/reviewpost/showproduct.php/product/18/cat/32' },
+      { label: 'Akvaforum — Peckoltia sp. L009', url: 'https://akvaforum.no/lex/fish.cfm/3892/Peckoltia-sp-L009' },
+      { label: 'Heimrich — Peckoltia sp. L009 care and adult size', url: 'https://www.heimrich.de/zierfische/fische/welse/850-l009-zierbinden-zwergschilderwels-peckoltia-sp.-l009' },
+      { label: 'ScotCat — Peckoltia sp. L009 image and identification page', url: 'https://www.scotcat.com/loricariidae/peckoltia_sp_l009_3.htm' }
+    ]
+  },
   'pleco-l142': {
     ...createPendingFishResearchProfile('pleco-l142'),
     reviewedOn: '2026-12-27',
