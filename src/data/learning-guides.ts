@@ -9,6 +9,8 @@ export type TreatmentGuide = {
   sources: { label: string; url: string }[];
   correctiveActions?: string[];
   preventativeActions?: string[];
+  category?: string;
+  searchTerms?: string[];
 };
 
 export const TREATMENT_GUIDES: TreatmentGuide[] = [
