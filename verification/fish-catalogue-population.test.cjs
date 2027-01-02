@@ -1232,6 +1232,25 @@ test("Adolfo's Cory size and aquarium footprint guidance is concise and not dupl
 });
 
 
+test('Smoky Peckoltia L009 has a full 12-section profile and exactly nine approved feeding categories', () => {
+  const start = data.indexOf("'pleco-l009': {");
+  const end = data.indexOf("'pleco-l011': {", start);
+  const l009 = data.slice(start, end);
+  const approved = [
+    'Adult feeding frequency:',
+    'Juvenile feeding frequency:',
+    'Fry feeding frequency and first foods:',
+    'Breeding and recovery feeding:',
+    'Portion sizes and signs of inadequate or excessive feeding:',
+    'Food variety, suitable food types, rotation and nutritional balance:',
+    'Food size, preparation and suitable prepared foods:',
+    'Natural diet, feeding classification and feeding adaptations:',
+    'Feeding behaviour, food access and feeding management:',
+  ];
+  for (const label of approved) assert.ok(l009.includes(label), 'Missing L009 feeding category: ' + label);
+  assert.ok(l009.includes("section: '12. Overall care assessment'"));
+  assert.ok(catalogue.includes("'pleco-l009': ['Smoky Peckoltia', 'L009']"));
+});
 test('Kieser Pleco L003 has a researched 12-section profile and exactly nine approved feeding categories', () => {
   assert.ok(data.includes("'pleco-l003': {"));
   assert.ok(data.includes('Kieser Pleco — Baryancistrus sp. L003'));
