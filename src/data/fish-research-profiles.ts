@@ -9547,7 +9547,7 @@ FISH_RESEARCH_PROFILES["pleco-l524"] = createPlecoResearchDraft({
 });
 
 FISH_RESEARCH_PROFILES["pleco-l127"] = createPlecoResearchDraft({
-  id: "pleco-l127", reviewedOn: "2026-12-28",
+  id: "pleco-l127", reviewedOn: "2027-01-02",
   identification: "Lujan's Peckoltia — *Peckoltia lujani* (Armbruster, Werneke & Tan, 2015), the described species represented by the L127 and L207 codes. Keep both codes as aliases of this one canonical listing; do not create a separate L207 profile.",
   adultSizeAndFootprint: "Catfish Codex reports about 12 cm; Welsfans reports approximately 16 cm total length and 75.1 mm documented standard length. Keep the measurement bases distinct and plan for up to 16 cm total length. Welsfans recommends a 100 cm aquarium length; the earlier 60 cm pair reference is not a conservative adult recommendation. A precise volume in litres is not established.",
   originAndHabitat: "The Welsfans locality is the Orinoco basin between San Fernando de Atabapo and Puerto Páez in Venezuela. Other sources also report the species from the wider Orinoco drainage in Colombia. Retain the broader distribution as a reported range, while keeping the specific collection locality with each trade specimen where known.",
@@ -9577,7 +9577,7 @@ FISH_RESEARCH_PROFILES["pleco-l127"] = createPlecoResearchDraft({
 });
 
 FISH_RESEARCH_PROFILES["pleco-l136"] = createPlecoResearchDraft({
-  id: "pleco-l136", reviewedOn: "2026-12-28",
+  id: "pleco-l136", reviewedOn: "2027-01-02",
   identification: "Demini Angelicus Pleco — undescribed *Hypancistrus* sp. L136 from the Rio Demini/Rio Negro basin, Amazonas, Brazil. The L136a, L136b and L136c pattern forms and LDA05/LDA06 labels are included in the L136 allocation group by specialist accounts. Do not merge L158 or other spotted Hypancistrus without stronger taxonomic evidence.",
   adultSizeAndFootprint: "Seriously Fish reports 90 mm standard length; other specialist sources report approximately 12 cm total length. These are different measurement bases and should not be collapsed into one number. A 90 × 30 cm base is a published minimum planning reference.",
   originAndHabitat: "Rio Demini, a tributary of the middle Rio Negro in Amazonas, Brazil. Specialist accounts describe clearwater habitat; detailed seasonal measurements should not be treated as universal aquarium targets.",
@@ -11471,7 +11471,7 @@ FISH_RESEARCH_PROFILES["pleco-l461"] = createPlecoResearchDraft({
 });
 
 FISH_RESEARCH_PROFILES["pleco-l462"] = createPlecoResearchDraft({
-  id: "pleco-l462", reviewedOn: "2026-12-28",
+  id: "pleco-l462", reviewedOn: "2027-01-02",
   identification: "Las Cascadas Mountain Pleco — undescribed Ancistrini sp. L462 from the Rio Las Cascadas in Santa Cruz, Bolivia. It belongs to the same unnamed, distinctive lineage as L461 but is retained as a separate locality form and L-number. Unlike L461, the cited account describes L462 as more uniformly brown.",
   adultSizeAndFootprint: "Approximately 10 cm total length is reported. L-Welse recommends at least an 80 cm aquarium for a small group. Provide a broad bottom area and several secure resting positions.",
   originAndHabitat: "Collected from the Rio Las Cascadas in Santa Cruz, Bolivia, at approximately 1,300 m elevation. It inhabits very fast, clear Andean streams.",
