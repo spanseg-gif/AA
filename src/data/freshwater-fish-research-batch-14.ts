@@ -146,7 +146,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       "verdict": "Conditional",
       "reason": "Potentially suitable with peaceful fish that tolerate warm, oxygen-rich water. Verify adult size and ensure food reaches the bottom."
     },
-    "southAfricaLegal": "",
+    "southAfricaLegal": "Current South African import, possession, transport and invasive-species status has not been verified. Check current national and provincial requirements before import, transport, sale or possession.",
     "unresolved": [
       "Resolve whether the black L350 trade fish is P. pankimpuju or a distinct undescribed loricariid.",
       "Resolve maximum adult size and measurement basis; published reports range from 13 cm for described P. pankimpuju to around 40 cm for black L350 trade specimens.",
