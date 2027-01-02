@@ -2568,3 +2568,10 @@ Batch 91 contains 15 unique Freshwater-only fish: Glowlight Danio, Three-spot Go
 
 - **L213 and L309:** retained as separate Tapajós *Ancistrus* forms. L213 is the Pimental form; L309 is recorded upstream of São Luís and has distinct body/pattern diagnostics.
 - **L530 and LDA93:** retained as separate *Ancistrus* identities. L530 is the small, densely white-spotted Rio Negro Snowflake Bristlenose; LDA93 is the larger Purus Bristlenose with a distinctive dorsal-base mark. Do not confuse LDA93's occasional historical misidentification as L089 with L530.
+
+
+## 2027-01-02 — Araza Ancistrus evidence correction
+
+- Updated the L509 research profile to the best-supported identification *Ancistrus maldonadoi* (ScotCat and Ancistrus.at explicitly associate L509 with the described species); retained the older Welsfans *A. cf. megalostomus* allocation as a source-history conflict.
+- Preserved size measurement differences (12–13 cm ML versus about 17 cm TL) rather than averaging them; the larger 120 cm aquarium-length reference remains the conservative planning value.
+- The L510 record remains flagged for review: Ancistrus.at identifies L510 as *Ancistrus greeni*, while Welsfans records an Araza/Marcapata L510 allocation at genus level. The locality evidence is compatible with the species assignment. L512 is not merged because its locality allocation differs between sources.
