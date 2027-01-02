@@ -3,9 +3,9 @@ import { AlertCircle, Search } from 'lucide-react';
 import { fishEntries, plantEntries } from './Medical';
 import { TREATMENT_GUIDES } from '../data/learning-guides';
 
-type Filter = 'All' | 'Fish health' | 'Plant health' | 'Water and chemistry';
+type Filter = 'All' | 'Fish health' | 'Plant health' | 'Aquarium problems';
 
-const filters: Filter[] = ['All', 'Fish health', 'Plant health', 'Water and chemistry'];
+const filters: Filter[] = ['All', 'Fish health', 'Plant health', 'Aquarium problems'];
 
 type TankBackground = {
   id: string; name: string; waterType?: string; volume?: string; length?: string; width?: string; height?: string;
@@ -24,7 +24,7 @@ export default function FaultFinding({ tanks = [] }: Props) {
   const [problem, setProblem] = useState('');
   const selectedTank = tanks.find(tank => tank.id === selectedTankId);
   const needle = query.trim().toLowerCase();
-  const stopWords = new Set(['a', 'an', 'and', 'are', 'at', 'for', 'from', 'i', 'in', 'is', 'it', 'me', 'my', 'of', 'on', 'the', 'to', 'with', 'fish', 'tank', 'something']);
+  const stopWords = new Set(['a', 'an', 'and', 'are', 'at', 'for', 'from', 'i', 'in', 'is', 'it', 'me', 'my', 'of', 'on', 'the', 'to', 'with', 'fish', 'tank', 'something', 'got', 'have', 'there', 'around']);
   const normaliseSearch = (value: string) => value.toLowerCase()
     .replace(/\b(ich|ick|ichthyophthirius multifiliis)\b/g, ' white spot ')
     .replace(/\bwhite\s+spots?\b/g, ' white spot ')
@@ -59,7 +59,7 @@ export default function FaultFinding({ tanks = [] }: Props) {
 
   const showFish = filter === 'All' || filter === 'Fish health';
   const showPlants = filter === 'All' || filter === 'Plant health';
-  const showWater = filter === 'All' || filter === 'Water and chemistry';
+  const showWater = filter === 'All' || filter === 'Aquarium problems';
   const resultCount = (showFish ? fish.length : 0) + (showPlants ? plants.length : 0) + (showWater ? water.length : 0);
 
   return (
@@ -147,10 +147,10 @@ export default function FaultFinding({ tanks = [] }: Props) {
       </section>}
 
       {showWater && <section className="fault-library-group">
-        <h3>Water and chemistry</h3>
+        <h3>Aquarium problems</h3>
         {water.map((item, index) => (
           <details className="fault-library-item" key={item.id} open={index === 0 && Boolean(needle)}>
-            <summary><span><strong>{item.title}</strong><small>Water quality and chemistry</small></span></summary>
+            <summary><span><strong>{item.title}</strong><small>Identification, causes and troubleshooting</small></span></summary>
             <p>{item.whatItMeans}</p>
             <h4>What to check and do</h4>
             <ul>{item.firstSteps.map((step, index) => <li key={index}>{step}</li>)}</ul>
@@ -160,7 +160,7 @@ export default function FaultFinding({ tanks = [] }: Props) {
             {item.sources.length > 0 && <p className="fault-library-sources">References: {item.sources.map((source, index) => <span key={source.url}>{index > 0 ? ' · ' : ''}<a href={source.url} target="_blank" rel="noreferrer">{source.label}</a></span>)}</p>}
           </details>
         ))}
-        {!water.length && <p className="fault-library-empty">No water-quality match yet. Try a reading (ammonia, nitrite, nitrate, pH) or describe the change you can see.</p>}
+        {!water.length && <p className="fault-library-empty">No water-quality match yet. Try describing what you see, where it is growing, what changed, or a water reading (ammonia, nitrite, nitrate, pH).</p>}
       </section>}
 
       {resultCount === 0 && <p className="fault-library-empty">No close match was found. Try a shorter description or one symptom at a time. If fish are gasping, losing balance or deteriorating rapidly, act on the urgent guidance above while you investigate.</p>}
