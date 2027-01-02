@@ -515,7 +515,8 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_07: Record<string, FishResearchProfi
       { label: 'GCCA — Neolamprologus multifasciatus species and breeder accounts', url: 'https://www.gcca.net/art-pics/cichlid-profiles-list/tanganyikan-cichlids/110-neolamprologus-multifasciatus.html' },
       { label: 'NT Labs — Multies shell-dweller care and breeding', url: 'https://ntlabs.co.uk/knowledge-hub/fish-of-the-week-multies/' },
       { label: 'Fish Laboratory — Multies care, breeding and maturity estimate', url: 'https://www.fishlaboratory.com/fish/neolamprologus-multifasciatus/' },
-      { label: '2018 A.I.I.A.D. conference abstract — aquarium observations of social group structure, fry care and estimated lifespan', url: 'https://www.aiiad.it/sitoj4/images/docs/convegni/2018Roma/programmaeabstract.pdf' }
+      { label: '2018 A.I.I.A.D. conference abstract — aquarium observations of social group structure, fry care and estimated lifespan', url: 'https://www.aiiad.it/sitoj4/images/docs/convegni/2018Roma/programmaeabstract.pdf' },
+      { label: 'Jordan, Lein, Ma & Bose (2026) — Societies of the shell-dwelling cichlid Neolamprologus multifasciatus, Animal Behaviour', url: 'https://www.sciencedirect.com/science/article/pii/S0003347225003343' }
     ]
   }, 'researched-draft'),
 
