@@ -58,7 +58,6 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_112: Record<string, FishResearchProf
     diet: 'Omnivorous, taking small invertebrates and other animal foods as well as prepared cichlid foods. Offer varied quality pellets and appropriately sized frozen foods.',
     breeding: 'Maternal mouthbrooder. Pairing, brood size and fry schedule need a species-specific breeder source before publication.',
     url: 'https://tropicalfishandaquariums.com/african-cichlids/blue-dolphin-cichlid/',
-    extraSources: [{ label: 'FishBase — Cyrtocara moorii', url: 'https://www.fishbase.org/summary/Cyrtocara-moorii.html' }],
     caution: 'Its adult size and open-water activity make it unsuitable for small tanks; do not mix with fish it can swallow or highly aggressive mbuna.'
   },
   {
@@ -123,7 +122,6 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_112: Record<string, FishResearchProf
     diet: 'Omnivorous, including plant matter, detritus and small invertebrates. Use a varied cichlid pellet with vegetable matter and suitable frozen foods.',
     breeding: 'Substrate-spawning cichlid; confirm pair formation, clutch size and parental roles with additional specialist sources.',
     url: 'https://tropicalfishandaquariums.com/african-cichlids/juba-cichlid/',
-    extraSources: [{ label: 'FishBase — Ptychochromis oligacanthus', url: 'https://www.fishbase.org/summary/Ptychochromis-oligacanthus.html' }],
     caution: 'Do not house with Lake Malawi mbuna simply because both are African cichlids; the water chemistry and temperament differ.'
   },
   {
