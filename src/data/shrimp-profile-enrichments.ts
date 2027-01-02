@@ -462,4 +462,23 @@ export const CATALOGUE_SHRIMP_PROFILES: Partial<Record<string, FishDetailedProfi
     southAfricaStatus: 'the South African club guide documents these lines in the South African hobby. That confirms local trade naming, not the species identity, captive-bred provenance or lawful import clearance of any individual shipment.',
     researchStatus: 'the South African club guide is the main South African source for these three Tiger-pattern lines. the care guide covers other shrimp types but does not provide a Tiger-specific care sheet. The “cf. cantonensis” identity and water values remain provisional; do not merge with Caridina mariae.'
   },
+  'caridina-snow-zebra-trade': {
+    identification: 'Snow Zebra is a hobby trade name for a black-and-white banded Sulawesi Caridina. The exact species behind the name is unresolved; this must remain a trade listing, not a species-level identification.',
+    origin: 'The trade guide associates Snow Zebra with the Malili lake system of Sulawesi, Indonesia, but the exact lake and wild lineage are not established.',
+    habitat: 'Provisionally associated with warm, clear, rocky freshwater lakes. Exact species-specific habitat and depth are unknown.',
+    aquariumRequirements: 'Use a dedicated, mature Sulawesi-style aquarium with a rocky layout, sponge filtration and exceptionally stable warm alkaline water. A 38 L tank is a minimum starting point; 76 L is more stable. Start with a group of 10 or more only after the tank has matured and developed biofilm for about three months. These are group-level starting values, not verified species-specific requirements.',
+    substrate: 'Fine inert dark substrate or lateritic gravel with porous rocks, caves and ledges. Avoid active soils that lower pH.',
+    filtration: 'Sponge filtration with excellent oxygenation and protected intakes; keep current gentle across the rock surfaces.',
+    lighting: 'Moderate lighting to support a natural biofilm layer on rocks; avoid relying on high light or algae blooms as the only food source.',
+    waterParameters: 'Provisional Sulawesi group range: pH 7.5–8.3, GH 4–7 dGH, KH 2–4 dKH and TDS 120–180 ppm. Ammonia and nitrite must be 0; keep nitrate below 10 ppm. These values are not confirmed for the unidentified Snow Zebra taxon.',
+    temperature: 'Provisional Sulawesi group range: 27–29°C. Maintain stability; do not apply this to unrelated Caridina species.',
+    feeding: 'Grazes biofilm on rock. Offer very small amounts of fine shrimp food or powdered food and dried leaves; avoid overfeeding a nutrient-poor lake-style setup.',
+    suitableTankmates: 'A dedicated species-focused aquarium is safest while the identity is unresolved. Do not mix with fish that may eat shrimp or with other Sulawesi species if preserving line identity matters.',
+    incompatibleSpecies: 'Avoid predatory fish, crayfish, crabs and species that hunt shrimplets. Do not mix with other shrimp under the assumption that they are compatible or conspecific.',
+    commonProblems: 'Species misidentification, unstable temperature or mineral balance, copper exposure, starvation in a new tank and temporary colour fading after shipping.',
+    communitySuitability: { verdict: 'No', reason: 'Trade identity is unresolved and the provisional care profile is for a specialist Sulawesi setup, not a general community aquarium.' },
+    reproduction: { breedingConditions: 'No verified Snow Zebra breeding protocol is available. Do not copy Caridina dennerli clutch or incubation details until the species identity is confirmed.', eggsOrYoung: 'Not established for this trade identity.', parentalCare: 'Not established for this trade identity.' },
+    southAfricaStatus: 'No confirmed South African stock identity, captive-bred provenance or lawful import clearance has been verified for this trade name.',
+    researchStatus: 'Trade name only; exact species, lake locality and breeding biology remain unresolved. The water and tank guidance is a provisional Sulawesi group framework, not a species-specific care sheet.'
+  },
 };
