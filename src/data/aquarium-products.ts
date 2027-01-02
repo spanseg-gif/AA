@@ -2,7 +2,7 @@ export type AquariumProductPreview = {
   id: string;
   brand: string;
   name: string;
-  category: 'Food' | 'Chemistry';
+  category: 'Food' | 'Chemistry' | 'Medical Care';
   purpose: string;
   suitableFor: string;
   format: string;
@@ -73,7 +73,7 @@ export const FOOD_PRODUCT_PREVIEW: AquariumProductPreview[] = [
   }
 ];
 
-export const CHEMISTRY_PRODUCT_PREVIEW: AquariumProductPreview[] = [
+export const AQUARIUM_PRODUCT_PREVIEW: AquariumProductPreview[] = [
   {
     id:'daro-aqua-chlor',brand:'Daro',name:'Aqua Chlor',
     category:'Chemistry',
@@ -143,7 +143,7 @@ export const CHEMISTRY_PRODUCT_PREVIEW: AquariumProductPreview[] = [
   },
   {
     id:'sera-costapur',brand:'sera',name:'Costapur F',
-    category:'Chemistry',purpose:'Fish medicine labelled for freshwater Ich / white spot and other external protozoan parasites.',
+    category:'Medical Care',purpose:'Fish medicine labelled for freshwater Ich / white spot and other external protozoan parasites.',
     suitableFor:'Only fish and water types covered by the current exact pack label; not for invertebrates or cartilaginous fish.',
     format:'Liquid fish medication',
     imageUrl:'https://bilder.obi.de/0cdfcaf5-8ac9-438b-9f25-8ed5c57a5fed/prZZK/image.jpeg',
@@ -156,7 +156,7 @@ export const CHEMISTRY_PRODUCT_PREVIEW: AquariumProductPreview[] = [
   },
   {
     id:'tetra-contraick',brand:'Tetra Medica',name:'ContraIck Plus',
-    category:'Chemistry',purpose:'Medication marketed for freshwater white spot / Ich and selected external skin and gill parasites.',
+    category:'Medical Care',purpose:'Medication marketed for freshwater white spot / Ich and selected external skin and gill parasites.',
     suitableFor:'Freshwater ornamental fish as described by South African product listing; not suitable for invertebrates.',
     format:'Liquid fish medication',
     imageUrl:'',
