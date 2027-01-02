@@ -1126,3 +1126,16 @@ Sources:
 - Welsfans — *Aphanotorulus emarginatus* group: https://www.suedamerikafans.de/en/wels-datenbank/arten-gruppe/?artgruppe_name=Aphanotorulus+emarginatus
 - Aquarium Glaser — L011 identity and locality forms: https://www.aquariumglaser.de/en/10-catfishes/aphanotorulus-sp-l11-2/
 - Ray & Armbruster 2016 — *Aphanotorulus* revision: https://www.mapress.com/zt/article/view/zootaxa.4072.5.1/4170
+
+
+### L011 Red-fin Thresher and L108 identity reconciliation — 2 January 2027
+
+- Keep the established Red-fin Thresher public record and retain L011, L035, L108, L116 and L131 as searchable codes for now, but do not describe all five as confirmed synonyms.
+- L011 is Rio Xingu, L035 Rio Araguaia, L116 Rio Trombetas and L131 Rio Tapajós. Welsfans places L011/L035/L116/L131 in the *Aphanotorulus emarginatus* group; ScotCat also includes L131. The 2026 Seriously Fish page lists L011/L035/L108/L116 and omits L131.
+- **L108 is a material identity conflict:** Seriously Fish and ScotCat include L108 (Rio Napo, Ecuador) under *Aphanotorulus emarginatus*, but Welsfans currently identifies L108 as *Aphanotorulus cf. horridus* (also listed as *Squaliforma cf. horrida*), citing the 2016 Ray & Armbruster revision. Keep L108 searchable under the current record only as a provisional cross-reference pending a separate resolution; do not claim confirmed synonymy. Revisit whether L108 requires a separate catalogue entry when its taxonomy is resolved.
+- Adult planning: Seriously Fish reports 40 cm standard length; Welsfans reports about 50 cm total length and recommends 200 cm aquarium length. Keep measurement bases distinct. Seriously Fish calls a 120 × 45 cm base barely adequate for one fish. Use 200 cm as the conservative length recommendation.
+- Water: Seriously Fish gives 25–28°C, pH 6.4–7.2 and GH 5–10 dGH; Welsfans gives 25–29°C and pH 5.0–7.5. Use 25–28°C and pH 6.4–7.2 as the narrower working range; KH/TDS remain unresolved.
+- Welsfans reports a maximum age of 23 years for the group; Aquarium Glaser describes aquarium longevity of decades. Neither should be presented as a proven typical captive lifespan. Captive breeding remains unreported.
+- Feeding profile now contains exactly the nine approved feeding categories. Diet is omnivorous; vegetables, algae/aufwuchs foods, complete sinking foods and suitable invertebrates are all included.
+- Sources: Seriously Fish — https://www.seriouslyfish.com/species/aphanotorulus-emarginatus/ ; ScotCat — https://www.scotcat.com/loricariidae/aphanotorulus_emarginatus.htm ; Welsfans L011 — https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=96 ; Welsfans L108 conflict — https://www.suedamerikafans.de/wels-datenbank/welsart/?art=196 ; Welsfans locality group — https://www.suedamerikafans.de/en/wels-datenbank/arten-gruppe/?artgruppe_name=Aphanotorulus+emarginatus ; Ray & Armbruster 2016 — https://www.mapress.com/zt/article/view/zootaxa.4072.5.1/4170
+
