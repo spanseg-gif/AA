@@ -13,6 +13,7 @@
 import { WATER_TYPE_CATEGORIES, WATER_TYPES, WATER_TYPE_LABELS, CHEMISTRY_TOPICS as SOURCE_CHEMISTRY_TOPICS, CHEMISTRY_DIRECTORY } from '../domain/taxonomy';
 import { FISH_PREVIEW_RECORDS as SOURCE_FISH_PREVIEW_RECORDS, type FishPreviewRecord } from './fish-preview';
 import { CATALOGUE_RESEARCH_CANDIDATES as SOURCE_RESEARCH_CANDIDATES, type CatalogueResearchCandidate } from './catalogue-research';
+import { CATALOGUE_SHRIMP_PROFILES } from './shrimp-profile-enrichments';
 import { TANGANYIKA_FISH_RESEARCH_CANDIDATES_01 } from './tanganyika-fish-research-candidates-01';
 import { MARINE_CRUSTACEAN_RESEARCH_CANDIDATES_110 } from './marine-crustacean-research-candidates-110';
 
@@ -362,7 +363,31 @@ function expandShrimpTradeListings(records: CatalogueResearchCandidate[]): Catal
       { name: 'Orange Rili Shrimp', aliases: ['Orange Rili Neocaridina'] },
       { name: 'Snowball Shrimp', aliases: ['White Neocaridina Shrimp'] },
       { name: 'Black Rose Shrimp', aliases: ['Black Neocaridina Shrimp', 'Black Shrimp', 'Black Sakura', 'Black Chocolate Shrimp', 'Black Diamond Shrimp'] },
-      { name: 'Orange Sunkist Shrimp', aliases: ['Orange Pumpkin Shrimp', 'Sunkist Orange Shrimp', 'Orange Sakura Shrimp'] },
+      { name: 'Orange Sunkist Shrimp', aliases: ['Orange Pumpkin Shrimp', 'Sunkist Orange Shrimp'] },
+      { name: 'Black Rili Shrimp', aliases: ['Black Rili Neocaridina'] },
+      { name: 'Black Cherry Shrimp', aliases: ['Black Cherry Neocaridina'] },
+      { name: 'Black Coco Cherry Shrimp', aliases: ['Black Coco Cherry'] },
+      { name: 'Black Velvet Shrimp', aliases: ['Black Velvet Neocaridina'] },
+      { name: 'Blue Carbon Shrimp', aliases: ['Blue Carbon Neocaridina'] },
+      { name: 'Blue Diamond Shrimp', aliases: ['Blue Diamond Neocaridina'] },
+      { name: 'Blue Rili Shrimp', aliases: ['Blue Rili Neocaridina'] },
+      { name: 'Chocolate Cherry Shrimp', aliases: ['Chocolate Cherry Neocaridina'] },
+      { name: 'Green Fire Shrimp', aliases: ['Green Fire Neocaridina'] },
+      { name: 'Yellow Cherry Shrimp', aliases: ['Yellow Cherry Neocaridina'] },
+      { name: 'Orange Fire Shrimp', aliases: ['Orange Fire Neocaridina'] },
+      { name: 'Orange Sakura Shrimp', aliases: ['Orange Sakura Neocaridina'] },
+      { name: 'Red Dimeri Shrimp', aliases: ['Dark Red Shrimp', 'Red Dimeri'] },
+      { name: 'Red Fire Shrimp', aliases: ['Red Fire Neocaridina'] },
+      { name: 'Red Sakura Shrimp', aliases: ['Red Sakura Neocaridina'] },
+      { name: 'Yellow Rili Shrimp', aliases: ['Yellow Rili Neocaridina'] },
+      { name: 'Yellow Sakura Shrimp', aliases: ['Yellow Sakura Neocaridina'] },
+      { name: 'Aura Blue Shrimp', aliases: ['Aura Blue Neocaridina'] },
+      { name: 'Sushi Shrimp', aliases: ['Sushi Neocaridina'] },
+      { name: 'Orange Shrimp', aliases: ['Orange Neocaridina'] },
+      { name: 'Dark Blue Shrimp', aliases: ['Dark Blue Neocaridina'] },
+      { name: 'Chocolate Shrimp', aliases: ['Chocolate Neocaridina'] },
+      { name: 'Blue Sushi Shrimp', aliases: ['Blue Sushi Neocaridina'] },
+      { name: 'Pumpkin Shrimp', aliases: ['Pumpkin Neocaridina'] },
     ],
     'caridina-bee-shrimp': [
       { name: 'Crystal Red Shrimp', aliases: ['Red Bee Shrimp', 'Crystal Red Bee'] },
@@ -374,7 +399,7 @@ function expandShrimpTradeListings(records: CatalogueResearchCandidate[]): Catal
       { name: 'Panda Shrimp', aliases: ['Black Panda Shrimp', 'Panda Taiwan Bee'] },
       { name: 'Red Panda Shrimp', aliases: ['Wine Red Panda'] },
       { name: 'Wine Red Shrimp', aliases: ['Wine Red Taiwan Bee Shrimp', 'Red Wine Taiwan Bee'] },
-      { name: 'Golden Bee Shrimp', aliases: ['Golden Bee', 'White Bee Shrimp'] },
+      { name: 'Golden Bee Shrimp', aliases: ['Golden Bee'] },
       { name: 'Pure Red Line Shrimp', aliases: ['PRL Shrimp', 'Pure Red Line Crystal'] },
       { name: 'Pure Black Line Shrimp', aliases: ['PBL Shrimp'] },
       { name: 'Red Galaxy Pinto Shrimp', aliases: ['Red Galaxy Shrimp', 'Red Galaxy Fishbone Pinto'] },
@@ -429,12 +454,16 @@ const aquariumScopeExcludedResearchIds = new Set([
   'za-marine-diloma-tabularis',
   'za-marine-nassarius-arcularius-plicatus',
 ]);
-const researchRecords: CanonicalCatalogueRecord[] = expandShrimpTradeListings(mergeResearchCandidatesByIdentity([
+const mergedResearchCandidates = mergeResearchCandidatesByIdentity([
   ...ALL_RESEARCH_CANDIDATES,
   ...FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_101,
   ...FRESHWATER_MOLLUSC_RESEARCH_CANDIDATES_104,
   ...FRESHWATER_MOLLUSC_RESEARCH_CANDIDATES_107,
-]))
+]).map(record => ({
+  ...record,
+  profile: record.profile || CATALOGUE_SHRIMP_PROFILES[record.id],
+}));
+const researchRecords: CanonicalCatalogueRecord[] = expandShrimpTradeListings(mergedResearchCandidates)
   .filter(record => !existingSpeciesIds.has(record.id) && !aquariumScopeExcludedResearchIds.has(record.id))
   .map(record => {
     const inferredPrimaryWaterType = (['Freshwater', 'Brackish', 'Marine'] as const).find(waterType => record.waterTypes?.includes(waterType));
