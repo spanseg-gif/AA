@@ -1857,3 +1857,57 @@ figure.fish-additional-photo-tile { cursor: default; }
 .fault-problem-entry textarea{resize:vertical;line-height:1.45}
 .fault-problem-entry button{justify-self:start;min-height:36px;padding:8px 13px;border:1px solid #a9c9b5;border-radius:8px;background:#e9f3ed;color:#24483f;font:600 12px 'DM Sans';cursor:pointer}
 .fault-problem-entry button:disabled{opacity:.5;cursor:not-allowed}
+
+
+/* Fault Finding visual comparison: compact, responsive appearance cues. */
+.fault-visual-comparison {
+  margin: 1rem 0;
+  padding: 1rem;
+  border: 1px solid var(--border, #d8dee6);
+  border-radius: 14px;
+  background: var(--surface-soft, #f7f9fb);
+}
+.fault-visual-comparison > p { margin: .35rem 0 .85rem; }
+.fault-visual-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .75rem;
+}
+.fault-visual-card {
+  min-width: 0;
+  padding: .75rem;
+  border: 1px solid var(--border, #d8dee6);
+  border-radius: 11px;
+  background: var(--surface, #fff);
+}
+.fault-visual-card > strong { display: block; margin: .5rem 0; }
+.fault-visual-card p { margin: .35rem 0 .6rem; }
+.fault-visual-card small { display: block; margin-top: .4rem; line-height: 1.45; }
+.fault-visual-swatch {
+  height: 62px;
+  border-radius: 8px;
+  border: 1px solid rgba(70,80,90,.18);
+}
+.fault-visual-swatch-1 {
+  background:
+    radial-gradient(ellipse at 20% 40%, rgba(245,245,235,.95) 0 13%, transparent 28%),
+    radial-gradient(ellipse at 60% 50%, rgba(225,230,220,.9) 0 17%, transparent 35%),
+    repeating-linear-gradient(105deg, #675c4d 0 9px, #8a7b66 10px 17px, #4d473e 18px 23px);
+}
+.fault-visual-swatch-2 {
+  background:
+    radial-gradient(ellipse at 30% 50%, #171a19 0 12%, transparent 25%),
+    radial-gradient(ellipse at 58% 44%, #292d2b 0 15%, transparent 29%),
+    repeating-linear-gradient(95deg, #65704f 0 8px, #8b956a 9px 12px, #303a2b 13px 17px);
+}
+.fault-visual-swatch-3 {
+  background:
+    repeating-linear-gradient(100deg, transparent 0 7px, rgba(54,132,54,.95) 8px 10px, transparent 11px 16px),
+    linear-gradient(135deg, #7c9762, #314b2f);
+}
+@media (max-width: 700px) {
+  .fault-visual-grid { grid-template-columns: 1fr; }
+  .fault-visual-card { display: grid; grid-template-columns: 76px 1fr; column-gap: .7rem; }
+  .fault-visual-swatch { grid-row: span 4; height: 100%; min-height: 84px; }
+  .fault-visual-card > strong { margin-top: 0; }
+}
