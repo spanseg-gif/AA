@@ -174,7 +174,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_07: Record<string, FishResearchProfi
     communitySuitability: { verdict: 'No', reason: 'Not suitable for an ordinary community aquarium. Adult size, territorial aggression and predatory risk require a specialist-scale setup.' },
     unresolved: ['Verify sex-specific maximum sizes with a second source.', 'Complete feeding schedule and adult ration.', 'Verify captive lifespan and health risks.', 'Complete South African legal and provenance checks.'],
     sources: [{label:'Seriously Fish',url:'https://www.seriouslyfish.com/species/mesoheros-festae'}]
-  })
+  }),
   'labidochromis-caeruleus': make('labidochromis-caeruleus', {
     reviewedOn: '2027-01-02',
     identification: 'Yellow Lab Cichlid — Labidochromis caeruleus (Fryer, 1956), a Lake Malawi mbuna. “Yellow Lab”, “Electric Yellow” and “Lemon Yellow” refer to the familiar yellow colour form, not separate species. Blue-white and locality-associated forms, including Lundo, are also reported. The yellow form is not representative of the most common wild colour across the species. Do not mix colour/locality forms or other Labidochromis species when maintaining breeding lines because hybridisation is possible. Older import label Labidochromis tanganyicae is not a separate accepted species identity.',
