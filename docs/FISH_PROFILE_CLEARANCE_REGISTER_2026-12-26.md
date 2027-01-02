@@ -498,6 +498,17 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Slender barb** — *Enteromius unitaeniatus* · Barbs · Freshwater · `enteromius-unitaeniatus`
 - **Tiger barb** — *Puntigrus tetrazona* · Barbs · Freshwater · `puntigrus-tetrazona`
 - **Siamese fighting fish (Betta)** — *Betta splendens* · Bettas · Freshwater · `betta-splendens`
+- **Crescent Betta** — *Betta imbellis* · Bettas · Freshwater · `betta-imbellis`
+- **Emerald Betta** — *Betta smaragdina* · Bettas · Freshwater · `betta-smaragdina`
+- **Mahachai Betta** — *Betta mahachaiensis* · Bettas · Brackish · `betta-mahachaiensis`
+- **White-seam Betta** — *Betta albimarginata* · Bettas · Freshwater · `betta-albimarginata`
+- **Snakehead Betta** — *Betta channoides* · Bettas · Freshwater · `betta-channoides`
+- **Brunei Beauty** — *Betta macrostoma* · Bettas · Freshwater · `betta-macrostoma`
+- **Unimaculata Betta** — *Betta unimaculata* · Bettas · Freshwater · `betta-unimaculata`
+- **Penang Betta** — *Betta pugnax* · Bettas · Freshwater · `betta-pugnax`
+- **Hendra Betta** — *Betta hendra* · Bettas · Freshwater · `betta-hendra`
+- **Siamorientalis Betta** — *Betta siamorientalis* · Bettas · Freshwater · `betta-siamorientalis`
+- **Stiktos Betta** — *Betta stiktos* · Bettas · Freshwater · `betta-stiktos`
 - **Rainbow cichlid** — *Herotilapia multispinosa* · Central American cichlids · Freshwater · `herotilapia-multispinosa`
 - **African butterfly cichlid** — *Anomalochromis thomasi* · Cichlids · Freshwater · `anomalochromis-thomasi`
 - **Agassiz's dwarf cichlid** — *Apistogramma agassizii* · Cichlids · Freshwater · `apistogramma-agassizii`
