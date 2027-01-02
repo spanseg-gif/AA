@@ -1459,3 +1459,26 @@ Sources:
 - **Legal:** current South African legal status remains unverified.
 
 Sources: ScotCat https://www.scotcat.com/loricariidae/parancistrus_nudiventris.htm ; Welsfans L031 https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=119 ; Welsfans L300/LDA48 https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=391 ; L-Welse L031 https://www.l-welse.com/reviewpost/showproduct.php/product/42/cat/43 ; L-Welse L176/L300 https://www.l-welse.com/reviewpost/showproduct.php/product/190/cat/43 ; Brazilian Xingu/Tapajós recovery plan https://www.gov.br/mma/pt-br/composicao/sbc/dpes/planos-de-recuperacao-para-especies-aquaticas-ameacadas-de-extincao/plano_de_recuperacao_peixes_do_xingu_e_tapajos.pdf
+
+
+## 2027-01-02 — L031 Peppermint Pleco combined audit
+
+- **Identity:** retain *Parancistrus nudiventris* Rapp Py-Daniel & Zuanon, 2005 as the described Xingu Peppermint Pleco. L031 and LDA04 are strongly linked; ScotCat and the Brazilian 2012 list also associate L176. Keep L030 separate as *Spectracanthicus punctatissimus* despite one TFA guide's conflicting assignment.
+- **L300/LDA48 conflict:** ScotCat and the Brazilian 2012 list associate L300 with *P. nudiventris*, while Welsfans retains a separate *Parancistrus* sp. L300/LDA48 entry and L-Welse lists L176/L300/LDA004 together. Keep the current AA aliases searchable but explicitly disputed; do not present L300/LDA48 synonymy as settled.
+- **Adult size and footprint:** ScotCat/Welsfans report about 25 cm TL; Welsfans documents 175 mm SL; FishBase reports 22 cm TL; Fauna Tropica gives 17–20 cm. Keep measurement bases distinct and plan for about 25 cm TL. Welsfans and L-Welse recommend 150 cm aquarium length; Interaquaristik gives 150 cm and about 400 L. Use 150 cm/around 400 L as the conservative planning reference.
+- **Water:** use 26–30°C. pH sources overlap at 6.0–7.0 (Welsfans 5.0–7.0; ScotCat 6.0–7.2; Interaquaristik 6.0–7.5). L-Welse reports GH 0–20 dGH and KH 0–5 dKH; treat these as broad limits, not optima. No reliable TDS target is established.
+- **Habitat and behaviour:** endemic to the Rio Xingu, especially Volta Grande rocky rapids and bedrock crevices. Strong current and high oxygenation are required. Wild observations describe individuals/pairs; Welsfans recommends small groups but adult males can be territorial. Provide multiple caves and feeding stations; single or carefully planned pair is lower risk.
+- **Diet and feeding:** herbivore-leaning omnivore and aufwuchs/periphyton grazer. Provide algae/biofilm and vegetable-rich sinking foods with complete prepared foods and occasional small animal foods; avoid a protein-heavy staple and do not rely on natural algae alone. The app profile uses the nine approved feeding categories.
+- **Breeding and sexing:** captive breeding has occurred but is rare. Fauna Tropica reports cave spawning and male care of eggs/young; Welsfans records a breeding report. Exact clutch size, incubation and fry first foods remain unresolved. Mature males have broader heads, strongly bristled pectoral spines and elongated bristles on posterior scutes.
+- **Conservation and other gaps:** IUCN 2022 assessment cited by ScotCat/FishBase is Vulnerable (VU A3c), with dam-related Xingu habitat loss a major threat. Captive lifespan/growth, exact fry protocol, current South African legal status and captive-bred provenance remain unresolved.
+- **Image status:** no verified L031 image assignment was found in the current image-candidate registry during this audit.
+
+Sources:
+- ScotCat — *Parancistrus nudiventris*: https://www.scotcat.com/loricariidae/parancistrus_nudiventris.htm
+- Welsfans — *Parancistrus nudiventris* L031/LDA04: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=119
+- Aquarium Glaser — L031/LDA04: https://www.aquariumglaser.de/en/10-catfishes/parancistrus-nudiventris-l31-lda4-peppermint-pleco-2/
+- L-Welse — L031: https://www.l-welse.com/reviewpost/showproduct.php/product/42/cat/43
+- L-Welse — L176/L300/LDA004: https://www.l-welse.com/reviewpost/showproduct.php/product/190/cat/43
+- Interaquaristik — L031 tank and water data: https://www.interaquaristik.fr/L-31-Parancistrus-nudiventris/AKI00950
+- Brazilian 2012 ornamental-fish list: https://www.ablaquariofilia.org.br/IN-1.pdf#page=29
+- Brazilian Xingu and Tapajós recovery plan: https://www.gov.br/mma/pt-br/composicao/sbc/dpes/planos-de-recuperacao-para-especies-aquaticas-ameacadas-de-extincao/plano_de_recuperacao_peixes_do_xingu_e_tapajos.pdf
