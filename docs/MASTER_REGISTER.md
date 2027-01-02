@@ -2545,3 +2545,14 @@ Batch 91 contains 15 unique Freshwater-only fish: Glowlight Danio, Three-spot Go
 - L319 is the separate described species *Baryancistrus micropunctatus*. The two species are sympatric in the Jari basin and must not be merged.
 - Removed L323 and L324 as independent catalogue rows from the clearance register and image backlog; updated L319's scientific identification.
 - L429/L489 and L405/L498 remain separate; their individual evidence is retained in the pleco reference register.
+
+
+## 2027-01-02 — Verified remaining pleco identity comparisons
+
+- **L429 and L489:** retained as separate, syntopic Rio Jatapu *Hypancistrus* forms. Specialist descriptions distinguish their spotting/ground-colour patterns and report different size references; same locality is not synonym evidence.
+- **L405 and L498:** retained as separate Madeira-basin Peckoltia records. L405 is *Peckoltia* sp. near Porto Velho; L498 is provisionally *Peckoltia cf. brevis* from the Rio Madeira in Amazonas.
+- **LDA11 and LDA24:** separate records. LDA24 is the Recife *Hypostomus*; LDA11 is associated with Mato Grosso, not Recife. Welsfans currently calls LDA11 *Hypostomus* sp., while an older LDA list calls it *Chaetostoma* sp. “Marbled Mato Grosso”. The LDA11 catalogue display label needs correction and its genus remains unresolved.
+- **L511 and L512:** separate Saucipata-area *Ancistrus* codes. L512's exact collection point was intentionally not disclosed; no synonym evidence found.
+- **LDA62 and LDA87:** separate Tapajós *Peckoltia* codes; no synonym evidence found. However, LDA62's allocation is disputed: ScotCat groups L140/LDA61/LDA62, while Welsfans lists LDA62 separately and LDA61 as a similar Xingu form. Keep the existing L140 alias grouping provisional pending stronger resolution; LDA87 remains separate.
+- **L319/L219/L323/L324:** reaffirmed as two described species: L319 = *Baryancistrus micropunctatus*; L219/L323/L324 = *B. hadrostomus*. L323/L324 remain searchable aliases of L219.
+- Detailed evidence and source conflicts are recorded in `research/catalogue/references/pleco-l-number-reference.md`. No further catalogue merges or deletions were made in this verification pass.
