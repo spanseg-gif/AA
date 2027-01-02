@@ -76,7 +76,9 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_113: Record<string, FishResearchProf
     ,
       { label: 'African Museum — CLOFFA taxonomic and distribution record', url: 'https://faunafri.africamuseum.be/cloffa/table/taxon2/view/?idtaxon%3Aint=3537' },
       { label: 'Nordiska Ciklidsällskapet — Aulonocara jacobfreibergi species register', url: 'https://www.ciklid.org/artregister/art.php?ID=716' },
-      { label: 'Practical Fishkeeping — Aulonocara sensory ecology and cave behaviour', url: 'https://www.practicalfishkeeping.co.uk/features/cichlids-with-a-sixth-sense/' }]
+      { label: 'Practical Fishkeeping — Aulonocara sensory ecology and cave behaviour', url: 'https://www.practicalfishkeeping.co.uk/features/cichlids-with-a-sixth-sense/' },
+      { label: 'Cichlid Room Companion — Ad Konings, The Cichlids of Lake Malawi National Park (species bibliography and field observations)', url: 'https://cichlidae.com/reference.php?id=6969' },
+      { label: 'Cichlid Room Companion — Lake Malawi species, localities and collections index', url: 'https://cichlidae.com/ecoregion.php?id=559' }]
   },
   'fossorochromis-rostratus': {
     id: 'fossorochromis-rostratus',
@@ -110,7 +112,9 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_113: Record<string, FishResearchProf
       { label: 'AquaInfo — sand-sifting ecology, commensal feeding and breeding', url: 'https://aquainfo.nl/en/article/fossorochromis-rostratus/' },
       { label: 'Science City Gujarat — Aquatics Gallery species account', url: 'https://sciencecity.gujarat.gov.in/aquatics-gallery/african-zone-18' },
       { label: 'Nordiska Ciklidsällskapet — Fossorochromis rostratus species register', url: 'https://ciklid.org/artregister/art.php?id=733' },
-      { label: 'African Museum — CLOFFA taxonomic and morphometric record', url: 'https://faunafri.africamuseum.be/cloffa/table/taxon2/view?idtaxon%3Aint=3219' }]
+      { label: 'African Museum — CLOFFA taxonomic and morphometric record', url: 'https://faunafri.africamuseum.be/cloffa/table/taxon2/view?idtaxon%3Aint=3219' },
+      { label: 'Cichlid Room Companion — Ad Konings, The Cichlids of Lake Malawi National Park (species bibliography and field observations)', url: 'https://cichlidae.com/reference.php?id=6969' },
+      { label: 'Cichlid Room Companion — Lake Malawi species, localities and collections index', url: 'https://cichlidae.com/ecoregion.php?id=559' }]
   },
   'protomelas-fenestratus': {
     id: 'protomelas-fenestratus',
@@ -139,7 +143,9 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_113: Record<string, FishResearchProf
       { label: 'FishBase Field Guide — Protomelas fenestratus', url: 'https://www.fishbase.net.br/FieldGuide/FieldGuideSummary.php?GenusName=Protomelas&SpeciesName=fenestratus&print=&sps=' },
       { label: 'Tropical Fish & Aquariums — African cichlid species index', url: 'https://tropicalfishandaquariums.com/african-cichlids/' }
     ,
-      { label: 'FishBase — Protomelas fenestratus morphology, habitat and feeding', url: 'https://www.fishbase.org/summary/2122' }]
+      { label: 'FishBase — Protomelas fenestratus morphology, habitat and feeding', url: 'https://www.fishbase.org/summary/2122' },
+      { label: 'Cichlid Room Companion — Ad Konings, The Cichlids of Lake Malawi National Park (species bibliography and field observations)', url: 'https://cichlidae.com/reference.php?id=6969' },
+      { label: 'Cichlid Room Companion — Lake Malawi species, localities and collections index', url: 'https://cichlidae.com/ecoregion.php?id=559' }]
   },
   'protomelas-spilonotus': {
     id: 'protomelas-spilonotus',
@@ -168,7 +174,9 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_113: Record<string, FishResearchProf
       { label: 'AquaInfo — Protomelas spilonotus', url: 'https://aquainfo.nl/en/article/protomelas-spilonotus/' },
       { label: 'Tropical Fish & Aquariums — African cichlid species index', url: 'https://tropicalfishandaquariums.com/african-cichlids/' }
     ,
-      { label: 'FishBase Field Guide — Protomelas spilonotus identification and ecology', url: 'https://www.fishbase.org/FieldGuide/FieldGuideSummary.php?GenusName=Protomelas&SpeciesName=spilonotus&print=&sps=' }]
+      { label: 'FishBase Field Guide — Protomelas spilonotus identification and ecology', url: 'https://www.fishbase.org/FieldGuide/FieldGuideSummary.php?GenusName=Protomelas&SpeciesName=spilonotus&print=&sps=' },
+      { label: 'Cichlid Room Companion — Ad Konings, The Cichlids of Lake Malawi National Park (species bibliography and field observations)', url: 'https://cichlidae.com/reference.php?id=6969' },
+      { label: 'Cichlid Room Companion — Lake Malawi species, localities and collections index', url: 'https://cichlidae.com/ecoregion.php?id=559' }]
   }
 
 };
