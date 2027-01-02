@@ -19,6 +19,7 @@ import { FRESHWATER_FISH_RESEARCH_BATCH_05 } from './freshwater-fish-research-ba
 import { FRESHWATER_FISH_RESEARCH_BATCH_06 } from './freshwater-fish-research-batch-06';
 import { FRESHWATER_FISH_RESEARCH_BATCH_10 } from './freshwater-fish-research-batch-10';
 import { FRESHWATER_FISH_RESEARCH_BATCH_11 } from './freshwater-fish-research-batch-11';
+import { FRESHWATER_FISH_RESEARCH_BATCH_14 } from './freshwater-fish-research-batch-14';
 import { FRESHWATER_FISH_RESEARCH_BATCH_15 } from './freshwater-fish-research-batch-15';
 import { FRESHWATER_FISH_RESEARCH_BATCH_16 } from './freshwater-fish-research-batch-16';
 import { FRESHWATER_FISH_RESEARCH_BATCH_17 } from './freshwater-fish-research-batch-17';
@@ -11898,6 +11899,7 @@ FISH_RESEARCH_PROFILES["sandelia-bainsii"] = {
 Object.assign(FISH_RESEARCH_PROFILES, VERIFIED_FRESHWATER_PROFILE_OVERRIDES);
 Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_10);
 Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_11);
+Object.assign(FISH_RESEARCH_PROFILES, { 'pleco-l350': FRESHWATER_FISH_RESEARCH_BATCH_14['pleco-l350'] });
 Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_15);
 Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_16);
 Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_17);
