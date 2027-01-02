@@ -82,23 +82,25 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_28: Record<string, FishResearchProfi
     status: "research-incomplete",
     reviewedOn: "2027-01-01",
     identification: "Auratus Cichlid — Melanochromis auratus (Boulenger, 1897). Also called Golden Mbuna. Adult male and female colours differ strongly; they are one species.",
-    adultSizeAndFootprint: "About 11 cm total length. FishBase records a 100 cm minimum aquarium; TFA recommends 55 US gallons. Use a 120 × 45 cm base for a harem and rockwork territories.",
+    adultSizeAndFootprint: "Seriously Fish records a maximum of 110 mm standard length (SL); do not relabel this as total length. Older aquarium references give larger inch-based estimates but do not consistently state the measurement basis. Seriously Fish specifies a 120 × 45 × 38 cm aquarium base/volume of about 205 L as an absolute minimum for this highly aggressive species. A breeding harem needs substantial extra space, rockwork and escape routes; 120 × 45 cm is a baseline, not a guarantee that a group will coexist.",
     originAndHabitat: "Endemic to Lake Malawi, where it inhabits rocky shorelines and grazes algae and biofilm from the rocks.",
-    waterAndStability: "Freshwater. FishBase gives pH 7.0–8.5 and GH 10–15 dGH; TFA gives 24–28°C and pH 7.5–8.5. Use 24–28°C, pH 7.5–8.5 and GH 10–15 dGH.",
+    waterAndStability: "Freshwater Lake Malawi cichlid. Seriously Fish gives 24–28°C, pH 7.6–8.8 and GH 10–25 dGH. TF&A gives 24–28°C, pH 7.5–8.5 and GH 10–20 dGH; FishBase reports pH 7.0–8.5 and GH 10–15 dGH. Preserve these source ranges rather than presenting a false consensus; a practical overlap is 24–28°C, pH 7.6–8.5 and GH 10–15 dGH. KH and TDS targets are not established by the reviewed species sources. Maintain stable, highly oxygenated water.",
     flowOxygenSubstrate: "Malawi mbuna setup with abundant rockwork, caves, strong filtration, high oxygen and regular partial water changes.",
-    socialBehaviour: "Very aggressive. Keep one male with at least 3–4 females in a large aquarium; avoid multiple males and similarly coloured Melanochromis species.",
+    socialBehaviour: "Exceptionally aggressive and territorial, including toward conspecifics. Several females per male are recommended to distribute male courtship pressure, but females can also be intolerant of other auratus. Multiple males are especially risky and may require a very large aquarium; do not assume ordinary mbuna overcrowding methods make this species safe. Avoid similarly patterned Melanochromis and hybridisation risk.",
     dietAndHealth: "Herbivorous grazer. Use spirulina/algae-based foods and vegetable matter; limit rich animal-protein foods to reduce Malawi bloat risk.",
     lifespanGrowthSourcing: "FishBase lists Least Concern. Males darken with maturity while females remain yellow; do not catalogue the sexes separately.",
-    breeding: "Maternal mouthbrooder. The female carries eggs and fry; provide refuge for juveniles after release.",
+    breeding: "Maternal mouthbrooder. In a species-focused breeding setup, use one male with at least three females, a long aquarium (Seriously Fish recommends 48 in/120 cm), flat stones and open substrate. Breeding references give about 25–26.5°C and pH 8.2–8.5; treat these as reported spawning conditions, not a requirement to shift established fish abruptly. The male cleans and displays at a chosen site. The female lays eggs and collects them in her mouth; unlike the usual egg-spot method described for many mbuna, Seriously Fish reports that this species receives sperm directly near the male vent. FishBase records up to about 40 eggs. The female carries the brood for several weeks, may fast while holding, and can release prematurely or consume the brood under stress. After release she may guard the fry for about a week and take them back into her mouth when threatened. Fry can accept newly hatched brine shrimp nauplii. Avoid moving or isolating a brooding female unless necessary for her safety; relocation can cause brood loss or disrupt her social position.",
     communitySuitability: { verdict: "Conditional", reason: "Only with robust Malawi mbuna in a large, carefully planned tank. Avoid peacocks, gentle haps, small fish and shrimp." },
     southAfricaLegal: "",
     unresolved: [
-      "Confirm exact adult footprint for a breeding group.",
+      "Confirm how captive trade strains compare with the 110 mm SL specialist maximum; older hobby references do not consistently label SL versus TL.",
+      "No reliable species-specific KH or TDS target established.",
       "No reliable TDS target established."
     ],
     sources: [
       { label: "Tropical Fish & Aquariums — African Cichlids", url: "https://tropicalfishandaquariums.com/african-cichlids/" },
-      { label: "FishBase — Melanochromis auratus", url: "https://www.fishbase.org/summary/2343" }
+      { label: "FishBase — Melanochromis auratus", url: "https://www.fishbase.org/summary/2343" },
+      { label: "Seriously Fish — Melanochromis auratus", url: "https://www.seriouslyfish.com/species/melanochromis-auratus/" }
     ]
   },
   "maylandia-callainos": {
