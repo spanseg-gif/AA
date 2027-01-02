@@ -890,7 +890,8 @@ const registeredFishRecords: CanonicalCatalogueRecord[] = fishRegisterEntries.ma
   const waterTypeAssignmentPending = entry.waterTypes.length === 0 || REGISTERED_FISH_WATER_TYPE_PENDING.has(entry.id);
   const primaryWaterType = REGISTERED_FISH_PRIMARY_WATER_OVERRIDES[entry.id] || selectExclusiveWaterType(entry.waterTypes);
   const assignedWaterTypes = primaryWaterType ? [primaryWaterType] : [];
-  const placement = resolveOrganismPath('Fish', entry.subcategory, assignedWaterTypes, primaryWaterType);
+  const cichlidChecklistGroup = entry.id.startsWith('pterophyllum-') ? 'Angelfish' : entry.subcategory;
+  const placement = resolveOrganismPath('Fish', cichlidChecklistGroup, assignedWaterTypes, primaryWaterType);
   const source = existing?.sourceRecord && typeof existing.sourceRecord === 'object'
     ? existing.sourceRecord as Record<string, unknown>
     : {};
