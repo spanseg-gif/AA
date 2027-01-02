@@ -2500,3 +2500,12 @@ Batch 91 contains 15 unique Freshwater-only fish: Glowlight Danio, Three-spot Go
 - L027 remains a locality-coded group. The formally described *Panaque armbrusteri* is associated with the Tapajós population; other L027-labelled river forms remain qualified as *cf.* where the evidence does not establish conspecificity.
 - Size evidence for the L027 group and L488 differs (including 40 cm versus 60 cm reports for L488). Keep the maximum-size field qualified by source and measurement basis; do not treat a retailer's 35 cm figure as a verified group-wide maximum.
 - Full source comparison and URLs are recorded in `research/catalogue/references/pleco-l-number-reference.md`.
+
+
+## Pleco identity audit — Hypancistrus L454 / L474 / L527 — 2 January 2027
+
+- Kept L454 (Atabapo), L474 (Cinaruco/Sinaruco) and L527 (Vaupés near Mitú) as separate locality-specific catalogue records; none is an alias of another.
+- L454 and L474 are treated by specialist sources as forms in the *Hypancistrus debilittera* complex, but have different locality, size and diagnostic tooth/eye traits. Similar forms can hybridise, so breeding lineages should remain separate.
+- L527 is a distinct Vaupés record; available evidence does not establish that it is conspecific with L454/L474. Its breeding status remains unknown.
+- Welsfans gives approximate total lengths of 13 cm (L454), 11 cm (L474) and 10 cm (L527), with suggested aquarium lengths of 80 cm, 60 cm and 60 cm respectively. Catfish Codex gives some different/less consistent size estimates for L474; retain source distinctions.
+- Detailed source notes and URLs are recorded in `research/catalogue/references/pleco-l-number-reference.md`.
