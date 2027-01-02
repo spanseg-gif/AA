@@ -768,7 +768,7 @@ const registeredFishAliasOverrides: Record<string, string[]> = {
   'apistogramma-panduro-trade-pandurini': ['Panduro Dwarf Cichlid', 'Blue Panda Cichlid', 'Blue-Sky Dwarf Cichlid', 'Azure Dwarf Cichlid', 'Pandurini', 'A183'],
   'dimidiochromis-compressiceps': ['Malawi eye-biter', 'Malawi eyebiter'],
   'pleco-l009': ['Smoky Peckoltia', 'L009'],
-  'pleco-l350': ['Coal Pleco', 'Imperial Pleco', 'Black Lyretail Pleco', 'L350', 'Peckoltia pankimpuju', 'Hemiancistrus pankimpuju'],
+  'pleco-l350': ['Coal Pleco', 'Imperial Pleco', 'Black Lyretail Pleco', 'Peruvian Lyretail', 'Peruvian Lyretail Pleco', 'Panaque sp. Imperial (trade label)', 'L350', 'Peckoltia pankimpuju', 'Hemiancistrus pankimpuju'],
   'pleco-l011': ['Red-fin Thresher Pleco', 'Thresher Pleco', 'L011', 'L035', 'L108', 'L116', 'L131'],
   'pleco-l014': ['Goldie Pleco', 'Sunshine Pleco', 'L014'],
   'pleco-l015': ['Candy Stripe Peckoltia', 'Candy Stripe Pleco', 'L015'],
