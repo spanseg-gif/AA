@@ -266,3 +266,17 @@ The Malawi audit is being widened beyond the initial small website set. This pas
 - **Spilonotus Cichlid (*Protomelas spilonotus*):** added the FishBase Field Guide as an independent taxonomic/ecological cross-check.
 
 This pass does **not** close the audit. Remaining work includes species-specific breeding evidence, comparable morphometrics, adult group footprint validation, sexing, feeding schedules and portions, health sensitivities, and the full 12-section checklist. Family-level Malawi advice is retained only as context and is not substituted for species-level findings. Earlier Malawi profiles will be rechecked against this wider evidence standard before the Malawi group is signed off.
+
+
+## Second Malawi evidence pass — earlier six haps/peacocks (2027-01-02)
+
+Expanded the existing Batch 07 profiles using additional field and breeder material. This is not a completion sign-off.
+
+- **Electric Blue Hap (*Sciaenochromis fryeri*):** added Malawi.si's field account for stalking of juvenile utaka and other small fish, including the reported rocking/mimicry tactic. Added GCCA breeder observations of a 20–24 day holding period and one 65-fry spawn, explicitly labelled as one breeder's observation rather than a typical brood range.
+- **Grant's Peacock (*Aulonocara stuartgranti*):** added GCCA's locality-specific 'Undu' account: 20–30 eggs and an early stripping practice. These observations are not generalised to all populations or recommended as routine practice. Fry feeding is clarified around yolk-sac absorption.
+- **Deepwater Hap (*Placidochromis electra*):** clarified its feeding association with food stirred up by substrate-digging fish, and the hybridisation risk among colour forms. This is a natural feeding opportunity, not a compulsory tankmate recommendation.
+- **Kadango Cichlid (*Copadichromis borleyi*):** expanded spawning-site and conditioning detail using Seriously Fish alongside FishBase's distinct boulder-face/sand-bower description. Source differences are preserved.
+- **Malawi Eyebiter (*Dimidiochromis compressiceps*):** clarified the reported 40–100 usual brood / up to 250 maximum, dark brooding pattern and stress-related premature release; confirmed that juvenile fish, particularly Copadichromis, are the natural prey rather than eyes being the normal staple.
+- **Malawi Hawk Cichlid (*Aristochromis christyi*):** expanded specialist piscivory and crevice-extraction/ambush morphology; generic omnivore feeding advice is not appropriate.
+
+Remaining gaps across these profiles include measured adult feeding portions and schedules, comparable morphometrics, captive lifespan/growth, health sensitivities, and independent confirmation of several species-specific aquarium footprints and breeding figures. Keep all six records research-incomplete.
