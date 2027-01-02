@@ -305,3 +305,18 @@ The following three existing Malawi species profiles have been expanded across t
 - **Malawi Eyebiter — *Dimidiochromis compressiceps*** (`dimidiochromis-compressiceps`): SL/TL distinction; adult footprint cross-check; habitat, ambush strategy and prey; maintenance versus breeding water ranges; Vallisneria layout and gentle flow; prey-size compatibility; male/female appearance; maternal mouthbrooding, 40–100 usual brood / up to 250 reported, approximately three-week holding and fry foods. KH/TDS, captive lifespan, growth and measured ration remain unavailable in reviewed sources.
 
 The three records retain no outstanding research tasks in their `unresolved` arrays because remaining non-numeric fields are explicitly described as unavailable rather than silently omitted. They remain **researched-draft**, not a claim of laboratory-grade or universally settled knowledge. Other Malawi profiles remain research-incomplete until individually reviewed to this standard.
+
+
+## Checklist audit update — Kadango Cichlid (*Copadichromis borleyi*) — 2 January 2027
+
+Reworked the existing profile in `src/data/freshwater-fish-research-batch-07.ts` against the species checklist and added independent source coverage from AquaInfo, Nordiska Ciklidsällskapet, LiveAquaria, FishProfiles and TriCounty Tropicals alongside Seriously Fish, FishBase and GCCA.
+
+- **Identity/locality:** retained Kadango and red-/yellow-fin labels as locality/colour forms, not separate species; retained older *Haplochromis borleyi* as a historical name.
+- **Adult size:** retained the 200 mm SL specialist figure and 14 cm TL FishBase wild record as distinct measurements. Several aquarium references converge around 6–7 inches / approximately 18 cm, while AquaInfo reports aquarium males to about 20 cm and females to about 16 cm. Profile now uses approximately 18–20 cm as conservative aquarium planning size without converting SL to TL.
+- **Aquarium:** Seriously Fish and AquaInfo both support a 150 cm tank length; retained the 150 × 45 cm adult-group footprint and larger provision for multiple males/mixed groups.
+- **Water:** the cross-source maintenance overlap is approximately 25–26°C, pH 8.0–8.5 and GH around 15–16 dGH. KH 10–15 dKH is retained as a single-source retail value pending independent confirmation; TDS remains unavailable.
+- **Diet:** FishBase and Seriously Fish support plankton/zooplankton as the natural diet. Captive feeding now includes prepared foods, aquatic invertebrates and a modest vegetable/spirulina component; no unsupported fixed ration or frequency was added.
+- **Breeding:** multiple independent references converge on approximately three weeks of maternal holding. FishBase (~60 eggs), AquaInfo (20–60) and Nordiska (40–80) support a typical reported brood around 40–60, with larger broods possible. The GCCA 20–30 observation is retained only as an individual breeder observation, not the general species range.
+- **Other checklist fields:** expanded nitrite/water-quality caution, male/female appearance, group ratio, spawning-site alternatives, conditioning, female fasting/stress risk and fry foods. Captive longevity, growth curve, TDS and measured adult feeding ration remain unavailable after this pass.
+
+The profile remains **research-incomplete** because several checklist details still lack species-specific evidence; this update does not falsely count it as fully complete. The next pass must continue through the remaining checklist fields and other active species.
