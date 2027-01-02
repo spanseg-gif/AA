@@ -860,7 +860,7 @@ const registeredFishAliasOverrides: Record<string, string[]> = {
   'chitala-ornata': ["Clown Knifefish","Clown Featherback"],
   'lepomis-gibbosus': ["Pumpkinseed Sunfish","Pumpkinseed"],
   'trinectes-maculatus': ["Freshwater Flounder","Hogchoker"],
-  'pseudetroplus-maculatus': ["Orange Chromide","Etroplus maculatus"],
+  'pseudetroplus-maculatus': ["Orange Chromide","Spotted Chromide","Red Chromide","Etroplus maculatus","Chaetodon maculatus"],
   'labroides-dimidiatus': ["Bluestreak Cleaner Wrasse","Cleaner Wrasse"],
   'calloplesiops-altivelis': ["Marine Betta","Comet"],
   'acanthurus-leucosternon': ["Powder Blue Tang"],
