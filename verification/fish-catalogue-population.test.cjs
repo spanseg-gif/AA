@@ -398,7 +398,7 @@ test('confirmed duplicate allocations remain searchable aliases on canonical rec
     "'pleco-l028': ['Guamá Angelicus Pleco', 'L028']",
     "'pleco-l073': ['Portel Angelicus Pleco', 'L073']",
     "'pleco-l018': ['Gold Nugget Pleco', 'L018', 'L081', 'L085', 'L177', 'LDA60', 'LDA060']",
-    "'pleco-l031': ['Peppermint Pleco', 'L031', 'L176', 'L300', 'LDA04', 'LDA48']",
+    "'pleco-l031': ['Peppermint Pleco', 'L031', 'L31', 'L176', 'L300', 'LDA04', 'LDA004', 'LDA48']",
     "'pleco-l075': ['Para Pleco', 'L075', 'L124', 'L301', 'LDA02']",
     "'pleco-l092': ['Woodeating Lasiancistrus', 'L092', 'L194']",
     "'pleco-l093': ['Blue-fin Thresher Pleco', 'L093', 'L195']",
@@ -1127,6 +1127,39 @@ test('L017 Wolverine Pleco uses exactly the nine approved feeding categories', (
   ];
   for (const label of approved) assert.ok(feeding.includes(label), 'L017 missing approved feeding category ' + label);
   assert.equal((feeding.match(/^\s*"/gm) || []).length, 9, 'L017 must contain exactly nine feeding notes');
+});
+
+test('L031 Peppermint Pleco has one complete nine-category profile', () => {
+  const profiles = fs.readFileSync(path.join(root, 'src/data/fish-research-profiles.ts'), 'utf8');
+  const start = profiles.indexOf("'pleco-l031': createPlecoResearchDraft({");
+  const end = profiles.indexOf("'pleco-l032':", start);
+  assert.ok(start >= 0 && end > start, 'L031 profile block must exist');
+  const profile = profiles.slice(start, end);
+  for (const field of [
+    'identification:', 'adultSizeAndFootprint:', 'originAndHabitat:',
+    'waterAndStability:', 'flowOxygenSubstrate:', 'socialBehaviour:',
+    'dietAndHealth:', 'lifespanGrowthSourcing:', 'breeding:',
+    'communitySuitability:', 'southAfricaLegal:', 'unresolved:',
+    'sources:', 'feedingNotes:'
+  ]) assert.ok(profile.includes(field), 'L031 missing profile field ' + field);
+  const feedingStart = profile.indexOf('feedingNotes: [');
+  const feedingEnd = profile.indexOf('\n    ]', feedingStart);
+  assert.ok(feedingStart >= 0 && feedingEnd > feedingStart, 'L031 feeding notes must exist');
+  const feeding = profile.slice(feedingStart, feedingEnd);
+  const approved = [
+    'Adult feeding frequency:',
+    'Juvenile feeding frequency:',
+    'Fry feeding frequency and first foods:',
+    'Breeding and recovery feeding:',
+    'Portion sizes and signs of inadequate or excessive feeding:',
+    'Food variety, suitable food types, rotation and nutritional balance:',
+    'Food size, preparation and suitable prepared foods:',
+    'Natural diet, feeding classification and feeding adaptations:',
+    'Feeding behaviour, food access and feeding management:'
+  ];
+  for (const label of approved) assert.ok(feeding.includes(label), 'L031 missing approved feeding category ' + label);
+  assert.equal((feeding.match(/^\s*'/gm) || []).length, 9, 'L031 must contain exactly nine feeding notes');
+  assert.ok(catalogue.includes("'pleco-l031': ['Peppermint Pleco', 'L031', 'L31', 'L176', 'L300', 'LDA04', 'LDA004', 'LDA48']"));
 });
 
 test('every canonical fish is constructed from the register and receives a photo slot', () => {
