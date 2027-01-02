@@ -160,7 +160,7 @@ export const FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_101: CatalogueResearchCandida
     imageLicense: "CC BY-SA 3.0",
     imageStatus: "cleared",
     imageMatchType: "exact",
-  }
+  },
   {
     id: 'neocaridina-snowball-shrimp',
     commonName: 'Snowball Shrimp',
