@@ -844,3 +844,18 @@ Sources:
 - L530 is a small, slender, densely white-spotted *Ancistrus* from the Rio Negro basin, with a black body and fins; specialist references give about 10–12 cm and 25–29°C. LDA93 is the larger Purus Bristlenose, described with a distinctive high black mark at the dorsal-fin base, changing honeycomb/spot pattern and an elongated lower caudal lobe; specialist references give 15–18 cm standard length and a 100 cm aquarium-length reference. LDA93 has sometimes been misidentified as L089, but that does not make it L530. Keep L530 and LDA93 separate.
 - L530 references: https://www.ancistrus.at/en/ancistrus/ancistrus-sp-l530/ ; https://www.ancistrus.at/en/2025/07/19/four-new-l-numbers-for-long-known-ancistrus-species/
 - LDA93 references: https://www.ancistrus.at/en/ancistrus/ancistrus-sp-lda093/ ; https://www.suedamerikafans.de/en/wels-datenbank/lda-nummern/
+
+
+## 2027-01-02 — Araza Ancistrus L509 identity update
+
+- The best-supported current identification for **L509 is *Ancistrus maldonadoi* Bifi & Ortega, 2020**. ScotCat explicitly states that L509 is now considered *A. maldonadoi*, and Ancistrus.at lists L509 as a trade identifier/synonym for the described species. The reported Madre de Dios/Inambari distribution is consistent with the Rio Araza/Marcapata locality recorded for L509.
+- Welsfans still lists the L509 allocation provisionally as *Ancistrus cf. megalostomus*. Retain this as a historical source disagreement, but it is outweighed by the later species description and the specialist L509 assignment from Ancistrus.at.
+- Size figures use different measurement bases: Ancistrus.at gives 12–13 cm (ML); Welsfans gives about 17 cm TL and a 120 cm aquarium-length reference. Do not average ML and TL. Keep both figures and use the larger footprint conservatively.
+- Temperature reports overlap at 20–23°C; Ancistrus.at gives pH 7.0–8.5. GH, KH and TDS remain unverified.
+- The L510 allocation also warrants an updated review: Ancistrus.at explicitly identifies L510 as *Ancistrus greeni*, while Welsfans records L510 from the Rio Araza/Marcapata as *Ancistrus* sp. These records are compatible with a later species-level assignment, not necessarily contradictory. However, L512 is treated as a synonym/variant by Ancistrus.at but is recorded from a separate, vague Saucipata locality by Welsfans; do not merge L512 until this allocation is reconciled.
+
+Sources:
+- ScotCat — *Ancistrus maldonadoi*, L509: https://www.scotcat.com/loricariidae/ancistrus_maldonadoi.htm
+- Ancistrus.at — *Ancistrus maldonadoi*, L509: https://www.ancistrus.at/en/ancistrus/ancistrus-maldonadoi-bifi-ortega-2020/
+- Welsfans — L509–L512 locality and allocation list: https://www.suedamerikafans.de/en/wels-datenbank/l-nummern/
+- Ancistrus.at — *Ancistrus greeni*, L510/L512: https://www.ancistrus.at/en/ancistrus/ancistrus-greeni-l510-isbruecker-2001/
