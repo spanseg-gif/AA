@@ -3334,7 +3334,7 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
         "Food size, preparation and suitable prepared foods: Use appropriately sized sinking foods and prepare vegetables in manageable pieces; no L019-specific preparation protocol is published.",
         "Natural diet, feeding classification and feeding adaptations: Specialist accounts describe a mainly vegetarian grazer; captive foods should include plant matter, with animal foods as supplements.",
         "Feeding behaviour, food access and feeding management: Place plant foods on the bottom during its active period, use multiple feeding points where bottom-dwellers compete, confirm each fish reaches food and remove uneaten fresh/frozen food promptly."
-      ]
+      ]]
   }),
   'pleco-l032': createPlecoResearchDraft({
     id: "pleco-l032",
@@ -3410,9 +3410,9 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
         "Portion sizes and signs of inadequate or excessive feeding: No measured species-specific ration is published; begin modestly and adjust to intake. Underfeeding signs include a thin abdomen, sunken eyes, reduced grazing or poor growth; overfeeding signs include persistent leftovers, bloating, excess waste or deteriorating water quality.",
         "Food variety, suitable food types, rotation and nutritional balance: Plant-forward complete sinking foods, vegetable matter and suitable supplementary foods; Welsfans classifies the diet as mostly vegetarian.",
         "Food size, preparation and suitable prepared foods: Use sinking foods sized for the fish and soften or break larger prepared foods if needed; no L043-specific preparation method was verified.",
-        "Natural diet, feeding classification and feeding adaptations: Welsfans classifies L043 as mostly herbivorous; Ancistrus.at and L-Welse support a bristlenose-type omnivorous/plant-forward captive diet.",
+        "Natural diet, feeding classification and feeding adaptations: Welsfans classifies L043 as mostly herbivorous; Ancistrus.at and L-Welse support a bristlenose-type plant-forward captive diet.",
         "Feeding behaviour, food access and feeding management: Provide food near caves and across more than one surface; ensure faster tankmates do not monopolise it and remove uneaten vegetables and prepared foods promptly."
-      ]
+      ]]
   }),
   'pleco-l045': createPlecoResearchDraft({
     id: "pleco-l045",
