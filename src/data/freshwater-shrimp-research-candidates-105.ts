@@ -7,7 +7,7 @@ import type { CatalogueResearchCandidate } from './catalogue-research';
 export const FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_105: CatalogueResearchCandidate[] = [
   {
     id: 'neocaridina-palmata',
-    commonName: 'Snowball Shrimp',
+    commonName: 'Snowball Shrimp (Neocaridina shrimp)',
     scientificName: 'Neocaridina palmata',
     category: 'Crustaceans',
     subcategory: 'Neocaridina shrimp',
