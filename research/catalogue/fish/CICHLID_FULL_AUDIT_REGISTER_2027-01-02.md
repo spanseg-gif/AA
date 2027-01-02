@@ -162,6 +162,47 @@
 - Audit remains **in progress**; no Lake Malawi subgroup is signed off complete.
 
 
+
+### Lake Malawi hap — Electric Blue Hap (*Sciaenochromis fryeri*)
+- Added a detailed profile to the existing candidate identity; no duplicate catalogue row created. The existing research-candidate record remains the canonical ID.
+- Identity: *S. fryeri* is distinct from true *S. ahli*. “Electric Blue Ahli” is a persistent misapplied trade/literature label for *S. fryeri*. Locality colour morphs should not be mixed because hybridisation is possible.
+- Adult size conflict: FishBase 11.5 cm SL; Seriously Fish 200 mm SL; Aquarium Industries 12–15 cm without SL/TL basis; SDAT reports 12–15 cm wild and around 20 cm in aquaria. No averaging; retain the source discrepancy. Seriously Fish recommends a 150 × 45 cm base.
+- Water comparison: Seriously Fish 24–28°C, pH 7.6–8.8, GH 10–25 dGH; Aquarium Industries 24–28°C, pH 7.8–8.2, GH 200–350 ppm. Hardness units are not converted without a stated method. KH/TDS unresolved.
+- Expanded piscivorous ecology, rocky/sandy habitat, adult footprint, morph separation, harem group, predator-safe tankmates and detailed maternal mouthbrooding sequence. Seriously Fish reports 50–70 eggs and around three weeks; fry accept Artemia nauplii, sieved Daphnia, microworm and powdered foods.
+- Outstanding: resolve size discrepancy, second footprint evidence, captive lifespan/growth and measured feeding schedule.
+
+### Lake Malawi peacock — Grant’s Peacock (*Aulonocara stuartgranti*)
+- Added a detailed profile to the existing species identity; no duplicate catalogue row created. Locality names such as Ngara/Flametail and other population labels remain linked to the species unless taxonomy supports a split.
+- Adult size: Seriously Fish 130 mm SL; FishBase 11.8 cm TL. Keep bases distinct. Seriously Fish recommends a 120 × 45 cm base.
+- Water: Seriously Fish 23–29°C, pH 7.5–9.0, GH 10–25 dGH; FishBase field temperature 22–26°C. The field range is not presented as a captive optimum. KH/TDS unresolved.
+- Added sand-sifting benthophage feeding, fine-sand requirement, mature/stable aquarium and filtration needs, locality-linked male colour, one-male/4–6-female social arrangement, hybridisation cautions and maternal mouthbrooding for up to four weeks. Fry feeding is linked to yolk-sac absorption.
+- Outstanding: comparable size evidence, locality taxonomic resolution, KH/TDS and captive lifespan.
+
+### Lake Malawi hap — Deepwater Hap (*Placidochromis electra*)
+- Added a detailed profile to the existing species identity; no duplicate catalogue row created. Explicitly distinguished it from *Placidochromis* sp. “electra blue” and “electra superior”, which are separate undescribed trade labels.
+- Adult size conflict: FishBase 12.0 cm SL versus Seriously Fish 200 mm SL. Both are SL, so the disagreement cannot be explained by SL/TL conversion. Seriously Fish recommends 120 × 45 cm; Tropical Freshwater Fish recommends an adult tank around 122 cm / 48 inches.
+- Water: Seriously Fish 24–28°C, pH 7.6–8.8, GH 10–25 dGH; FishBase 24–26°C, pH 8.0, hardness 9–19 dH. Shared values are recorded as overlap only, not proven optimum.
+- Added essential fine-sand substrate, sandy benthic feeding ecology, peaceful temperament, breeding male sand pit, female egg collection, egg-spot fertilisation, up to about 50 eggs and roughly three weeks maternal incubation, with Artemia/microworm first foods.
+- Outstanding: adult size and footprint conflict, KH/TDS, lifespan and complete feeding schedule.
+
+### Lake Malawi Utaka — Kadango Cichlid (*Copadichromis borleyi*)
+- Expanded existing profile; no duplicate row created.
+- Adult size: Seriously Fish 200 mm SL; GCCA breeder account documents an individual nine-inch male without a stated measurement basis. Seriously Fish recommends 150 × 45 cm; GCCA’s six-adult/40-US-gallon observation is retained only as historical breeder experience, not a modern adult minimum.
+- Water: Seriously Fish 25–29°C, pH 7.5–8.5, GH 10–25 dGH; GCCA reports 76–82°F and neutral-to-alkaline water without numeric chemistry. No unsupported KH/TDS values added.
+- Expanded shoaling/open-water habitat, zooplankton diet, male territories, 1:3–4 harem guidance, flat-rock/sand spawning, female batch egg collection and maternal mouthbrooding. Incubation differs: Seriously Fish 3–4 weeks versus GCCA breeder observation 20–22 days. GCCA brood counts of 20–30 are clearly labelled as breeder observations, not a verified species-wide range.
+
+### Lake Malawi predator hap — Malawi Eyebiter (*Dimidiochromis compressiceps*)
+- Expanded existing profile; no duplicate row created.
+- Adult size conflict: Seriously Fish 250 mm SL versus FishBase 23 cm TL; measurement bases preserved. Seriously Fish recommends a 150 × 38 cm base.
+- Water: Seriously Fish 23–28°C, pH 7.5–8.8, GH 10–25 dGH; FishBase field data 22–28°C, pH about 8, hardness 9–19 dH. KH/TDS unresolved.
+- Added ambush behaviour among Vallisneria, prey-size risk, lower-current layout, 1:3–6 breeding group, flat-rock or sand-pit spawning, maternal incubation around three weeks and brood-size report of 40–100 typical/up to 250 from Seriously Fish. Artemia nauplii are accepted at release.
+
+### Lake Malawi predator hap — Malawi Hawk Cichlid (*Aristochromis christyi*)
+- Expanded existing profile; no duplicate row created.
+- Adult size: Seriously Fish 300 mm SL; FishBase 30 cm TL; GCCA reports males to about 11–12 inches and females a couple of inches shorter without a standard measurement basis. Sex difference is descriptive, not a separate verified size series.
+- Tank: Seriously Fish states 180 × 60 cm base for long-term care. Water: Seriously Fish 24–26°C, pH 7.5–9.0, GH 10–30 dGH; FishBase field pH 7.4–8.4 and hardness 7–30 dH.
+- Added intermediate rock/sand habitat, crevice ambush feeding, solitary or harem options, large-predator compatibility and maternal mouthbrooding for 3–4 weeks. The female guards fry for about a week after release and takes them into her mouth when threatened. No reliable clutch-size figure found.
+
 ## Source hierarchy and conflict handling
 
 Use species-specific peer-reviewed work, recognised taxonomic catalogues and specialist species accounts first; use OATA, aquaculture-extension material and reputable aquarium-care sources as supporting husbandry evidence; use TF&A as a comparison source, not the sole authority. A family guide is context only and must never replace an individual species range.
