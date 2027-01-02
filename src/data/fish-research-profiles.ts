@@ -3270,14 +3270,14 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
   'pleco-l017': createPlecoResearchDraft({
       "id": "pleco-l017",
       "reviewedOn": "2027-01-02",
-      "identification": "Wolverine Pleco — Hopliancistrus wolverine Oliveira et al., 2021. L017 was first used for a different Pseudancistrus fish now assigned L067, then reassigned to this species. Do not merge with L067 or automatically add LDA15.",
+      "identification": "Wolverine Pleco — Hopliancistrus wolverine Oliveira, Zuanon, Rapp Py-Daniel, Birindelli & Sousa, 2021. Specialist taxonomy and L-number references identify this species as L017 / LDA15. The code L017 was originally used for a different Pseudancistrus fish, now assigned L067, before being reassigned to Hopliancistrus wolverine. Keep L017 and LDA15 searchable on this record; do not merge with L067.",
       "adultSizeAndFootprint": "ScotCat and L-Welse report about 15 cm total length; FishBase records 18.2 cm standard length; the Welsfans Hopliancistrus table lists up to about 22 cm total length for H. wolverine L017/LDA15. Keep SL and TL distinct and plan conservatively for a fish approaching 22 cm TL. L-Welse lists 120 cm aquarium length and Welsfans lists 150 cm; use 150 cm as the conservative adult planning length with a broad bottom area, strong filtration and several caves. No reliable minimum volume in litres is established.",
       "originAndHabitat": "Middle Rio Xingu, Volta Grande and nearby Rio Iriri, Pará, Brazil; flowing oxygen-rich river habitat.",
       "waterAndStability": "Temperature references overlap at 27–30°C (ScotCat 26–30°C; L-Welse 27–30°C). pH sources overlap at approximately 6.0–7.0 (ScotCat 6.0–7.0; L-Welse 5.5–7.5). L-Welse reports GH 0–20 dGH and KH 0–5 dKH; these are broad single-source ranges, not confirmed optima. No reliable TDS target is established. Maintain stable warm water, strong oxygenation and regular maintenance.",
       "flowOxygenSubstrate": "Occurs in rapids of the middle and lower Rio Xingu and tributaries. Provide noticeable current, high oxygenation and reliable filtration, with smooth rocks, wood and secure shaded caves; retain calmer resting pockets. Keep heavy décor stable and leave open swimming space.",
       "socialBehaviour": "Described as peaceful. Males have broader heads and more prominent bristles along snout edge. Provide multiple caves and monitor interactions.",
       "dietAndHealth": "Omnivorous; vegetables, complete sinking tablets and suitable live/frozen Cyclops, Daphnia and brine shrimp. Do not rely on algae alone.",
-      "lifespanGrowthSourcing": "Captive lifespan and growth rate are unknown; the formal description dates to 2021. FishBase reports a maximum 18.2 cm standard length. IUCN status is Not Evaluated. Verify L017 identity because the code was historically used for a Pseudancistrus later assigned L067. Some sources also pair LDA15 with H. wolverine, but the AA catalogue does not add LDA15 as an alias pending its separate code audit. South African legal status remains unverified.",
+      "lifespanGrowthSourcing": "Captive lifespan and growth rate are unknown; the formal description dates to 2021. FishBase reports a maximum 18.2 cm standard length. IUCN status is Not Evaluated. Verify L017 identity because the code was historically used for a Pseudancistrus later assigned L067. Specialist sources pair LDA15 with H. wolverine; retain it as a searchable alias alongside L017. South African legal status remains unverified.",
       "breeding": "Species-specific captive breeding and fry details not established; do not infer a generic Hopliancistrus spawning protocol.",
       "communitySuitability": {
         "verdict": "Conditional",
@@ -3291,7 +3291,6 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
         "Independent GH/KH confirmation and any reliable TDS target.",
         "Validated adult/juvenile feeding frequencies, portions and fry first foods.",
         "Captive breeding and fry-care evidence.",
-        "Whether LDA15 should be searchable under L017; current AA catalogue keeps it separate pending its own audit.",
         "Current South African import, possession and invasive-species rules."
       ],
       "sources": [
