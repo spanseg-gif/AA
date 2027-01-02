@@ -779,6 +779,7 @@ const registeredFishAliasOverrides: Record<string, string[]> = {
   'pleco-l024': ['Red-fin Cactus Pleco', 'Flame Pleco', 'L024', 'LDA118'],
   'pleco-l025': ['Scarlet Cactus Pleco', 'Scarlet Pleco', 'L025'],
   'pleco-l012': ['Gainsboro Pleco', 'Orange-fin Xingu Pleco', 'L012', 'L013'],
+  'pleco-l043': ['Mana Bristlenose', 'L043', 'Ancistrus cf. leucostictus', 'Ancistrus sp. L043'],
   'pleco-l071': ['Peppermint Bristlenose', 'Dotted Bristlenose', 'White-spotted Bristlenose', 'L071', 'L181', 'L249'],
   'pleco-l104': ['Clown Pleco', 'L104', 'L162', 'LDA22'],
   'panaqolus-albivermis': ['Flash Pleco', 'L204', 'L204a'],
