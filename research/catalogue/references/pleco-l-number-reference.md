@@ -1269,3 +1269,23 @@ Sources:
 - Welsfans — *Hopliancistrus* genus table: https://www.suedamerikafans.de/en/wels-datenbank/welsgattung/?gattung=22
 - FishBase — *Hopliancistrus wolverine*: https://www.fishbase.se/summary/69951
 - Aquarist Atlas — *Hopliancistrus wolverine*: https://www.cichlidatlas.com/plecos/hopliancistrus-wolverine/
+
+
+## 2027-01-02 — Wolverine Pleco L017 combined audit
+
+- **Identity:** *Hopliancistrus wolverine* (Oliveira et al., 2021). L017 was historically applied to a *Pseudancistrus* later described as *P. asurini* and assigned L067; it was subsequently reassigned to *H. wolverine*. Do not merge L067. ScotCat and Welsfans also pair LDA15 with H. wolverine, but AA retains LDA15 outside the L017 aliases pending a separate code audit.
+- **Adult size and tank:** ScotCat and L-Welse report about 15 cm TL; FishBase records 18.2 cm SL; Welsfans genus table lists up to about 22 cm TL for L017/LDA15. Keep SL/TL separate and plan for up to 22 cm TL. L-Welse lists 120 cm; Welsfans 150 cm; use 150 cm as conservative adult planning length. No reliable litre volume established.
+- **Water:** 27–30°C practical overlap (ScotCat 26–30°C; L-Welse 27–30°C); pH 6.0–7.0. L-Welse gives GH 0–20 dGH and KH 0–5 dKH as broad single-source ranges; TDS unverified.
+- **Habitat:** middle/lower Rio Xingu, Volta Grande and Rio Iriri to the mouth of Rio Curuá; rapid, flowing, oxygen-rich habitat.
+- **Diet and behaviour:** omnivorous; vegetables, sinking foods and suitable live/frozen Cyclops, Daphnia and brine shrimp. ScotCat describes it as peaceful; males have broader heads and more prominent snout bristles.
+- **Breeding and lifespan:** captive breeding/fry data and lifespan remain unresolved; do not infer a generic Hopliancistrus spawning protocol.
+- **Feeding structure:** profile now uses exactly the nine approved feeding categories.
+- **Legal:** current South African legal status remains unverified.
+
+Sources:
+- ScotCat — https://www.scotcat.com/loricariidae/hopliancistrus_wolverine.htm
+- Oliveira et al. 2021 — https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0244894
+- Welsfans genus table — https://www.suedamerikafans.de/en/wels-datenbank/welsgattung/?gattung=22
+- L-Welse — https://www.l-welse.com/reviewpost/showproduct.php/product/26/cat/39
+- FishBase — https://www.fishbase.se/summary/69951
+- Eschmeyer's Catalog — https://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatget.asp?spid=76441
