@@ -320,3 +320,17 @@ Reworked the existing profile in `src/data/freshwater-fish-research-batch-07.ts`
 - **Other checklist fields:** expanded nitrite/water-quality caution, male/female appearance, group ratio, spawning-site alternatives, conditioning, female fasting/stress risk and fry foods. Captive longevity, growth curve, TDS and measured adult feeding ration remain unavailable after this pass.
 
 The profile remains **research-incomplete** because several checklist details still lack species-specific evidence; this update does not falsely count it as fully complete. The next pass must continue through the remaining checklist fields and other active species.
+
+
+## Checklist audit update — Deepwater Hap (*Placidochromis electra*) — 2 January 2027
+
+Expanded the existing Batch 07 profile using FishBase, AquaInfo and Mongabay alongside Seriously Fish and the existing Tropical Freshwater Fish/GCCA references.
+
+- **Identity:** retained *P. electra* as the named species and the similarly labelled “electra blue” / “electra superior” as separate undescribed trade forms; the common name alone does not establish identity.
+- **Size and aquarium:** FishBase's 12 cm SL and Seriously Fish's 200 mm SL remain two distinct published SL maxima without comparable primary morphometric evidence. AquaInfo and Mongabay describe adult males around 13–20 cm and females around 13–15 cm, with measurement basis not always stated. The aquarium references converge on roughly 120–122 cm length and a 45 cm or greater base for adults.
+- **Water:** independent sources converge on a practical overlap around 24–26°C, pH 8.0–8.5 and GH 12–16 dGH. This is a shared maintenance overlap, not a claimed optimum. KH/TDS remain unsupported.
+- **Feeding/ecology:** FishBase, Seriously Fish and AquaInfo agree on opportunistic feeding on invertebrates/algae stirred up by sand-digging fish; Mongabay adds aquatic insects and crustaceans. This does not create a required tankmate pairing.
+- **Breeding:** FishBase and Seriously Fish both report about 50 eggs, with Mongabay also reporting up to 50; the profile now uses up to about 50. Seriously Fish and Mongabay support approximately 18–21 days / three weeks of maternal holding. Fry foods include newly hatched Artemia and microworm.
+- **Layout/social:** retained soft sand, open sandy areas, rock piles/caves, mild male breeding territories, multiple females per male, and avoidance of boisterous mbuna. Colour forms should not be mixed where hybridisation is possible.
+
+The profile remains **research-incomplete** because comparable primary adult morphometrics, KH/TDS, species-specific feeding schedule/portion and captive lifespan/growth evidence remain unavailable. Do not count this as fully completed yet.
