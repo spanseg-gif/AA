@@ -179,15 +179,16 @@ The Tiger Pleco profile remains **research-incomplete** because several species-
 - Aquarium World — Panaques and Panaqolus: https://aquariumworld.nz/forums/fish/articles-guides/tropical-freshwater/the-canoe-eaters-panaques-and-panaqolus-r11/
 - PLOS ONE — Tiger Pleco Panaqolus from the Xingu Basin: https://pmc.ncbi.nlm.nih.gov/articles/PMC5102395/
 
-## Kieser Pleco L003 — research reconciliation — 27 December 2026
+## Kieser Pleco L003 — research reconciliation — updated 2 January 2027
 
 - **Canonical identity:** Kieser Pleco, `Baryancistrus` sp. L003, from the Rio Tocantins drainage near Cametá, Pará, Brazil. Do not assign a binomial or merge with `Baryancistrus niveatus` (L026).
 - **Adult size:** specialist sources report approximately 25 cm and approximately 30 cm total length. AA records the range rather than choosing one as definitive.
-- **Water:** temperature recommendations range from 24–30°C; 26–29°C is a practical overlap. pH reports vary from 5.5–7.5 to 6.5–7.2. GH, KH and TDS remain unverified.
+- **Water:** temperature recommendations range from 24–30°C; 26–28°C is the three-source overlap (ScotCat 26–30°C, Welsfans 25–29°C and L-Welse 24–28°C). pH reports vary from 5.5–7.5 to 6.5–7.2. GH, KH and TDS remain unverified.
 - **Aquarium:** Welsfans lists 150 cm aquarium length. Treat as a starting reference, not a universal minimum; footprint, filtration, oxygenation and shelter matter.
 - **Behaviour and feeding:** adult Baryancistrus can be highly territorial, especially with other Baryancistrus. L003 diet references describe a predominantly vegetarian grazer; frozen animal foods are supplementary.
 - **Sexing:** mature males are reported to have a broader/longer head and longer pectoral-fin spines. No reliable sex-specific adult body-size difference established.
-- **Breeding and lifespan:** no dependable L003-specific captive breeding details or lifespan figure established in this review.
+- **Breeding and lifespan:** Welsfans lists breeding as unknown; no dependable L003-specific captive breeding details, fry data or lifespan figure established. Do not infer cave spawning from other pleco genera.
+- **Feeding structure:** the profile now uses exactly the nine approved feeding categories, retaining daily routine guidance as practical advice while clearly marking juvenile-specific schedules, fry first foods, portions and breeding/recovery schedules as unverified.
 - **Legal:** the Brazilian 2012 positive list is historical export context only; it does not determine current South African legal status.
 
 ### L003 source list
