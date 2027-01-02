@@ -1955,10 +1955,10 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
         'Growth rate and captive lifespan: exact species-specific figures remain unverified.'
       ] },
       { section: '3. Aquarium size and environment', notes: [
-        'Adult footprint: provide a long aquarium with enough bottom area for wood, caves and feeding stations.',
-        'Group example: one breeding guide describes an 80 × 40 cm footprint for five to six fish; treat this as a specific setup, not a universal minimum.',
-        'Volume: an older 60 L single-fish suggestion is not adopted as a general adult recommendation because filtration and territory needs vary.',
-        'Filtration: strong, efficient filtration is important because wood-eating Panaqolus produce substantial waste.',
+        'Adult footprint: Welsfans recommends an 80 cm aquarium length; provide a broad usable floor area for wood, caves and feeding stations.',
+        'Group example: one breeding guide describes an 80 × 40 cm footprint for five to six fish; treat this as a source-specific group setup, not a universal minimum.',
+        'Volume: no reliable L002-specific minimum volume in litres is established. An older 60 L single-fish suggestion is low-end and does not replace adequate footprint, filtration and territory.',
+        'Filtration: strong, efficient mechanical filtration is important because wood-eating Panaqolus produce substantial waste.',
         'Flow and oxygen: provide a noticeable current and good oxygenation, with calmer resting areas around wood and caves.',
         'Shelter: provide several pieces of driftwood, rocks and secure caves with one entrance for breeding.',
         'Lighting: provide cover and shaded retreats; fish may emerge during the day when secure.'
