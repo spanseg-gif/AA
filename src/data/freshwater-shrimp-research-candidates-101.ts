@@ -177,7 +177,7 @@ export const FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_101: CatalogueResearchCandida
       'https://www.azaqua.nl/en/shrimps/white-pearl-shrimp',
       'https://www.tropicalfishandaquariums.com/shrimp/'
     , 'https://tropicalfishandaquariums.com/shrimp/', 'AZOO Taiwan Ordered List', 'QPS Thailand February List', 'AquaMarindo Freshwater March List'],
-    batch: 101, reviewedOn: '2027-01-02', status: 'Research candidate — taxonomic trade identity requires verification',
+    batch: 101, reviewedOn: '2027-01-02', status: 'Research candidate — not verified for stocking advice',
     researchNotes: [
       'The Aqua Marindo list identifies Snowball Shrimp as Neocaridina zhangjiajiensis. Its separate Blue Pearl/Pol label is listed under Neocaridina heteropoda sp; do not assume the supplier has verified the same lineage for both.',
       'Practical Fishkeeping describes Snowball and Blue Pearl as Neocaridina cf. zhangjiajiensis colour forms. The Shrimp Farm and several specialist shrimp retailers instead identify the pearl lines as N. palmata, noting that older zhangjiajiensis naming persists in the hobby.',
@@ -195,7 +195,7 @@ export const FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_101: CatalogueResearchCandida
     summary: 'A small freshwater Caridina with dark transverse bands. Despite its common name, it is a distinct species and should not be filed as a Crystal Red/Black Bee colour grade.',
     caution: 'Trade specimens may be sold as Caridina cf. breviata and can be confused with other banded Caridina. Some specialist sources report hybridisation with C. cantonensis; do not mix it with Bee shrimp in a breeding colony. Exact identity of shop stock should be checked.',
     sourceUrl: 'https://tropicalfishandaquariums.com/shrimp/bumblebee-shrimp/',
-    batch: 101, reviewedOn: '2027-01-02', status: 'Research candidate — care profile cross-checked, stock identity may remain provisional',
+    batch: 101, reviewedOn: '2027-01-02', status: 'Research candidate — not verified for stocking advice',
     references: [
       'https://tropicalfishandaquariums.com/shrimp/bumblebee-shrimp/',
       'https://www.ncbi.nlm.nih.gov/datasets/taxonomy/1592659/',
