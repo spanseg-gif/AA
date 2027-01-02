@@ -4257,7 +4257,7 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
   }),
   'pleco-l106': createPlecoResearchDraft({
     id: "pleco-l106",
-    identification: "Spotted Orange-seam Pleco — L106, the described species *Guyanancistrus guahiborum* (originally described as *Hemiancistrus guahiborum*). The species is from the upper/middle Orinoco, especially the Rio Ventuari in Venezuela. Some older literature and hobby sources retain the former genus placement.",
+    identification: "Spotted Orange-seam Pleco — L106, *Iriancistrus guahiborum* (Werneke, Armbruster, Lujan & Taphorn, 2005), following the 2026 multilocus revision that transferred the species from *Hemiancistrus* to the new genus *Iriancistrus*. Older hobby sources may use *Guyanancistrus guahiborum* or *Hemiancistrus guahiborum*; retain those as historical combinations, not the current accepted placement.",
     adultSizeAndFootprint: "Reported approximately 15–16 cm total length. A medium-to-large aquarium with broad floor area, strong filtration and several retreats is appropriate; do not treat it as a tiny pleco.",
     originAndHabitat: "Upper Orinoco drainage, including the Rio Ventuari, Venezuela. The species description records the type locality at raudales Tencua. Detailed aquarium-relevant microhabitat data remain limited.",
     waterAndStability: "Reported 25–29°C and pH approximately 6.0–7.2. Aquarium Glaser recommends the warmer end, around 28–30°C, for Orinoco L-number forms. GH, KH and TDS are not established; maintain stable, warm, oxygen-rich water.",
@@ -4270,6 +4270,7 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
     southAfricaLegal: "Current South African import, possession, transport and invasive-species status has not been verified.",
     unresolved: ["L106/L122 relationship.","Exact natural current and substrate.","GH, KH and TDS.","Captive lifespan and growth curve.","Captive breeding and fry care.","South African legal/import status."],
     sources: [
+      { label: "Neotropical Ichthyology — 2026 Hemiancistrus revision (Iriancistrus guahiborum new combination)", url: "https://www.ni.bio.br/1982-0224-2026-0004/" },
       { label: "Catfish Codex — Guyanancistrus guahiborum L106", url: "https://catfishcodex.com/page-one/guyanancistrus/guyanancistrus-guahiborum/" },
       { label: "ScotCat — Hemiancistrus guahiborum factsheet and IUCN summary", url: "https://www.scotcat.com/loricariidae/hemiancistrus_guahiborum.htm" },
       { label: "Aquarium Glaser — Guyanancistrus guahiborum L106", url: "https://www.aquariumglaser.de/en/10-catfishes/guyanancistrus-guahiborum-l106-2/" }
