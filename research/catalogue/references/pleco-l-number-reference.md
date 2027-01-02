@@ -1289,3 +1289,26 @@ Sources:
 - L-Welse — https://www.l-welse.com/reviewpost/showproduct.php/product/26/cat/39
 - FishBase — https://www.fishbase.se/summary/69951
 - Eschmeyer's Catalog — https://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatget.asp?spid=76441
+
+
+## 2027-01-02 — L018 Gold Nugget Pleco combined audit
+
+- **Identity and catalogue grouping:** retain one Gold Nugget Pleco record for *Baryancistrus xanthellus* (Rapp Py-Daniel, Zuanon & Ribeiro de Oliveira, 2011). L018/L085 are the medium-spot Xingu form; L177 is the large-spot Rio Iriri form; LDA060 is an associated LDA-system code. Keep these identifiers together as locality/trade forms, not separate species.
+- **L081 conflict:** Seriously Fish's 2026 revision recognises L081 as *B. xanthellus*. AquaInfo and older Aquarium World material state that the small-spot L081 form was not included in the original 2011 study and may represent a separate undescribed form. Keep L081 searchable in the existing AA Gold Nugget record for now, but retain the taxonomic uncertainty and do not call it undisputed.
+- **Adult size and footprint:** the 2011 description and Seriously Fish record up to 224.1/224 mm SL; FishBase reports 29.7 cm TL; Welsfans lists the L085 form at over 30 cm TL. Keep SL and TL separate. Plan for about 20–30 cm TL depending on locality form. Seriously Fish gives a 120 × 45 cm base; Welsfans records 150–200 cm tank lengths across locality forms, with L085 at 200 cm. For a conservative adult setup covering larger forms, favour 150–200 cm length and a broad base. TFA's 114 L figure is juvenile grow-out only, not an adult home.
+- **Water:** use 27–30°C and pH 6.0–7.0 as the practical overlap of TFA, Seriously Fish and Welsfans. Seriously Fish gives GH 3–15 dGH; Welsfans/L-Welse values vary by locality; TFA gives KH 1–8 dKH but independent confirmation is limited. No reliable TDS target is established. Keep water warm, clean, highly oxygenated and stable.
+- **Habitat and behaviour:** Xingu whitewater rapids, Volta Grande and Rio Iriri, over rock and boulders. Juveniles shelter under flat rocks in shallow rapids; adults shelter among larger submerged rocks. Strong current, high dissolved oxygen, powerful filtration and spotless water are essential. Adult males become highly intolerant of conspecifics; a single adult is the safest default. Groups need a very large footprint, separate caves and visual barriers.
+- **Diet and feeding:** primarily an aufwuchs/periphyton grazer; the original description records algae as the main food, with bryozoans and chironomid larvae. Use natural biofilm, algae/spirulina wafers, vegetable-based sinking foods and blanched vegetables. Small frozen aquatic invertebrates add variety but should not displace grazing. It is not an obligate wood-eater. The app profile now uses exactly the nine approved feeding categories.
+- **Breeding:** captive breeding remains uncommon. Seriously Fish reports a single successful breeding record for fish traded as L081, but gives no repeatable protocol or fry schedule. TFA's cave-spawning/male-guarding description is a plausible framework, not a fully validated protocol. Do not publish exact maturity age, clutch size, incubation duration or first-food schedule.
+- **Conservation and legal status:** FishBase/Seriously Fish report Near Threatened (2018 assessment); recheck the current IUCN assessment before publication as a current status claim. This is not a South African legal determination; local import/possession status remains to be checked.
+- **Image status:** the current image-candidate registry has L018 and L085 entries. Preserve the exact locality/form attribution and rights metadata; do not automatically use an L177 or L081 image as an L018 photo without confirming the form.
+
+Sources:
+- Seriously Fish — *Baryancistrus xanthellus* (revised 2026): https://www.seriouslyfish.com/species/baryancistrus-xanthellus/
+- Rapp Py-Daniel et al. 2011 — original species description: https://doi.org/10.1590/S1679-62252011000200001
+- FishBase — *Baryancistrus xanthellus*: https://www.fishbase.se/summary/66161
+- Welsfans — B. xanthellus locality records: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=267&infolimit=100
+- ScotCat — *Baryancistrus xanthellus*: https://www.scotcat.com/loricariidae/baryancistrus_xanthellus.htm
+- L-Welse — B. xanthellus L018/L085/L177: https://www.l-welse.com/reviewpost/showproduct.php/product/27/cat/31
+- AquaInfo — L018/L081/L085/L177 distinctions: https://aquainfo.nl/en/article/baryancistrus-xanthellus-golden-nugget/
+- Aquarium World — Gold Nugget and Snowflake locality forms: https://aquariumworld.nz/forums/fish/articles-guides/tropical-freshwater/gold-nuggets-and-snowflakes-baryancistrus-r10/
