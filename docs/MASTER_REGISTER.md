@@ -2526,3 +2526,13 @@ Batch 91 contains 15 unique Freshwater-only fish: Glowlight Danio, Three-spot Go
 - Kept L426 and LDA31 as separate *Panaqolus cf. albomaculatus* locality forms: L426 from the Río Marañón (about 15 cm TL; Welsfans aquarium-length reference 100 cm) and LDA31 from the Río San Alejandro (about 14 cm TL; 80 cm reference). Same provisional species comparison does not establish synonymy.
 - Kept L102 (Rio Negro Snowball) and L501 (Mitu/Cuduari form) separate. Some sources consider both potentially related to *H. inspector*, but locality and morphology differ and specialist sources advise against mixing. No alias connection was added; scientific identity remains qualified.
 - Detailed source URLs, measurement cautions and uncertainty are recorded in research/catalogue/references/pleco-l-number-reference.md.
+
+
+
+## Pleco identity audit — L043/L045, L461/L462 and L048/L133 — 2 January 2027
+
+- Kept L043 (Mana basin) and L045 (Crique Cacao, Comté drainage) separate. L043 has a provisional *Ancistrus cf. leucostictus* comparison in L-Welse, while Ancistrus.at retains *Ancistrus* sp.; the app now records the cf. identification as unconfirmed. L045 remains *Ancistrus* sp. with its own spotted pattern.
+- Kept L461 (Río El Fuerte) and L462 (Río Las Cascadas) separate as distinct Bolivian mountain-stream Ancistrini locality forms. Welsfans reports about 10 cm TL and an 80 cm aquarium-length reference for each.
+- Kept L048 and L133 as separate Golden Cloud locality records, not duplicate entries. L133 is the described *Scobinancistrus pariolispos* trade form from Tocantins/Tapajós/Itacaiúnas; L048 is the Xingu/Iriri form generally treated as *S. cf. pariolispos*. Evidence allows a broader species-complex relationship and locality-associated variation, but does not justify collapsing the locality records.
+- Size evidence for *S. pariolispos* conflicts (FishBase 27 cm TL, ScotCat 25 cm, Welsfans around 40 cm); retain source-specific values and do not flatten them.
+- Full source notes are in research/catalogue/references/pleco-l-number-reference.md.
