@@ -700,6 +700,39 @@ test('L004/L005 Angelicus Pleco uses exactly the nine approved feeding categorie
   assert.equal((feeding.match(/^\s*'[^']+:/gm) || []).length, 9, 'L004/L005 must contain exactly nine feeding notes');
 });
 
+test('L007/L029 Galaxy Pleco uses exactly the nine approved feeding categories', () => {
+  const profiles = fs.readFileSync(path.join(root, 'src/data/fish-research-profiles.ts'), 'utf8');
+  const profileStart = profiles.indexOf("'pleco-l007': {");
+  const profileEnd = profiles.indexOf("'pleco-l008': {", profileStart);
+  assert.ok(profileStart >= 0 && profileEnd > profileStart, 'L007/L029 profile block must exist');
+  const profile = profiles.slice(profileStart, profileEnd);
+  for (const section of [
+    '1. Fish identification', '2. Physical characteristics',
+    '3. Aquarium size and environment', '4. Water parameters',
+    '5. Substrate and aquarium layout', '6. Feeding and nutrition',
+    '7. Behaviour and temperament', '8. Tankmates and compatibility',
+    '9. Breeding and reproduction', '10. Health and common problems',
+    '11. Special considerations', '12. Overall care assessment'
+  ]) assert.ok(profile.includes(section), 'L007/L029 missing research section ' + section);
+  const feedingStart = profile.indexOf("{ section: '6. Feeding and nutrition', notes: [");
+  const feedingEnd = profile.indexOf("\n      ] },", feedingStart);
+  assert.ok(feedingStart >= 0 && feedingEnd > feedingStart, 'L007/L029 feeding section must exist');
+  const feeding = profile.slice(feedingStart, feedingEnd);
+  const approved = [
+    'Adult feeding frequency:',
+    'Juvenile feeding frequency:',
+    'Fry feeding frequency and first foods:',
+    'Breeding and recovery feeding:',
+    'Portion sizes and signs of inadequate or excessive feeding:',
+    'Food variety, suitable food types, rotation and nutritional balance:',
+    'Food size, preparation and suitable prepared foods:',
+    'Natural diet, feeding classification and feeding adaptations:',
+    'Feeding behaviour, food access and feeding management:'
+  ];
+  for (const label of approved) assert.ok(feeding.includes(label), 'L007/L029 missing approved feeding category ' + label);
+  assert.equal((feeding.match(/^\s*'[^']+:/gm) || []).length, 9, 'L007/L029 must contain exactly nine feeding notes');
+});
+
 test('every canonical fish is constructed from the register and receives a photo slot', () => {
   assert.match(catalogue, /const registeredFishRecords: CanonicalCatalogueRecord\[\] = fishRegisterEntries\.map/);
   assert.match(catalogue, /export const FISH_CATALOGUE_RECORDS: CanonicalCatalogueRecord\[\] = registeredFishRecords/);
