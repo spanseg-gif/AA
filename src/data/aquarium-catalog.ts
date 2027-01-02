@@ -391,6 +391,7 @@ function expandShrimpTradeListings(records: CatalogueResearchCandidate[]): Catal
     const claimed = new Set(lines.flatMap(line => [line.name, ...line.aliases].map(value => value.toLowerCase())));
     const parent = {
       ...record,
+      commonName: record.id === 'neocaridina-davidi' ? 'Cherry Shrimp (Neocaridina shrimp)' : record.commonName,
       aliases: (record.aliases || []).filter(alias => !claimed.has(alias.toLowerCase())),
     };
     expanded.push(parent);
@@ -403,7 +404,7 @@ function expandShrimpTradeListings(records: CatalogueResearchCandidate[]): Catal
       expanded.push({
         ...record,
         id,
-        commonName: line.name,
+        commonName: record.id === 'caridina-bee-shrimp' ? `${line.name} (Bee shrimp)` : `${line.name} (Neocaridina shrimp)`,
         aliases: [...new Set([record.commonName, record.scientificName || '', ...line.aliases].filter(Boolean))],
         summary: `${line.name} is a recognised ornamental trade colour or pattern line within the ${record.commonName} group. It retains the group's taxonomic identification and care requirements; it is not a separate species.`,
         profile,
