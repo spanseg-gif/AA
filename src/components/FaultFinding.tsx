@@ -2,10 +2,12 @@ import { useMemo, useState } from 'react';
 import { AlertCircle, Search } from 'lucide-react';
 import { fishEntries, plantEntries } from './Medical';
 import { TREATMENT_GUIDES } from '../data/learning-guides';
+import { EQUIPMENT_GUIDES } from '../data/equipment-guides';
+import { MEDICAL_PREVENTION_ACTIONS } from '../data/fault-finding-prevention';
 
-type Filter = 'All' | 'Fish health' | 'Plant health' | 'Aquarium problems';
+type Filter = 'All' | 'Fish health' | 'Plant health' | 'Equipment & filtration' | 'Aquarium problems';
 
-const filters: Filter[] = ['All', 'Fish health', 'Plant health', 'Aquarium problems'];
+const filters: Filter[] = ['All', 'Fish health', 'Plant health', 'Equipment & filtration', 'Aquarium problems'];
 
 type TankBackground = {
   id: string; name: string; waterType?: string; volume?: string; length?: string; width?: string; height?: string;
@@ -24,7 +26,7 @@ export default function FaultFinding({ tanks = [] }: Props) {
   const [problem, setProblem] = useState('');
   const selectedTank = tanks.find(tank => tank.id === selectedTankId);
   const needle = query.trim().toLowerCase();
-  const stopWords = new Set(['a', 'an', 'and', 'are', 'at', 'for', 'from', 'i', 'in', 'is', 'it', 'me', 'my', 'of', 'on', 'the', 'to', 'with', 'fish', 'tank', 'something', 'got', 'have', 'there', 'around', 'full', 'suddenly', 'versus', 'vs', 've', 'turning', 'then', 'just', 'now', 'really']);
+  const stopWords = new Set(['a', 'an', 'and', 'are', 'at', 'for', 'from', 'i', 'in', 'is', 'it', 'me', 'my', 'of', 'on', 'the', 'to', 'with', 'fish', 'tank', 'something', 'got', 'have', 'there', 'around', 'full', 'suddenly', 'versus', 'vs', 've', 'turning', 'then', 'just', 'now', 'really', 'making', 'funny', 'sounds', 'keeps', 'keep', 'seems', 'very']);
   const normaliseSearch = (value: string) => value.toLowerCase()
     .replace(/\b(ich|ick|ichthyophthirius multifiliis)\b/g, ' white spot ')
     .replace(/\bwhite\s+spots?\b/g, ' white spot ')
@@ -37,7 +39,11 @@ export default function FaultFinding({ tanks = [] }: Props) {
     .replace(/\b(grew|growing)\b/g, 'growth')
     .replace(/\bfast\b/g, 'rapid')
     .replace(/\bnot\s+working\b/g, 'failure')
-    .replace(/\b(failed|failing)\b/g, 'failure')
+    .replace(/\b(failed|failing|stopped|stop|stopping|wont|won't)\b/g, 'failure')
+    .replace(/\b(noisy|rattling|rattle|buzzing|humming)\b/g, 'noise')
+    .replace(/\bfunny\s+noise\b/g, 'noise')
+    .replace(/\bstuck\s+on\b/g, 'overheating')
+    .replace(/\bnot\s+heating\b/g, 'heater failure')
     .replace(/\bsnails\b/g, 'snail')
     .replace(/\bdriftwood\b/g, 'wood')
     .replace(/\bfluff(y)?\b/g, 'biofilm')
@@ -57,19 +63,23 @@ export default function FaultFinding({ tanks = [] }: Props) {
     return searchTerms.reduce((score, term) => score + (name.includes(term) ? 10 : all.includes(term) ? 2 : 0), 0);
   };
   const fish = useMemo(() => fishEntries
-    .filter(item => matches(['plant', item.name, item.group, item.summary, item.signs, item.cause, item.diagnosis, item.treatment]))
-    .sort((a, b) => relevance([b.name, 'plant', b.group, b.summary, b.signs, b.cause, b.diagnosis, b.treatment]) - relevance([a.name, 'plant', a.group, a.summary, a.signs, a.cause, a.diagnosis, a.treatment])), [needle]);
+    .filter(item => matches([item.name, item.group, item.summary, item.signs, item.cause, item.diagnosis, item.treatment]))
+    .sort((a, b) => relevance([b.name, b.group, b.summary, b.signs, b.cause, b.diagnosis, b.treatment]) - relevance([a.name, a.group, a.summary, a.signs, a.cause, a.diagnosis, a.treatment])), [needle]);
   const plants = useMemo(() => plantEntries
     .filter(item => matches([item.name, item.group, item.summary, item.signs, item.cause, item.diagnosis, item.treatment]))
     .sort((a, b) => relevance([b.name, b.group, b.summary, b.signs, b.cause, b.diagnosis, b.treatment]) - relevance([a.name, a.group, a.summary, a.signs, a.cause, a.diagnosis, a.treatment])), [needle]);
+  const equipment = useMemo(() => [...TREATMENT_GUIDES, ...EQUIPMENT_GUIDES]
+    .filter(item => item.category === 'Equipment & filtration' && matches([item.title, item.whatItMeans, item.searchTerms?.join(' ') || '', item.firstSteps.join(' '), item.cautions.join(' '), item.correctiveActions?.join(' ') || '', item.preventativeActions?.join(' ') || '', item.visualComparison?.map(visual => [visual.label, visual.appearance, visual.usualLocation, visual.distinguishingClue].join(' ')).join(' ') || '']))
+    .sort((a, b) => relevance([b.title, b.whatItMeans, b.searchTerms?.join(' ') || '', b.firstSteps.join(' '), b.cautions.join(' ')]) - relevance([a.title, a.whatItMeans, a.searchTerms?.join(' ') || '', a.firstSteps.join(' '), a.cautions.join(' ')])), [needle]);
   const water = useMemo(() => TREATMENT_GUIDES
-    .filter(item => item.id !== 'white-spots' && matches([item.title, item.whatItMeans, item.firstSteps.join(' '), item.cautions.join(' ')]))
-    .sort((a, b) => relevance([b.title, b.whatItMeans, b.firstSteps.join(' '), b.cautions.join(' ')]) - relevance([a.title, a.whatItMeans, a.firstSteps.join(' '), a.cautions.join(' ')])), [needle]);
+    .filter(item => item.id !== 'white-spots' && item.category !== 'Equipment & filtration' && matches([item.title, item.whatItMeans, item.searchTerms?.join(' ') || '', item.firstSteps.join(' '), item.cautions.join(' '), item.correctiveActions?.join(' ') || '', item.preventativeActions?.join(' ') || '', item.visualComparison?.map(visual => [visual.label, visual.appearance, visual.usualLocation, visual.distinguishingClue].join(' ')).join(' ') || '']))
+    .sort((a, b) => relevance([b.title, b.whatItMeans, b.searchTerms?.join(' ') || '', b.firstSteps.join(' '), b.cautions.join(' ')]) - relevance([a.title, a.whatItMeans, a.searchTerms?.join(' ') || '', a.firstSteps.join(' '), a.cautions.join(' ')])), [needle]);
 
   const showFish = filter === 'All' || filter === 'Fish health';
   const showPlants = filter === 'All' || filter === 'Plant health';
+  const showEquipment = filter === 'All' || filter === 'Equipment & filtration';
   const showWater = filter === 'All' || filter === 'Aquarium problems';
-  const resultCount = (showFish ? fish.length : 0) + (showPlants ? plants.length : 0) + (showWater ? water.length : 0);
+  const resultCount = (showFish ? fish.length : 0) + (showPlants ? plants.length : 0) + (showEquipment ? equipment.length : 0) + (showWater ? water.length : 0);
 
   return (
     <section className="selection-block fault-finding-library">
@@ -130,7 +140,8 @@ export default function FaultFinding({ tanks = [] }: Props) {
             <h4>Signs</h4><p>{item.signs}</p>
             <h4>Possible cause</h4><p>{item.cause}</p>
             <h4>Checks</h4><p>{item.diagnosis}</p>
-            <h4>What to do</h4><p>{item.treatment}</p>
+            <h4>Corrective actions</h4><p>{item.treatment}</p>
+            <h4>Preventative actions</h4><ul>{(MEDICAL_PREVENTION_ACTIONS[item.id] || ['Maintain stable, species-appropriate water quality and good aquarium hygiene; monitor regularly and investigate changes early.']).map((action, index) => <li key={index}>{action}</li>)}</ul>
             <h4>Recovery outlook</h4><p>{item.outcome}</p>
             {item.sources.length > 0 && <p className="fault-library-sources">References: {item.sources.map((source, index) => <span key={source.url}>{index > 0 ? ' · ' : ''}<a href={source.url} target="_blank" rel="noreferrer">{source.label}</a></span>)}</p>}
           </details>
@@ -147,12 +158,31 @@ export default function FaultFinding({ tanks = [] }: Props) {
             <h4>Signs</h4><p>{item.signs}</p>
             <h4>Possible cause</h4><p>{item.cause}</p>
             <h4>Checks</h4><p>{item.diagnosis}</p>
-            <h4>What to do</h4><p>{item.treatment}</p>
+            <h4>Corrective actions</h4><p>{item.treatment}</p>
+            <h4>Preventative actions</h4><ul>{(MEDICAL_PREVENTION_ACTIONS[item.id] || ['Maintain stable, species-appropriate water quality and good aquarium hygiene; monitor regularly and investigate changes early.']).map((action, index) => <li key={index}>{action}</li>)}</ul>
             <h4>Expected recovery</h4><p>{item.outcome}</p>
             {item.sources.length > 0 && <p className="fault-library-sources">References: {item.sources.map((source, index) => <span key={source.url}>{index > 0 ? ' · ' : ''}<a href={source.url} target="_blank" rel="noreferrer">{source.label}</a></span>)}</p>}
           </details>
         ))}
         {!plants.length && <p className="fault-library-empty">No plant-health match yet. Try one visible sign, such as yellow leaves, holes, melting or soft stems.</p>}
+      </section>}
+
+      {showEquipment && <section className="fault-library-group">
+        <h3>Equipment &amp; filtration</h3>
+        {equipment.map((item, index) => (
+          <details className="fault-library-item" key={item.id} open={index === 0 && Boolean(needle)}>
+            <summary><span><strong>{item.title}</strong><small>Equipment, circulation and biological filtration</small></span></summary>
+            <p>{item.whatItMeans}</p>
+            <h4>Checks and investigation</h4>
+            <ul>{item.firstSteps.map((step, index) => <li key={index}>{step}</li>)}</ul>
+            {item.correctiveActions && <><h4>Corrective actions</h4><ul>{item.correctiveActions.map((step, index) => <li key={index}>{step}</li>)}</ul></>}
+            {item.preventativeActions && <><h4>Preventative actions</h4><ul>{item.preventativeActions.map((step, index) => <li key={index}>{step}</li>)}</ul></>}
+            <h4>Important cautions</h4>
+            <ul>{item.cautions.map((caution, index) => <li key={index}>{caution}</li>)}</ul>
+            {item.sources.length > 0 && <p className="fault-library-sources">References: {item.sources.map((source, index) => <span key={source.url}>{index > 0 ? ' · ' : ''}<a href={source.url} target="_blank" rel="noreferrer">{source.label}</a></span>)}</p>}
+          </details>
+        ))}
+        {!equipment.length && <p className="fault-library-empty">No equipment match yet. Try filter, pump, heater, light, weak flow, noise, cycling or power cut.</p>}
       </section>}
 
       {showWater && <section className="fault-library-group">
@@ -161,8 +191,23 @@ export default function FaultFinding({ tanks = [] }: Props) {
           <details className="fault-library-item" key={item.id} open={index === 0 && Boolean(needle)}>
             <summary><span><strong>{item.title}</strong><small>Identification, causes and troubleshooting</small></span></summary>
             <p>{item.whatItMeans}</p>
-            <h4>What to check and do</h4>
+            {item.visualComparison && <section className="fault-visual-comparison" aria-label="Visual appearance comparison">
+              <h4>Visual appearance guide</h4>
+              <p>Compare colour, texture and where the growth is attached. These are identification clues, not a confirmed species diagnosis.</p>
+              <div className="fault-visual-grid">
+                {item.visualComparison.map((visual, index) => <article className="fault-visual-card" key={visual.label}>
+                  <div className={`fault-visual-swatch fault-visual-swatch-${index + 1}`} aria-hidden="true" />
+                  <strong>{visual.label}</strong>
+                  <p>{visual.appearance}</p>
+                  <small><b>Common location:</b> {visual.usualLocation}</small>
+                  <small><b>Key clue:</b> {visual.distinguishingClue}</small>
+                </article>)}
+              </div>
+            </section>}
+            <h4>Checks and investigation</h4>
             <ul>{item.firstSteps.map((step, index) => <li key={index}>{step}</li>)}</ul>
+            {item.correctiveActions && <><h4>Corrective actions</h4><ul>{item.correctiveActions.map((step, index) => <li key={index}>{step}</li>)}</ul></>}
+            {item.preventativeActions && <><h4>Preventative actions</h4><ul>{item.preventativeActions.map((step, index) => <li key={index}>{step}</li>)}</ul></>}
             <h4>Important cautions</h4>
             <ul>{item.cautions.map((caution, index) => <li key={index}>{caution}</li>)}</ul>
             <p className="fault-library-product-note">{item.productType}</p>
