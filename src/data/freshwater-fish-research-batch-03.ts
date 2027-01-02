@@ -1,7 +1,6 @@
 import type { FishResearchProfile } from './fish-research-profiles';
 
 type Draft = Omit<FishResearchProfile, 'researchChecklist'>;
-const legalPending = 'Current South African import, possession, transport and invasive-species schedules have not been verified for this exact taxon. Confirm requirements with the competent authorities before acquisition or movement; never release aquarium fish.';
 const feeding = (foods: string, method: string, access: string, fry: string) => [
   'Adult feeding frequency: Offer a measured daily ration as a practical starting point; adjust to body condition, activity and actual intake. No universal measured species-specific ration was verified.',
   'Juvenile feeding frequency: Provide suitably sized food regularly each day while growing; observe growth and competition rather than applying an unverified fixed meal count.',
@@ -25,7 +24,7 @@ const notes = (identity: string, adult: string, setup: string, water: string, la
   { section: '8. Tankmates and compatibility', notes: [compatibility] },
   { section: '9. Breeding and reproduction', notes: [breeding] },
   { section: '10. Health and common problems', notes: [health, 'Quarantine new arrivals and monitor appetite, respiration, body condition and damage. Do not diagnose or medicate from appearance alone.'] },
-  { section: '11. Special considerations', notes: [special, legalPending] },
+  { section: '11. Special considerations', notes: [special] },
   { section: '12. Overall care assessment', notes: [compatibility, 'This is a research draft, not blanket stocking approval for every aquarium or trade strain.'] }
 ];
 const profile = (id: string, data: Omit<Draft, 'id' | 'status'>): Draft => ({ id, status: 'researched-draft', ...data });
@@ -72,7 +71,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_03: Record<string, Draft> = {
     lifespanGrowthSourcing: 'Long-lived, slow-growing fish; a precise captive lifespan was not confirmed in this pass. Buy only with reliable locality and identity information. Do not mix with C. frontosa or other locality forms if maintaining pure lines.',
     breeding: 'Maternal ovophilous mouthbrooder. Mature males court several females; females collect fertilised eggs and carry them for an unusually long period, commonly 35–50+ days. Broods are relatively small, often around 10–50 eggs. Buccal feeding occurs during brooding.',
     communitySuitability: { verdict: 'Conditional', reason: 'Only for a very large Tanganyika specialist aquarium with carefully selected, robust tankmates. Small fish may be eaten; boisterous or competing fish can stress this slow, late-maturing species.' },
-    southAfricaLegal: legalPending,
+    southAfricaLegal: '',
     unresolved: ['Confirm exact temperature/GH range across populations and captive strains.', 'Captive lifespan and age at maturity need stronger documented evidence.', 'Verify locality for any specimen sold under Frontosa/Blue Zaire trade labels.', 'South African import and possession status remains unverified.'],
     sources: [{label:'Seriously Fish — Cyphotilapia gibberosa',url:'https://www.seriouslyfish.com/species/cyphotilapia-gibberosa'},{label:'Takahashi & Nakaya (2003), description of Cyphotilapia gibberosa',url:'https://doi.org/10.1643/0045-8511(2003)003[0824:NSOCPC]2.0.CO;2'}],
     appliedResearchNotes: notes(
@@ -101,7 +100,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_03: Record<string, Draft> = {
     lifespanGrowthSourcing: 'Locality-labelled captive-bred fish are available. Preserve locality identity and avoid mixed-source breeding. A dependable species-specific captive lifespan was not established.',
     breeding: 'Maternal mouthbrooder. Male courts females at a sandy or rocky spawning site; female collects fertilised eggs and carries them for up to about four weeks. Fry are released free-swimming; provide small suitable foods after yolk absorption.',
     communitySuitability: { verdict: 'Conditional', reason: 'Suitable only for a mature Malawi aquarium with compatible non-boisterous species and careful colour/sex balance. Avoid other Aulonocara species and aggressive Mbuna; hybridisation and male harassment are real risks.' },
-    southAfricaLegal: legalPending,
+    southAfricaLegal: '',
     unresolved: ['Confirm captive lifespan and growth curve.', 'No robust species-specific KH/TDS target verified.', 'Locality-specific colour and breeding purity need to be preserved.', 'South African import and possession status remains unverified.'],
     sources: [{label:'Seriously Fish — Aulonocara stuartgranti',url:'https://www.seriouslyfish.com/species/aulonocara-stuartgranti'}],
     appliedResearchNotes: notes(
@@ -130,7 +129,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_03: Record<string, Draft> = {
     lifespanGrowthSourcing: 'No dependable captive lifespan was verified. Wild populations occur across India and Sri Lanka; source captive-bred fish where possible and verify whether the supplier’s salinity history is known.',
     breeding: 'Substrate spawner. A pair attaches roughly 500 eggs to submerged wood, rock, roots or vegetation in still or slow-flowing water. Parents guard and fan the eggs; hatching is usually around four days. Fry remain close to the parents during early growth.',
     communitySuitability: { verdict: 'Conditional', reason: 'Only for very large aquaria capable of housing a stable group. It is not a routine small home-aquarium fish. Avoid acidic-water species and aggressive territorial tankmates; breeding pairs defend their site.' },
-    southAfricaLegal: legalPending,
+    southAfricaLegal: '',
     unresolved: ['No reliable minimum aquarium dimensions for a group of eight were verified.', 'Captive pH, GH, KH, TDS and salinity targets require specialist confirmation.', 'Captive lifespan and growth rate remain unresolved.', 'South African import and possession status remains unverified.'],
     sources: [{label:'Seriously Fish — Etroplus suratensis',url:'https://www.seriouslyfish.com/species/etroplus-suratensis'},{label:'FishBase — Etroplus suratensis',url:'https://www.fishbase.se/summary/4681'}],
     appliedResearchNotes: notes(
@@ -159,7 +158,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_03: Record<string, Draft> = {
     lifespanGrowthSourcing: 'Long-lived and slow-growing; a reliable captive lifespan figure was not verified. Buy from suppliers who can distinguish C. frontosa from C. gibberosa and provide locality information.',
     breeding: 'Maternal mouthbrooder. Female carries eggs and developing fry for an extended period; genus-level published reports describe brooding lasting several weeks. A species-specific brood duration and clutch range were not confirmed in this pass.',
     communitySuitability: { verdict: 'Conditional', reason: 'Only for a very large Tanganyika specialist aquarium with robust, compatible fish. Small tankmates may be eaten and aggressive or fast-moving fish can stress slow-growing individuals.' },
-    southAfricaLegal: legalPending,
+    southAfricaLegal: '',
     unresolved: ['Confirm a C. frontosa-specific captive water range rather than borrowing C. gibberosa values.', 'Confirm species-specific brood duration and clutch range.', 'Captive lifespan and growth records need stronger evidence.', 'Verify locality and species identity for specimens sold as Frontosa.', 'South African import and possession status remains unverified.'],
     sources: [{label:'Seriously Fish — Cyphotilapia frontosa',url:'https://www.seriouslyfish.com/species/cyphotilapia-frontosa'},{label:'Takahashi & Nakaya (2003), description of Cyphotilapia gibberosa and distinction from C. frontosa',url:'https://doi.org/10.1643/0045-8511(2003)003[0824:NSOCPC]2.0.CO;2'}],
     appliedResearchNotes: notes(
@@ -188,7 +187,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_03: Record<string, Draft> = {
     lifespanGrowthSourcing: 'No reliable captive lifespan was confirmed in this pass. Captive-bred colour morphs may occur; retain species identity as R. octofasciata and record morph only as a strain descriptor.',
     breeding: 'Substrate spawner. A pair selects and cleans a surface, lays adhesive eggs and guards eggs and fry. Pair aggression can become severe; breeding pairs may need a dedicated aquarium.',
     communitySuitability: { verdict: 'Conditional', reason: 'Not a peaceful community default. Only consider robust tankmates in a sufficiently large aquarium with escape space; small fish and invertebrates may be attacked or eaten, especially during breeding.' },
-    southAfricaLegal: legalPending,
+    southAfricaLegal: '',
     unresolved: ['Confirm current reliable numeric temperature, pH and hardness ranges.', 'Captive lifespan and growth rate remain unverified.', 'Tankmate outcomes vary substantially with individual temperament.', 'South African import and possession status remains unverified.'],
     sources: [{label:'Seriously Fish — Rocio octofasciata',url:'https://www.seriouslyfish.com/species/rocio-octofasciata'}],
     appliedResearchNotes: notes(
@@ -217,7 +216,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_03: Record<string, Draft> = {
     lifespanGrowthSourcing: 'A reliable captive lifespan was not verified. Select correctly identified captive-bred fish and preserve locality records. Avoid mixed Copadichromis breeding groups.',
     breeding: 'Maternal mouthbrooder. Male displays at a spawning site; female collects fertilised eggs and carries the brood until fry are released. Exact clutch size and duration were not confirmed in this pass.',
     communitySuitability: { verdict: 'Conditional', reason: 'Suitable only for a spacious Malawi community with compatible open-water species. Avoid aggressive Mbuna and other Copadichromis that may hybridise; provide enough room for active shoaling.' },
-    southAfricaLegal: legalPending,
+    southAfricaLegal: '',
     unresolved: ['Confirm numeric temperature, pH and GH ranges from a full species profile.', 'Verify captive lifespan and typical brood duration/clutch size.', 'Locality and hybridisation safeguards need to be retained in captive breeding.', 'South African import and possession status remains unverified.'],
     sources: [{label:'Seriously Fish — Copadichromis borleyi',url:'https://www.seriouslyfish.com/species/copadichromis-borleyi'}],
     appliedResearchNotes: notes(
@@ -246,7 +245,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_03: Record<string, Draft> = {
     lifespanGrowthSourcing: 'No dependable captive lifespan was confirmed. Purchase with exact locality documentation; keep Kitumba separate from other C. leptosoma locality forms and “Jumbo” trade fish to avoid hybridisation or identity confusion.',
     breeding: 'Mid-water maternal mouthbrooder. Males court females in open-water territories; females catch eggs as they are released and carry small broods, often 5–20 eggs, for up to about four weeks. Free-swimming fry accept newly hatched Artemia.',
     communitySuitability: { verdict: 'Conditional', reason: 'Peaceful but specialised. Keep in a large shoal with compatible Tanganyika species occupying different zones. Avoid boisterous Mbuna and predatory tankmates; small food size and feeding competition need attention.' },
-    southAfricaLegal: legalPending,
+    southAfricaLegal: '',
     unresolved: ['Confirm Kitumba-specific adult size and water values versus species-wide values.', 'Captive lifespan remains unverified.', 'Verify locality authenticity and avoid hybridisation with other Cyprichromis forms.', 'South African import and possession status remains unverified.'],
     sources: [{label:'Seriously Fish — Cyprichromis leptosoma',url:'https://www.seriouslyfish.com/species/cyprichromis-leptosoma'}],
     appliedResearchNotes: notes(
@@ -304,7 +303,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_03: Record<string, Draft> = {
     lifespanGrowthSourcing: 'No dependable captive lifespan was verified. Verify species identity and avoid keeping with prey-sized fish; the large mouth makes small tankmates unsafe.',
     breeding: 'Polygamous maternal mouthbrooder. Female collects eggs after spawning and carries them for around three weeks; reported brood sizes commonly 40–100, with larger maxima reported. Stress can cause premature brood loss.',
     communitySuitability: { verdict: 'No', reason: 'Not suitable for a typical community aquarium. It is a large piscivore and fish under roughly 12–13 cm may be eaten; only specialist large Malawi systems with carefully chosen adult tankmates should be considered.' },
-    southAfricaLegal: legalPending,
+    southAfricaLegal: '',
     unresolved: ['Confirm exact typical adult size from consistent length measures.', 'Captive lifespan and long-term health records remain unresolved.', 'No verified species-specific KH/TDS target.', 'South African import and possession status remains unverified.'],
     sources: [{label:'Seriously Fish — Dimidiochromis compressiceps',url:'https://www.seriouslyfish.com/species/dimidiochromis-compressiceps'},{label:'FishBase — Dimidiochromis compressiceps',url:'https://www.fishbase.org/ComNames/CommonNameSearchList.php?CommonName=Eyebiter'}],
     appliedResearchNotes: notes(
