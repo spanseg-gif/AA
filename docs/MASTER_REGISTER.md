@@ -2584,3 +2584,10 @@ Batch 91 contains 15 unique Freshwater-only fish: Glowlight Danio, Three-spot Go
 - Retained L128 as an unresolved trade identity; the revision does not prove it is *I. subviridis*.
 - Updated the L106 profile, clearance register and image backlog; recorded the primary 2026 taxonomic paper in the pleco reference register.
 - No catalogue rows were merged or removed and no husbandry values were transferred between the two L200 species.
+
+## 2027-01-02 — Pleco verification follow-up: active inventory and CI status
+
+- Corrected the active fish inventory rows for L063 and L064 to match their completed research profiles: **Tocantins Cactus Pleco (L063)** — *Pseudacanthicus* sp.; **Giant Tocantins Cactus Pleco (L064)** — *Pseudacanthicus cf. major*. The previous inventory labels and L063 genus/species comparison were stale despite the earlier research-completion note.
+- Confirmed L062 is already listed as **Amapá Grande Whiptail** under Whiptails & twig catfish, with the *Loricaria* sp. identification retained provisionally.
+- Confirmed the active inventory excludes *Acanthicus adonis*; L407 remains a separate active **Acanthicus sp. aff. hystrix** identity and is not the Adonis Pleco. L406 is a separate *Pseudacanthicus* record.
+- Regression run #4588: the new pleco checks for L219/L323/L324 versus L319 and the L062–L064 active inventory rows passed. The full safe regression suite still fails at the existing legal-summary UI test assertion that App.tsx must not reference candidate.references. The TypeScript/build, artifact upload and Pages publish steps were skipped, so live deployment is not verified.
