@@ -650,3 +650,21 @@ Sources:
 - DATZ 09/2016 summary — L488 first introduced as a new Rio Madeira Panaque form: https://www.suedamerikafans.de/en/datz-092016-wels-presseschau/
 - Lujan, Hidalgo & Stewart (2010), *Panaque armbrusteri* description; L-Welse entry for Xingu form: https://www.l-welse.com/reviewpost/showproduct.php/product/38/cat/42
 - Aquarium Glaser — Royal Panaque locality populations and L488 distinction: https://www.aquariumglaser.de/en/10-catfishes/l330-scientifically-described-panaque-nigrolineatus-laurafabianae/
+
+
+## 2027-01-02 — L454, L474 and L527 Hypancistrus locality audit
+
+- **Keep L454, L474 and L527 as separate catalogue records.** They are not interchangeable trade aliases and should not be merged into one fish listing.
+- **L454** is the Atabapo form, *Hypancistrus cf. debilittera*, from the Río Atabapo. Catfish Codex describes it as the largest of the commonly discussed debilittera-complex forms (about 13–14 cm), with larger eyes and a distinctive upper/lower jaw tooth count; Welsfans records about 13 cm total length and an 80 cm aquarium reference.
+- **L474** is the Cinaruco/Sinaruco form from Venezuela. Catfish Codex distinguishes it by a higher upper-jaw tooth count and smaller adult size (around 9–11 cm); Welsfans records about 11 cm and a 60 cm aquarium reference. It is treated by Catfish Codex as part of the *H. debilittera* species complex, but the population identity remains locality-specific.
+- **L527** is the Vaupés form from the Río Vaupés near Mitú, Colombia. Welsfans records it separately at about 10 cm and a 60 cm aquarium reference, with breeding unknown. Do not absorb it into the L454 or L474 records merely because it is placed near the *H. debilittera* group in some specialist lists; the evidence retrieved does not establish that it is the same species or population.
+- **Breeding safeguard:** Catfish Codex specifically warns that the similar debilittera forms can hybridise and recommends maintaining known localities/lineages separately. Preserve L-number and collection-line records; do not recommend mixing L129/L340/L454/L474 forms for breeding.
+- **Measurement caution:** Welsfans presents lengths as total length. Catfish Codex gives approximate maximum sizes and occasionally inconsistent L474 comparisons within its text. Keep the source-specific values visible in the research record rather than averaging them.
+
+Sources:
+- Catfish Codex — L454: https://catfishcodex.com/page-one/hypancistrus/hypancistrus-cf-debilittera-l454/
+- Catfish Codex — L474: https://catfishcodex.com/page-one/hypancistrus/hypancistrus-cf-debilittera-l474/
+- Catfish Codex — L340 comparison and debilittera complex: https://catfishcodex.com/page-one/hypancistrus/hypancistrus-cf-debilittera-l340/
+- Welsfans — Hypancistrus genus comparison, L454/L474/L527 localities, lengths and aquarium references: https://www.suedamerikafans.de/en/wels-datenbank/welsgattung/?gattung_name=hypancistrus
+- Welsfans — L454 detailed profile and breeding record: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=1065
+- Armbruster et al. (2007), original *Hypancistrus* species descriptions: https://webhome.auburn.edu/~armbrjw/Hypancistrus4.pdf
