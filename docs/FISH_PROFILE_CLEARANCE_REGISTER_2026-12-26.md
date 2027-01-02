@@ -1111,7 +1111,7 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Putumayo Peckoltia (L230)** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l230`
 - **Quebrada Amazonas Bristlenose (L507)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l507`
 - **Queen Arabesque Pleco (L260)** — *Hypancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l260`
-- **Recife Hypostomus (LDA11)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda11`
+- **Mato Grosso LDA11 Pleco (LDA11)** — *Hypostomus* sp. provisionally; older reference says *Chaetostoma* sp. · exact locality/genus unresolved · Freshwater · `pleco-lda11`
 - **Recife Hypostomus (LDA24)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda24`
 - **Red-fin Lasiancistrus (L178)** — *Lasiancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l178`
 - **Red-spotted Bristlenose (L110 / L157)** — *Ancistrus maximus* · Plecos & suckermouth catfish · Freshwater · `pleco-l110`
