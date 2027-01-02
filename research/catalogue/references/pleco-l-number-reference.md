@@ -873,3 +873,20 @@ The 2026 multilocus revision of *Hemiancistrus* recognises *Iriancistrus* as a n
 - Keep L200 high-fin and low-fin as separate species. The dorsal/adipose-fin membrane and oral-disc/dentition characters are more reliable than fin height or spot pattern alone. L200b is used by AA as a local low-fin discriminator, but external specialist sources commonly call the low-fin fish L200; do not imply L200b is universally standard.
 
 Primary source: Meza-Vargas, V., Lujan, N.K., Armbruster, J.W. & Reis, R.E. (2026), “Comprehensive multilocus phylogeny and taxonomic revision of the armored catfish genus *Hemiancistrus*,” *Neotropical Ichthyology* 24(4), e260004: https://www.ni.bio.br/1982-0224-2026-0004/. Supporting current specialist summaries: Welsfans *Iriancistrus* genus list; Catfish Codex *Iriancistrus* overview; AquaInfo 2026 revision summary.
+
+
+## 2027-01-02 — L429/L489 and L405/L498 source reconciliation
+
+- **L429 and L489:** Both are recorded from the Rio Jatapu and are reported syntopically, but they remain separate L-number forms. Welsfans lists L429 at about 12 cm TL with an 80 cm aquarium-length reference, and L489 at about 15 cm TL with a 100 cm reference. Catfish Codex reports L489 at about 14 cm, so retain an L489 source-specific range of approximately 14–15 cm TL rather than choosing one figure. L429's original field account reports swift current, rocks, 29.5°C, pH 7.2 and 16 μS/cm; this is a field observation, not a universal aquarium target. L489's field discovery account is from a later expedition and reports no established continuing trade population. Do not transfer L429 field chemistry to L489.
+- **L405 and L498:** Keep separate. L405 is *Peckoltia* sp. from around Porto Velho in the Madeira drainage; L-Welse reports about 15 cm and a 100 cm aquarium reference. L498 is provisionally *Peckoltia cf. brevis* from the Rio Madeira in Amazonas; Welsfans reports about 14 cm and an 80 cm aquarium reference. Different locality records and provisional identification do not prove species-level separation, but they are not established synonyms and must not be merged.
+- **L405 water correction:** L-Welse reports 25–29°C and pH 5.5–7.0. Welsfans' Peckoltia genus table corroborates 25–29°C and locality/size information but does not provide an L405-specific pH range. Remove any statement that Welsfans independently reports pH 5.5–7.5 for L405.
+- **L498 water:** Welsfans reports 26–30°C; no reliable L498-specific pH, GH, KH or TDS figures were found in the reviewed record. Do not borrow L405's water values.
+
+Sources:
+- Welsfans — Hypancistrus sp. L429: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=967
+- Catfish Codex — Hypancistrus sp. L429: https://catfishcodex.com/page-one/hypancistrus/hypancistrus-sp-l429/
+- Catfish Codex — Hypancistrus sp. L489: https://catfishcodex.com/page-one/hypancistrus/hypancistrus-sp-l489/
+- Welsfans — Hypancistrus genus list, including L429/L489: https://www.suedamerikafans.de/en/wels-datenbank/welsgattung/?gattung_name=hypancistrus
+- L-Welse — Peckoltia sp. L405: https://www.l-welse.com/reviewpost/showproduct.php/product/709
+- Welsfans — Peckoltia cf. brevis L498: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=2480
+- Welsfans — Peckoltia genus list, including L405/L498: https://www.suedamerikafans.de/en/wels-datenbank/welsgattung/?gattung_name=peckoltia
