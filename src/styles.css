@@ -1787,3 +1787,26 @@ figure.fish-additional-photo-tile { cursor: default; }
 .species-picker-results button small,.species-picker-results p{font-size:11px;color:var(--muted,#61777b);line-height:1.4}
 .species-picker-results p{margin:8px;padding:6px}
 .species-picker-selected{font-size:10px;color:var(--muted,#61777b);font-weight:500}
+
+
+/* Searchable, sortable fish comparison inspired by clear side-by-side care tables */
+.searchable-comparison-directory{margin:20px 0 26px;padding:18px;border:1px solid var(--line,#dce5e7);border-radius:16px;background:var(--panel,#fff);min-width:0}
+.comparison-directory-heading{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:13px}
+.comparison-directory-heading h3{margin:0 0 5px;font-size:18px;color:var(--ink,#17343a)}
+.comparison-directory-heading p{margin:0;max-width:680px;color:var(--muted,#61777b);font-size:12px;line-height:1.5}
+.comparison-directory-heading>span{flex:0 0 auto;padding:5px 9px;border-radius:20px;background:var(--soft,#edf5ef);color:var(--ink,#17343a);font-size:11px;font-weight:700}
+.comparison-directory-search{display:flex;align-items:center;gap:9px;max-width:560px;margin:14px 0;padding:0 12px;border:1px solid var(--line,#dce5e7);border-radius:10px;background:var(--surface,#fbfdfb);color:var(--muted,#61777b)}
+.comparison-directory-search input{width:100%;height:44px;border:0;outline:0;background:transparent;color:var(--ink,#17343a);font:13px 'DM Sans'}
+.comparison-table-wrap{max-width:100%;overflow-x:auto;border:1px solid var(--line,#dce5e7);border-radius:11px}
+.fish-comparison-table{width:100%;min-width:900px;border-collapse:collapse;text-align:left;font-size:11px;line-height:1.5}
+.fish-comparison-table th{position:sticky;top:0;padding:0;background:var(--soft,#edf5ef);border-bottom:1px solid var(--line,#dce5e7);white-space:nowrap}
+.fish-comparison-table th button{width:100%;padding:11px 10px;border:0;background:transparent;color:var(--ink,#17343a);font:700 11px 'DM Sans';text-align:left;cursor:pointer}
+.fish-comparison-table th button:hover{background:rgba(67,125,93,.08)}
+.fish-comparison-table td{vertical-align:top;padding:11px 10px;border-bottom:1px solid var(--line,#e6ece8);color:var(--ink,#29433d);min-width:125px;max-width:300px}
+.fish-comparison-table td:first-child{min-width:145px}
+.fish-comparison-table td strong{display:block;color:var(--ink,#17343a)}
+.fish-comparison-table td small{display:block;margin-top:4px;color:var(--muted,#61777b);font-size:10px;line-height:1.45}
+.fish-comparison-table tbody tr:last-child td{border-bottom:0}
+.fish-comparison-table tbody tr:hover{background:var(--soft,#f6faf7)}
+.comparison-directory-footnote{margin:10px 0 0;color:var(--muted,#61777b);font-size:11px}
+@media(max-width:640px){.searchable-comparison-directory{padding:13px;margin:16px 0 22px}.comparison-directory-heading{flex-direction:column}.comparison-directory-heading>span{align-self:flex-start}.comparison-directory-search{max-width:none}}
