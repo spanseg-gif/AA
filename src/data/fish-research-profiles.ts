@@ -3640,6 +3640,56 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
     sources: [{"label":"FishBase — Ancistrus aguaboensis","url":"https://www.fishbase.se/summary/58428"},{"label":"ScotCat — Ancistrus aguaboensis","url":"https://www.scotcat.com/loricariidae/ancistrus_aguaboensis.htm"}],
     feedingNotes: ["Adult feeding frequency: A small daily feed is a practical baseline; adjust to body condition and the amount of natural grazing available.","Juvenile feeding frequency: Growing juveniles need daily access to small, nutritious foods; no species-specific schedule was confirmed.","Fry feeding frequency: After yolk absorption, provide tiny suitable foods; published species notes mention infusoria, vegetable matter, brine-shrimp nauplii or microworms, but do not establish a validated frequency.","Suitable food types: Complete sinking foods, vegetable matter, suitable small invertebrate foods and soft wood for grazing.","Feeding behaviour and method: Bottom-grazing and surface-browsing; provide food across accessible surfaces and at the bottom.","Portion sizes: No measured species-specific portion is available; use small portions and monitor body condition and water quality.","Feeding access in community aquariums: Ensure faster fish do not consume all food before the bristlenose reaches it; offer food near cover after lights dim if needed.","Leftover food and removal: Remove uneaten vegetables and prepared foods before they decay.","Signs of underfeeding: Thin abdomen, sunken eyes, reduced grazing, poor growth or persistent failure to access food.","Signs of overfeeding: Uneaten food, bloating, excess waste and deteriorating water quality."]
   }),
+  'pleco-l037': createPlecoResearchDraft({
+    id: 'pleco-l037',
+    reviewedOn: '2027-01-02',
+    identification: 'Honeycomb Pleco — Hypostomus faveolus Zawadzki, Birindelli & Lima, 2008. L037 was the trade L-number before the species was formally described. Welsfans identifies L161 as a misnumbering/synonym of L037; keep L037 and L161 on one record. L037a is not a confirmed synonym and must not be added as an alias. The species name refers to the honeycomb pattern formed by pale blotches with dark margins.',
+    adultSizeAndFootprint: 'ScotCat reports about 20 cm total length; Aquarist Atlas records about 21 cm standard length; Welsfans reports approximately 30 cm total length. Plan for a large adult in the 20–30 cm TL reported range and keep SL/TL measurements separate. ScotCat and Welsfans recommend 120 cm aquarium length. Interaquaristik recommends 450 L; other specialist care references use a 120 × 45 cm base. Use 120 cm length and a broad floor area as the minimum planning baseline, with about 300–450 L preferred for a mature adult and robust filtration. No universal minimum volume has been established.',
+    originAndHabitat: 'Native to central Brazil, including the Rio Tocantins, Rio Araguaia and upper Rio Xingu basins, with records from Maranhão and Pará. ScotCat describes occurrence in rapids and slower sections of middle-to-large rivers, over both rocky and softer substrates; juveniles also occur in small streams and oxbow lakes. Geographic variation is documented, so retain locality provenance when known.',
+    waterAndStability: 'Published temperature ranges vary: Aquarist Atlas 23–27°C, ScotCat 25–29°C, Welsfans 24–29°C and Interaquaristik 25–30°C. Use 25–27°C as the conservative overlap. pH reports include 6.0–7.2 (ScotCat/Aquarist Atlas) and 5.0–7.0 (Welsfans); use 6.0–7.0 as the practical shared range. Aquarist Atlas reports hardness up to 12 dH; Interaquaristik reports 2–15 dGH. Treat these as broad tolerance guidance, not a measured optimum. KH/TDS are not established. Maintain stable, clean water with ammonia 0, nitrite 0 and low nitrate.',
+    flowOxygenSubstrate: 'Provide strong filtration, good surface movement and high oxygen. A moderate-to-strong current is suitable, but retain calmer resting areas because the species also occurs in slower river sections. Use smooth sand or fine rounded substrate, stable rocks, caves and open grazing surfaces. Secure rockwork before filling the aquarium and avoid sharp gravel that can damage the underside.',
+    socialBehaviour: 'Generally peaceful with suitable tankmates, but can be territorial toward conspecifics or similar bottom-dwellers when floor space, caves and visual barriers are inadequate. It may be kept singly or in a group if the aquarium is spacious and several retreats are provided. Monitor competition around feeding stations.',
+    dietAndHealth: 'Omnivorous with a strong aufwuchs/periphyton and plant-matter component. ScotCat describes it as an unfussy omnivore; Aquarist Atlas identifies algivore/detritivore grazing; Interaquaristik records algae, biofilm, fine organic material and small animal organisms. Make vegetable-rich sinking foods and biofilm/aufwuchs foods the base, with suitable frozen/live invertebrates as supplements. It is not a wood-eater. Adults produce substantial waste, so strong filtration and regular water changes are important.',
+    lifespanGrowthSourcing: 'A dependable species-specific captive lifespan and growth curve were not found. ScotCat cites IUCN 2022 status as Least Concern; this is a global conservation assessment, not a South African legal determination. Interaquaristik reports that mature males often have longer, thicker first pectoral rays and gravid females appear fuller, but these are secondary hobby observations rather than a validated sexing method. Do not publish sex-specific adult-size differences.',
+    breeding: 'Interaquaristik reports cave spawning, with the male guarding eggs and aquarium breeding possible but relatively uncommon. This is a secondary hobby account; the reviewed specialist species pages do not provide a repeatable breeding protocol, clutch size, incubation period or fry schedule. Treat the cave-spawning account as reported, not fully verified.',
+    communitySuitability: {
+      verdict: 'Conditional',
+      reason: 'Suitable for a mature aquarium of at least 120 cm length with broad floor area, strong filtration, good oxygenation and secure caves. Generally peaceful, but provide extra space and visual barriers if keeping more than one or housing other large bottom-dwellers.'
+    },
+    southAfricaLegal: 'Current South African import, possession, transport and invasive-species status has not been verified for Hypostomus faveolus. Check current national and provincial requirements before import, transport, sale or possession.',
+    unresolved: [
+      'Resolve adult size reports from approximately 20 cm TL to 30 cm TL and confirm measurement bases.',
+      'Confirm minimum footprint width and whether 300–450 L is appropriate across adult sizes and stocking combinations.',
+      'Confirm KH/TDS and age-specific water tolerances.',
+      'Verify the secondary report of cave spawning, male brood care and rare aquarium breeding; clutch/incubation/fry details remain unknown.',
+      'Confirm whether L037a represents a separate trade form or a misidentification; do not add it as an alias without evidence.',
+      'Confirm sexing observations from mature specimens; do not infer male/female size differences.',
+      'Confirm captive lifespan and growth rate.',
+      'Verify current South African legal status.'
+    ],
+    sources: [
+      { label: 'ScotCat — Hypostomus faveolus (L037)', url: 'https://www.scotcat.com/loricariidae/hypostomus_faveolus.htm' },
+      { label: 'Welsfans — Hypostomus faveolus L037 and L161', url: 'https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=832' },
+      { label: 'Plazi — original Hypostomus faveolus species treatment', url: 'https://treatment.plazi.org/GgServer/html/039187CC5C0FBF2F577DA001AC71FD49' },
+      { label: 'Aquarist Atlas — Hypostomus faveolus L037', url: 'https://www.aquaristatlas.com/plecos/hypostomus-faveolus/' },
+      { label: 'Interaquaristik — Hypostomus faveolus L037 care and breeding notes', url: 'https://www.interaquaristik.de/Wabenmuster-Schilderwels-L-37-Hypostomus-faveolus/AKI00768' },
+      { label: 'Shedd Aquarium — Honeycomb Pleco', url: 'https://www.sheddaquarium.org/animals/honeycomb-pleco' },
+      { label: 'Aquarium World NZ — The real Hypostomus, L037 section', url: 'https://aquariumworld.nz/forums/fish/articles-guides/tropical-freshwater/the-real-hypostomus-r4/' },
+      { label: 'Welse.net — L-number list 1–100', url: 'https://www.welse.net/seiten/l_nummern_liste1bis100.htm' }
+    ],
+    feedingNotes: [
+      'Adult feeding frequency: Offer a planned daily feeding routine, preferably in the evening; no controlled L037-specific meal count is published. Split the ration into smaller portions if needed and confirm the fish is grazing.',
+      'Juvenile feeding frequency: Provide daily access to small plant-rich sinking foods and suitable supplementary foods; monitor growth and body condition. No separate validated juvenile schedule is available.',
+      'Fry feeding frequency and first foods: No reliable species-specific fry first-food or feeding-frequency schedule was verified.',
+      'Breeding and recovery feeding: During conditioning or recovery, maintain varied plant-rich foods with suitable invertebrate supplements. No validated L037-specific conditioning or post-spawning schedule is published.',
+      'Portion sizes and signs of inadequate or excessive feeding: Offer modest portions that are consumed promptly and adjust to body condition. Underfeeding signs include progressive thinning, hollow abdomen, poor growth or failure to graze. Overfeeding signs include persistent leftovers, excess waste and deteriorating water quality.',
+      'Food variety, suitable food types, rotation and nutritional balance: Rotate algae/spirulina wafers, vegetable-based sinking foods and blanched cucumber, courgette, pumpkin or sweet potato with small amounts of frozen/live Artemia, mysis, mosquito larvae or other invertebrates. Keep plant/biofilm foods central.',
+      'Food size, preparation and suitable prepared foods: Use appropriately sized sinking catfish pellets, algae wafers or tablets; wash and cut vegetables into manageable portions and thaw frozen foods before feeding. Secure food on the bottom.',
+      'Natural diet, feeding classification and feeding adaptations: An omnivorous grazer of algae, biofilm, fine organic material and small animal organisms. Do not assume a strict herbivore diet or rely on tank algae alone.',
+      'Feeding behaviour, food access and feeding management: A bottom grazer that is most active around reduced lighting. Place food on open grazing surfaces and near retreats, provide multiple feeding points where bottom-dwellers compete, and remove uneaten vegetables/frozen foods promptly.'
+    ]
+  }),
+
   'pleco-l039': createPlecoResearchDraft({
     id: "pleco-l039",
     identification: "Black-winged Guyana Pleco — Guyanancistrus niger (Norman, 1926), L039. Former combinations include Hemiancistrus niger, Lasiancistrus niger and Pseudancistrus niger; use the current Guyanancistrus placement.",
