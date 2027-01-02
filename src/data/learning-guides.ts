@@ -219,8 +219,8 @@ export const TREATMENT_GUIDES: TreatmentGuide[] = [
 
   },
   {
-    category: 'Equipment & filtration',
     id: 'air-pump-not-working',
+    category: 'Equipment & filtration',
     title: 'Air pump stopped working or is not bubbling',
     whatItMeans: 'An air pump that stops, becomes unusually noisy or no longer produces bubbles may have lost power, failed mechanically, become disconnected, or be affected by a blocked, kinked or leaking airline, faulty check valve or clogged air stone. Bubbles are not the same as oxygen level: surface movement and gas exchange, filter circulation, stocking and temperature also matter.',
     firstSteps: [
