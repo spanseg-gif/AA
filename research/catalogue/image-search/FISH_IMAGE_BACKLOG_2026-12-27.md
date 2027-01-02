@@ -434,7 +434,7 @@ A record with a URL is not automatically visually verified, identity-confirmed o
 - [ ] **Putumayo Peckoltia** — `pleco-l230` — Peckoltia sp.
 - [ ] **Quebrada Amazonas Bristlenose** — `pleco-l507` — Ancistrus sp.
 - [ ] **Queen Arabesque Pleco** — `pleco-l260` — Hypancistrus sp.
-- [ ] **Recife Hypostomus (LDA11)** — `pleco-lda11` — Hypostomus sp.
+- [ ] **Mato Grosso LDA11 Pleco (LDA11)** — `pleco-lda11` — Hypostomus sp. (provisional; older source says Chaetostoma sp.)
 - [ ] **Recife Hypostomus (LDA24)** — `pleco-lda24` — Hypostomus sp.
 - [ ] **Red-fin Cactus Pleco** — `pleco-l024` — Pseudacanthicus pitanga
 - [ ] **Red-fin Lasiancistrus** — `pleco-l178` — Lasiancistrus sp.
