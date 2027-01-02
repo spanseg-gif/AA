@@ -2879,7 +2879,7 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
       "originAndHabitat": "Rio do Pará basin near Oeiras do Pará, Pará, Brazil. Exact microhabitat and seasonal use are poorly documented.",
       "waterAndStability": "Welsfans and L-Welse both report 25–29°C. pH guidance spans 5.5–7.5 (Welsfans) and 6.0–7.5 (L-Welse); use 6.0–7.5 as the narrower shared working range. L-Welse lists GH 0–15 dGH and KH 0–7 dKH; these are single-source broad ranges, not confirmed optima. TDS is not established. Maintain stable, clean, oxygen-rich water, ammonia 0, nitrite 0 and low nitrate.",
       "flowOxygenSubstrate": "Good filtration and steady circulation with calmer resting areas. Use smooth sand or fine gravel, wood, rocks and multiple secure caves; keep the substrate clean.",
-      "socialBehaviour": "Individual or small-group keeping is reported where enough shelters exist. Monitor cave and feeding-site competition; no species-specific schooling requirement is established.",
+      "socialBehaviour": "Welsfans recommends small groups but says individual keeping is possible. L-Welse describes the fish as generally peaceful with moderate intraspecific aggression when enough hiding places are provided. Use multiple caves and feeding sites, monitor competition and do not infer an obligatory shoal size.",
       "dietAndHealth": "Omnivorous bottom-forager. Offer complete sinking foods, suitable vegetables and appropriate frozen/live invertebrates. Do not rely on algae or leftovers as the staple.",
       "lifespanGrowthSourcing": "Captive lifespan and growth curve are unknown. Confirm L009 identity and locality; trade use of P. arenaria is not sufficient evidence.",
       "breeding": "Captive breeding is not confirmed in reviewed species-specific records. Courtship, spawning site, clutch, incubation and fry care remain unresolved.",
@@ -2889,11 +2889,12 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
       },
       "southAfricaLegal": "Current South African import, possession, transport and invasive-species status has not been verified. Check current national and provincial requirements before import, transport, sale or possession.",
       "unresolved": [
-        "Formal species description and definitive identity.",
-        "Adult size range and minimum footprint.",
-        "GH/KH/TDS limits and lifespan/growth.",
+        "Formal species description and definitive identity; trade use of Peckoltia arenaria is not confirmed.",
+        "Whether L009 and L049 are the same species; L-Welse raises the possibility but does not establish synonymy.",
+        "Reliable captive lifespan and growth curve.",
+        "TDS target and a validated nitrate ceiling.",
         "Age-specific feeding schedules and measured portions.",
-        "Captive breeding and fry details.",
+        "Captive breeding, egg/fry details and first foods.",
         "South African legal status."
       ],
       "sources": [
