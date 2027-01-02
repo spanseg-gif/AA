@@ -10312,7 +10312,7 @@ FISH_RESEARCH_PROFILES["pleco-l489"] = createPlecoResearchDraft({
   ],
   sources: [
     { label: "Catfish Codex — Hypancistrus sp. L489", url: "https://catfishcodex.com/page-one/hypancistrus/hypancistrus-sp-l489/" },
-    { label: "Welsfans — L-number database", url: "https://www.suedamerikafans.de/en/wels-datenbank/l-nummern/" }
+    { label: "Welsfans — Hypancistrus genus list, including L429/L489", url: "https://www.suedamerikafans.de/en/wels-datenbank/welsgattung/?gattung_name=hypancistrus" }
   ],
   feedingNotes: [
     "Adult feeding frequency: Offer a modest daily feeding as a practical starting routine; no L489-specific feeding trial was found.",
