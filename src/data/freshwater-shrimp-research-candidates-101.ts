@@ -161,7 +161,7 @@ export const FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_101: CatalogueResearchCandida
     imageStatus: "cleared",
     imageMatchType: "exact",
   }
-] as CatalogueResearchCandidate[  {
+  {
     id: 'neocaridina-snowball-shrimp',
     commonName: 'Snowball Shrimp',
     scientificName: 'Neocaridina cf. zhangjiajiensis / Neocaridina palmata (ornamental trade identity disputed)',
@@ -184,6 +184,35 @@ export const FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_101: CatalogueResearchCandida
       'GBIF/Mindat records accept Neocaridina zhangjiajiensis as a species, while some specialist aquarium sources argue that the Snowball/Blue Pearl trade line is N. palmata. Preserve this source conflict rather than silently selecting one name.',
       'The pearl shrimp lines are freshwater, peaceful, biofilm-grazing omnivores and reproduce by direct development in freshwater. They share broad Neocaridina-style care, but do not copy every N. davidi colour-line detail without checking the selected stock.',
       'The supplied supplier listings are evidence of trade names only, not proof of specimen identity, colour grade, breeding lineage, captive-bred provenance or import clearance.'
+    ]
+  },
+  {
+    id: 'caridina-breviata',
+    commonName: 'Bumblebee Shrimp',
+    scientificName: 'Caridina breviata N.K. Ng & Cai, 2000',
+    category: 'Crustaceans', subcategory: 'Caridina shrimp', waterTypes: ['Freshwater'],
+    aliases: ['Bumble Bee Shrimp', 'Bumblebee Dwarf Shrimp', 'Hummel Shrimp', 'Zebra Dwarf Shrimp', 'Caridina cf. breviata'],
+    summary: 'A small freshwater Caridina with dark transverse bands. Despite its common name, it is a distinct species and should not be filed as a Crystal Red/Black Bee colour grade.',
+    caution: 'Trade specimens may be sold as Caridina cf. breviata and can be confused with other banded Caridina. Some specialist sources report hybridisation with C. cantonensis; do not mix it with Bee shrimp in a breeding colony. Exact identity of shop stock should be checked.',
+    sourceUrl: 'https://tropicalfishandaquariums.com/shrimp/bumblebee-shrimp/',
+    batch: 101, reviewedOn: '2027-01-02', status: 'Research candidate — care profile cross-checked, stock identity may remain provisional',
+    references: [
+      'https://tropicalfishandaquariums.com/shrimp/bumblebee-shrimp/',
+      'https://www.ncbi.nlm.nih.gov/datasets/taxonomy/1592659/',
+      'https://www.theshrimpfarm.com/posts/bumblebee-shrimp-care/',
+      'https://www.aqualog.de/en/lexikon/caridina-sp-bumble-bee-cf-breviata-2/',
+      'https://www.tropicalaquarium.co.za/threads/10-freshwater-shrimp-species-aquarium-shrimp-types-info.30664/',
+      'https://www.b-aqua.com/pages/fiche.aspx?id=5056'
+    ],
+    researchNotes: [
+      'NCBI Taxonomy recognises Caridina breviata N.K. Ng & Cai, 2000 in Atyidae. Aquarium stock may be sold as Caridina cf. breviata; preserve the provisional qualifier where supplier identification is not independently verified.',
+      'Aqualog reports a southern Chinese/Hong Kong origin, 2–2.5 cm adult size, pH 6.0–7.0 and 18–26°C. Flowgrow reports male 20–25 mm and female 25–32 mm, but its identification is explicitly cf. breviata; do not present those sex-specific lengths as settled species maxima.',
+      'TFA gives 2.3–2.8 cm, 20–24°C, pH 6.2–7.2, GH 4–7 dGH and KH 0–3 dKH. The South African Tropical Aquarium forum gives 21–26.5°C and pH 6.0–7.2. These ranges overlap; use a conservative stable working range around 21–24°C and pH 6.2–7.0, with soft to moderately soft water, rather than implying all reported extremes are equally suitable.',
+      'The Shrimp Farm reports pH 6.0–7.0, GH 4–6 dGH and TDS 100–200 ppm, and recommends at least 19–38 L with gentle sponge filtration and mature biofilm. TFA suggests 19 L as an editorial lower limit and 38 L as a steadier group tank. A group of 10+ is appropriate for this social dwarf shrimp.',
+      'It is an omnivorous grazer of biofilm and detritus. Supplement lightly with shrimp pellets, blanched vegetables and leaf litter; protect juveniles with moss and fine-leaved plants.',
+      'Reproduction is direct development in freshwater: females carry eggs for about four weeks and hatch miniature benthic young, reported at around 2 mm. Flowgrow and Wirbellose report clutches up to roughly 30–40 young, but treat these as observations rather than a guaranteed clutch size.',
+      'The South African hobby source explicitly distinguishes Bumblebee shrimp from the Bee shrimp trade group (Crystal Red/Black). The Shrimp Farm and B-Aqua report possible hybridisation with C. cantonensis/other Caridina; keep separate from Bee shrimp breeding lines. Sources conflict on hybridisation and exact trade identity, so do not promise compatibility for breeding.',
+      'Like other dwarf shrimp, require a fully cycled, mature aquarium with ammonia and nitrite at 0, low nitrate, no copper exposure and slow drip acclimation.'
     ]
   },
 ];
