@@ -287,7 +287,7 @@ test('L219, L323 and L324 resolve to one canonical Baryancistrus hadrostomus rec
   assert.equal(byId.has('pleco-l324'), false, 'L324 must not remain a separate catalogue row');
   assert.ok(byId.has('pleco-l319'), 'Baryancistrus micropunctatus L319 must remain a separate species record');
   assert.ok(catalogue.includes("'pleco-l219': ['Baryancistrus Hadrostomus', 'L219', 'L323', 'L324']"), 'L219, L323 and L324 must all resolve through the canonical search aliases');
-  assert.ok(catalogue.includes("'pleco-l319': ['Jari Baryancistrus', 'L319']"), 'L319 must keep its own searchable identity');
+  assert.ok(catalogue.includes("'pleco-l319': ['Small-spotted Snowball Pleco', 'L319']"), 'L319 must keep its own searchable identity');
   assert.ok(researchProfiles.includes('FISH_RESEARCH_PROFILES["pleco-l219"]'));
   assert.ok(researchProfiles.includes('Baryancistrus micropunctatus'));
 });
