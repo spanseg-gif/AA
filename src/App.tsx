@@ -1901,7 +1901,7 @@ function App() {
               {active === 'Medical Care' && <Medical />}
 
               {active === 'Fault Finding' && (
-                <FaultFinding />
+                <FaultFinding tanks={tanks} />
               )}
 
               {active === 'Plant Health' && <AquaticPlantHealth />}
