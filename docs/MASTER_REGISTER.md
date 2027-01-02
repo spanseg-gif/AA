@@ -2509,3 +2509,11 @@ Batch 91 contains 15 unique Freshwater-only fish: Glowlight Danio, Three-spot Go
 - L527 is a distinct Vaupés record; available evidence does not establish that it is conspecific with L454/L474. Its breeding status remains unknown.
 - Welsfans gives approximate total lengths of 13 cm (L454), 11 cm (L474) and 10 cm (L527), with suggested aquarium lengths of 80 cm, 60 cm and 60 cm respectively. Catfish Codex gives some different/less consistent size estimates for L474; retain source distinctions.
 - Detailed source notes and URLs are recorded in `research/catalogue/references/pleco-l-number-reference.md`.
+
+
+## Pleco identity audit — L163 versus L424 — 2 January 2027
+
+- Kept **Big Spot Peckoltia L163** and **Portel Peckoltia L424** as separate records. Both are associated with the Rio do Pará near Portel and are provisionally compared with *Ancistomus feldbergae*, but specialist references only flag them as possibly identical; no definitive synonymy was found.
+- L-Welse describes distinct pattern traits and provides cave-spawning notes for L424. Seriously Fish treats L163 as undescribed *Ancistomus* sp. and warns about confusion with the Xingu L013 form.
+- The app retains qualified *Ancistomus cf. feldbergae* labels rather than asserting the described Xingu species. Source-specific size differences (L163 110 mm SL vs about 15 cm TL; L424 about 20 cm TL) are preserved.
+- Full source notes are in `research/catalogue/references/pleco-l-number-reference.md`.
