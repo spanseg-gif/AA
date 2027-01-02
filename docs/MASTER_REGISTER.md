@@ -1397,7 +1397,7 @@ L131 (Rio Tapajós) has been consolidated into the existing Red-fin Thresher Ple
 ## Pleco research batch — L088–L111 — 27 December 2026
 
 - Applied researched draft profiles to ten existing pleco records: L088, L089, L099, L100, L101, L103, L104, L105, L106 and L111. No new catalogue rows, alias merges or image assignments.
-- Identity safeguards retained: L088/L089/L111 are distinct Ancistrus forms; L099 is not merged with L076 while the colour-form evidence is unresolved; L100 is not merged with similar L180; L104 and L105 remain separate provisional *Panaqolus* forms; L106 is recorded as *Guyanancistrus guahiborum* with former *Hemiancistrus* placement noted.
+- Identity safeguards retained: L088/L089/L111 are distinct Ancistrus forms; L099 is not merged with L076 while the colour-form evidence is unresolved; L100 is not merged with similar L180; L104 and L105 remain separate provisional *Panaqolus* forms; L106 now uses *Iriancistrus guahiborum* following the 2026 multilocus revision; *Guyanancistrus* and *Hemiancistrus* are retained only as historical combinations.
 - All ten profiles contain the ten separate Feeding fields. Research references are consolidated at the bottom of each profile only.
 - **Status:** **Completed & verified.** GitHub Actions workflow [#52134459995](https://github.com/spanseg-gif/AA/actions/runs/52134459995) completed successfully for deployed `main` commit `a2736fb7d52be4d62ed191dde92df0dc4e138bff`. Regression/catalogue tests, type-check, production build, Pages publication, live-site/bundle/fish-inventory/deployed-commit checks and Chromium launch all passed. No catalogue rows, alias merges or image assignments were added.
 
@@ -2575,3 +2575,12 @@ Batch 91 contains 15 unique Freshwater-only fish: Glowlight Danio, Three-spot Go
 - Updated the L509 research profile to the best-supported identification *Ancistrus maldonadoi* (ScotCat and Ancistrus.at explicitly associate L509 with the described species); retained the older Welsfans *A. cf. megalostomus* allocation as a source-history conflict.
 - Preserved size measurement differences (12–13 cm ML versus about 17 cm TL) rather than averaging them; the larger 120 cm aquarium-length reference remains the conservative planning value.
 - The L510 record remains flagged for review: Ancistrus.at identifies L510 as *Ancistrus greeni*, while Welsfans records an Araza/Marcapata L510 allocation at genus level. The locality evidence is compatible with the species assignment. L512 is not merged because its locality allocation differs between sources.
+
+
+## 2027-01-02 — 2026 Iriancistrus taxonomic revision applied
+
+- Applied the new genus *Iriancistrus* combinations to L200 low-fin (*I. subviridis*), L200 high-fin/L200a (*I. demantoides*) and L106 (*I. guahiborum*). L239 was already updated to *I. beggini*.
+- Kept L200 low-fin and high-fin as separate species. AA's L200b code remains an internal disambiguator only; current specialist sources generally call the low-fin fish L200 and the high-fin fish L200a.
+- Retained L128 as an unresolved trade identity; the revision does not prove it is *I. subviridis*.
+- Updated the L106 profile, clearance register and image backlog; recorded the primary 2026 taxonomic paper in the pleco reference register.
+- No catalogue rows were merged or removed and no husbandry values were transferred between the two L200 species.
