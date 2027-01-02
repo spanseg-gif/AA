@@ -1076,3 +1076,16 @@ Sources:
 - Welsfans — L029: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=117
 - L-Welse — L007: https://www.l-welse.com/reviewpost/showproduct.php/product/16/cat/36
 - Brazilian 2012 ornamental-fish positive list: https://www.gov.br/ibama/pt-br/centrais-de-conteudo/arquivos/arquivos-pdf/ini-20mpa-mma-20n01-2012-20-20peixes-20ornamentais-20continentais-pdf
+
+
+### L009 Smoky Peckoltia combined audit — 2 January 2027
+
+- **Identity and catalogue:** retain one *Peckoltia* sp. L009 record. Welsfans labels it “sold as *Peckoltia arenaria*”; that trade identification is not proof of a confirmed binomial. Keep it distinct from L008; the shared Rio do Pará/Oeiras region does not establish synonymy.
+- **Adult size and footprint:** Welsfans reports about 15 cm TL; L-Welse reports about 14–15 cm TL. Tank guidance is 100 cm (Welsfans) to 100–120 cm (L-Welse); use 100–120 cm as a planning range with a broad floor area and multiple caves.
+- **Water:** both specialist sources report 25–29°C. pH reports are 5.5–7.5 (Welsfans) and 6.0–7.5 (L-Welse); use 6.0–7.5 as the narrower shared working range. L-Welse reports GH 0–15 dGH and KH 0–7 dKH; TDS remains unknown.
+- **Behaviour and diet:** small-group keeping is recommended by Welsfans, individual keeping is possible, and L-Welse describes a calm, peaceful fish with moderate intraspecific aggression when shelters are sufficient. Diet is mainly omnivorous; do not present it as a strict herbivore or algae cleaner.
+- **Breeding and lifespan:** Welsfans marks breeding unknown; no dependable L009-specific captive breeding, fry, lifespan or growth details were found.
+- **Feeding:** profile now uses exactly the nine approved feeding categories, with practical daily feeding guidance, portion control, leftover removal, access competition and under/overfeeding signs. Exact species-specific age schedules remain unverified.
+- **Legal and image status:** current South African legal status remains unverified. No rights-cleared exact-taxon image candidate was attached during this pass.
+- **Sources:** Welsfans — https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=94 ; L-Welse — https://www.l-welse.com/reviewpost/showproduct.php/product/18/cat/32 ; ScotCat — https://www.scotcat.com/loricariidae/peckoltia_sp_l009_3.htm ; Welse.net — https://www.welse.net/seiten/l_nummern_liste1bis100.htm ; Akvaforum — https://akvaforum.no/lex/fish.cfm/3892/Peckoltia-sp-L009
+
