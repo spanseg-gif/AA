@@ -397,11 +397,14 @@ function CandidateResearchCard({ candidate, compact = false, onOpen }: { candida
       {candidate.profile && <section className="organism-requirements"><h4>Care and compatibility</h4><div className="organism-requirement-list">
         {[
           ['Identification', candidate.profile.identification], ['Origin', candidate.profile.origin], ['Natural habitat', candidate.profile.habitat],
-          ['Aquarium requirements', candidate.profile.aquariumRequirements], ['Suitable tankmates', candidate.profile.suitableTankmates],
-          ['Incompatible species', candidate.profile.incompatibleSpecies], ['Common problems', candidate.profile.commonProblems],
+          ['Aquarium requirements', candidate.profile.aquariumRequirements],
+          ['Substrate', candidate.profile.substrate], ['Filtration', candidate.profile.filtration], ['Lighting', candidate.profile.lighting],
+          ['Water parameters', candidate.profile.waterParameters], ['Temperature', candidate.profile.temperature], ['Feeding', candidate.profile.feeding],
+          ['Suitable tankmates', candidate.profile.suitableTankmates], ['Incompatible species', candidate.profile.incompatibleSpecies],
+          ['Common problems', candidate.profile.commonProblems],
           ['Community suitability', candidate.profile.communitySuitability ? candidate.profile.communitySuitability.verdict + ': ' + candidate.profile.communitySuitability.reason : undefined],
           ['Breeding conditions', candidate.profile.reproduction?.breedingConditions], ['Eggs or young', candidate.profile.reproduction?.eggsOrYoung],
-          ['Parental care', candidate.profile.reproduction?.parentalCare],
+          ['Parental care', candidate.profile.reproduction?.parentalCare], ['Research status', candidate.profile.researchStatus],
         ].map(([label, value]) => <div className="organism-requirement-row" key={label}><strong>{label}</strong><span>{(value || 'Not yet verified — no confirmed species-specific information recorded.')}</span></div>)}
       </div></section>}
       {candidate.profile?.southAfricaStatus?.trim() && <aside className="organism-profile-note"><strong>Additional information:</strong> {candidate.profile.southAfricaStatus}</aside>}
