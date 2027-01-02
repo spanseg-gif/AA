@@ -882,6 +882,7 @@ const REGISTERED_FISH_BRACKISH_COMPATIBILITY = new Set([
   'philypnodon-grandiceps',
   'dermogenys-pusilla',
   'jordanella-floridae',
+  'betta-mahachaiensis',
 ]);
 
 const registeredFishRecords: CanonicalCatalogueRecord[] = fishRegisterEntries.map(entry => {
