@@ -3049,7 +3049,6 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
         "Natural diet, feeding classification and feeding adaptations: Specialist sources classify L009 as mostly omnivorous. Exact wild diet proportions are not documented; keep the captive diet varied rather than assuming it is a strict herbivore or carnivore.",
         "Feeding behaviour, food access and feeding management: A bottom-foraging Peckoltia. Place food near caves and sheltered areas, provide multiple feeding points in community tanks, confirm subordinate fish eat, and remove uneaten fresh/frozen food promptly."
       ]
-      ]
     }),
 
   'pleco-l011': createPlecoResearchDraft({
