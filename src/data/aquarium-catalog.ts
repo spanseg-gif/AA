@@ -32,6 +32,8 @@ import { MARINE_FISH_RESEARCH_BATCH_01 } from './marine-fish-research-batch-01';
 import { MARINE_FISH_RESEARCH_BATCH_02 } from './marine-fish-research-batch-02';
 import { MARINE_FISH_RESEARCH_BATCH_02_ENRICHMENT } from './marine-fish-research-batch-02-enrichment';
 import { MARINE_FISH_RESEARCH_BATCH_03 } from './marine-fish-research-batch-03';
+import { FRESHWATER_FISH_RESEARCH_BATCH_02 } from './freshwater-fish-research-batch-02';
+import { FRESHWATER_FISH_RESEARCH_BATCH_03 } from './freshwater-fish-research-batch-03';
 import { FRESHWATER_FISH_RESEARCH_BATCH_07 } from './freshwater-fish-research-batch-07';
 import { FRESHWATER_FISH_RESEARCH_BATCH_08 } from './freshwater-fish-research-batch-08';
 // Discus remains one freshwater cichlid trade-group profile; colour strains are not separate catalogue species.
@@ -67,6 +69,7 @@ for (const [id, update] of Object.entries(MARINE_FISH_RESEARCH_BATCH_02_ENRICHME
     unresolved: current.unresolved,
   };
 }
+Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_02, FRESHWATER_FISH_RESEARCH_BATCH_03);
 Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_07, FRESHWATER_FISH_RESEARCH_BATCH_08);
 Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_09);
 Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_12, FRESHWATER_FISH_RESEARCH_BATCH_13, FRESHWATER_FISH_RESEARCH_BATCH_14);
