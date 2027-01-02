@@ -4327,7 +4327,7 @@ const MARINE_ANEMONE_RESEARCH_CANDIDATES_106 = ([
     'ITIS — Caridina breviata: https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=1173904',
     'Flowgrow — Caridina cf. breviata Bumblebee: https://www.flowgrow.de/db/shrimp/caridina-cf-breviata-hummel',
     'Aqualog — Caridina sp. Bumble Bee: https://www.aqualog.de/en/lexikon/caridina-sp-bumble-bee-cf-breviata-2/'
-  ],
+  ,'https://tropicalfishandaquariums.com/shrimp/bumblebee-shrimp/'],
   researchNotes: [
     'The Tropical Fish & Aquariums shrimp comparison lists Bumblebee Shrimp as Caridina breviata and gives 20–24°C and pH 6.2–7.2.',
     'ITIS recognises Caridina breviata Ng & Cai, 2000 as a valid species. This confirms the taxon exists, not that all aquarium-trade Bumblebee shrimp belong to it.',
