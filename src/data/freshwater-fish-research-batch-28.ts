@@ -132,23 +132,26 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_28: Record<string, FishResearchProfi
     status: "research-incomplete",
     reviewedOn: "2027-01-01",
     identification: "Red Zebra Cichlid — Maylandia estherae (Konings, 1995). Older literature uses Metriaclima estherae or Pseudotropheus estherae. Blue male, orange/red female and Orange Blotch forms remain one species.",
-    adultSizeAndFootprint: "About 8–10 cm standard length. FishBase reports males up to about 7.9 cm SL and females smaller; TFA recommends 55 US gallons. Use a 120 × 45 cm base for a group.",
+    adultSizeAndFootprint: "Adult size evidence conflicts substantially and must remain separated by source: FishBase records 7.9 cm SL for male/unsexed specimens and 6.3 cm SL for females; Seriously Fish lists a maximum of 135 mm SL. TF&A gives 10–13 cm without a clearly stated SL/TL basis. Do not average these figures or relabel them as total length. Seriously Fish specifies a 120 × 38 cm base (about 137 L at its stated dimensions) as a minimum, with larger preferable; TF&A recommends 55 US gal minimum and 75 US gal preferred for a group. The 120 × 38 cm footprint and TF&A volume guidance describe different stocking assumptions, not interchangeable universal minimums.",
     originAndHabitat: "Endemic to the eastern rocky coast of Lake Malawi, Mozambique.",
-    waterAndStability: "Freshwater. TFA gives 24–28°C, pH 7.5–8.5 and GH 10–20 dGH. FishBase confirms hard alkaline Lake Malawi conditions.",
+    waterAndStability: "Freshwater Lake Malawi mbuna. Seriously Fish gives 24–28°C, pH 7.6–8.8 and GH 10–25 dGH. TF&A gives 24–28°C, pH 7.8–8.6, GH 8–15 dGH and KH 8–12 dKH. Preserve the source differences: the temperature ranges agree, while pH and hardness overlap but are not identical. No dependable species-specific TDS target was found.",
     flowOxygenSubstrate: "Rocky mbuna setup with abundant caves, strong filtration, high oxygen and stable alkaline water.",
-    socialBehaviour: "Territorial but generally less aggressive than Auratus or Kenyi. Keep one male with 3–4 females; do not mix with similar Maylandia species or colour forms intended for breeding.",
+    socialBehaviour: "A relatively less aggressive mbuna, but still robust and territorial. Several females per male reduce persistent courtship pressure; one male is the safer starting arrangement unless the aquarium is very large. Do not mix distinct Maylandia estherae colour/locality forms intended for breeding, or similar mbuna that risk hybridisation. Male/female colour is locality-dependent: blue males and orange females are common, but orange or OB males and yellow/OB females also occur. Where colours match, males are often larger and show more/larger anal-fin egg spots; colour alone cannot reliably sex every trade form.",
     dietAndHealth: "Primarily herbivorous grazer. Use spirulina/algae-based foods and vegetable matter; limit rich animal protein to reduce Malawi bloat risk.",
     lifespanGrowthSourcing: "FishBase lists Least Concern. Males and females can look very different; do not create separate sex entries.",
-    breeding: "Maternal mouthbrooder. The female carries eggs and fry; provide rock crevices and hiding places for released juveniles.",
+    breeding: "Maternal mouthbrooder. For a species-focused breeding setup, use one male with at least three females, a long aquarium (Seriously Fish recommends 48 in/120 cm), flat rocks and open sand or a shallow pit. Reported spawning conditions are about 25–26.5°C and pH 8.2–8.5; do not make abrupt changes from established maintenance water. The male cleans a flat rock or excavates a shallow pit, then displays and courts females. The female lays eggs in batches and immediately collects them in her mouth. She follows the male and picks at the egg-shaped anal-fin spots; the male releases milt as she does so, fertilising the brood in her mouth. She carries the eggs for about 3–4 weeks, generally does not feed while holding, and releases free-swimming fry. Stress can cause premature release or brood consumption; moving a brooding female can also expose her to harassment or disrupt her colony position. Fry accept Artemia nauplii, microworm and powdered prepared foods from release. The mother may be moved only with care and a clear welfare reason; stripping fry at about two weeks is described by breeders but is an expert intervention, not routine advice.",
     communitySuitability: { verdict: "Conditional", reason: "Suitable with robust Malawi mbuna in a large, carefully planned aquarium. Avoid peacocks, gentle haps and similar species that may hybridise." },
     southAfricaLegal: "",
     unresolved: [
-      "Confirm adult size and colour-form identification for local stock.",
-      "No reliable TDS target established."
+      "Resolve the major maximum-size disagreement: FishBase 7.9 cm SL male/unsexed and 6.3 cm SL female versus Seriously Fish 135 mm SL; confirm whether locality or taxonomic treatment explains the difference.",
+      "Verify a reliable sex-specific adult-size range and distinguish natural colour variation from commercial line-breeding.",
+      "No reliable species-specific TDS target established."
     ],
     sources: [
       { label: "Tropical Fish & Aquariums — African Cichlids", url: "https://tropicalfishandaquariums.com/african-cichlids/" },
-      { label: "FishBase — Maylandia estherae", url: "https://fishbase.se/Fieldguide/FieldGuideSummary.php?c_code=508&genusname=Maylandia&speciesname=estherae" }
+      { label: "FishBase — Maylandia estherae", url: "https://fishbase.se/Fieldguide/FieldGuideSummary.php?c_code=508&genusname=Maylandia&speciesname=estherae" },
+      { label: "Seriously Fish — Maylandia estherae", url: "https://www.seriouslyfish.com/species/maylandia-estherae" },
+      { label: "Tropical Fish & Aquariums — Red Zebra Cichlid", url: "https://tropicalfishandaquariums.com/african-cichlids/red-zebra-cichlid/" }
     ]
   },
   "chindongo-socolofi": {
