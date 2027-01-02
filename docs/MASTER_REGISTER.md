@@ -1252,7 +1252,7 @@ L131 (Rio Tapajós) has been consolidated into the existing Red-fin Thresher Ple
 - **Canonical merges applied:** L127/L207 are one *Peckoltia lujani* listing; L240/L241 are one Orinoco Vampire Pleco listing, with the reported pattern/locality uncertainty retained in the research notes.
 - **Inventory:** one duplicate L241 row removed; canonical fish inventory is now 758 (freshwater 700, brackish 16, marine 7, water-type pending 54).
 - **Corrections applied:** L043/L045 receive distinct Mana/Cacao names; L136 is labelled Demini Angelicus to distinguish it from L004; L461/L462 retain distinct locality names; L381 corrected to *Cochliodon* sp.; L227/L229 corrected to *Cochliodon* sp.; LDA93 corrected to Purus Bristlenose; L234 separated from *Megalancistrus parananus* L113 and identified provisionally as *Megalancistrus* sp.; repeated Jari, Jatapu, Madeira, Recife, Saucipata and Tapajós display names now include their distinct codes.
-- **Not merged:** L043/L045, L461/L462, L048/L133, L319/L323/L324, L429/L489, L405/L498, LDA11/LDA24, L511/L512, LDA62/LDA87, L213/L309 and L530/LDA93 remain distinct because locality, code, morphology or source evidence does not establish identity. Similar genus-level names alone are not merge evidence.
+- **Not merged:** L043/L045, L461/L462, L048/L133, L319 remains separate as *Baryancistrus micropunctatus*; L323/L324 are aliases of L219 *Baryancistrus hadrostomus*. L429/L489, L405/L498, LDA11/LDA24, L511/L512, LDA62/LDA87, L213/L309 and L530/LDA93 remain separate because locality, code, morphology or source evidence does not establish identity. Similar genus-level names alone are not merge evidence.
 - **Research cautions:** L136c remains grouped as a searchable L136 variant but source disagreement is retained; L158 remains separate because similarity is not a confirmed synonym. L240/L241 are consolidated as one trade identity while the reported phenotype distinction remains documented.
 - **Verification required:** run the complete regression suite, type-check, production build, GitHub Pages publication, published-bundle inventory/alias checks and Chromium smoke test before marking deployment complete.
 
@@ -2536,3 +2536,12 @@ Batch 91 contains 15 unique Freshwater-only fish: Glowlight Danio, Three-spot Go
 - Kept L048 and L133 as separate Golden Cloud locality records, not duplicate entries. L133 is the described *Scobinancistrus pariolispos* trade form from Tocantins/Tapajós/Itacaiúnas; L048 is the Xingu/Iriri form generally treated as *S. cf. pariolispos*. Evidence allows a broader species-complex relationship and locality-associated variation, but does not justify collapsing the locality records.
 - Size evidence for *S. pariolispos* conflicts (FishBase 27 cm TL, ScotCat 25 cm, Welsfans around 40 cm); retain source-specific values and do not flatten them.
 - Full source notes are in research/catalogue/references/pleco-l-number-reference.md.
+
+
+## 2027-01-02 — Corrected Jari Baryancistrus identity mapping
+
+- Corrected an internal contradiction between the 28 December research checkpoint and the 2 January pleco summary.
+- Canonical *Baryancistrus hadrostomus* remains L219; L323 and L324 are searchable aliases of L219, based on the 2019 species description and L-Welse synonym record.
+- L319 is the separate described species *Baryancistrus micropunctatus*. The two species are sympatric in the Jari basin and must not be merged.
+- Removed L323 and L324 as independent catalogue rows from the clearance register and image backlog; updated L319's scientific identification.
+- L429/L489 and L405/L498 remain separate; their individual evidence is retained in the pleco reference register.
