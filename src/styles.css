@@ -1746,3 +1746,32 @@ figure.fish-additional-photo-tile { cursor: default; }
 .add-record-toggle{width:100%;min-height:46px;justify-content:center}
 .add-record-toggle svg{flex:0 0 auto}
 @media(max-width:640px){.add-record-toggle{min-height:48px}}
+
+
+/* Medical directory */
+.medical-page{max-width:1180px;margin:0 auto 36px}
+.medical-category-tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:18px}
+.medical-category-tabs button{display:flex;align-items:center;justify-content:center;gap:9px;min-height:52px;border:1px solid #dce8e0;border-radius:11px;background:#f8fbf9;color:#315648;font:700 14px 'DM Sans';cursor:pointer}
+.medical-category-tabs button.active{background:#e7f2eb;border-color:#82ad97;color:#1b5141;box-shadow:inset 0 0 0 1px #82ad97}
+.medical-directory-heading{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:12px}
+.medical-directory-heading h3{margin:0 0 4px;color:#1b403d;font:750 17px Manrope,sans-serif}
+.medical-directory-heading p{margin:0;color:#82958f;font-size:11px}
+.medical-search{display:flex;align-items:center;gap:9px;width:100%;max-width:560px;padding:0 12px;margin:0 0 16px;border:1px solid #dce8e0;border-radius:10px;background:#fbfdfb;color:#65847b}
+.medical-search input{width:100%;min-width:0;padding:12px 0;border:0;outline:0;background:transparent;color:#23443b;font:500 13px 'DM Sans'}
+.medical-browser{display:grid;grid-template-columns:minmax(230px,.78fr) minmax(0,1.5fr);gap:16px;align-items:start}
+.medical-list{display:flex;flex-direction:column;gap:6px;max-height:690px;overflow:auto;padding-right:3px}
+.medical-entry{display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%;padding:11px 12px;border:1px solid #e4ece7;border-radius:9px;background:#fff;color:#315648;text-align:left;cursor:pointer}
+.medical-entry span{display:flex;flex-direction:column;gap:4px;min-width:0}
+.medical-entry small{color:#82958f;font-size:9px;line-height:1.35}
+.medical-entry strong{font:650 12px 'DM Sans';line-height:1.4}
+.medical-entry.selected{border-color:#82ad97;background:#eff7f1}
+.medical-detail{min-width:0;padding:18px;border:1px solid #e4ece7;border-radius:12px;background:#fbfdfb}
+.medical-detail h3{margin:5px 0 9px;color:#1b403d;font:750 19px Manrope,sans-serif}
+.medical-detail h4{margin:17px 0 5px;color:#315648;font:750 12px Manrope,sans-serif}
+.medical-detail p,.medical-detail li{color:#526d63;font:400 12px/1.7 'DM Sans';}
+.medical-detail p{margin:0}
+.medical-detail ul{padding-left:18px;margin:6px 0 0}
+.medical-detail a{color:#36745e;text-decoration:underline;text-underline-offset:2px}
+.medical-empty{padding:14px;color:#82958f;font-size:12px}
+@media(max-width:720px){.medical-browser{grid-template-columns:1fr}.medical-list{max-height:260px}.medical-detail{padding:15px}.medical-category-tabs button{min-height:48px}}
+@media(max-width:420px){.medical-entry{padding:10px}.medical-detail h3{font-size:17px}}
