@@ -346,3 +346,22 @@ The profile remains **research-incomplete** because comparable primary adult mor
 - The former unresolved four-week holding-period flag is removed as a discrepancy: Seriously Fish reports up to four weeks and NVC about three weeks, supporting a practical three-to-four-week window. The profile remains research-incomplete only for genuinely unavailable KH/TDS, captive lifespan/growth data and a typical clutch-size range.
 - Sources applied: Seriously Fish, FishBase, Malawi.si, NVC, Practical Fishkeeping and Tropical Fish Keeping; TF&A retained as the project’s supporting comparison source.
 
+### Lake Malawi hap — Fenestratus (*Protomelas fenestratus*)
+- Applied the existing Fenestratus candidate to the canonical imported research batch; no new catalogue species row was created.
+- Rechecked identity against FishBase/CLOFFA, Seriously Fish and Nordiska. Retained the current name and older Haplochromis combination; distinguished it from P. taeniolatus and Protomelas sp. “steveni taiwan reef”. Hybridisation risk is now explicitly covered in compatibility.
+- Size records are separated: 140 mm SL (Seriously Fish) and 14.0 cm TL (FishBase). Nordiska’s 18 cm male/12 cm female hobby observations have no measurement basis, so they are not averaged with the scientific records.
+- Aquarium evidence: Seriously Fish 120 × 45 cm base; Nordiska independently gives 120 cm and 300 L; Fishipedia suggests 400 L for a group. The profile distinguishes a published lower footprint from a more conservative adult-group volume.
+- Water overlap from Seriously Fish, FishBase and Nordiska is approximately 24–26°C, pH 8.0 and GH 10–19 dGH. This is an evidence overlap, not a proven optimum. Added sediment-blowing rock foraging, locality variation, harem aggression, spawning on flat rock or shallow sand pits, maternal holding of about three weeks and first fry foods.
+- Profile remains research-incomplete only for unavailable KH/TDS, captive lifespan/growth curve and a reliable typical clutch-size range.
+- Sources applied: Seriously Fish, FishBase/CLOFFA, Nordiska Ciklidsällskapet, Fishipedia and Aquaportail; TF&A retained as supporting index.
+
+### Lake Malawi hap — Spilonotus (*Protomelas spilonotus*)
+- Applied the existing Spilonotus candidate to the canonical imported research batch; no new catalogue species row was created.
+- Confirmed current identity and synonyms (Haplochromis spilonotus; Cyrtocara spilonotus) and retained Sulphur Head only as a variable trade/common label, not a separate species or locality.
+- Field ecology from FishBase/CLOFFA identifies a sediment-free rocky habitat, shallow steep shores, midwater feeding on invertebrates and insects falling onto the surface. This corrects any implication that it is a sand-sifting bottom feeder.
+- Size: FishBase 16.7 cm TL remains the scientific maximum record; larger AquaInfo/German aquarium estimates are retained as hobby observations with unclear measurement protocols. Do not average them. A 600 L adult group recommendation is supported by AquaInfo and independent German aquarium guidance; 200 cm length remains a single-source recommendation.
+- Water overlap is 24–26°C, pH 7.5–8.5 and GH 12–15 dGH across FishBase field temperature and AquaInfo/German aquarium guidance. This is a practical overlap, not a proven optimum.
+- Breeding: maternal mouthbrooding and harem spawning; AquaInfo’s 24–40 eggs and GCCA’s 75–100 fry breeder observation are not the same measurement stage/source type, so no false average or single typical clutch count was published. Added approximately 21-day holding, fry foods and female post-release protection.
+- Profile remains research-incomplete for comparable adult morphometrics, independently confirmed 200 cm footprint, species-specific KH/TDS, captive lifespan and a robust standard growth curve.
+- Sources applied: FishBase/CLOFFA, AquaInfo, Greater Chicago Cichlid Association, Einrichtungsbeispiele and Cichlid Room Companion; TF&A retained as supporting index.
+
