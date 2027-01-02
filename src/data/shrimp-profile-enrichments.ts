@@ -547,3 +547,7 @@ export const CATALOGUE_SHRIMP_PROFILES: Partial<Record<string, FishDetailedProfi
     researchStatus: 'TFA lists C. breviata and provides a provisional working range, while specialist shrimp sources warn that the Bumblebee trade name is applied to more than one taxon. Do not silently identify all stock as C. breviata.'
   },
 };
+
+// The South African Tiger Shrimp trade candidate is provisionally identified as C. mariae;
+// reuse the species-level profile while retaining the candidate's identity caveat.
+CATALOGUE_SHRIMP_PROFILES['caridina-tiger'] = CATALOGUE_SHRIMP_PROFILES['caridina-mariae'];
