@@ -405,7 +405,7 @@ The existing Tiger Pleco record now has a 12-section research draft. L002 and L0
 - L432–L434 have conflicting generic placements across specialist databases. Keep the existing locality identities separate and expose the uncertainty rather than silently choosing a synonym.
 - L435 and LDA66 identify the same *Paralithoxus cf. raso* allocation.
 - L187 is reused for *Chaetostoma dorsale*, *C. pearsei* and an undescribed Rio Zuata form. They remain separate species-level records.
-- L200 is used for both *Baryancistrus demantoides* (high-fin/L200a) and *Hemiancistrus subviridis*. Keep both species separate and preserve the shared L200 search alias.
+- L200 high-fin/L200a is *Iriancistrus demantoides* and low-fin L200 is *Iriancistrus subviridis* following the 2026 multilocus revision; retain the two species as separate records. AA's L200b label is an internal disambiguation and is not consistently documented as a standard L-number allocation.
 - L413 and L416 refer to *Chaetostoma orientale*; retain L416 as an alias of the L413 canonical listing.
 - L417 remains in the current *Spectracanthicus* generic concept; *Oligancistrus* is treated as a junior synonym of *Spectracanthicus*, not as a separate genus-level catalogue duplicate.
 
@@ -859,3 +859,17 @@ Sources:
 - Ancistrus.at — *Ancistrus maldonadoi*, L509: https://www.ancistrus.at/en/ancistrus/ancistrus-maldonadoi-bifi-ortega-2020/
 - Welsfans — L509–L512 locality and allocation list: https://www.suedamerikafans.de/en/wels-datenbank/l-nummern/
 - Ancistrus.at — *Ancistrus greeni*, L510/L512: https://www.ancistrus.at/en/ancistrus/ancistrus-greeni-l510-isbruecker-2001/
+
+
+## 2027-01-02 — Iriancistrus genus revision applied to pleco identities
+
+The 2026 multilocus revision of *Hemiancistrus* recognises *Iriancistrus* as a new genus for four Orinoco-basin species. Apply the new combinations in AA rather than retaining obsolete genus names in current catalogue fields:
+
+- **L200 low-fin:** *Iriancistrus subviridis* (formerly *Hemiancistrus subviridis*).
+- **L200 high-fin / L200a:** *Iriancistrus demantoides* (formerly *Baryancistrus demantoides*).
+- **L239:** *Iriancistrus beggini* (already updated in AA; retain former *Baryancistrus beggini* only as historical nomenclature).
+- **L106:** *Iriancistrus guahiborum* (formerly *Hemiancistrus guahiborum*; some hobby references also use *Guyanancistrus guahiborum*).
+- **L128:** retain its unresolved trade identity. The revision does not establish it as *I. subviridis*; the authors leave the possible relationship unresolved.
+- Keep L200 high-fin and low-fin as separate species. The dorsal/adipose-fin membrane and oral-disc/dentition characters are more reliable than fin height or spot pattern alone. L200b is used by AA as a local low-fin discriminator, but external specialist sources commonly call the low-fin fish L200; do not imply L200b is universally standard.
+
+Primary source: Meza-Vargas, V., Lujan, N.K., Armbruster, J.W. & Reis, R.E. (2026), “Comprehensive multilocus phylogeny and taxonomic revision of the armored catfish genus *Hemiancistrus*,” *Neotropical Ichthyology* 24(4), e260004: https://www.ni.bio.br/1982-0224-2026-0004/. Supporting current specialist summaries: Welsfans *Iriancistrus* genus list; Catfish Codex *Iriancistrus* overview; AquaInfo 2026 revision summary.
