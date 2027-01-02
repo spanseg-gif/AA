@@ -2652,7 +2652,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = ([
       'https://shrimpnation.co.za/product/bloody-mary/',
       'https://shrimpnation.co.za/shrimp/',
       'https://aquamarket.co.za/freshwater-shrimp/',
-      'https://www.glassandgill.co.za/products/rili-red-shrimp'
+      'https://www.glassandgill.co.za/products/rili-red-shrimp', 'AquaMarindo Freshwater March List', 'QPS Thailand February List', 'AZOO Taiwan Ordered List'
     ,
       'https://tropicalfishandaquariums.com/shrimp/cherry-shrimp/', 'https://tropicalfishandaquariums.com/shrimp/blue-dream-shrimp/', 'https://tropicalfishandaquariums.com/shrimp/yellow-shrimp/', 'https://tropicalfishandaquariums.com/shrimp/rili-shrimp/', 'https://tropicalfishandaquariums.com/shrimp/types-of-aquarium-shrimp/', 'https://tropicalfishandaquariums.com/shrimp/shrimp-tank-setup/', 'https://tropicalfishandaquariums.com/shrimp/what-do-shrimp-eat/', 'https://tropicalfishandaquariums.com/shrimp/shrimp-breeding/', 'https://tropicalfishandaquariums.com/shrimp/'],
     researchNotes: [
