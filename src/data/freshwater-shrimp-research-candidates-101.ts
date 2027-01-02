@@ -176,7 +176,7 @@ export const FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_101: CatalogueResearchCandida
       'https://www.theshrimpfarm.com/blog/index.php/blue-pearl-shrimp-care',
       'https://www.azaqua.nl/en/shrimps/white-pearl-shrimp',
       'https://www.tropicalfishandaquariums.com/shrimp/'
-    ],
+    , 'https://tropicalfishandaquariums.com/shrimp/', 'AZOO Taiwan Ordered List', 'QPS Thailand February List', 'AquaMarindo Freshwater March List'],
     batch: 101, reviewedOn: '2027-01-02', status: 'Research candidate — taxonomic trade identity requires verification',
     researchNotes: [
       'The Aqua Marindo list identifies Snowball Shrimp as Neocaridina zhangjiajiensis. Its separate Blue Pearl/Pol label is listed under Neocaridina heteropoda sp; do not assume the supplier has verified the same lineage for both.',
