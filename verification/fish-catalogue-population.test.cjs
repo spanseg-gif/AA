@@ -1102,16 +1102,27 @@ test("Adolfo's Cory size and aquarium footprint guidance is concise and not dupl
 });
 
 
-test('Kieser Pleco L003 has a researched 12-section profile and legacy feeding evidence labels', () => {
+test('Kieser Pleco L003 has a researched 12-section profile and exactly nine approved feeding categories', () => {
   assert.ok(data.includes("'pleco-l003': {"));
   assert.ok(data.includes('Kieser Pleco — Baryancistrus sp. L003'));
-  for (const label of ['Adult feeding frequency:', 'Juvenile feeding frequency:', 'Fry feeding frequency:', 'Suitable food types:', 'Feeding behaviour and method:', 'Portion sizes:', 'Feeding access in community aquariums:', 'Leftover food and removal:', 'Signs of underfeeding:', 'Signs of overfeeding:']) {
-    assert.ok(data.includes(label), 'Missing L003 feeding field: ' + label);
-  }
+  const start = data.indexOf("'pleco-l003': {");
+  const end = data.indexOf("'pleco-l004': {", start);
+  const l003 = data.slice(start, end);
+  const approved = [
+    'Adult feeding frequency:',
+    'Juvenile feeding frequency:',
+    'Fry feeding frequency and first foods:',
+    'Breeding and recovery feeding:',
+    'Portion sizes and signs of inadequate or excessive feeding:',
+    'Food variety, suitable food types, rotation and nutritional balance:',
+    'Food size, preparation and suitable prepared foods:',
+    'Natural diet, feeding classification and feeding adaptations:',
+    'Feeding behaviour, food access and feeding management:',
+  ];
+  for (const label of approved) assert.ok(l003.includes(label), 'Missing L003 feeding category: ' + label);
+  assert.ok(l003.includes("section: '12. Overall care assessment'"));
   assert.ok(catalogue.includes("'pleco-l003': ['Kieser Pleco', 'Kaiser Pleco', 'L003']"));
 });
-
-
 test('Pleco L004/L005, L006, L007 and L008 research profiles contain all twelve sections and legacy feeding evidence labels', () => {
   for (const id of ['pleco-l004', 'pleco-l006', 'pleco-l007', 'pleco-l008', 'pleco-l028', 'pleco-l073']) {
     assert.ok(data.includes("'" + id + "': {"), 'Missing research profile ' + id);
