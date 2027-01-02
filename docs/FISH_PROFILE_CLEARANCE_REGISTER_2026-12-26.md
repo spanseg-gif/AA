@@ -1675,6 +1675,22 @@ Sources: ScotCat — https://www.scotcat.com/loricariidae/aphanotorulus_emargina
 - **Queen Angelfish** — *Holacanthus ciliaris* · Reef fish · Marine · `holacanthus-ciliaris`
 - **French Angelfish** — *Pomacanthus paru* · Reef fish · Marine · `pomacanthus-paru`
 
+- **Blue Dolphin Cichlid** — *Cyrtocara moorii* · Cichlids · Freshwater · `cyrtocara-moorii`
+- **Bumblebee Cichlid** — *Pseudotropheus crabro* · Cichlids · Freshwater · `pseudotropheus-crabro`
+- **Eureka Red Peacock** — *Aulonocara jacobfreibergi* · Cichlids · Freshwater · `aulonocara-jacobfreibergi`
+- **Rostratus Cichlid** — *Fossorochromis rostratus* · Cichlids · Freshwater · `fossorochromis-rostratus`
+- **Buffalo Head Cichlid** — *Steatocranus casuarius* · Cichlids · Freshwater · `steatocranus-casuarius`
+- **Juba Cichlid** — *Ptychochromis oligacanthus* · Cichlids · Freshwater · `ptychochromis-oligacanthus`
+- **Maingano Cichlid** — *Pseudotropheus cyaneorhabdos* · Cichlids · Freshwater · `pseudotropheus-cyaneorhabdos`
+- **Menarambo Cichlid** — *Paretroplus menarambo* · Cichlids · Freshwater · `paretroplus-menarambo`
+- **Midnight Peacock Cichlid** — *Aulonocara hueseri* · Cichlids · Freshwater · `aulonocara-hueseri`
+- **Rusty Cichlid** — *Iodotropheus sprengerae* · Cichlids · Freshwater · `iodotropheus-sprengerae`
+- **Saulosi Cichlid** — *Chindongo saulosi* · Cichlids · Freshwater · `chindongo-saulosi`
+- **Spothead Hap** — *Nimbochromis fuscotaeniatus* · Cichlids · Freshwater · `nimbochromis-fuscotaeniatus`
+- **Sulphur Head Peacock** — *Aulonocara maylandi* · Cichlids · Freshwater · `aulonocara-maylandi`
+- **Yellow Peacock Cichlid** — *Aulonocara baenschi* · Cichlids · Freshwater · `aulonocara-baenschi`
+- **Black Ruby Barb** — *Pethia nigrofasciata* · Barbs · Freshwater · `pethia-nigrofasciata`
+
 ## Verification status
 
 - Source inventory and identity deduplication: Completed in GitHub source.
