@@ -858,6 +858,38 @@ test('Candy Stripe Peckoltia L015 has exactly nine approved feeding categories',
   for (const label of approved) assert.ok(feeding.includes(label), 'L015 missing approved feeding category ' + label);
   assert.equal((feeding.match(/^\s*"/gm) || []).length, 9, 'L015 must contain exactly nine feeding notes');
 });
+test('Polka-dot Pleco L020/L354 has one 9-category profile', () => {
+  const profiles = fs.readFileSync(path.join(root, 'src/data/fish-research-profiles.ts'), 'utf8');
+  const start = profiles.indexOf("'pleco-l020': createPlecoResearchDraft({");
+  const end = profiles.indexOf("'pleco-l024': createPlecoResearchDraft({", start);
+  assert.ok(start >= 0 && end > start, 'L020 profile block must exist');
+  const profile = profiles.slice(start, end);
+  for (const field of [
+    '"identification":', '"adultSizeAndFootprint":', '"originAndHabitat":',
+    '"waterAndStability":', '"flowOxygenSubstrate":', '"socialBehaviour":',
+    '"dietAndHealth":', '"lifespanGrowthSourcing":', '"breeding":',
+    '"communitySuitability":', '"southAfricaLegal":', '"unresolved":', '"sources":'
+  ]) assert.ok(profile.includes(field), 'L020 missing profile field ' + field);
+  const feedingStart = profile.indexOf('"feedingNotes": [');
+  const feedingEnd = profile.indexOf('\n      ]', feedingStart);
+  const feeding = profile.slice(feedingStart, feedingEnd).split('\n').slice(1).join('\n');
+  const approved = [
+    'Adult feeding frequency:',
+    'Juvenile feeding frequency:',
+    'Fry feeding frequency and first foods:',
+    'Breeding and recovery feeding:',
+    'Portion sizes and signs of inadequate or excessive feeding:',
+    'Food variety, suitable food types, rotation and nutritional balance:',
+    'Food size, preparation and suitable prepared foods:',
+    'Natural diet, feeding classification and feeding adaptations:',
+    'Feeding behaviour, food access and feeding management:'
+  ];
+  for (const label of approved) assert.ok(feeding.includes(label), 'L020 missing approved feeding category ' + label);
+  assert.equal((feeding.match(/^\s*"/gm) || []).length, 9, 'L020 must contain exactly nine feeding notes');
+  assert.ok(profile.includes('L020 is recorded from the Rio Xingu'));
+  assert.ok(profile.includes('L354 is the Rio Iriri'));
+  assert.ok(catalogue.includes("'pleco-l020': ['Polka-dot Pleco', 'Brick Pleco', 'L020', 'L20', 'L354']"));
+});
 test('Goldie Pleco L014 has a full profile and exactly nine approved feeding categories', () => {
   const profiles = fs.readFileSync(path.join(root, 'src/data/fish-research-profiles.ts'), 'utf8');
   const start = profiles.indexOf("'pleco-l014': createPlecoResearchDraft({");
