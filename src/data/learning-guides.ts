@@ -220,8 +220,9 @@ export const TREATMENT_GUIDES: TreatmentGuide[] = [
       'If a filter has stopped too, treat it as a separate circulation and biological-filtration risk and check ammonia and nitrite.'
     ],
     sources: [
-      { label: 'OATA — Freshwater aquarium care guide', url: 'https://ornamentalfish.org/wp-content/uploads/Freshwater-shrimp-and-snails.pdf' },
-      { label: 'Aquarium Co-Op — Air pump troubleshooting', url: 'https://www.aquariumcoop.com/blogs/aquarium/aquarium-air-pump' }
+      { label: 'Interpet — Aeration FAQs and air-pump troubleshooting', url: 'https://interpet.co.uk/Support/Got-a-question/Aeration/' },
+      { label: 'Aqua One — Air pump instruction manual and troubleshooting', url: 'https://www.aquaone.com.au/manual/2014068_A1_Air%20Pump_Precision_05012016.pdf#page=4' },
+      { label: 'Aquarium Co-Op — How to use an aquarium air pump', url: 'https://www.aquariumcoop.com/blogs/aquarium/aquarium-air-pump' }
     ],
     correctiveActions: [
       'Restore safe aeration immediately with a working pump, airline and air stone or suitable filter outlet surface agitation. Secure the airline and correct kinks or leaks.',
