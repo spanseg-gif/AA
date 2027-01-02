@@ -772,3 +772,32 @@ Sources:
 - Welsfans — *Baryancistrus hadrostomus* L323: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=414
 - Welsfans — *Baryancistrus hadrostomus* L324: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=415
 - Aquarist Atlas — *Baryancistrus micropunctatus*: https://www.cichlidatlas.com/plecos/baryancistrus-micropunctatus/
+
+## 2027-01-02 — L429/L489 and L405/L498 locality verification
+
+### L429 and L489 — two Hypancistrus forms from the Rio Jatapu
+
+- **Keep L429 and L489 as separate trade/locality records.** Catfish Codex reports L429 from the Rio Jatapu during a 2008 expedition and L489 from the same river during a 2016 expedition; it explicitly states that L489 occurs syntopically with L429. Co-occurrence at one locality is evidence that both forms are present, not proof that they are the same taxon.
+- L429 is reported at about 12 cm TL. Catfish Codex records a field observation of 29.5°C, pH 7.2 and very low conductivity; Welsfans and Catfish Codex give warm, oxygen-rich aquarium guidance. Keep the field measurement distinct from captive target ranges.
+- L489 is reported at about 14 cm TL. Catfish Codex describes warm (27–30°C), soft, slightly acidic, well-oxygenated water, but does not supply a verified numeric pH or hardness range. Do not copy L429's exact field chemistry into L489's profile.
+- Both accounts describe cave use and male guarding behaviour as typical Hypancistrus guidance; L429's specialist breeding status is not settled, and L489-specific captive breeding has not been established. Mark genus-level expectations separately from species-specific proof.
+- Their similarity to L404/L136 does not establish synonymy; those comparison populations occur in different, unconnected river systems.
+
+### L405 and L498 — separate Madeira Peckoltia records, not proven synonyms
+
+- **Keep L405 and L498 as separate L-number records, but do not claim they are proven separate biological species.** Both are associated with the broad Rio Madeira basin, but the specialist records retain different collection information and separate identifiers. No published synonymy or diagnostic study establishing that they are the same fish was located.
+- L405 is *Peckoltia* sp. from around Porto Velho, Rondônia, Brazil. L-Welse reports about 15 cm, 25–29°C, pH 5.5–7.0, and an aquarium length from 100 cm for a pair; males are reported to develop stronger odontodes. It is described as relatively peaceful and group keeping is recommended.
+- L498 is provisionally *Peckoltia cf. brevis* from the Rio Madeira in Amazonas, Brazil. Welsfans reports about 14 cm TL, 26–30°C, an 80 cm aquarium reference, mostly omnivorous feeding and unknown captive breeding. Its sexing note is genus-level, not a confirmed L498-specific dimorphism.
+- Welsfans lists L405 among similar catfishes for L498, which is a reason to compare them carefully, not evidence of synonymy. Keep their water ranges, sizes and locality notes separate; do not transfer L405's pH, breeding or sexing observations to L498.
+
+### Sources
+
+- Catfish Codex — *Hypancistrus* sp. L429: https://catfishcodex.com/page-one/hypancistrus/hypancistrus-sp-l429/
+- Catfish Codex — *Hypancistrus* sp. L489: https://catfishcodex.com/page-one/hypancistrus/hypancistrus-sp-l489/
+- Welsfans — L429: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=967
+- Welsfans — L489/L-number index: https://www.suedamerikafans.de/wels-datenbank/l-nummern/?db_lnr_bis=500&db_lnr_von=401
+- L-Welse — *Peckoltia* sp. L405: https://www.l-welse.com/reviewpost/showproduct.php/product/709
+- AquaInfo — L401–L411 listing, including L405: https://aquainfo.nl/en/l-numbers-and-lda-numbers-the-explanation/
+- Welsfans — *Peckoltia cf. brevis* L498: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=2480
+- Welsfans — L401–L500 index, including L498: https://www.suedamerikafans.de/wels-datenbank/l-nummern/?db_lnr_bis=500&db_lnr_von=401
+- Südamerikafans — DATZ 12/2016 review introducing the L498 Madeira form: https://www.suedamerikafans.de/en/datz-122016-wels-presseschau/
