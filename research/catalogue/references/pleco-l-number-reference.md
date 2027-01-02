@@ -98,7 +98,7 @@ The following identities are now connected to existing app records or searchable
 | `pleco-l003` | Kieser / Kaiser Pleco — *Baryancistrus* sp. | L003 |
 | `pleco-l004` | Angelicus Pleco — *Hypancistrus* sp. | L004 and L005; AquaInfo describes juvenile/adult forms. L028 and L073 remain separate related forms, not synonyms. |
 | `pleco-l006` | Brown Dot Peckoltia — *Peckoltia oligospila* | L006 |
-| `pleco-l031` | Peppermint Pleco — *Parancistrus nudiventris* | L031, L176, L300, LDA04 and LDA48 |
+| `pleco-l031` | Peppermint Pleco — *Parancistrus nudiventris* | L031/L31, LDA04/LDA004; L176 and L300/LDA48 remain searchable provisional locality/trade cross-references because specialist sources disagree on their identity. L030 is not an alias. |
 | `pleco-l051` | *Hypostomus latifrons* | L051 and L281 |
 | `pleco-l092` | Woodeating Lasiancistrus — *Lasiancistrus tentaculatus* | L092 and L194 |
 | `pleco-l093` | Blue-fin Thresher Pleco — *Isorineloricaria villarsi* | L093 and L195; retain the app's current genus pending a taxonomic synonym check |
@@ -1427,3 +1427,20 @@ Sources:
 - L-Welse — Hypancistrus sp. L004/L005: https://www.l-welse.com/reviewpost/showproduct.php?product=13
 - ScotCat — L028 Rio Guamá locality and breeding account: https://www.scotcat.com/articles/article50.htm
 - Catfish Codex — L004/L005/L028/L073 locality forms: https://catfishcodex.com/page-one/hypancistrus/hypancistrus-sp-l4-l5-l28-l73/
+
+
+### L031 Peppermint Pleco combined audit — 2 January 2027
+
+- **Identity:** L031 is the described *Parancistrus nudiventris* (Rapp Py-Daniel & Zuanon, 2005); LDA04 is its corresponding LDA code. Keep L031/L31 and LDA04/LDA004 as searchable formatting variants.
+- **L176 conflict:** L-Welse and the Brazilian Xingu/Tapajós recovery plan associate L176 with *P. nudiventris*, while current Welsfans lists *Parancistrus* sp. L176 separately and recommends a larger tank. Keep L176 searchable under the established AA Peppermint record, but do not state that the synonym is undisputed.
+- **L300/LDA48 conflict:** CARES (2025) and the Brazilian recovery plan associate L300/LDA48 with *P. nudiventris*. Welsfans currently lists *Parancistrus* sp. L300/LDA48 as a separate locality form approximately 150 km south of Altamira. Keep the codes searchable provisionally, preserve locality details and do not claim definitive synonymy.
+- **L030 is not an alias:** older LDA lists include L030 in a broad Peppermint group, but AA's established taxonomic allocation keeps L030 with *Spectracanthicus punctatissimus* (L016/L030). Do not merge it into L031.
+- **Size and tank:** Welsfans reports about 25 cm TL and 175 mm documented SL; L-Welse and Aquarium Glaser report over or nearly 25 cm TL; Fauna Tropica gives 17–20 cm. Use 25 cm TL as the conservative adult planning size. Welsfans/L-Welse recommend 150 cm length for L031; use 200 cm for large L176-labelled adults or multiple fish.
+- **Water:** L031 sources report 25–29°C (L-Welse) and 26–30°C (Welsfans); use 26–29°C. pH reports are 6.5–7.5 (L-Welse) and 5.0–7.0 (Welsfans); use 6.0–7.0. GH/KH are only broadly reported; TDS remains unknown.
+- **Diet and behaviour:** omnivorous, with an aufwuchs/periphyton base and documented molluscs, diatoms, bryozoans, microcrustaceans and insect larvae. Welsfans recommends small groups, individual keeping is possible; provide caves and multiple feeding locations.
+- **Breeding and sexing:** one breeding report is cited by Welsfans, but no repeatable method or fry schedule was verified. Adult pectoral-spine odontodes occur, but L-Welse says they do not reliably establish sex.
+- **Conservation/legal:** Welsfans and the Brazilian recovery plan list the species as Vulnerable; confirm the current IUCN assessment before treating this as current. This does not establish South African legal status, which remains unverified.
+- **Feeding:** the app profile now contains exactly the nine approved feeding categories. The diet is plant/aufwuchs-heavy but omnivorous; it is not a strict herbivore or wood-eater.
+- **Image status:** no rights-cleared exact-taxon image candidate was attached during this pass.
+- **Sources:** Welsfans L031 — https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=119 ; Welsfans L176 — https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=266 ; Welsfans L300/LDA48 — https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=391 ; L-Welse L031 — https://www.l-welse.com/reviewpost/showproduct.php/product/42/cat/2 ; L-Welse L176 — https://www.l-welse.com/reviewpost/showproduct.php/product/190/cat/43 ; Fauna Tropica — https://www.faunatropica.eu/animals/fish/loricariidae/parancistrus-nudiventris-l31/ ; Aquarium Glaser — https://www.aquariumglaser.de/en/10-catfishes/parancistrus-nudiventris-l31-lda4-peppermint-pleco-2/ ; Brazilian recovery plan — https://www.gov.br/mma/pt-br/composicao/sbc/dpes/planos-de-recuperacao-para-especies-aquaticas-ameacadas-de-extincao/plano_de_recuperacao_peixes_do_xingu_e_tapajos.pdf ; CARES — https://caresspecies.org/caresSpecies/548/
+
