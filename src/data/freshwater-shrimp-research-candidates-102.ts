@@ -47,7 +47,7 @@ export const FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_102: CatalogueResearchCandida
     commonName: 'Red Goldflake Shrimp',
     scientificName: 'Caridina spinata von Rintelen & Cai, 2009',
     category: 'Crustaceans', subcategory: 'Sulawesi Caridina', waterTypes: ['Freshwater'],
-    aliases: ['Goldflake Shrimp', 'Yellow-cheek Shrimp', 'Yellow Cheek Sulawesi Shrimp'],
+    aliases: ['Goldflake Shrimp', 'Red Goldflake Shrimp', 'Yellow Goldflake Shrimp', 'Yellow Goldflake', 'Yellow-cheek Shrimp', 'Yellow Cheek Sulawesi Shrimp'],
     summary: 'A freshwater shrimp endemic to Lake Towuti, Sulawesi, with variable red, orange and yellow markings and a hard-substrate habitat.',
     caution: 'This is a specialised lake-endemic shrimp, not a general-purpose freshwater community shrimp. Its natural habitat includes deeper rocky and woody substrates; maintain a stable, clean, warm and alkaline system only after species-specific water research. Do not encourage wild collection or assume a shop trade name proves identity. ',
     sourceUrl: 'https://www.fws.gov/sites/default/files/documents/Ecological-Risk-Screening-Summary-Red-Goldflake-Shrimp.pdf',
