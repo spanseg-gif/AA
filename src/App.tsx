@@ -1640,7 +1640,7 @@ function App() {
                         <article><strong>Invertebrate-safe treatment checks</strong><p>Look for explicit suitability for the exact shrimp, snail or other invertebrate species. Check copper, pesticides, algaecides, salt and other active ingredients carefully.</p><span className="treatment-tag">Check the exact species and label</span></article>
                         <article><strong>Mineral and moulting support</strong><p>Do not add minerals simply because shrimp are present. Check GH, KH, TDS and the species' natural requirements before considering a product.</p><span className="treatment-tag">Example category · measured mineral support</span></article>
                       </div>
-                      <div className="treatment-warning"><AlertCircle size={18}/><span><strong>Important:</strong> Never assume a fish medication, plant treatment or algae remover is shrimp-safe. If safety cannot be verified, do not use it in an occupied shrimp tank.</span></div>
+                      <div className="treatment-warning"><AlertCircle size={18}/><span><strong>Important:</strong> Check every additive or treatment against the exact shrimp, snail and other invertebrate species. If compatibility cannot be verified, do not use it in an occupied tank.</span></div>
                     </div>}
                   </section>
 
@@ -1648,9 +1648,9 @@ function App() {
                     <summary><h2>Brand and product identification</h2><span>Educational information only</span></summary>
                     <p className="chemistry-readable">Brand names are included only to help identify product families and understand label claims. Aquarium Adventures does not direct visitors to shops, dealers, manufacturer sales pages or product-purchase links.</p>
                     <div className="brand-evidence-grid">
-                      <article><strong>API</strong><span>Product families include water conditioners, biological filtration support, test kits, pH products and fish treatments. Verify the exact formulation and current label before recording a use.</span></article>
+                      <article><strong>API</strong><span>Product families include water conditioners, biological filtration support, test kits and pH products. Verify the exact formulation and current label before recording a use.</span></article>
                       <article><strong>Seachem</strong><span>Product families include conditioners, biological filtration products, buffers and specialist planted-aquarium or reef products. Distinguish manufacturer claims from independent evidence.</span></article>
-                      <article><strong>Tetra, Sera and JBL</strong><span>Product families cover foods, water preparation, testing and treatments. Each product must be assessed individually; a brand name alone does not establish suitability.</span></article>
+                      <article><strong>Tetra, Sera and JBL</strong><span>Product families cover foods, water preparation and testing. Each product must be assessed individually; a brand name alone does not establish suitability.</span></article>
                     </div>
                     <div className="cross-note"><BookOpen size={17}/> Product records are educational references, not offers for sale. Future records must state the intended use, exclusions, active ingredients where available, aquarium type, target species, label directions, warnings, evidence source and last-checked date. Product images need reuse permission or a suitable licence.</div>
                   </details>
