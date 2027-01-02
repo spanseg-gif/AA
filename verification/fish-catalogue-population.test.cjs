@@ -733,6 +733,37 @@ test('L007/L029 Galaxy Pleco uses exactly the nine approved feeding categories',
   assert.equal((feeding.match(/^\s*'[^']+:/gm) || []).length, 9, 'L007/L029 must contain exactly nine feeding notes');
 });
 
+test('L009 Smoky Peckoltia uses exactly the nine approved feeding categories', () => {
+  const profiles = fs.readFileSync(path.join(root, 'src/data/fish-research-profiles.ts'), 'utf8');
+  const profileStart = profiles.indexOf("'pleco-l009': createPlecoResearchDraft({");
+  const profileEnd = profiles.indexOf("'pleco-l011':", profileStart);
+  assert.ok(profileStart >= 0 && profileEnd > profileStart, 'L009 profile block must exist');
+  const profile = profiles.slice(profileStart, profileEnd);
+  for (const field of [
+    '"identification":', '"adultSizeAndFootprint":', '"originAndHabitat":',
+    '"waterAndStability":', '"flowOxygenSubstrate":', '"socialBehaviour":',
+    '"dietAndHealth":', '"lifespanGrowthSourcing":', '"breeding":',
+    '"communitySuitability":', '"southAfricaLegal":', '"unresolved":', '"sources":'
+  ]) assert.ok(profile.includes(field), 'L009 missing profile field ' + field);
+  const feedingStart = profile.indexOf('"feedingNotes": [');
+  const feedingEnd = profile.indexOf('\n      ]', feedingStart);
+  assert.ok(feedingStart >= 0 && feedingEnd > feedingStart, 'L009 feeding notes must exist');
+  const feeding = profile.slice(feedingStart, feedingEnd);
+  const approved = [
+    'Adult feeding frequency:',
+    'Juvenile feeding frequency:',
+    'Fry feeding frequency and first foods:',
+    'Breeding and recovery feeding:',
+    'Portion sizes and signs of inadequate or excessive feeding:',
+    'Food variety, suitable food types, rotation and nutritional balance:',
+    'Food size, preparation and suitable prepared foods:',
+    'Natural diet, feeding classification and feeding adaptations:',
+    'Feeding behaviour, food access and feeding management:'
+  ];
+  for (const label of approved) assert.ok(feeding.includes(label), 'L009 missing approved feeding category ' + label);
+  assert.equal((feeding.match(/^\s*"/gm) || []).length, 9, 'L009 must contain exactly nine feeding notes');
+});
+
 test('every canonical fish is constructed from the register and receives a photo slot', () => {
   assert.match(catalogue, /const registeredFishRecords: CanonicalCatalogueRecord\[\] = fishRegisterEntries\.map/);
   assert.match(catalogue, /export const FISH_CATALOGUE_RECORDS: CanonicalCatalogueRecord\[\] = registeredFishRecords/);
