@@ -1207,3 +1207,23 @@ Sources:
 - Fauna Tropica — https://www.faunatropica.eu/animals/fish/loricariidae/scobinancistrus-aureatus-l14/
 - FishBase — https://www.fishbase.org/summary/Scobinancistrus-aureatus
 - Akvaportalen — https://akvaportalen.no/scobinancistrus-aureatus-l014/
+
+
+## 2027-01-02 — Candy Stripe Peckoltia L015 combined audit
+
+- **Identity:** *Peckoltia cf. vittata* L015 from the Rio Xingu. Welsfans and L-Welse retain the cf. qualifier; AquaInfo treats it as *P. vittata*, while Catfish Codex and the 2008 IBAMA expedition report describe a possible species complex and uncertain application of the old description. Keep the cautious cf. identification.
+- **Adult size and tank:** Welsfans/L-Welse report about 13 cm TL; Catfish Codex 12 cm; aquarium references up to 14 cm. Plan for 12–14 cm TL. Welsfans/L-Welse list 80 cm aquarium length; 100 cm is a more comfortable plan for groups or a mixed bottom community. No reliable minimum litre volume established.
+- **Water:** Welsfans/L-Welse report 26–30°C and pH 5.0–7.0. AquaInfo gives broader 22–30°C and pH 5.0–7.5, GH 2–20 dGH. Treat the GH figure as single-source guidance; KH/TDS remain unverified.
+- **Habitat and behaviour:** Rio Xingu, clear water, good water movement and oxygenation. Generally peaceful; Welsfans recommends small groups, while L-Welse reports moderate intraspecific aggression if hiding places are insufficient.
+- **Diet:** omnivorous; complete sinking foods, algae wafers, vegetables and suitable frozen/live foods. Not an algae-only cleaner.
+- **Breeding:** Welsfans records repeated breeding; Catfish Codex reports cave spawning, male guarding and around 10–50 eggs. Exact incubation and fry-food schedule remain unresolved.
+- **Sexing:** mature males develop stronger odontodes behind the gill covers and along the pectoral-fin leading edge; females have a broader gravid abdomen. Do not publish a fixed sex-specific size difference.
+- **Legal:** the 2008 IBAMA report is historical Brazilian export context only; current South African legal status remains unverified.
+- **Feeding structure:** profile now uses exactly the nine approved feeding categories.
+
+Sources:
+- Welsfans — https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=100
+- L-Welse — https://www.l-welse.com/reviewpost/showproduct.php/product/24/cat/37
+- Catfish Codex — https://catfishcodex.com/page-one/peckoltia/peckoltia-cf-vittata/
+- AquaInfo — https://aquainfo.nl/en/article/peckoltia-vittata-candy-striped-pleco-l015/
+- IBAMA 2008 Xingu report — https://www.gov.br/ibama/pt-br/phocadownload/peixesornamentais/2008/2008-relatorio_xingu.pdf
