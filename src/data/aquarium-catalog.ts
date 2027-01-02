@@ -1228,14 +1228,13 @@ const foodGuideRecords: CanonicalCatalogueRecord[] = SOURCE_FOOD_GUIDES.map(reco
 }));
 
 const treatmentPlacementById: Record<string, { parent: string; parentLabel: string; subcategory: string; subcategoryId: string }> = {
-  'white-spots': { parent: 'fish-health', parentLabel: 'Fish Health Treatments', subcategory: 'Parasite treatments', subcategoryId: 'parasites' },
   'high-ph': { parent: 'water-preparation', parentLabel: 'Water Preparation and Treatment', subcategory: 'pH and KH buffers', subcategoryId: 'buffers' },
   'cloudy-water': { parent: 'water-preparation', parentLabel: 'Water Preparation and Treatment', subcategory: 'Water clarifiers', subcategoryId: 'clarifiers' },
   'high-tds': { parent: 'water-parameters', parentLabel: 'Water Parameters and Testing', subcategory: 'Other water readings', subcategoryId: 'other-readings' },
   'ammonia': { parent: 'water-parameters', parentLabel: 'Water Parameters and Testing', subcategory: 'Nitrogen compounds', subcategoryId: 'nitrogen' },
 };
 
-const treatmentGuideRecords: CanonicalCatalogueRecord[] = SOURCE_TREATMENT_GUIDES.map(record => {
+const treatmentGuideRecords: CanonicalCatalogueRecord[] = SOURCE_TREATMENT_GUIDES.filter(record => record.id !== 'white-spots').map(record => {
   const placement = treatmentPlacementById[record.id];
   return {
     id: `treatment-${record.id}`,
