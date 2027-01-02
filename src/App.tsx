@@ -408,7 +408,8 @@ function CandidateResearchCard({ candidate, compact = false, onOpen }: { candida
         ].map(([label, value]) => <div className="organism-requirement-row" key={label}><strong>{label}</strong><span>{(value || 'Not yet verified — no confirmed species-specific information recorded.')}</span></div>)}
       </div></section>}
       {candidate.profile?.southAfricaStatus?.trim() && <aside className="organism-profile-note"><strong>Additional information:</strong> {candidate.profile.southAfricaStatus}</aside>}
-      {(candidate.researchNotes?.length ?? 0) > 0 && <ul>{candidate.researchNotes?.filter(note => !/(south african|legal|permit|prohibited|possession|import requirement|nemba|reference|source:)/i.test(note)).map((note, index) => <li key={index}>{note}</li>)}</ul>}</details>
+      {(candidate.researchNotes?.length ?? 0) > 0 && <ul>{candidate.researchNotes?.filter(note => !/(south african|legal|permit|prohibited|possession|import requirement|nemba|reference|source:|tropical fish|tfa|ecaac|gbif|worms|itis|usgs|fluval|practical fishkeeping|shrimp farm|azaqua|aquarium industries|australian museum|museums victoria|fws|kba|aquagreen|seriously fish|wirbellose|blackwater botanical)/i.test(note)).map((note, index) => <li key={index}>{note}</li>)}</ul>}
+      {(candidate.references?.length ?? 0) > 0 && <p className="organism-profile-references"><strong>References:</strong> {[...new Set(candidate.references?.map(reference => reference.replace(/^https?:\\/\\/(www\\.)?/, '').split('/')[0]).filter(Boolean))].join(' · ')}</p>}</details>
     </article>
   );
 }
