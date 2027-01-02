@@ -403,6 +403,7 @@ function CandidateResearchCard({ candidate, compact = false, onOpen }: { candida
           ['Parental care', candidate.profile.reproduction?.parentalCare],
         ].map(([label, value]) => <div className="organism-requirement-row" key={label}><strong>{label}</strong><span>{(value || 'Not yet verified — no confirmed species-specific information recorded.')}</span></div>)}
       </div></section>}
+      {candidate.profile?.southAfricaStatus?.trim() && <aside className="organism-profile-note"><strong>Additional information:</strong> {candidate.profile.southAfricaStatus}</aside>}
       {(candidate.researchNotes?.length ?? 0) > 0 && <ul>{candidate.researchNotes?.filter(note => !/(south african|legal|permit|prohibited|possession|import requirement|nemba|reference|source:)/i.test(note)).map((note, index) => <li key={index}>{note}</li>)}</ul>}</details>
     </article>
   );
