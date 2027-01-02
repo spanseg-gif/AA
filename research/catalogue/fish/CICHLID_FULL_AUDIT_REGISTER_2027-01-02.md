@@ -250,3 +250,19 @@ When sources disagree:
 ## Completion rule
 
 A group is not marked complete merely because a TF&A family comparison exists or a profile contains a general breeding sentence. Every active species must have been checked against the audit standard above. Any missing, conflicting or unsupported value remains explicitly unresolved. The audit is complete only after all active cichlid profiles—including angelfish, discus, hybrids and less commonly labelled cichlids—have been reviewed and the app build/search/profile display has been checked.
+
+
+## Broader evidence pass — Malawi profiles (2027-01-02)
+
+The Malawi audit is being widened beyond the initial small website set. This pass adds independent field-ecology, museum/CLOFFA, FishBase and additional specialist aquarium evidence to existing profiles; it does not create duplicate fish records or mark the species complete.
+
+- **Kadango Cichlid (*Copadichromis borleyi*):** added FishBase species biology and reproductive evidence. FishBase reports 14.0 cm TL, plankton feeding near boulders/rocky islets, boulder-face or sand-bower spawning and about 60 eggs. This conflicts with Seriously Fish's 200 mm SL and the GCCA breeder's smaller observed brood estimates; all are retained by source and measurement type.
+- **Electric Blue Hap (*Sciaenochromis fryeri*):** added the 2021 Journal of Experimental Biology field-ecology comparison and FishBase's cited taxonomic revision. The paper independently supports intermediate-zone use and small-fish/fry predation; it is not used to infer aquarium parameters.
+- **Grant's Peacock (*Aulonocara stuartgranti*):** added the 2021 field-ecology study, supporting the 5–15 m intermediate habitat and benthic-invertebrate feeding classification.
+- **Malawi Eyebiter (*Dimidiochromis compressiceps*):** added the 2021 comparative field-ecology study, supporting vegetated intermediate habitat and small-fish/fry prey.
+- **Eureka Red Peacock (*Aulonocara jacobfreibergi*):** added African Museum CLOFFA, Nordiska Ciklidsällskapet and Practical Fishkeeping evidence. Geographic habitat differences are now explicit: northern rocky/boulder populations and southern intermediate populations; males may occupy caves. The Eureka Red trade line remains a selectively bred strain, not a species or verified locality.
+- **Rostratus Cichlid (*Fossorochromis rostratus*):** added AquaInfo, Science City Gujarat, Nordiska Ciklidsällskapet and African Museum CLOFFA. The profile now records the reported commensal feeding association with *Cyrtocara moorii* (and an AquaInfo report involving *Protomelas annectens*) as a wild ecological observation, not a required aquarium pairing.
+- **Fenestratus Cichlid (*Protomelas fenestratus*):** added FishBase morphological diagnosis to help distinguish it from *P. taeniolatus*; colour alone is not treated as reliable identification.
+- **Spilonotus Cichlid (*Protomelas spilonotus*):** added the FishBase Field Guide as an independent taxonomic/ecological cross-check.
+
+This pass does **not** close the audit. Remaining work includes species-specific breeding evidence, comparable morphometrics, adult group footprint validation, sexing, feeding schedules and portions, health sensitivities, and the full 12-section checklist. Family-level Malawi advice is retained only as context and is not substituted for species-level findings. Earlier Malawi profiles will be rechecked against this wider evidence standard before the Malawi group is signed off.
