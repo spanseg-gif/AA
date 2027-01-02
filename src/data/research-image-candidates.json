@@ -4551,5 +4551,14 @@
     "imageTargetScientificName": "Caridina breviata N.K. Ng & Cai, 2000",
     "imageReviewedAt": "2027-01-02",
     "imageNotes": "Provisional common-name or alias match. Treat as a lookalike candidate only and confirm the species visually before use."
+  },
+  "pleco-l001": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/80/Pterygoplichthys_joselimaianus.jpg",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Pterygoplichthys_joselimaianus.jpg",
+    "imageCredit": "Mark Barton / Wikimedia Commons",
+    "imageLicense": "CC BY 3.0",
+    "imageStatus": "needs_review",
+    "imageMatchType": "exact",
+    "imageNotes": "Wikimedia Commons file title, description and category identify Pterygoplichthys joselimaianus. The file page credits Mark Barton and records Creative Commons Attribution 3.0 Unported. This is a provisional exact-taxon candidate: visual comparison of the specimen is still required before promotion to cleared. Preserve attribution and link to the licence."
   }
 }
