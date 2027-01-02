@@ -1089,3 +1089,21 @@ Sources:
 - **Legal and image status:** current South African legal status remains unverified. No rights-cleared exact-taxon image candidate was attached during this pass.
 - **Sources:** Welsfans — https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=94 ; L-Welse — https://www.l-welse.com/reviewpost/showproduct.php/product/18/cat/32 ; ScotCat — https://www.scotcat.com/loricariidae/peckoltia_sp_l009_3.htm ; Welse.net — https://www.welse.net/seiten/l_nummern_liste1bis100.htm ; Akvaforum — https://akvaforum.no/lex/fish.cfm/3892/Peckoltia-sp-L009
 
+
+
+## 2027-01-02 — L009 Smoky Peckoltia combined audit
+
+- **Identity:** retain one Smoky Peckoltia record as undescribed *Peckoltia* sp. L009 from the Rio do Pará basin near Oeiras do Pará, Pará, Brazil. Do not assign *Peckoltia arenaria* as a confirmed species name; Welsfans records that it is sometimes sold under that name, not that the identification is proven.
+- **Related-code check:** L-Welse suggests L009 and L049 may be the same species, but does not establish synonymy. Keep L009 and L049 separate until stronger taxonomic or locality evidence supports a merge. L008 is also a separate Rio do Pará-area form; shared genus and drainage do not prove identity.
+- **Adult size and footprint:** Welsfans reports about 15 cm TL; L-Welse gives 14–15 cm TL. Tank-length references are 100 cm (Welsfans) and 100–120 cm (L-Welse). Use 100–120 cm as a planning range with broad bottom area, wood, multiple caves and secure retreats; no exact universal minimum volume in litres is established.
+- **Water:** both Welsfans and L-Welse report 25–29°C. pH guidance is 5.5–7.5 (Welsfans) and 6.0–7.5 (L-Welse); use 6.0–7.5 as the narrower shared working range. L-Welse reports GH 0–15 dGH and KH 0–7 dKH; these are broad single-source ranges, not confirmed optima. TDS remains unknown.
+- **Social behaviour:** Welsfans recommends small groups but says individual keeping is possible. L-Welse describes generally peaceful behaviour with moderate intraspecific aggression when enough hiding places are provided. Use multiple caves and feeding stations; no obligatory shoal size is established.
+- **Diet and feeding:** classify as an omnivorous bottom-forager. Offer complete sinking foods, suitable vegetables and appropriate frozen/live invertebrates. Do not rely on algae or leftovers as the staple. The app profile now uses exactly the nine approved feeding categories, including portions, preparation, access, leftovers and under/overfeeding signs.
+- **Breeding and other gaps:** Welsfans lists breeding as unknown; no reliable L009-specific captive breeding, clutch, incubation or fry-first-food details were established. Captive lifespan, growth curve, TDS, disease predispositions and current South African legal status remain unresolved.
+- **Image status:** no L009 image candidate was found in the current image-candidate registry during this audit. Do not use an L008 or L049 image as an L009 image without confirming identity and rights metadata.
+
+Sources:
+- Welsfans — Peckoltia sp. L009: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=94
+- L-Welse — Peckoltia sp. L009: https://www.l-welse.com/reviewpost/showproduct.php/product/18/cat/32
+- ScotCat — Peckoltia sp. L009 image/gallery record: https://www.scotcat.com/loricariidae/peckoltia_sp_l009_3.htm
+- Welsfans — Peckoltia genus records: https://www.suedamerikafans.de/en/wels-datenbank/welsgattung/?gattung_name=peckoltia
