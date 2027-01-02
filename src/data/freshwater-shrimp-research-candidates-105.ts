@@ -144,7 +144,7 @@ export const FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_105: CatalogueResearchCandida
     sourceUrl: 'https://tropicalfishandaquariums.com/shrimp/sulawesi-shrimp/',
     batch: 105,
     reviewedOn: '2027-01-02',
-    status: 'Research candidate — trade identity unresolved',
+    status: 'Research candidate — not verified for stocking advice',
     references: [
       'https://tropicalfishandaquariums.com/shrimp/sulawesi-shrimp/',
       'https://www.practicalfishkeeping.co.uk/features/the-jewels-of-sulawesi',
