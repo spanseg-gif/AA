@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'react';
-import { AlertCircle, BookOpen, ChevronRight, Fish, Leaf, Search } from 'lucide-react';
+import { AlertCircle, BookOpen, ChevronRight, Fish, Leaf, Pill, Search } from 'lucide-react';
+import { MEDICAL_PRODUCT_PREVIEW } from '../data/aquarium-catalog';
 
 type MedicalEntry = {
   id: string;
@@ -51,16 +52,20 @@ const plantEntries: MedicalEntry[] = [
 ];
 
 export default function Medical() {
-  const [category, setCategory] = useState<'Fish' | 'Plants'>('Fish');
+  const [category, setCategory] = useState<'Fish' | 'Plants' | 'Medications'>('Fish');
   const [query, setQuery] = useState('');
   const [selectedId, setSelectedId] = useState('freshwater-ich');
-  const entries = category === 'Fish' ? fishEntries : plantEntries;
+  const entries = category === 'Fish' ? fishEntries : category === 'Plants' ? plantEntries : [];
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
     return entries.filter(item => !q || [item.name,item.kind,item.group,item.summary,item.cause].join(' ').toLowerCase().includes(q));
   }, [entries, query]);
   const selected = filtered.find(item => item.id === selectedId) ?? filtered[0] ?? null;
-  const changeCategory = (next: 'Fish' | 'Plants') => {
+  const filteredMedications = useMemo(() => {
+    const q = query.trim().toLowerCase();
+    return MEDICAL_PRODUCT_PREVIEW.filter(product => !q || [product.name, product.brand, product.purpose, product.suitableFor, product.format, product.evidenceNote].join(' ').toLowerCase().includes(q));
+  }, [query]);
+  const changeCategory = (next: 'Fish' | 'Plants' | 'Medications') => {
     setCategory(next);
     setQuery('');
     setSelectedId(next === 'Fish' ? 'freshwater-ich' : 'plant-melt');
@@ -69,15 +74,16 @@ export default function Medical() {
     <div className="medical-page">
       <section className="selection-block">
         <span className="eyebrow"><BookOpen size={14}/> AQUARIUM MEDICAL DIRECTORY</span>
-        <h2>Medical</h2>
-        <p>Find researched fish diseases and aquatic plant diseases, disorders and pests. Each entry explains the signs, possible causes, diagnosis, treatment and likely outcome.</p>
+        <h2>Medical Care</h2>
+        <p>Find researched fish diseases, aquatic plant problems and relevant medication references. Disease entries explain signs, possible causes, diagnosis, treatment and likely outcome.</p>
         <div className="plant-health-safety"><AlertCircle size={18}/><span><strong>Important:</strong> A symptom is not always a diagnosis, and not every condition has a cure. Check water quality first, identify the cause and follow species-safe treatment guidance. Medication doses must come from the verified product label or an aquatic veterinarian.</span></div>
         <div className="medical-category-tabs" role="tablist" aria-label="Medical categories">
           <button type="button" role="tab" aria-selected={category==='Fish'} className={category==='Fish'?'active':''} onClick={()=>changeCategory('Fish')}><Fish size={18}/> Fish</button>
           <button type="button" role="tab" aria-selected={category==='Plants'} className={category==='Plants'?'active':''} onClick={()=>changeCategory('Plants')}><Leaf size={18}/> Plants</button>
+          <button type="button" role="tab" aria-selected={category==='Medications'} className={category==='Medications'?'active':''} onClick={()=>changeCategory('Medications')}><Pill size={18}/> Medications</button>
         </div>
       </section>
-      <section className="selection-block">
+      {category !== 'Medications' && <section className="selection-block">
         <div className="medical-directory-heading"><div><h3>{category === 'Fish' ? 'Fish diseases and conditions' : 'Plant diseases and growing disorders'}</h3><p>{filtered.length} of {entries.length} entries</p></div></div>
         <label className="medical-search"><Search size={17}/><input value={query} onChange={e=>setQuery(e.target.value)} placeholder={category==='Fish'?'Search fish diseases, parasites or symptoms':'Search plant diseases, deficiencies or symptoms'} aria-label="Search medical directory"/></label>
         <div className="medical-browser">
@@ -98,7 +104,25 @@ export default function Medical() {
             <ul>{selected.sources.map(source=><li key={source.url}><a href={source.url} target="_blank" rel="noreferrer">{source.label} ↗</a></li>)}</ul>
           </article>}
         </div>
-      </section>
+      </section>}
+      {category === 'Medications' && <section className="selection-block">
+        <div className="medical-directory-heading"><div><h3>Fish medication references</h3><p>{filteredMedications.length} of {MEDICAL_PRODUCT_PREVIEW.length} researched product records</p></div></div>
+        <label className="medical-search"><Search size={17}/><input value={query} onChange={e=>setQuery(e.target.value)} placeholder="Search medicine, brand, parasite or active ingredient" aria-label="Search medication references"/></label>
+        <div className="product-preview-grid">
+          {filteredMedications.map(product => <article className="product-preview-card" key={product.id}>
+            <div className="product-preview-content">
+              <span className="eyebrow">{product.brand} · {product.format}</span>
+              <h3>{product.name}</h3>
+              <h4>Intended use</h4><p>{product.purpose}</p>
+              <h4>Suitability and exclusions</h4><p>{product.suitableFor}</p>
+              <h4>Evidence and label notes</h4><p>{product.evidenceNote}</p>
+              <p className="topic-help">Last checked: {product.lastChecked}. Availability and current formulation must be rechecked against the exact pack.</p>
+            </div>
+          </article>)}
+        </div>
+        {!filteredMedications.length && <p className="medical-empty">No matching medication records. Try a product name, brand or disease.</p>}
+        <div className="plant-health-safety"><AlertCircle size={18}/><span><strong>Medication safety:</strong> Do not choose a medicine from symptoms alone. Confirm the likely disease, check the exact product label, dose, duration and all tank inhabitants. Never assume a fish medicine is safe for shrimp, snails, plants, corals or the biological filter. No generic dose is provided.</span></div>
+      </section>}
     </div>
   );
 }
