@@ -1255,6 +1255,10 @@ test('Every fish profile uses the shared nine-category Feeding template, includi
 
 test('Corydoradinae profiles retain the expanded shared Feeding section when species-specific notes override the other sections', () => {
   assert.ok(data.includes("...(createCorydoradinaeResearchProfile('corydoras-adolfoi').appliedResearchNotes || []).filter(section => section.section === '6. Feeding and nutrition')"), 'Adolfo’s Cory must keep the group Feeding section alongside its species-specific profile notes');
+  const groupStart = data.indexOf('const CORYDORADINAE_GROUP_RESEARCH');
+  const groupEnd = data.indexOf('const CORYDORAS_SPECIES_RESEARCH', groupStart);
+  assert.ok(groupStart >= 0 && groupEnd > groupStart, 'Shared Corydoradinae research block must exist');
+  const group = data.slice(groupStart, groupEnd);
   for (const label of [
     'Adult feeding frequency:',
     'Juvenile feeding frequency:',
@@ -1265,7 +1269,11 @@ test('Corydoradinae profiles retain the expanded shared Feeding section when spe
     'Food size, preparation and suitable prepared foods:',
     'Natural diet, feeding classification and feeding adaptations:',
     'Feeding behaviour, food access and feeding management:'
-  ]) assert.ok(data.includes(label), 'Shared Corydoradinae Feeding research is missing ' + label);
+  ]) assert.ok(group.includes(label), 'Shared Corydoradinae Feeding research is missing ' + label);
+  for (const required of ['one deliberate daily feeding is a practical starting point', 'yolk sac', 'microworms', 'remove remaining prepared or frozen food']) {
+    assert.ok(group.toLowerCase().includes(required.toLowerCase()), 'Shared Corydoradinae Feeding guidance is missing ' + required);
+  }
+  assert.ok(!group.includes('L003-specific'), 'Corydoradinae shared Feeding notes must not contain unrelated L003 pleco guidance');
 });
 
 test('Feeding checklist has exactly nine approved categories and retains the expanded research prompts', () => {
