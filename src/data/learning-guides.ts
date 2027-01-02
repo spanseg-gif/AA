@@ -68,6 +68,32 @@ export const TREATMENT_GUIDES: TreatmentGuide[] = [
     ]
   },
   {
+    id: 'green-water',
+    title: 'Green water — suspended algae bloom',
+    whatItMeans: 'Water that looks green throughout the tank is commonly caused by microscopic algae suspended in the water, rather than algae growing on the glass or plants. A green colour alone does not prove the aquarium is unsafe, but it does mean the cause should be investigated. Green water is different from a dark green slippery coating, which may be cyanobacteria.',
+    firstSteps: [
+      'Check whether the water itself stays green when viewed through the tank, even after wiping a small area of glass. If the green wipes away, attached algae may be contributing instead.',
+      'Check ammonia and nitrite, and review nitrate and phosphate if tests are available. Observe fish for gasping or unusual behaviour.',
+      'Look for direct sunlight, a long or intense lighting period, recent increases in fertiliser, overfeeding, excess waste, a new or cycling aquarium, or nutrient-rich source water.',
+      'Reduce unnecessary light and prevent direct sunlight. Use a consistent, appropriate lighting schedule for the plants and animals; do not abruptly black out a planted aquarium without considering plant stress and oxygen.',
+      'Remove excess food and decaying material, keep filtration running and maintain normal, appropriate water changes. Avoid repeated drastic changes or deep-cleaning all filter media.',
+      'A correctly selected and installed UV clarifier can help control free-floating algae because it passes through the unit. It does not correct the light or nutrient conditions that caused the bloom.',
+      'Avoid algaecides or chemical flocculants as a first response. A sudden algae die-off can add decaying material and worsen water quality; product safety also varies with fish, plants and invertebrates.'
+    ],
+    productType: 'Green water is usually a suspended-algae problem, not something to treat with fish medication. A UV clarifier is an optional control tool, not a substitute for identifying the cause and correcting lighting and nutrient inputs.',
+    examples: [],
+    cautions: [
+      'Do not assume every green appearance is suspended algae. Green film on glass, algae on leaves and dark slippery cyanobacteria require different identification.',
+      'Do not stop normal water-quality maintenance or ignore ammonia and nitrite because the water is green.',
+      'Do not use a blanket blackout or algae-killing chemical without considering live plants, oxygen, livestock and the risk from decaying algae.'
+    ],
+    sources: [
+      { label: 'Aqueon — Green water in a fish tank: causes and cures', url: 'https://www.aqueon.com/articles/green-water----causes-and-cures' },
+      { label: 'Aqueon — Prevention and control of nuisance algae', url: 'https://www.aqueon.com/articles/prevention-and-control-of-nuisance-algae' },
+      { label: 'Aquatic Arts — Why is my aquarium water green?', url: 'https://aquaticarts.com/pages/guides/aquarium-troubleshooting-water-quality-appearance-why-is-my-aquarium-water-green' }
+    ]
+  },
+  {
     id: 'cloudy-water',
     title: 'Cloudy water / water clarity',
     whatItMeans: 'Cloudy water can be a bacterial bloom, suspended dust/substrate, fine organic debris, algae or a chemical imbalance. A clarifier may bind tiny particles so a filter can capture them, but it does not remove the cause, cure an uncycled tank or make unsafe water safe.',
