@@ -15,13 +15,13 @@ Genus-level guides and colour-form guides are counted as website guides, not aut
 
 | Outcome | Count |
 |---|---:|
-| New catalogue records added | **1** |
+| New catalogue records added | **0** |
 | Existing fish/hybrid records with dedicated species-guide notes | **45** |
 | Genus/group guides applied without generic placeholder species | **3** |
 | Colour-form guide merged into its existing species record | **1** |
 | Total guides reviewed | **50** |
 
-The one new record is Denison Barb (Roseline Shark) — Dawkinsia denisonii, ID dawkinsia-denisonii. The canonical register and exclusion register were checked before addition; no exact-match exclusion conflict was found.
+Denison Barb (Roseline Shark) was researched for taxonomy and husbandry, but it remains held out from the active catalogue under AA's earlier conservation hold. The research notes are retained internally only; no canonical fish record or active directory entry is created. The earlier hold takes precedence over this source comparison.
 
 Broader group-level findings were also applied to all 53 Corydoras/Aspidoras profiles, the existing barb and catfish profile sets, Otocinclus LDA23, the Farlowella group and the Central American hybrid profiles. Species-specific AA rules were retained where they differ from TF&A's general recommendations.
 
@@ -32,7 +32,7 @@ Broader group-level findings were also applied to all 53 Corydoras/Aspidoras pro
 | # | TF&A guide | Identity used by AA | Outcome |
 |---:|---|---|---|
 | 1 | Filament Barb | Dawkinsia filamentosa | Existing record enriched |
-| 2 | Denison Barb / Roseline Shark | Dawkinsia denisonii; TF&A uses Sahyadria denisonii | **Added** |
+| 2 | Denison Barb / Roseline Shark | Dawkinsia denisonii; TF&A uses Sahyadria denisonii | **Held out — existing conservation hold retained; research only** |
 | 3 | Five-banded Barb | Desmopuntius pentazona | Existing record enriched |
 | 4 | Snakeskin Barb | Desmopuntius rhomboocellatus | Existing record enriched |
 | 5 | Tiger Barb | Puntigrus tetrazona | Existing record enriched |
@@ -115,8 +115,8 @@ Broader group-level findings were also applied to all 53 Corydoras/Aspidoras pro
 
 ## Files changed
 
-- docs/FISH_PROFILE_CLEARANCE_REGISTER_2026-12-26.md — added the Denison Barb canonical record.
-- src/data/freshwater-fish-research-batch-113.ts — added the Denison Barb research profile.
+- docs/FISH_PROFILE_CLEARANCE_REGISTER_2026-12-26.md — checked; Denison Barb is not present in the active clearance register.
+- src/data/freshwater-fish-research-batch-113.ts — retains an internal research-only note; it is not an active catalogue record.
 - src/data/fish-research-profiles.ts — wired batch 113 and applied batch 02 group and species cross-checks.
 - research/catalogue/fish/TFA_FISH_CROSSCHECK_BATCH_02_2027-01-02.md — this audit report.
 
