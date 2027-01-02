@@ -2878,7 +2878,7 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
 
   'pleco-l014': createPlecoResearchDraft({
       "id": "pleco-l014",
-      "identification": "Goldie Pleco — Scobinancistrus aureatus (Burgess, 1994). L014 is a historical trade identifier; Sunshine Pleco is an established alternative common name.",
+      "identification": "Goldie Pleco — Scobinancistrus aureatus (Burgess, 1994). L014 is a historical trade identifier; Sunshine Pleco is an established alternative common name. Sex identification (mature fish): males are generally larger and have a shorter, broader, more massive or squarer head; females have a longer, more pointed/flatter head and a fuller abdomen, especially when gravid. Males may show longer gill-cover and pectoral-fin odontodes, with a more robust pectoral-fin leading ray; females are generally smoother. Top-down and side views help. Juveniles cannot be sexed reliably by these features, and genital-papilla appearance alone is unreliable.",
       "adultSizeAndFootprint": "About 30 cm standard length is reported; aquarium references give 30–40 cm total length. Specialist adult tank guidance reaches 180–200 cm length. Smaller footprints are only suggested when it is the sole bottom-dweller, not as a universal minimum.",
       "originAndHabitat": "Endemic to Rio Xingu basin, Pará, Brazil, including Volta Grande and the mouth of Rio Iriri. Rocky substrate, stones, tree trunks and roots in flowing water. Brazilian recovery planning flags habitat impacts associated with Belo Monte.",
       "waterAndStability": "Published temperature 25–29°C; pH 5.8–7.2. GH/KH/TDS not established. Maintain warm, stable, oxygen-rich water; ammonia/nitrite 0 and nitrate low.",
