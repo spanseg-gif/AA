@@ -60,7 +60,7 @@ export const CATALOGUE_SHRIMP_PROFILES: Partial<Record<string, FishDetailedProfi
     communitySuitability: { verdict: 'Conditional', reason: 'Peaceful but small and sensitive to predation; best maintained in a mature shrimp-focused tank.' },
     reproduction: { breedingConditions: 'Freshwater direct development: in stable water females carry about 15–30 eggs for 28–32 days; young hatch as miniature shrimp about 2 mm long and reach breeding size after roughly 4–5 months. Keep berried females undisturbed.', eggsOrYoung: 'Young hatch as miniature benthic shrimp with no free-swimming larval stage; no brackish or marine larval phase is needed.', parentalCare: 'Female carries eggs beneath the abdomen until hatching; no post-hatching care.' },
     southAfricaStatus: 'No species-specific South African captive-bred provenance or import clearance established in this review.',
-    researchStatus: 'species-care research species guide and care sheet supply the working care values. Species identity is supported by taxonomic sources; retain the exact freshwater species distinction from marine bumblebee shrimp.'
+    researchStatus: 'The available species care guide supplies the working values. Species identity is supported by taxonomic sources; retain the freshwater distinction from marine bumblebee shrimp. Species identity is supported by taxonomic sources; retain the exact freshwater species distinction from marine bumblebee shrimp.'
   },
   'caridina-babaulti': {
     identification: 'Green Babaulti Shrimp is a Caridina trade form provisionally identified as Caridina cf. babaulti. Green, olive, brown and striped appearances are forms within the trade group, not separate species. Confirm stock identity before removing the cf. qualifier.',
@@ -107,8 +107,8 @@ export const CATALOGUE_SHRIMP_PROFILES: Partial<Record<string, FishDetailedProfi
     substrate: 'Sand or smooth fine gravel; provide stable rocks, driftwood or branches positioned in the current.',
     filtration: 'Strong, steady flow across a feeding perch; protect the intake with sponge and use a secure lid. A powerhead or filter outlet may be needed to create a current zone.',
     lighting: 'Normal aquarium lighting; shade and secure resting places are more important than intense illumination.',
-    waterParameters: 'independent shrimp-care references overlap around pH 6.5–7.5 and GH approximately 6–12 dGH. Available care guidance gives KH 2–6 dKH and TDS 150–300 ppm; treat TDS as a reference, not a substitute for GH/KH.',
-    temperature: 'About 23–28°C is the overlapping working range in independent shrimp-care references.',
+    waterParameters: 'Cross-source working range: pH 6.5–7.5, GH approximately 6–12 dGH and KH 2–6 dKH. TDS 150–300 ppm is provisional and must not substitute for GH/KH.',
+    temperature: 'About 23–28°C is the overlapping working temperature range.',
     feeding: 'Obligate filter-feeding behaviour dominates. Deliver fine powdered food, spirulina/fry powder or finely crushed food into the current so it passes the fans. Fine suspended particles in a mature tank provide background food. Monitor body fullness and feeding posture; do not rely on sinking pellets alone.',
     suitableTankmates: 'Peaceful fish and invertebrates that do not harass or eat shrimp. Small peaceful community fish and other non-predatory shrimp may work if water needs overlap.',
     incompatibleSpecies: 'Avoid crayfish, crabs, puffers, large loaches, large cichlids and any fish that may attack a freshly moulted shrimp or dislodge it from its perch.',
@@ -127,7 +127,7 @@ export const CATALOGUE_SHRIMP_PROFILES: Partial<Record<string, FishDetailedProfi
     filtration: 'Strong, steady, oxygenating current with protected intakes. Ensure food reaches the feeding fans rather than being immediately removed by filtration; use a secure lid.',
     lighting: 'No special lighting requirement; provide shaded resting areas and avoid overheating.',
     waterParameters: 'A practical working range is pH 6.5–7.8, GH 6–12 dGH and KH 3–8 dKH. Independent species-specific aquarium corroboration is limited; treat these as provisional starting values and prioritise stability.',
-    temperature: 'About 24–29°C (species-care research).',
+    temperature: 'About 24–29°C.',
     feeding: 'Filter feeder. Feed fine powdered foods, spirulina or finely crushed foods into the current; do not rely on algae, detritus or ordinary sinking pellets alone. Monitor that the animal is actively fanning and feeding.',
     suitableTankmates: 'Peaceful fish and invertebrates too large or unsuitable to prey on the shrimp, provided they tolerate the same warm, flowing water.',
     incompatibleSpecies: 'Avoid aggressive fish, crayfish, crabs and tankmates that harass or compete for its feeding perch. Avoid still tanks or tanks without a reliable fine-food supply.',
@@ -146,7 +146,7 @@ export const CATALOGUE_SHRIMP_PROFILES: Partial<Record<string, FishDetailedProfi
     filtration: 'Gentle filtration with a sponge-covered intake to protect small shrimp and larvae; the general shrimp-care guidance’s general setup uses about 2–4 turnovers per hour.',
     lighting: 'Normal planted-aquarium lighting with dense cover and shaded areas.',
     waterParameters: 'A practical working range is pH 7.0–8.0, GH 6–12 dGH and KH 3–8 dKH. field records document freshwater populations and salinity tolerance; do not turn tolerance into a brackish recommendation. Ammonia and nitrite 0.',
-    temperature: 'About 20–27°C (species-care research).',
+    temperature: 'About 20–27°C.',
     feeding: 'Omnivorous scavenger taking biofilm, algae, detritus, sinking pellets, blanched vegetables and small frozen foods. Offer small amounts once daily and remove leftovers.',
     suitableTankmates: 'Peaceful small fish that cannot swallow adults, plus snails and robust invertebrates with matching water needs. Dense vegetation improves survival.',
     incompatibleSpecies: 'Avoid larger predatory fish, crayfish, crabs and shrimp-hunting species. Large ghost shrimp may catch very small fry or shrimplets.',
@@ -164,7 +164,7 @@ export const CATALOGUE_SHRIMP_PROFILES: Partial<Record<string, FishDetailedProfi
     substrate: 'Fine sand or smooth gravel with driftwood, caves, short pipe shelters and dense plants.',
     filtration: 'Good biological filtration with a protected intake. Use a secure lid because the shrimp can climb tubing and escape; drip-acclimate new stock for at least an hour to reduce abrupt chemistry changes.',
     lighting: 'Moderate lighting with shaded shelters; activity may increase after lights dim.',
-    waterParameters: 'Available care guidance gives pH 6.5–7.8, GH 5–12 dGH and KH 2–8 dKH. some supplier and specialist trade records give a broader pH/GH range; temperature overlap is about 24–28°C. Keep ammonia and nitrite at 0 and avoid copper.',
+    waterParameters: 'Available care guidance gives pH 6.5–7.8, GH 5–12 dGH and KH 2–8 dKH. some supplier and specialist records give broader pH/GH ranges; temperature overlap is about 24–28°C. Keep ammonia and nitrite at 0 and avoid copper.',
     temperature: 'About 24–28°C is the overlap of Available species-care and specialist retailer guidance.',
     feeding: 'Omnivorous scavenger and hunter: sinking pellets, frozen foods, detritus, biofilm and small live prey. Feed a small portion daily; remove leftovers and ensure subordinate animals get food.',
     suitableTankmates: 'Only robust fish too large to be caught, with similar water requirements. A species-only setup is safer when exact behaviour or identification is uncertain.',
@@ -173,7 +173,7 @@ export const CATALOGUE_SHRIMP_PROFILES: Partial<Record<string, FishDetailedProfi
     communitySuitability: { verdict: 'No', reason: 'Not suitable for a peaceful shrimp colony or small community tank; it hunts dwarf shrimp, fry and small fish.' },
     reproduction: { breedingConditions: 'Females carry eggs in freshwater. Rearing requires a separate plan for free-swimming larvae and fine live foods; the species should not be assumed to form an easy self-sustaining aquarium colony.', eggsOrYoung: 'Eggs hatch into small free-swimming zoea; specialist sources report that larvae are difficult to rear and need fine foods.', parentalCare: 'Female carries and fans eggs until hatching; no extended care after larval release.' },
     southAfricaStatus: 'Do not recommend sale, import or possession until the exact species is checked against current South African invasive-species and provincial trade rules. Macrobrachium species must not be treated as a single legal category.',
-    researchStatus: 'Available Available species-care research and supplier and specialist trade records support the predatory behaviour, Southeast Asian origin and broad overlapping care range. The exact identity of supplier stock and South African legal status require separate verification before public stocking advice.'
+    researchStatus: 'Independent care and supplier records support the predatory behaviour, Southeast Asian origin and broad overlapping care range. The exact identity of supplier stock and South African legal status require separate verification before public stocking advice.'
   },
   'caridina-dennerli': {
     identification: 'Sulawesi Cardinal Shrimp is Caridina dennerli, a small red shrimp with pale spots and light front legs. It is a lake-endemic species, not a generic Bee shrimp and not interchangeable with other Sulawesi Caridina.',
@@ -202,7 +202,7 @@ export const CATALOGUE_SHRIMP_PROFILES: Partial<Record<string, FishDetailedProfi
     substrate: 'Rock and wood hardscape with open surfaces for grazing; avoid acidic buffering soil.',
     filtration: 'Mature biological filtration, strong oxygenation and gentle circulation; protect intakes.',
     lighting: 'Moderate lighting to support biofilm on hardscape.',
-    waterParameters: 'Specialist starting ranges: pH about 7.5–8.5, GH 4–6 dGH, KH 3–5 dKH and very low nitrate. supplier and specialist trade records note some GH values are inferred from lake chemistry; treat GH as provisional.',
+    waterParameters: 'Specialist starting ranges: pH about 7.5–8.5, GH 4–6 dGH, KH 3–5 dKH and very low nitrate. some supplier and specialist records indicate some GH values are inferred from lake chemistry; treat GH as provisional.',
     temperature: 'About 25–28°C is a practical Lake Poso range; specialist keepers commonly target 27–29°C.',
     feeding: 'Biofilm grazer; supplement small amounts of powdered shrimp food and fine prepared foods. Feed sparingly and keep nitrate and phosphate very low.',
     suitableTankmates: 'Other Lake Poso shrimp with documented overlapping habitat and water needs, plus compatible Sulawesi snails. A species-only aquarium remains safest.',
@@ -211,7 +211,7 @@ export const CATALOGUE_SHRIMP_PROFILES: Partial<Record<string, FishDetailedProfi
     communitySuitability: { verdict: 'Conditional', reason: 'A specialist Sulawesi lake shrimp; keep only with carefully selected species from compatible water systems.' },
     reproduction: { breedingConditions: 'Freshwater direct development is reported; stable lake-like conditions and mature biofilm are essential.', eggsOrYoung: 'Large eggs and benthic juveniles are reported; exact clutch and incubation data need further species-specific corroboration.', parentalCare: 'Female carries eggs beneath the abdomen until hatching.' },
     southAfricaStatus: 'South African captive-bred availability and provenance have not been verified. Do not encourage wild collection from Lake Poso.',
-    researchStatus: 'supplier and specialist trade records and specialist Lake Poso sources provide useful keeper ranges. Some mineral targets are inferred from habitat chemistry and remain provisional.'
+    researchStatus: 'Supplier and specialist Lake Poso records provide useful keeper ranges. Some mineral targets are inferred from habitat chemistry and remain provisional.'
   },
   'paratya-australiensis': {
     identification: 'Australian Glass Shrimp is Paratya australiensis, a small translucent freshwater atyid. It is not the same species as North American Ghost Shrimp or Asian Whisker Shrimp.',
@@ -458,7 +458,7 @@ export const CATALOGUE_SHRIMP_PROFILES: Partial<Record<string, FishDetailedProfi
     communitySuitability: { verdict: 'Conditional', reason: 'Best in a dedicated soft-water Caridina colony; exact line ancestry and compatibility are not established for all commercial forms.' },
     reproduction: { breedingConditions: 'the South African hobby reference describes direct freshwater development for dwarf Neocaridina and Caridina lines, with females carrying eggs for roughly 3–4 weeks. Apply this as general Caridina trade guidance, not a verified line-specific breeding study.', eggsOrYoung: 'the South African hobby reference reports roughly 20–30 eggs and fully formed miniature shrimp hatching directly; exact clutch and incubation values vary by female and line.', parentalCare: 'Female carries and fans the eggs under her abdomen until hatching; juveniles need mature biofilm and protected filter intakes.' },
     southAfricaStatus: 'the South African hobby reference documents these lines in the South African hobby. That confirms local trade naming, not the species identity, captive-bred provenance or lawful import clearance of any individual shipment.',
-    researchStatus: 'the South African hobby reference is the main South African source for these three Tiger-pattern lines. species-care research covers other shrimp types but does not provide a Tiger-specific care sheet. The “cf. cantonensis” identity and water values remain provisional; do not merge with Caridina mariae.'
+    researchStatus: 'These three Tiger-pattern lines are supported mainly by South African hobby records; no sufficiently detailed Tiger-specific care sheet was located. The “cf. cantonensis” identity and water values remain provisional; do not merge with Caridina mariae. The “cf. cantonensis” identity and water values remain provisional; do not merge with Caridina mariae.'
   },
   'caridina-snow-zebra-trade': {
     identification: 'Snow Zebra is a hobby trade name for a black-and-white banded Sulawesi Caridina. The exact species behind the name is unresolved; this must remain a trade listing, not a species-level identification.',
