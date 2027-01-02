@@ -1312,3 +1312,23 @@ Sources:
 - L-Welse — B. xanthellus L018/L085/L177: https://www.l-welse.com/reviewpost/showproduct.php/product/27/cat/31
 - AquaInfo — L018/L081/L085/L177 distinctions: https://aquainfo.nl/en/article/baryancistrus-xanthellus-golden-nugget/
 - Aquarium World — Gold Nugget and Snowflake locality forms: https://aquariumworld.nz/forums/fish/articles-guides/tropical-freshwater/gold-nuggets-and-snowflakes-baryancistrus-r10/
+
+
+## 2027-01-02 — L020 Polka-dot Pleco / L354 combined audit
+
+- **Identity and catalogue:** retain one Polka-dot Pleco record as *Spectracanthicus zuanoni* Chamon & Rapp Py-Daniel, 2014. L020 is the Rio Xingu near Altamira form; L354 is the Rio Iriri/middle Rio Xingu locality form. L-Welse explicitly lists L354 = L020, and the taxonomic revision treats them as the same described species. Keep L354 as a searchable alias, not a second fish record.
+- **Adult size and footprint:** L-Welse reports 10–12 cm TL for L020; Welsfans reports about 13 cm TL and documents 129 mm SL. For L354, Welsfans reports about 20 cm TL and 150 cm aquarium length. Keep SL and TL distinct; plan for the larger L354 form, up to about 20 cm TL, and a 150 cm aquarium length with broad floor area. L-Welse recommends 100 cm for L020. No reliable minimum volume in litres is established.
+- **Water:** Welsfans and L-Welse report 26–30°C; Fishkeeper/AquaInfo report 25–30°C. Use 26–30°C as the shared range. pH reports overlap at approximately 6.0–7.0. L-Welse reports GH 0–20 dGH and KH 0–5 dKH; treat these as broad limits, not optima. No dependable TDS target is established.
+- **Habitat and behaviour:** clear, shallow Rio Xingu/Rio Iriri water beneath stones and boulders, with strong current over rocky substrate. Welsfans recommends small groups but says individual keeping is possible; L-Welse describes L020 as shy but compatible, with no observed intraspecific aggression and recommends group keeping. Provide multiple secure retreats and oxygen-rich flow.
+- **Diet and feeding:** omnivorous periphyton grazer. Provide aufwuchs-based foods, complete sinking foods and suitable supplementary animal foods; algae alone is insufficient. The app profile now uses exactly the nine approved feeding categories.
+- **Breeding:** L-Welse reports repeated captive breeding of L020 as a cave spawner with male brood care. Clutches are reported at about 12–15 eggs for young females and 20–25 for adults. Fry have been raised on swollen/decapsulated Artemia eggs, frozen Cyclops or Moina, and fine dry foods. Separate grow-out/protected breeder compartments with many small tubes (preferably two exits) reduce stress. Welsfans also records L354 breeding at L-Wels.Tage 2009, but detailed form-specific results remain limited.
+- **Sexing and other gaps:** mature males have elongated odontodes on the gill cover and first pectoral ray and a broader head; females have a fuller abdomen. Captive lifespan, growth curve, TDS, age-based fry schedule and current South African legal status remain unresolved.
+- **Image status:** no L020/L354 image candidate was found in the current image-candidate registry during this audit; verify locality form and rights before attaching a photograph.
+
+Sources:
+- Chamon & Rapp Py-Daniel (2014) — *Spectracanthicus zuanoni* revision: https://www.scielo.br/scielo.php?pid=S1679-62252014000100001&script=sci_arttext
+- Welsfans — *Spectracanthicus zuanoni* L020: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=105
+- Welsfans — *Spectracanthicus zuanoni* L354: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=445
+- L-Welse — *Oligancistrus zuanoni* L020: https://www.l-welse.com/reviewpost/showproduct.php?cat=all&product=29
+- Fishkeeper — *Spectracanthicus zuanoni* L020: https://www.fishkeeper.co.uk/fish/freshwater/catfish/polka-dot-plec-l020
+- AquaInfo — *Spectracanthicus zuanoni* L020: https://aquainfo.nl/en/article/spectracanthicus-zuanoni-l020/
