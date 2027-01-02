@@ -147,10 +147,10 @@ For each execution record: date, commit SHA, environment/browser/device, steps, 
 
 ## Central product library and cross-section links — 18 December 2026
 - [ ] Each product has one canonical product identity; links from multiple app sections do not create duplicates.
-- [ ] Plants can surface relevant plant fertilisers/nutrients and open the same canonical full record under Chemistry → Products.
+- [ ] Plants can surface relevant plant fertilisers/nutrients and open the same canonical product record under the appropriate plant-care area.
 - [ ] Food → Fish Nutrition can surface food supplements, vitamins, enrichers and tonics, with clear separation from medicines.
-- [ ] Fish Health can surface relevant medication records; full technical product information is centrally available under Chemistry → Products.
-- [ ] Chemistry product library filters by product type/function, water type, target organism, problem/condition, brand and active ingredient.
+- [ ] Medical Care has a searchable Medications tab for fish medicines, with each canonical product record appearing once alongside disease guidance.
+- [ ] Chemistry contains water-care, parameter-adjustment, water-clarity and test products; fish medication records do not appear in Chemistry.
 - [ ] Product records explain purpose, what they do not do, suitable use, exclusions, exact variant, label-backed dosage, method, duration, monitoring and risks.
 - [ ] “General tonic” is not treated as a uniform product class; classify each exact product from its label/ingredients and distinguish supplements from medicines.
 - [ ] Freshwater Ich (*Ichthyophthirius multifiliis*) and marine white spot (*Cryptocaryon irritans*) are distinct disease/treatment contexts.
