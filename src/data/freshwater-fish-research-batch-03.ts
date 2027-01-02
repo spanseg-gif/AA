@@ -42,7 +42,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_03: Record<string, Draft> = {
     lifespanGrowthSourcing: 'Most aquarium specimens are captive-bred colour strains. No dependable species-specific captive lifespan was confirmed in the reviewed source. Select fish with intact fins, normal swimming and a healthy body profile; avoid treating strain names as separate species.',
     breeding: 'Monogamous, biparental substrate spawner. The pair cleans a vertical surface—broad leaf, submerged plant, slate, cone or aquarium glass—and the female lays adhesive eggs in rows while the male fertilises them. Both parents fan and guard the eggs; infertile eggs may be removed. Eggs usually hatch in about 36–48 hours. Parents move the attached larvae between vertical surfaces and may later transfer them to shallow pits in the substrate. Fry begin swimming roughly 4–5 days after hatching and become stronger swimmers over the following couple of days. Both parents defend the brood; young or stressed pairs may eat early clutches. Reported clutch sizes vary widely (roughly 100–700 eggs in a production source; 200–300 is also reported for a mature female), so do not present one fixed number. Newly free-swimming fry can take newly hatched Artemia after yolk absorption.',
     communitySuitability: { verdict: 'Conditional', reason: 'Can suit a peaceful community with fish too large to be swallowed and compatible water needs. Small fish, especially small tetras and fry, may be eaten. Pair aggression and adult height require sufficient space.' },
-    southAfricaLegal: '',
+        southAfricaLegal: '',
     unresolved: ['Confirm captive lifespan from robust long-term records.', 'No reliable species-specific KH or TDS target was established.', 'Adult group size must be adjusted to actual tank footprint and pair formation.', 'South African legal and import status remains unverified.'],
     sources: [{label:'Seriously Fish — Pterophyllum scalare',url:'https://www.seriouslyfish.com/species/pterophyllum-scalare'},{label:'FishBase — Pterophyllum scalare',url:'https://www.fishbase.org/summary/Pterophyllum-scalare.html'},{label:'Texas A&M AgriLife Extension — Reproduction of Angelfish',url:'https://extension.rwfm.tamu.edu/wp-content/uploads/sites/8/2013/09/Reproduction-of-Angelfish-Pterphyllum-scalare.pdf'},{label:'NFRDI — Breeding and Culture of Cichlids',url:'https://repository.nfrdi.da.gov.ph/bitstreams/2bf1341f-a16d-4c35-8792-c605b985ed3c/download'},{label:'Early ontogenesis of Pterophyllum scalare',url:'https://www.scielo.br/j/ni/a/wxW7HWMjVrwshnFBKqkvQ7g/?lang=en'}],
     appliedResearchNotes: notes(
@@ -71,7 +71,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_03: Record<string, Draft> = {
     lifespanGrowthSourcing: 'Long-lived, slow-growing fish; a precise captive lifespan was not confirmed in this pass. Buy only with reliable locality and identity information. Do not mix with C. frontosa or other locality forms if maintaining pure lines.',
     breeding: 'Maternal ovophilous mouthbrooder. Mature males court several females; females collect fertilised eggs and carry them for an unusually long period, commonly 35–50+ days. Broods are relatively small, often around 10–50 eggs. Buccal feeding occurs during brooding.',
     communitySuitability: { verdict: 'Conditional', reason: 'Only for a very large Tanganyika specialist aquarium with carefully selected, robust tankmates. Small fish may be eaten; boisterous or competing fish can stress this slow, late-maturing species.' },
-    southAfricaLegal: '',
+        southAfricaLegal: '',
     unresolved: ['Confirm exact temperature/GH range across populations and captive strains.', 'Captive lifespan and age at maturity need stronger documented evidence.', 'Verify locality for any specimen sold under Frontosa/Blue Zaire trade labels.', 'South African import and possession status remains unverified.'],
     sources: [{label:'Seriously Fish — Cyphotilapia gibberosa',url:'https://www.seriouslyfish.com/species/cyphotilapia-gibberosa'},{label:'Takahashi & Nakaya (2003), description of Cyphotilapia gibberosa',url:'https://doi.org/10.1643/0045-8511(2003)003[0824:NSOCPC]2.0.CO;2'}],
     appliedResearchNotes: notes(
@@ -100,7 +100,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_03: Record<string, Draft> = {
     lifespanGrowthSourcing: 'Locality-labelled captive-bred fish are available. Preserve locality identity and avoid mixed-source breeding. A dependable species-specific captive lifespan was not established.',
     breeding: 'Maternal mouthbrooder. Male courts females at a sandy or rocky spawning site; female collects fertilised eggs and carries them for up to about four weeks. Fry are released free-swimming; provide small suitable foods after yolk absorption.',
     communitySuitability: { verdict: 'Conditional', reason: 'Suitable only for a mature Malawi aquarium with compatible non-boisterous species and careful colour/sex balance. Avoid other Aulonocara species and aggressive Mbuna; hybridisation and male harassment are real risks.' },
-    southAfricaLegal: '',
+        southAfricaLegal: '',
     unresolved: ['Confirm captive lifespan and growth curve.', 'No robust species-specific KH/TDS target verified.', 'Locality-specific colour and breeding purity need to be preserved.', 'South African import and possession status remains unverified.'],
     sources: [{label:'Seriously Fish — Aulonocara stuartgranti',url:'https://www.seriouslyfish.com/species/aulonocara-stuartgranti'}],
     appliedResearchNotes: notes(
@@ -129,7 +129,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_03: Record<string, Draft> = {
     lifespanGrowthSourcing: 'No dependable captive lifespan was verified. Wild populations occur across India and Sri Lanka; source captive-bred fish where possible and verify whether the supplier’s salinity history is known.',
     breeding: 'Substrate spawner. A pair attaches roughly 500 eggs to submerged wood, rock, roots or vegetation in still or slow-flowing water. Parents guard and fan the eggs; hatching is usually around four days. Fry remain close to the parents during early growth.',
     communitySuitability: { verdict: 'Conditional', reason: 'Only for very large aquaria capable of housing a stable group. It is not a routine small home-aquarium fish. Avoid acidic-water species and aggressive territorial tankmates; breeding pairs defend their site.' },
-    southAfricaLegal: '',
+        southAfricaLegal: '',
     unresolved: ['No reliable minimum aquarium dimensions for a group of eight were verified.', 'Captive pH, GH, KH, TDS and salinity targets require specialist confirmation.', 'Captive lifespan and growth rate remain unresolved.', 'South African import and possession status remains unverified.'],
     sources: [{label:'Seriously Fish — Etroplus suratensis',url:'https://www.seriouslyfish.com/species/etroplus-suratensis'},{label:'FishBase — Etroplus suratensis',url:'https://www.fishbase.se/summary/4681'}],
     appliedResearchNotes: notes(
@@ -158,7 +158,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_03: Record<string, Draft> = {
     lifespanGrowthSourcing: 'Long-lived and slow-growing; a reliable captive lifespan figure was not verified. Buy from suppliers who can distinguish C. frontosa from C. gibberosa and provide locality information.',
     breeding: 'Maternal mouthbrooder. Female carries eggs and developing fry for an extended period; genus-level published reports describe brooding lasting several weeks. A species-specific brood duration and clutch range were not confirmed in this pass.',
     communitySuitability: { verdict: 'Conditional', reason: 'Only for a very large Tanganyika specialist aquarium with robust, compatible fish. Small tankmates may be eaten and aggressive or fast-moving fish can stress slow-growing individuals.' },
-    southAfricaLegal: '',
+        southAfricaLegal: '',
     unresolved: ['Confirm a C. frontosa-specific captive water range rather than borrowing C. gibberosa values.', 'Confirm species-specific brood duration and clutch range.', 'Captive lifespan and growth records need stronger evidence.', 'Verify locality and species identity for specimens sold as Frontosa.', 'South African import and possession status remains unverified.'],
     sources: [{label:'Seriously Fish — Cyphotilapia frontosa',url:'https://www.seriouslyfish.com/species/cyphotilapia-frontosa'},{label:'Takahashi & Nakaya (2003), description of Cyphotilapia gibberosa and distinction from C. frontosa',url:'https://doi.org/10.1643/0045-8511(2003)003[0824:NSOCPC]2.0.CO;2'}],
     appliedResearchNotes: notes(
@@ -187,7 +187,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_03: Record<string, Draft> = {
     lifespanGrowthSourcing: 'No reliable captive lifespan was confirmed in this pass. Captive-bred colour morphs may occur; retain species identity as R. octofasciata and record morph only as a strain descriptor.',
     breeding: 'Substrate spawner. A pair selects and cleans a surface, lays adhesive eggs and guards eggs and fry. Pair aggression can become severe; breeding pairs may need a dedicated aquarium.',
     communitySuitability: { verdict: 'Conditional', reason: 'Not a peaceful community default. Only consider robust tankmates in a sufficiently large aquarium with escape space; small fish and invertebrates may be attacked or eaten, especially during breeding.' },
-    southAfricaLegal: '',
+        southAfricaLegal: '',
     unresolved: ['Confirm current reliable numeric temperature, pH and hardness ranges.', 'Captive lifespan and growth rate remain unverified.', 'Tankmate outcomes vary substantially with individual temperament.', 'South African import and possession status remains unverified.'],
     sources: [{label:'Seriously Fish — Rocio octofasciata',url:'https://www.seriouslyfish.com/species/rocio-octofasciata'}],
     appliedResearchNotes: notes(
@@ -216,7 +216,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_03: Record<string, Draft> = {
     lifespanGrowthSourcing: 'A reliable captive lifespan was not verified. Select correctly identified captive-bred fish and preserve locality records. Avoid mixed Copadichromis breeding groups.',
     breeding: 'Maternal mouthbrooder. Male displays at a spawning site; female collects fertilised eggs and carries the brood until fry are released. Exact clutch size and duration were not confirmed in this pass.',
     communitySuitability: { verdict: 'Conditional', reason: 'Suitable only for a spacious Malawi community with compatible open-water species. Avoid aggressive Mbuna and other Copadichromis that may hybridise; provide enough room for active shoaling.' },
-    southAfricaLegal: '',
+        southAfricaLegal: '',
     unresolved: ['Confirm numeric temperature, pH and GH ranges from a full species profile.', 'Verify captive lifespan and typical brood duration/clutch size.', 'Locality and hybridisation safeguards need to be retained in captive breeding.', 'South African import and possession status remains unverified.'],
     sources: [{label:'Seriously Fish — Copadichromis borleyi',url:'https://www.seriouslyfish.com/species/copadichromis-borleyi'}],
     appliedResearchNotes: notes(
@@ -245,7 +245,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_03: Record<string, Draft> = {
     lifespanGrowthSourcing: 'No dependable captive lifespan was confirmed. Purchase with exact locality documentation; keep Kitumba separate from other C. leptosoma locality forms and “Jumbo” trade fish to avoid hybridisation or identity confusion.',
     breeding: 'Mid-water maternal mouthbrooder. Males court females in open-water territories; females catch eggs as they are released and carry small broods, often 5–20 eggs, for up to about four weeks. Free-swimming fry accept newly hatched Artemia.',
     communitySuitability: { verdict: 'Conditional', reason: 'Peaceful but specialised. Keep in a large shoal with compatible Tanganyika species occupying different zones. Avoid boisterous Mbuna and predatory tankmates; small food size and feeding competition need attention.' },
-    southAfricaLegal: '',
+        southAfricaLegal: '',
     unresolved: ['Confirm Kitumba-specific adult size and water values versus species-wide values.', 'Captive lifespan remains unverified.', 'Verify locality authenticity and avoid hybridisation with other Cyprichromis forms.', 'South African import and possession status remains unverified.'],
     sources: [{label:'Seriously Fish — Cyprichromis leptosoma',url:'https://www.seriouslyfish.com/species/cyprichromis-leptosoma'}],
     appliedResearchNotes: notes(
@@ -271,11 +271,11 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_03: Record<string, Draft> = {
     flowOxygenSubstrate: 'Natural habitat includes moderate flow and sandy substrate. Captive layout, oxygen and filtration needs require further species-specific evidence; maintain stable, clean freshwater without pretending the habitat description is a full care recipe.',
     socialBehaviour: 'Species-specific captive social and breeding behaviour was not established in the reviewed sources. Do not infer temperament or pair compatibility from other Amphilophus species.',
     dietAndHealth: 'Wild diet includes seeds, aquatic insects and bottom detritus. A captive diet should be based on varied plant/seed material and suitable invertebrate foods only after specialist confirmation; no validated captive feeding protocol was found.',
-    lifespanGrowthSourcing: 'Endangered (EN) in FishBase’s IUCN-linked summary, assessed 7 November 2019. Restricted geographic range raises conservation concern. Do not recommend wild collection; any captive provenance and legal trade must be verified.',
+    lifespanGrowthSourcing: 'Endangered (EN) in FishBase’s IUCN-linked summary, assessed 7 November 2019. Restricted geographic range raises conservation concern. Do not recommend wild collection; any captive provenance ',
     breeding: 'Reliable species-specific captive breeding, egg/fry care and parental-care data were not found in the reviewed sources. Do not transfer breeding details from congeners.',
     communitySuitability: { verdict: 'No', reason: 'Not recommended for routine home aquarium keeping on the available evidence. Its Endangered status, restricted range and lack of a validated captive-care protocol require conservation-led sourcing and specialist assessment.' },
-    southAfricaLegal: 'This species is assessed as Endangered in the wild. No current South African import/possession determination was made in this pass. Do not collect or trade wild fish without documented legal authority and verified captive provenance.',
-    unresolved: ['Find peer-reviewed species-specific reproductive and social behaviour research.', 'Establish captive water chemistry and aquarium footprint from verified long-term records.', 'Verify legal status and any international trade controls before any movement.', 'Do not present genus-level Amphilophus care as species-specific evidence.'],
+        southAfricaLegal: '',
+    unresolved: ['Find peer-reviewed species-specific reproductive and social behaviour research.', 'Establish captive water chemistry and aquarium footprint from verified long-term records.', 'Do not present genus-level Amphilophus care as species-specific evidence.'],
     sources: [{label:'FishBase — Amphilophus lyonsi summary',url:'https://www.fishbase.org/summary/SpeciesSummary.php?id=26737&lang=English'},{label:'FishBase — Amphilophus lyonsi field guide',url:'https://fishbase.org/FieldGuide/FieldGuideSummary.php?GenusName=Amphilophus&SpeciesName=lyonsi&print=&sps='}],
     appliedResearchNotes: notes(
       'Common name: Lyons’ cichlid. Scientific name: Amphilophus lyonsi. Restricted to the Coto River (Costa Rica) and Dupí River (Panama) Pacific slope.',
@@ -288,7 +288,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_03: Record<string, Draft> = {
       'Species-specific breeding and parental-care evidence was not established; do not copy data from congeners.',
       feeding('Wild foods include seeds, aquatic insects and bottom detritus. A validated captive staple and feeding protocol are not available.','Wild feeding is benthopelagic; exact captive feeding behaviour remains unverified.','Do not approve community feeding access without a verified captive-care protocol.','No species-specific fry diet or feeding frequency was found.'),
       'Conservation status and restricted range outweigh speculative aquarium advice. Do not recommend wild collection or unverified trade.',
-      'FishBase reports Endangered (assessment dated 2019). Recheck current IUCN and trade/legal status before any future profile upgrade.'
+      'FishBase reports Endangered (assessment dated 2019). Recheck current IUCN and conservation status before any future profile upgrade.'
     )
   }),
   'dimidiochromis-compressiceps': profile('dimidiochromis-compressiceps', {
@@ -303,7 +303,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_03: Record<string, Draft> = {
     lifespanGrowthSourcing: 'No dependable captive lifespan was verified. Verify species identity and avoid keeping with prey-sized fish; the large mouth makes small tankmates unsafe.',
     breeding: 'Polygamous maternal mouthbrooder. Female collects eggs after spawning and carries them for around three weeks; reported brood sizes commonly 40–100, with larger maxima reported. Stress can cause premature brood loss.',
     communitySuitability: { verdict: 'No', reason: 'Not suitable for a typical community aquarium. It is a large piscivore and fish under roughly 12–13 cm may be eaten; only specialist large Malawi systems with carefully chosen adult tankmates should be considered.' },
-    southAfricaLegal: '',
+        southAfricaLegal: '',
     unresolved: ['Confirm exact typical adult size from consistent length measures.', 'Captive lifespan and long-term health records remain unresolved.', 'No verified species-specific KH/TDS target.', 'South African import and possession status remains unverified.'],
     sources: [{label:'Seriously Fish — Dimidiochromis compressiceps',url:'https://www.seriouslyfish.com/species/dimidiochromis-compressiceps'},{label:'FishBase — Dimidiochromis compressiceps',url:'https://www.fishbase.org/ComNames/CommonNameSearchList.php?CommonName=Eyebiter'}],
     appliedResearchNotes: notes(
@@ -332,7 +332,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_03: Record<string, Draft> = {
     lifespanGrowthSourcing: 'TF&A gives a 10–15 year lifespan estimate; treat this as a care-guide estimate rather than a guaranteed lifespan. Wild-caught specimens require careful transport, quarantine and gradual acclimation. Confirm species identity and collection locality; do not use “Peru Altum”, albino or other trade labels as proof of true P. altum.',
     breeding: 'Breeding in captivity is difficult and requires very soft, acidic, warm water and a compatible bonded pair. A group of six young fish may allow a pair to form. Breeders report cleaning and spawning on a vertical surface or cone; the female deposits adhesive eggs and the male fertilises them. Both parents may fan/guard the clutch and remove infertile eggs, then move larvae to another cleaned surface after hatching. Sources differ on hatch timing: one specialist account reports approximately 48 hours, while another general Altum account gives 24–36 hours. Parents may eat eggs or fry, especially in inexperienced pairs. Exact species-specific clutch-size and free-swimming timing remain unresolved; do not copy the P. scalare values automatically.',
     communitySuitability: { verdict: 'Conditional', reason: 'Best kept in a spacious, calm, warm soft-water setup with compatible medium-sized fish. Small fish may be eaten; aggressive cichlids, fin-nippers and fast competitors are poor choices. Do not mix with tankmates that require cooler or harder water.' },
-    southAfricaLegal: '',
+        southAfricaLegal: '',
     unresolved: ['Confirm whether the JBL and TF&A tank-size recommendations refer to the same group size and adult dimensions.', 'No reliable male/female length ranges established; the nuchal hump is only a tentative breeding-season clue.', 'Exact species-specific clutch size and free-swimming age need stronger evidence.', 'TDS target not established; use conductivity only when the specific breeder protocol is relevant.', 'Confirm trade identity for Peru Altum and other ambiguous supplier labels before assigning this species.'],
     sources: [
       { label: 'Seriously Fish — Pterophyllum altum', url: 'https://www.seriouslyfish.com/species/pterophyllum-altum/' },
