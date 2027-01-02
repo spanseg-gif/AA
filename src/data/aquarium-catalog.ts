@@ -369,7 +369,7 @@ function expandShrimpTradeListings(records: CatalogueResearchCandidate[]): Catal
       { name: 'Black Velvet Shrimp', aliases: ['Black Velvet Neocaridina', 'Black Velvet'] },
       { name: 'Blue Carbon Shrimp', aliases: ['Blue Carbon Neocaridina', 'Blue Carbon'] },
       { name: 'Blue Diamond Shrimp', aliases: ['Blue Diamond Neocaridina', 'Blue Diamond'] },
-      { name: 'Blue Pearl Shrimp', aliases: ['Blue Pearl/Pol Shrimp', 'Blue Pearl Neocaridina', 'Blue Pearl', 'Pol Shrimp'] },
+
       { name: 'Yellow Neocaridina Shrimp', aliases: ['Yellow Neocaridina', 'Yellow Shrimp'] },
       { name: 'Rili Shrimp', aliases: ['Rili', 'Rili Pattern'] },
       { name: 'Blue Rili Shrimp', aliases: ['Blue Rili Neocaridina', 'Blue Rili'] },
@@ -412,6 +412,9 @@ function expandShrimpTradeListings(records: CatalogueResearchCandidate[]): Catal
       { name: 'Blue Shadow Mosura Shrimp', aliases: ['Blue Shadow Mosura'] },
       { name: 'Yellow King Kong Shrimp', aliases: ['Yellow King Kong'] },
       { name: 'Zebra Pinto Shrimp', aliases: ['Zebra Pinto'] },
+    ],
+    'neocaridina-snowball-shrimp': [
+      { name: 'Blue Pearl Shrimp', aliases: ['Blue Pearl/Pol Shrimp', 'Blue Pearl', 'Pol Shrimp'] },
     ],
     'caridina-tiger-trade-shrimp': [
       { name: 'Red Fancy Tiger Shrimp', aliases: ['Red Fancy Tiger'] },
