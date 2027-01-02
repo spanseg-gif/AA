@@ -3412,7 +3412,7 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
         "Food size, preparation and suitable prepared foods: Use sinking foods sized for the fish and soften or break larger prepared foods if needed; no L043-specific preparation method was verified.",
         "Natural diet, feeding classification and feeding adaptations: Welsfans classifies L043 as mostly herbivorous; Ancistrus.at and L-Welse support a bristlenose-type plant-forward captive diet.",
         "Feeding behaviour, food access and feeding management: Provide food near caves and across more than one surface; ensure faster tankmates do not monopolise it and remove uneaten vegetables and prepared foods promptly."
-      ]]
+      ]
   }),
   'pleco-l045': createPlecoResearchDraft({
     id: "pleco-l045",
