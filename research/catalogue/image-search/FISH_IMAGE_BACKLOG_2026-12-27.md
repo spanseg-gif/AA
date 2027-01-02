@@ -111,7 +111,7 @@ A record with a URL is not automatically visually verified, identity-confirmed o
 - [ ] **Bahia Hypostomus** — `pleco-l311` — Hypostomus sp.
 - [ ] **Bahian Pareiorhaphis** — `pleco-lda17` — Pareiorhaphis bahianus
 - [ ] **Banded Pancake Pleco** — `pleco-l189` — Pseudolithoxus kelsorum
-- [ ] **Baryancistrus Hadrostomus** — `pleco-l219` — Baryancistrus hadrostomus
+- [ ] **Baryancistrus Hadrostomus (L219; aliases L323/L324)** — `pleco-l219` — Baryancistrus hadrostomus
 - [ ] **Baryancistrus Niveatus Pleco** — `pleco-l026` — Baryancistrus niveatus
 - [ ] **Araguari Baryancistrus** — `pleco-l057` — Baryancistrus sp.
 - [ ] **Nova Marabá Baryancistrus** — `pleco-l084` — Baryancistrus sp.
@@ -274,9 +274,7 @@ A record with a URL is not automatically visually verified, identity-confirmed o
 - [ ] **Jamanxim Oligancistrus** — `pleco-l363` — Oligancistrus sp.
 - [ ] **Jari Ancistrus** — `pleco-l344` — Ancistrus sp.
 - [ ] **Jari Arabesque Pleco** — `pleco-l318` — Hypancistrus sp.
-- [ ] **Jari Baryancistrus (L319)** — `pleco-l319` — Baryancistrus sp.
-- [ ] **Jari Baryancistrus (L323)** — `pleco-l323` — Baryancistrus sp.
-- [ ] **Jari Baryancistrus (L324)** — `pleco-l324` — Baryancistrus sp.
+- [ ] **Small-spotted Snowball Pleco (L319)** — `pleco-l319` — Baryancistrus micropunctatus
 - [ ] **Jari Cactus Pleco** — `pleco-l343` — Pseudacanthicus sp.
 - [ ] **Jari Hypancistrus (L410)** — `pleco-l410` — Hypancistrus sp.
 - [ ] **Jari Hypancistrus (L411)** — `pleco-l411` — Hypancistrus sp.
