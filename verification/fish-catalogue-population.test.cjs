@@ -1189,6 +1189,27 @@ test('Kieser Pleco L003 has a researched 12-section profile and exactly nine app
   assert.ok(l003.includes("section: '12. Overall care assessment'"));
   assert.ok(catalogue.includes("'pleco-l003': ['Kieser Pleco', 'Kaiser Pleco', 'L003']"));
 });
+test('Angelicus Pleco L004/L005 uses exactly nine approved feeding categories and keeps locality forms separate', () => {
+  const start = data.indexOf("'pleco-l004': {");
+  const end = data.indexOf("'pleco-l006': {", start);
+  const l004 = data.slice(start, end);
+  const approved = [
+    'Adult feeding frequency:',
+    'Juvenile feeding frequency:',
+    'Fry feeding frequency and first foods:',
+    'Breeding and recovery feeding:',
+    'Portion sizes and signs of inadequate or excessive feeding:',
+    'Food variety, suitable food types, rotation and nutritional balance:',
+    'Food size, preparation and suitable prepared foods:',
+    'Natural diet, feeding classification and feeding adaptations:',
+    'Feeding behaviour, food access and feeding management:',
+  ];
+  for (const label of approved) assert.ok(l004.includes(label), 'Missing L004 feeding category: ' + label);
+  assert.ok(l004.includes("section: '12. Overall care assessment'"));
+  assert.ok(catalogue.includes("'pleco-l004': ['Angelicus Pleco', 'Tocantins Angelicus Pleco', 'L004', 'L005']"));
+  assert.ok(catalogue.includes("'pleco-l028':"), 'L028 must remain a separate locality listing');
+  assert.ok(catalogue.includes("'pleco-l073':"), 'L073 must remain a separate locality listing');
+});
 test('Pleco L004/L005, L006, L007 and L008 research profiles contain all twelve sections and legacy feeding evidence labels', () => {
   for (const id of ['pleco-l004', 'pleco-l006', 'pleco-l007', 'pleco-l008', 'pleco-l028', 'pleco-l073']) {
     assert.ok(data.includes("'" + id + "': {"), 'Missing research profile ' + id);
