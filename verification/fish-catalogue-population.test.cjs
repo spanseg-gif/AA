@@ -397,7 +397,7 @@ test('confirmed duplicate allocations remain searchable aliases on canonical rec
     "'pleco-l004': ['Angelicus Pleco', 'Tocantins Angelicus Pleco', 'L004', 'L005']",
     "'pleco-l028': ['Guamá Angelicus Pleco', 'L028']",
     "'pleco-l073': ['Portel Angelicus Pleco', 'L073']",
-    "'pleco-l018': ['Gold Nugget Pleco', 'L018', 'L081', 'L085', 'L177', 'LDA060']",
+    "'pleco-l018': ['Gold Nugget Pleco', 'L018', 'L081', 'L085', 'L177', 'LDA60', 'LDA060']",
     "'pleco-l031': ['Peppermint Pleco', 'L031', 'L176', 'L300', 'LDA04', 'LDA48']",
     "'pleco-l075': ['Para Pleco', 'L075', 'L124', 'L301', 'LDA02']",
     "'pleco-l092': ['Woodeating Lasiancistrus', 'L092', 'L194']",
@@ -792,7 +792,7 @@ test('Gold Nugget Pleco L018/L081/L085/L177 has one complete nine-category profi
   ];
   for (const label of approved) assert.ok(feeding.includes(label), 'L018 missing approved feeding category ' + label);
   assert.equal((feeding.match(/^\s*'/gm) || []).length, 9, 'L018 must contain exactly nine feeding notes');
-  assert.ok(catalogue.includes("'pleco-l018': ['Gold Nugget Pleco', 'L018', 'L081', 'L085', 'L177', 'LDA060']"));
+  assert.ok(catalogue.includes("'pleco-l018': ['Gold Nugget Pleco', 'L018', 'L081', 'L085', 'L177', 'LDA60', 'LDA060']"));
   for (const separateId of ["'pleco-l081':", "'pleco-l085':", "'pleco-l177':"]) {
     assert.ok(!catalogue.includes(separateId), 'L018 locality codes must not create duplicate species entries: ' + separateId);
   }
