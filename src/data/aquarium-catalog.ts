@@ -369,6 +369,7 @@ function expandShrimpTradeListings(records: CatalogueResearchCandidate[]): Catal
       { name: 'Black Velvet Shrimp', aliases: ['Black Velvet Neocaridina', 'Black Velvet'] },
       { name: 'Blue Carbon Shrimp', aliases: ['Blue Carbon Neocaridina', 'Blue Carbon'] },
       { name: 'Blue Diamond Shrimp', aliases: ['Blue Diamond Neocaridina', 'Blue Diamond'] },
+      { name: 'Blue Pearl Shrimp', aliases: ['Blue Pearl/Pol Shrimp', 'Blue Pearl Neocaridina', 'Blue Pearl', 'Pol Shrimp'] },
       { name: 'Yellow Neocaridina Shrimp', aliases: ['Yellow Neocaridina', 'Yellow Shrimp'] },
       { name: 'Rili Shrimp', aliases: ['Rili', 'Rili Pattern'] },
       { name: 'Blue Rili Shrimp', aliases: ['Blue Rili Neocaridina', 'Blue Rili'] },
