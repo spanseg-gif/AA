@@ -1917,15 +1917,15 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
   'pleco-l002': {
     ...createPendingFishResearchProfile('pleco-l002'),
     reviewedOn: '2027-01-02',
-    identification: 'Tiger Pleco / Tiger Peckoltia — Panaqolus sp. L002, an undescribed Loricariidae from the Rio Tocantins basin near Cametá, Pará, Brazil. Do not assign a species epithet. L074 is linked to L002 by ScotCat and some hobby sources, but Welsfans lists it separately from the Rio do Pará near Portel; treat L074 as a disputed related locality/code form, not a proven synonym. Older sources use Panaque sp.; current specialist references place L002 in Panaqolus. Panaqolus tankei (L398) is a different described Rio Xingu species, and Panaqolus/Peckoltia vermiculata are misapplied names for other fish.',
-    adultSizeAndFootprint: 'Adult size is approximately 12–13 cm total length: ScotCat and Aquarium Glaser report about 12 cm, while Welsfans and Catfish Codex report about 13 cm. No reliable standard-length measurement was found, so do not mix measurement bases. Welsfans lists an 80 cm aquarium-length reference. A separate breeding account describes an 80 × 40 cm footprint for five to six fish; this is a source-specific group setup, not a universal minimum. A 60 L figure also appears in an older care sheet but is not a defensible blanket recommendation for a wood-eating fish with substantial waste. Prioritise a long, well-filtered aquarium with broad floor space, permanent wood, separate caves and feeding stations. No reliable species-specific male/female body-size difference has been established.',
-    originAndHabitat: 'Native to Brazil, Pará, in the Rio Tocantins basin near Cametá. Welsfans records L074 separately from the Rio do Pará near Portel; ScotCat and some hobby sources link L074 with L002, while other specialist records preserve the two localities. Keep L074 searchable as a disputed linked code, but retain its locality distinction. L169 (Rio Demini), L271 (Rio Tapajós), L374 (upper Rio Anapu) and L403 (lower Rio Anapu) are similar-looking forms from other drainages and must not be merged into L002 without taxonomic evidence. Freshwater, bottom-dwelling wood-eating loricariid.',
-    waterAndStability: 'Use 25–28°C as the conservative working temperature range: Welsfans gives 25–29°C, while ScotCat and Tropical Fish Site give 24–28°C. Use pH 6.5–7.0 as the overlap between ScotCat (6.5–7.5), Welsfans (5.5–7.5) and Tropical Fish Site (6.0–7.0). These are working ranges, not hard limits. No reliable L002-specific GH, KH or TDS target was established; do not borrow L074 or generic Panaqolus values as confirmed L002 requirements. Maintain ammonia 0 and nitrite 0, keep nitrate low with effective filtration and regular water changes, and avoid abrupt parameter changes.',
+    identification: 'Tiger Pleco / Tiger Peckoltia — Panaqolus sp. L002, an undescribed Loricariidae in the genus Panaqolus. L002 is from the Rio Tocantins near Cametá, Pará, Brazil. L074 is treated as an alternative code by ScotCat and as a likely related locality form by Catfish Codex, but Welsfans maintains a separate L074 allocation from the Rio do Pará near Portel. Keep L074 searchable with the L002 record only as a provisional trade association; do not claim that the two locality forms are definitively identical. Older sources use Panaque sp.; Panaqolus is the current specialist genus placement. Panaqolus vermiculata and Peckoltia vermiculata are misapplied names for a different species.',
+    adultSizeAndFootprint: 'Adult size is approximately 12–13 cm total length: ScotCat reports 12 cm and Welsfans about 13 cm. Welsfans recommends an 80 cm aquarium; one breeding guide describes an 80 × 40 cm footprint for a group of five to six fish. Treat that group setup as a source-specific example, not a universal minimum. A 60 L single-fish suggestion appears in an older care source, but it is a low-end recommendation and does not replace the need for wood, filtration and bottom space. For a mature fish, prioritise at least 80 cm tank length, a broad floor area, secure wood and caves, and strong mechanical filtration. No reliable species-specific male/female body-size difference is established.',
+    originAndHabitat: 'Freshwater, bottom-dwelling wood-eating loricariid from the Rio Tocantins near Cametá, Pará, Brazil. Welsfans records clear water and places L002 in the Rio Tocantins basin. L074 is separately recorded by Welsfans from the Rio do Pará near Portel; some hobby sources consider it a related locality form of L002, but this remains unresolved. L169 (Rio Demini), L271 (Rio Tapajós), L374 (upper Rio Anapu) and L403 (Rio Anapu) are similar-looking allocations from different localities and must not be merged into L002 without stronger taxonomic evidence.',
+    waterAndStability: 'A practical overlap is approximately 25–28°C and pH 6.5–7.0. ScotCat reports 24–28°C and pH 6.5–7.5; Welsfans reports 25–29°C and pH 5.5–7.5; Tropical Fish Site gives 24–28°C and pH 6.0–7.0. These are published aquarium ranges, not experimentally established limits. No reliable species-specific GH, KH or TDS target was established. Maintain ammonia 0 and nitrite 0, keep nitrate low with effective filtration and regular water changes, and avoid abrupt parameter changes.',
     flowOxygenSubstrate: 'Provide strong, efficient filtration because wood-eating Panaqolus produce substantial amounts of faeces. Maintain good oxygenation and a noticeable current, with calmer retreats around wood and caves. Driftwood is an essential dietary component as well as structure; provide suitable aquarium-safe wood continuously. Add rocks and secure one-ended breeding caves. No strict species-specific substrate grain size was verified; keep the bottom clean and avoid unstable heavy décor.',
     socialBehaviour: 'Generally peaceful in a community aquarium once settled, but males can quarrel over caves, territory and food. A fish may venture out during the day when it feels secure; activity is not exclusively nocturnal. There is no absolute requirement to keep a group. If keeping several, provide multiple caves, wood stations and visual barriers, and monitor male competition.',
-    dietAndHealth: 'A wood-eating, predominantly plant-oriented Panaqolus. Wood is an important digestive food component, not merely decoration. Supplement it with vegetable foods and sinking plant-rich tablets. Do not treat it as an algae eater; algae may not be eaten. Avoid a meat-heavy or high-protein staple diet because excessive animal protein is associated with fatty-deposit problems in this fish. Some specialist guidance allows occasional small crustaceans or insect larvae, but these should remain minor supplements, not the dietary base.',
-    lifespanGrowthSourcing: 'A reliable species-specific captive lifespan in years was not established. The species is a regular Brazilian export and wild-caught fish are commonly encountered; captive breeding is possible but is not described as frequent in the reviewed sources. Verify the exact L-code and locality where possible, because similar-looking Panaqolus from different river systems can be confused.',
-    breeding: 'Cave-spawner. Aquarium Glaser describes L002 as a cave breeder with male brood care; a breeding account reports the male guarding and fanning eggs in a one-ended cave. One source-specific setup suggests one male to two or three females, an 80 × 40 cm footprint for five to six fish, and 26–29°C for breeding; these are reported breeder conditions, not universal requirements. Welsfans records captive breeding through L-Welse.com. Fry remain in the cave while using the yolk sac; exact egg count, incubation duration, fry growth and first external foods remain unverified for L002.',
+    dietAndHealth: 'A wood-eating, predominantly plant-oriented Panaqolus. Suitable wood is an essential dietary component and must remain continuously available; it is not merely decoration. Supplement with vegetables such as courgette and cucumber and complete sinking plant-rich tablets or wafers. Algae should not be assumed to be eaten or to meet its needs. Some hobby guidance allows small crustaceans or insect larvae as occasional supplements, but a meat-heavy, high-protein staple is discouraged because Aquarium Glaser reports a risk of fatty deposits. Efficient mechanical filtration is important because wood-eating Panaqolus produce substantial faecal waste.',
+    lifespanGrowthSourcing: 'A reliable species-specific captive lifespan in years and a validated growth curve were not established in the reviewed sources. Wild-caught Brazilian imports are common; captive breeding is possible and has been reported by hobbyists, but is not described as frequent in commercial supply. Verify the locality and code where possible because similar-looking Panaqolus from separate river systems are easily confused.',
+    breeding: 'Cave-spawning egg-layer. The male guards the brood in a secure cave and fans the eggs to maintain water movement and oxygenation. Use a one-ended cave so the male can control access, with strong oxygenation and current passing the entrance. One breeding guide reports a ratio of one male to two or three females and a 26–29°C breeding setup; treat these as one reported method, not universal requirements. Fry remain in the cave while using the yolk sac. Species-specific egg count, incubation time, fry growth timeline and first external foods remain unverified.',
     communitySuitability: { verdict: 'Conditional', reason: 'Usually peaceful with suitable community fish, but needs continuous access to wood and plant-based foods, strong filtration and adequate bottom space. Males can quarrel over caves and feeding sites; avoid cramped combinations with similarly territorial bottom-dwellers. Do not place it in a planted aquarium where plant damage is unacceptable or where it cannot receive enough vegetable matter.' },
     southAfricaLegal: 'Species-specific South African import, possession and invasive-species status has not yet been verified. An older Brazilian field report described restrictions for a locally sampled L02/74 population at that time, but that historical statement is not current legal guidance and does not establish present South African status. Check current national and provincial requirements before import, transport, sale or possession. Never release aquarium fish into the wild.',
     unresolved: [
@@ -1942,16 +1942,16 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
       { section: '1. Fish identification', notes: [
         'Common name: Tiger Pleco; also traded as Tiger Peckoltia or Tiger Panaque.',
         'Scientific identification: Panaqolus sp. L002; the species has not been formally described.',
-        'Alternative trade code: L074 is linked to the L002 form in specialist references.',
+        'L074 relationship: Some sources treat it as an alternate code or likely locality variety, while Welsfans records a separate Rio do Pará allocation; identity remains unresolved.',
         'Older generic placement: some older sources use Panaque sp.; current specialist references place the Tiger Pleco in Panaqolus.',
         'Incorrect names: Panaqolus vermiculata and Peckoltia vermiculata are misapplied to L002 and refer to a different species.',
-        'Family: Loricariidae. Natural range: Rio Tocantins near Cametá, Pará, Brazil.'
+        'Family: Loricariidae. Natural range: Rio Tocantins near Cametá, Pará, Brazil; the L074 allocation is separately recorded from the Rio do Pará near Portel.'
       ] },
       { section: '2. Physical characteristics', notes: [
         'Adult size: approximately 12–13 cm total length.',
         'Male size: no reliable separate adult body-size range established.',
         'Female size: no reliable separate adult body-size range established.',
-        'Sex differences: mature males develop a broader head and more prominent odontodes behind the gill covers and on the pectoral spines; these features are shorter in females.',
+        'Sex differences: mature males develop a broader head and more prominent odontodes behind the gill covers and on the pectoral spines; these features are shorter in females. No reliable adult body-size difference is established.',
         'Growth rate and captive lifespan: exact species-specific figures remain unverified.'
       ] },
       { section: '3. Aquarium size and environment', notes: [
@@ -1964,7 +1964,7 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
         'Lighting: provide cover and shaded retreats; fish may emerge during the day when secure.'
       ] },
       { section: '4. Water parameters', notes: [
-        'Temperature: approximately 24–28°C.',
+        'Temperature: practical overlap approximately 25–28°C; ScotCat and Tropical Fish Site report 24–28°C, while Welsfans reports 25–29°C.',
         'pH: published ranges vary; a conservative overlap is approximately 6.5–7.0.',
         'GH: no reliable species-specific target verified.',
         'KH: no reliable species-specific target verified.',
@@ -1981,17 +1981,16 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
         'Plants: this is not a safe choice for delicate planted layouts; insufficient vegetable foods can lead to plant damage.'
       ] },
       { section: '6. Feeding and nutrition', notes: [
-        'Adult feeding frequency: offer a deliberate plant-rich feed daily as a practical starting point, with suitable wood continuously available. Exact species-specific frequency has not been established.',
-        'Juvenile feeding frequency: provide reliable daily access to suitably sized vegetable foods and sinking plant-rich foods; divide into smaller feeds if body condition or competition requires it. A validated L002-specific schedule is not available.',
-        'Fry feeding frequency and first foods: newly hatched fry remain in the cave while using the yolk sac. The first external foods and feeding schedule are not verified.',
-        'Suitable food types: suitable aquarium-safe wood, courgette/zucchini, cucumber and complete sinking vegetable-rich tablets. Some specialist guidance permits occasional small crustaceans or insect larvae, but keep animal foods minor.',
-        'Feeding behaviour and method: wood-eating grazer/rasper; wood is part of its diet and digestive process. Do not assume it will clean algae from the aquarium.',
-        'Portion sizes: use modest portions that can be consumed without leaving vegetables to decompose; no species-specific pellet count or gram amount established.',
-        'Feeding access in community aquariums: place food close to wood and cave territories, and use multiple feeding points where other bottom-feeders compete.',
-        'Leftover food and removal: remove uneaten vegetables after feeding and check the aquarium the following morning; keep wood in place as a continuous food resource.',
-        'Signs of underfeeding: progressive thinning, poor growth or failure to maintain body condition; check that the fish has access to wood and food rather than relying on visible algae.',
-        'Signs of overfeeding: persistent vegetable remains, excess faecal waste and deteriorating water quality. Avoid regular high-protein feeding because of the reported fatty-deposit risk.',
-        'Breeding and recovery feeding: maintain a varied, plant-rich diet with wood available during conditioning; no specific conditioning frequency has been established.'
+        'Adult feeding frequency: Provide a deliberate plant-rich feed daily as a practical starting point, with suitable wood continuously available. A validated L002-specific number of feeds per day has not been established.',
+        'Juvenile feeding frequency: Ensure juveniles have daily access to suitable wood, vegetables and sinking plant-rich foods. Divide food into smaller portions if competition or body condition requires it; no species-specific schedule was verified.',
+        'Fry feeding frequency and first foods: Fry remain in the cave while using the yolk sac. First external foods, feeding frequency and a fry-rearing schedule have not been verified for L002.',
+        'Breeding and recovery feeding: Maintain continuous wood access and a varied plant-rich diet during conditioning and recovery. No species-specific conditioning or post-spawning frequency is established.',
+        'Portion sizes and signs of inadequate or excessive feeding: Offer modest portions that are consumed without leaving vegetables to decay; no measured ration or pellet count is established. Underfeeding may show as thinning, poor growth or loss of body condition. Persistent leftovers, excess faeces and deteriorating water quality indicate overfeeding or poor removal.',
+        'Food variety, suitable food types, rotation and nutritional balance: Keep suitable aquarium-safe wood available at all times and rotate vegetables such as courgette and cucumber with complete sinking plant-rich tablets or wafers. Small crustaceans or insect larvae may be occasional supplements in some guidance, but avoid a meat-heavy or high-protein staple.',
+        'Food size, preparation and suitable prepared foods: Use sinking vegetable-rich tablets or wafers sized for the fish. Cut vegetables into manageable pieces and secure them near wood or caves so they remain accessible; remove uneaten fresh food before it decays.',
+        'Natural diet, feeding classification and feeding adaptations: Wood-eating, plant-oriented grazer/rasper. Wood is a digestive food component, not just aquarium décor. It may not consume algae, so do not classify it as an algae-cleaning fish.',
+        'Feeding behaviour, food access and feeding management: Offer sinking foods near wood and shelter areas, including after lights dim if the fish is shy. Provide multiple wood stations and feeding points where other bottom-dwellers compete. Check actual intake, maintain wood continuously and remove leftover vegetables.'
+
       ] },
       { section: '7. Behaviour and temperament', notes: [
         'Temperament: generally peaceful once settled.',
@@ -2010,7 +2009,7 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
       ] },
       { section: '9. Breeding and reproduction', notes: [
         'Reproductive mode: egg-layer; cave-spawner.',
-        'Breeding cave: provide a secure cave with one entrance so the male can guard the brood.',
+        'Breeding cave: provide a secure cave with one entrance so the male can guard the brood and fan the eggs.',
         'Sex ratio: one male to two or three females is suggested in one breeding guide; not a proven universal ratio.',
         'Breeding conditions: one guide reports approximately 26–29°C, strong oxygenation and current directed across the cave entrance.',
         'Parental care: male guards the eggs and fans them to maintain water movement and oxygenation.',
@@ -2041,13 +2040,14 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
       ] }
     ],
     sources: [
-      { label: 'ScotCat — Panaqolus sp. (L002)', url: 'https://www.scotcat.com/loricariidae/panaqolus_sp_l002.htm' },
-      { label: 'Aquarium Glaser — Panaqolus sp. L2', url: 'https://www.aquariumglaser.de/en/10-catfishes/panaqolus-sp-l2-2/' },
+      { label: 'Welsfans — Panaqolus sp. L002', url: 'https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=87' },
+      { label: 'Welsfans — Panaqolus sp. L074', url: 'https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=162' },
+      { label: 'ScotCat — Panaqolus sp. L002', url: 'https://www.scotcat.com/loricariidae/panaqolus_sp_l002.htm' },
       { label: 'Catfish Codex — Panaqolus sp. L2 / L74', url: 'https://catfishcodex.com/page-one/panaqolus/panaqolus-sp-l2-l74/' },
       { label: 'Tropical Fish Site — Tiger Peckoltia L002', url: 'https://www.tropicalfishsite.com/tiger-peckoltia-panaque-sp-l002/' },
-      { label: 'Welsfans — Panaqolus sp. L002', url: 'https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=87' },
-      { label: 'Welsfans — Panaqolus sp. L074 locality record', url: 'https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=162' },
-      { label: 'Tropical Fish & Aquariums — Tiger Pleco identity cross-check (conflicting L002 assignment)', url: 'https://tropicalfishandaquariums.com/plecos/tiger-pleco/' }
+      { label: 'Welse.net — L-number list L001–L100', url: 'https://www.welse.net/seiten/l_nummern_liste1bis100.htm' },
+      { label: 'Aquarium World — Panaques and Panaqolus', url: 'https://aquariumworld.nz/forums/fish/articles-guides/tropical-freshwater/the-canoe-eaters-panaques-and-panaqolus-r11/' },
+      { label: 'PLOS ONE — Tiger Pleco Panaqolus from the Xingu Basin', url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC5102395/' }
     ]
   },
   'pleco-l003': {
