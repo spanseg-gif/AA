@@ -1,0 +1,66 @@
+# Aquarium Adventures — full cichlid audit register
+**Audit opened:** 2 January 2027  
+**Authorised project source:** `spanseg-gif/AA`  
+**Scope:** every active freshwater Cichlidae record in Aquarium Adventures, including angelfish and discus. This is a species-by-species audit, not a single family-level care sheet.
+
+## Audit standard — required for every record
+
+1. **Identity and classification:** accepted scientific name, common-name aliases, geographic group, locality forms, colour strains, hybrids, and duplicate/near-duplicate checks.
+2. **Adult size:** reliable minimum/typical/maximum where available; standard length (SL) and total length (TL) must remain labelled separately. Record male/female sizes only when comparable species-specific evidence exists. If sex differences are behavioural or morphological rather than measured, state that instead of inventing two size ranges.
+3. **Aquarium:** minimum and more comfortable volume, length/width footprint and height where relevant; distinguish a pair, harem, colony, shoal, breeding setup and grow-out tank. Do not use litres alone where floor area or height is the limiting factor.
+4. **Water:** temperature, pH, GH, KH and TDS/conductivity where reliable. Separate normal maintenance from breeding conditions and distinguish wild/locality evidence from established captive-bred lines. Preserve source disagreements rather than averaging incompatible figures.
+5. **Habitat and layout:** substrate, caves, shells, rocks, plants, current, oxygenation, cover, sightlines and swimming space.
+6. **Spawning and egg placement:** substrate, vertical surface, leaf, rock, cave, shell, sand pit, open-water release or mouthbrooding. Identify whether eggs remain attached or are transferred to a parent's mouth.
+7. **Breeding behaviour and parental care:** courtship and pair formation; male territory; female territory; whether one parent is chased away; maternal, paternal or biparental care; egg/fry guarding; fanning; mouthbrooding; brood transfer; fry care and when young become independent.
+8. **Development:** incubation/hatching, wriggler period, free-swimming stage, brood size only when supported, first foods and separation needs.
+9. **Feeding:** preserve the already-agreed AA feeding structure and prior species-specific feeding work. Do not add a new feeding taxonomy or duplicate feeding information in other sections.
+10. **Profile quality:** each fact belongs in one existing profile section only. Remove repeated text, keep references compact at the bottom, and leave unsupported fields explicitly unresolved.
+
+## Scope by cichlid group
+
+| Group | Species and records included | Existing comparison state | Full-audit state |
+|---|---|---|---|
+| African — Lake Malawi mbuna | Existing mbuna records, including Red Zebra, Kenyi, Auratus, Cobalt Blue Zebra, Pindani, Afra, Johanni, Blue Zebra and other active Malawi species | A TF&A family/species cross-check exists; it distinguishes grazing mbuna from predatory haps and peacocks. | **Open — species-by-species water, sex-size, footprint and breeding/parent-care verification required.** |
+| African — Malawi haps and peacocks | Active Aulonocara, Nimbochromis, Protomelas, Placidochromis, Sciaenochromis and related species | Group distinctions and several individual profiles exist. | **Open — verify male territories, female mouthbrooding, incubation/brood-release details and species-specific group ratios.** |
+| African — Lake Victoria and other African lakes | All active Victoria and non-Malawi/Tanganyika lake cichlids | Earlier notes distinguish Victoria cichlids from Malawi species. | **Open — no Malawi parameters or breeding template may be copied across automatically.** |
+| African — riverine and West African | African Butterfly Cichlid, Jewel Cichlids, Kribensis and other active riverine taxa | Earlier notes distinguish substrate-spawning West African species from Malawi mouthbrooders. | **Open — verify cave/substrate placement, pair or harem structure and which parent guards eggs/fry.** |
+| Lake Tanganyika | Shell dwellers, rock/cave lamprologines, Julidochromis, Cyprichromis/Paracyprichromis, sand sifters, goby cichlids, Tropheus-type grazers and other active species | A TF&A comparison exists for the listed Tanganyika guide and shell dwellers; it already distinguishes shell/cave spawning from maternal mouthbrooding. | **Open — several profiles explicitly retain unresolved GH/KH/TDS, brood and sex-size details. Audit each active species and locality form.** |
+| Central American | Convict, Firemouth, Salvini, Texas, Redhead, Midas, Jaguar, Sajica, Dovii, Green Guapote, Umbee, Cuban and other active species | A family/species comparison exists, including major size/footprint disagreements and hybrid identity cautions. | **Open — re-check every profile for actual maximum size, tank footprint, egg substrate, biparental care and aggression toward mates/fry.** |
+| South American — larger and medium species | Keyhole, Blue Acara, Oscar, Red Terror, eartheaters, Severums, Uaru, Festivum, Green Terror and other active species | A family/species comparison exists and preserves several source disagreements. | **Open — verify adult size, sex differences, social unit, spawning surface/pit and parent roles species by species.** |
+| South American — dwarf cichlids | Rams, Apistogramma, Curviceps, Kribensis and other active dwarf cichlids | Two dwarf-cichlid comparisons exist; existing records include additional Apistogramma species beyond the first guide. | **Open — complete sex-specific sizes, cave/surface spawning, female brood care, male territory and fry-development details.** |
+| Freshwater angelfish | *Pterophyllum scalare*, *P. altum* and *P. leopoldi* are separate identities; colour/fin strains are not extra species. | *P. scalare* had a basic profile; the other two require their own species-level evidence. | **In progress — *P. scalare* breeding and sexing evidence expanded in this audit. Altum and Leopold's remain open.** |
+| Discus | *Symphysodon aequifasciatus*, *S. discus* and any other species only when identity is supported; hybrids/colour strains must not be assigned automatically to one species. | The common discus profile already distinguishes domestic strains, wild forms and a separate Heckel record. | **In progress — *S. aequifasciatus* sex-size uncertainty and egg/biparental-care evidence expanded. Review each distinct species and hybrid record separately.** |
+| Hybrid trade forms | Flowerhorn, Blood Parrot, Blood Dragon, Macaw and any other confirmed hybrid trade forms | Existing profiles treat these as hybrids, not accepted biological species. | **Open — audit husbandry and breeding claims without inventing parentage, species names or guaranteed fertility.** |
+| Other freshwater Cichlidae | Southern Mouthbrooder, Orange Chromide, tilapias and any other active cichlid taxon not covered above | Separate profiles exist in the repository. | **Open — include them in the same audit; do not omit them because they are not marketed as ornamental 'cichlids'.** |
+
+## Changes applied during this audit
+
+### Freshwater Angelfish — *Pterophyllum scalare*
+- Expanded adult-size wording to distinguish total length from adult height including fins.
+- Added the evidence-based caution that body size/colour are not reliable sex separators; no separate male/female size range is published.
+- Expanded spawning behaviour: pair cleans a vertical surface, female deposits adhesive eggs, male fertilises, both parents fan/guard; incubation is about 36–48 hours; larvae are moved between surfaces and may be placed in shallow substrate pits; fry become free-swimming around 4–5 days later.
+- Preserved source variation in clutch-size reports rather than presenting a single fixed number.
+- Added FishBase, aquaculture extension and developmental-research sources.
+- Cleared legal-screen wording from the profile field; legal material is outside this audit.
+
+### Discus — *Symphysodon aequifasciatus*
+- Added a sex-size evidence note: males may average larger in some wild samples, but available studies do not establish reliable separate male/female maximum lengths.
+- Expanded the spawning record with adhesive eggs on a prepared vertical substrate/cone, biparental guarding and fanning, reported 300–400 eggs per spawn, 3–4 day incubation and parental mucus feeding after free swimming.
+- Added peer-reviewed reproductive/population studies to the profile sources.
+- Kept the genus/species and hybrid identity caution intact.
+
+## Source hierarchy and conflict handling
+
+Use species-specific peer-reviewed work, recognised taxonomic catalogues and specialist species accounts first; use OATA, aquaculture-extension material and reputable aquarium-care sources as supporting husbandry evidence; use TF&A as a comparison source, not the sole authority. A family guide is context only and must never replace an individual species range.
+
+When sources disagree:
+- retain the source measurement basis (SL/TL/height);
+- distinguish wild/locality fish from captive-bred lines;
+- distinguish pair-only from group/colony minimums;
+- distinguish maintenance parameters from breeding parameters;
+- state the disagreement and the practical conservative interpretation;
+- leave values blank/unresolved when evidence is insufficient.
+
+## Completion rule
+
+A group is not marked complete merely because a TF&A family comparison exists or a profile contains a general breeding sentence. Every active species must have been checked against the audit standard above. Any missing, conflicting or unsupported value remains explicitly unresolved. The audit is complete only after all active cichlid profiles—including angelfish, discus, hybrids and less commonly labelled cichlids—have been reviewed and the app build/search/profile display has been checked.
