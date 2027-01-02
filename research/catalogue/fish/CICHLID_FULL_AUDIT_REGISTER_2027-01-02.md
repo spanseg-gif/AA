@@ -95,6 +95,15 @@
 - Species-specific TDS/KH, maturity age, and reliable sex-specific size ranges remain unresolved. Trade identity stays provisional until the third spot is verified.
 - The cichlid audit remains open; this individual profile is expanded but not signed off as a complete app-level verification.
 
+### Lake Malawi mbuna — Cobalt Blue Zebra (*Maylandia callainos*)
+- Updated the existing profile in `src/data/freshwater-fish-research-batch-28.ts`; no duplicate catalogue entry created.
+- Taxonomy cross-check: Eschmeyer's Catalog of Fishes lists *Maylandia callainos* as valid; a 2025 taxonomic analysis also supports *Maylandia* and treats *Metriaclima* as its junior synonym. AquaInfo documents the continuing aquarium-literature disagreement, so *Metriaclima callainos* remains a searchable synonym rather than the primary name.
+- Adult-size discrepancy confirmed by independent sources: FishBase 8.01 cm SL; Seriously Fish 135 mm SL; AquaInfo describes wild males to about 12 cm and captive males to about 15 cm, females 10–12 cm, but does not state SL/TL; Green Aqua gives 10–12 cm in its species text and 12–15 cm in its product specifications, also without measurement basis. No defensible conversion or average is possible. Profile keeps the conflict explicit and plans conservatively for a 12–15 cm adult pending verified morphometrics.
+- Aquarium recommendations conflict: Seriously Fish 120 × 30 cm; TF&A 55 US gal; AquaInfo at least 150 cm length; Green Aqua describes 300 L as recommended in its species text while its product specifications separately state 200 L. Profile distinguishes the lower published reference from a more comfortable long group/harem setup, using 150 cm length and around 300 L as conservative planning guidance rather than a proven minimum.
+- Water comparison expanded to five sources. Seriously Fish: 24–28°C, pH 7.6–8.8, GH 8–25; FishBase: 24–26°C, pH 7.5–8.3, hardness 5–30; AquaInfo: 22–26°C, pH 7.5–8.5, GH 12–16; Green Aqua: 24–28°C, pH 7.8–8.6, GH 10–20; TF&A: 24–28°C, pH 7.5–8.5, GH 10–20. Profile gives only the shared practical overlap (about 24–26°C, pH 7.8–8.3, GH 12–16) and does not call it a proven optimum. KH/TDS remain unresolved.
+- Expanded identity/locality and colour-form cautions, rocky habitat and aufwuchs diet, harem aggression and territory layout, egg-spot fertilisation sequence, approximately three-week maternal mouthbrooding and fry shelter/food. Green Aqua's 10–20 egg claim is not promoted to a verified clutch range because it lacks stronger species-specific corroboration.
+- Audit remains **in progress**; the major size and aquarium-footprint discrepancies remain unresolved pending original morphometric evidence and better-defined tank recommendations.
+
 ## Source hierarchy and conflict handling
 
 Use species-specific peer-reviewed work, recognised taxonomic catalogues and specialist species accounts first; use OATA, aquaculture-extension material and reputable aquarium-care sources as supporting husbandry evidence; use TF&A as a comparison source, not the sole authority. A family guide is context only and must never replace an individual species range.
