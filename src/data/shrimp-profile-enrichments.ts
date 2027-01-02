@@ -443,4 +443,23 @@ export const CATALOGUE_SHRIMP_PROFILES: Partial<Record<string, FishDetailedProfi
     southAfricaStatus: 'Aquamarindo lists Snowball under the historical name N. zhangjiajiensis. Supplier naming is not a definitive specimen identification; verify breeder/source information.',
     researchStatus: 'Taxonomic sources (WoRMS/ITIS) recognise N. palmata and N. zhangjiajiensis separately, while specialist aquarium sources disagree over which name applies to Snowball/Blue Pearl trade stock. Retain unresolved trade identity until the breeder or specimen can be verified. Care values remain provisional pending stronger species-specific studies.'
   }
+  'caridina-tiger-trade-shrimp': {
+    identification: 'A commercial group of Tiger-pattern Caridina lines that the Eastern Cape Aquarium & Aquascaping Club lists under Caridina cf. cantonensis. The “cf.” means the identification is provisional. Red Fancy Tiger, Tangerine Tiger and Black Galaxy Tiger are trade lines, not proven separate species. Keep them distinct from the described species Caridina mariae, which is also commonly called Tiger Shrimp in aquarium trade literature.',
+    origin: 'Exact wild source and lineage of the commercial lines are not established. ECAAC associates them with the southern China/Taiwan Caridina cf. cantonensis trade complex; do not assign a precise locality to an individual colony.',
+    habitat: 'The trade forms derive from freshwater Caridina lineages associated with soft-water streams. Exact parental species and wild habitat are unresolved for commercial lines.',
+    aquariumRequirements: 'Use a mature, stable, soft-water Caridina aquarium with active buffering substrate, remineralised RO water and gentle sponge filtration. ECAAC gives 10–20 L as a general starting size for a dwarf shrimp colony, but a larger 38 L aquarium is more stable. Keep each selected Tiger line separate if predictable colour and pattern are desired. Allow the tank to mature and develop biofilm before stocking.',
+    substrate: 'Active buffering soil is commonly used for the soft, acidic Caridina setup. Provide moss, leaf litter, fine plants and wood for grazing and shelter.',
+    filtration: 'Sponge filtration or a protected fine intake; maintain oxygenation without strong suction.',
+    lighting: 'Moderate planted-tank lighting with shaded refuges.',
+    waterParameters: 'ECAAC broad Caridina working range: pH 6.0–7.0, GH 4–8 dGH and KH 0–3 dKH. These are general local hobby values, not validated targets for every Tiger trade line. TDS is not established; do not infer it from GH/KH.',
+    temperature: 'ECAAC broad Caridina range: 22–26°C. This is provisional for the commercial Tiger forms; confirm breeder water before acclimation.',
+    feeding: 'Grazes biofilm and soft algae; supplement with small portions of shrimp pellets, fine prepared food, blanched vegetables and dried leaves. Feed lightly once daily or every other day and remove leftovers within a few hours.',
+    suitableTankmates: 'A dedicated Tiger-line aquarium is safest. Only tiny peaceful fish and compatible snails should be considered, and fish may eat shrimplets.',
+    incompatibleSpecies: 'Avoid predatory fish, crayfish, crabs and shrimp-hunting species. Do not mix with Neocaridina if water chemistry differs or if line purity matters.',
+    commonProblems: 'Unresolved commercial identity, hybrid ancestry, colour-line mixing, copper exposure, poor acclimation, unstable GH/KH and failed moults.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Best in a dedicated soft-water Caridina colony; exact line ancestry and compatibility are not established for all commercial forms.' },
+    reproduction: { breedingConditions: 'ECAAC describes direct freshwater development for dwarf Neocaridina and Caridina lines, with females carrying eggs for roughly 3–4 weeks. Apply this as general Caridina trade guidance, not a verified line-specific breeding study.', eggsOrYoung: 'ECAAC reports roughly 20–30 eggs and fully formed miniature shrimp hatching directly; exact clutch and incubation values vary by female and line.', parentalCare: 'Female carries and fans the eggs under her abdomen until hatching; juveniles need mature biofilm and protected filter intakes.' },
+    southAfricaStatus: 'ECAAC documents these lines in the South African hobby. That confirms local trade naming, not the species identity, captive-bred provenance or lawful import clearance of any individual shipment.',
+    researchStatus: 'ECAAC is the main South African source for these three Tiger-pattern lines. TFA covers other shrimp types but does not provide a Tiger-specific care sheet. The “cf. cantonensis” identity and water values remain provisional; do not merge with Caridina mariae.'
+  },
 };
