@@ -11,6 +11,7 @@ export type TreatmentGuide = {
   preventativeActions?: string[];
   category?: string;
   searchTerms?: string[];
+  visualComparison?: { label: string; appearance: string; usualLocation: string; distinguishingClue: string }[];
 };
 
 export const TREATMENT_GUIDES: TreatmentGuide[] = [
@@ -209,7 +210,13 @@ export const TREATMENT_GUIDES: TreatmentGuide[] = [
       'Maintain healthy plant growth, remove deteriorating leaves, and keep filtration, circulation and substrate maintenance appropriate.',
       'Avoid overfeeding and remove decaying organic matter. Make changes gradually and monitor the response rather than repeatedly changing several variables at once.',
       'Inspect new plants and décor before introduction and monitor early growth so it can be identified and managed before spreading.'
-    ]
+    ],
+    visualComparison: [
+      { label: 'Driftwood biofilm', appearance: 'Soft white, grey or translucent fluff, slime or jelly-like film.', usualLocation: 'Often limited to recently added submerged wood, especially cut ends and crevices.', distinguishingClue: 'Usually brushes or siphons away relatively easily; it is not a firm black tuft.' },
+      { label: 'Black beard / brush algae', appearance: 'Short, dense, bristly tufts that look like a dark beard or brush; colour may appear charcoal, black, grey, purple or reddish.', usualLocation: 'Often grips leaf edges, slow-growing leaves, rocks, wood and equipment.', distinguishingClue: 'Firmly attached and much shorter and denser than long hair algae.' },
+      { label: 'Green hair algae', appearance: 'Long, fine green threads or wispy strands, sometimes forming tangled clumps.', usualLocation: 'Often grows on plant leaves, décor and areas where filaments can catch.', distinguishingClue: 'Clearly filamentous and longer than the compact tufts of black beard algae.' }
+    ],
+
   },
   {
     category: 'Equipment & filtration',
