@@ -1162,3 +1162,25 @@ Sources:
 - Eschmeyer's Catalog — https://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatget.asp?spid=72435
 - Catfish Codex — https://catfishcodex.com/page-one/ancistomus/ancistomus-feldbergae/
 - ZooPet — https://www.zoopet.com/fiskar/fisk.php?NR=1081
+
+
+## 2027-01-02 — L012/L013 Gainsboro Pleco combined audit
+
+- **Identity and aliases:** retain one Gainsboro Pleco record as *Ancistomus feldbergae* (Oliveira, Rapp Py-Daniel, Zuanon & Rocha, 2012). L012 is the adult trade form and L013 the juvenile form of the same Xingu species; keep both codes as aliases on one entry. *Peckoltia feldbergae* is the original/former genus combination, not a separate fish.
+- **Related locality forms:** keep L163 and L424 separate. They are provisional Rio do Pará/Portel forms compared with *A. feldbergae*, but the specialist evidence does not establish that either is the same population as Xingu L012/L013. L163 and L424 also remain separate from each other pending resolution.
+- **Adult size and footprint:** Welsfans reports about 20 cm TL and a documented 131.1 mm SL; ScotCat gives 17 cm and FishBase records 17.08 cm SL. Keep SL and TL distinct and plan conservatively for an adult approaching 20 cm TL. Welsfans and L-Welse recommend 150 cm aquarium length; ZooPet gives 150 cm and 300 L. Use 150 cm length and around 300 L as a conservative planning guide, with broad bottom area and strong filtration.
+- **Water:** use 26–29°C as the practical temperature overlap (ScotCat 25–29°C; Welsfans/L-Welse 26–30°C). pH overlap is about 6.0–7.0 (ScotCat 6.0–7.5; Welsfans 5.0–7.0; L-Welse 5.5–7.5). GH/KH/TDS do not have reliable multi-source targets.
+- **Habitat and behaviour:** Xingu/Iriri shallow rapids, coarse sand, pebbles and flat rocks; fish hide beneath rocks by day and forage on epilithon at night. Strong flow, high oxygenation, stable rockwork and several caves are appropriate. Generally peaceful, but adult males may compete for caves.
+- **Diet and feeding:** primarily an epilithon/aufwuchs grazer with an omnivorous captive feeding response. FishBase reports diatoms as the dominant stomach-content component, with sponge fragments/spicules and fine sediment. Use algae/aufwuchs-focused prepared foods, suitable vegetables and complete sinking foods; occasional frozen/live invertebrates can supplement. The app profile now uses exactly the nine approved feeding categories and includes practical feeding access and leftover management.
+- **Breeding and other gaps:** cave spawning and male brood care are reported, but reliable clutch size, incubation and fry-first-food data remain unresolved. Captive lifespan and growth rate are unknown. FishBase reports Least Concern (2018); this is not a South African legal determination.
+- **Image status:** no L012 image candidate was found in the current image-candidate registry during this audit; do not use L163/L424 photographs as L012 without confirming the locality form and rights.
+
+Sources:
+- Welsfans — Ancistomus feldbergae L012: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=97
+- Welsfans — Ancistomus feldbergae L013: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=98
+- L-Welse — Ancistomus feldbergae L012: https://www.l-welse.com/reviewpost/showproduct.php?product=21
+- L-Welse — Ancistomus feldbergae L013: https://www.l-welse.com/reviewpost/showproduct.php/product/22/cat/35
+- ScotCat — Ancistomus feldbergae: https://www.scotcat.com/loricariidae/ancistomus_feldbergae.htm
+- FishBase — Ancistomus feldbergae: https://fishbase.se/Fieldguide/FieldGuideSummary.php?c_code=076&genusname=Ancistomus&speciesname=feldbergae
+- Catfish Codex — Ancistomus feldbergae L012/L013/L163: https://catfishcodex.com/page-one/ancistomus/ancistomus-feldbergae/
+- ZooPet — Ancistomus feldbergae: https://www.zoopet.com/fiskar/fisk.php?NR=1081
