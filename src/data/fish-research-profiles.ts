@@ -3572,6 +3572,57 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
         "Feeding behaviour, food access and feeding management: Place plant foods on the bottom during its active period, use multiple feeding points where bottom-dwellers compete, confirm each fish reaches food and remove uneaten fresh/frozen food promptly."
       ]
   }),
+  'pleco-l031': createPlecoResearchDraft({
+    id: 'pleco-l031',
+    reviewedOn: '2027-01-02',
+    identification: 'Peppermint Pleco — Parancistrus nudiventris Rapp Py-Daniel & Zuanon, 2005. L031 and LDA04 are the established identifiers for the described Xingu species. L176 and L300/LDA48 are retained as searchable trade/locality cross-references under the existing AA grouping, but specialist sources disagree whether these are true P. nudiventris forms or separate Parancistrus taxa. L030 is not an alias here: AA retains L030 with Spectracanthicus punctatissimus. The common name “Peppermint Pleco” is also used for unrelated spotted loricariids, so confirm the L-code rather than relying on the trade name alone.',
+    adultSizeAndFootprint: 'Welsfans reports about 25 cm total length and a documented 175 mm standard length; L-Welse and Aquarium Glaser report over or nearly 25 cm TL. Fauna Tropica gives a lower 17–20 cm range. Plan for up to about 25 cm TL and keep SL/TL measurement bases separate. Welsfans recommends 150 cm aquarium length for L031; L-Welse recommends 150 cm for L031 and L176, while Welsfans recommends 200 cm for L176 and 150 cm for L300/LDA48. Use 150 cm as a conservative L031 planning length and 200 cm for large L176-labelled adults or multiple fish. Provide a broad floor area, stable rockwork and several caves; no independently validated minimum volume in litres is established.',
+    originAndHabitat: 'The described P. nudiventris is endemic to the Rio Xingu in Pará, Brazil, particularly the Volta Grande region near Altamira. It inhabits clear, fast-flowing rocky runs and rapids, with a stony substrate and strong current. The Brazilian recovery plan identifies the species in the Xingu and highlights habitat loss associated with Belo Monte and other planned dams. Welsfans treats L300/LDA48 as a separate locality about 150 km south of Altamira; L176 is also listed separately in its current database. Preserve locality provenance where known.',
+    waterAndStability: 'L031-specific references report 25–29°C (L-Welse) and 26–30°C (Welsfans); use 26–29°C as the shared working range. pH reports are 6.5–7.5 (L-Welse) and 5.0–7.0 (Welsfans); use 6.0–7.0 as a cautious shared target. L-Welse lists GH 0–20 dGH and KH 0–5 dKH for related L176; these are broad single-source ranges, not confirmed optima for every locality form. No dependable TDS target is established. Maintain stable, clean, well-oxygenated water with ammonia 0, nitrite 0 and low nitrate.',
+    flowOxygenSubstrate: 'Provide medium-to-strong current, high dissolved oxygen and reliable filtration to reproduce the rocky Xingu habitat. Use rounded stones, stable boulders, crevices, caves and open grazing surfaces. Secure heavy rockwork directly on the tank base before adding substrate. Provide shaded resting areas and calmer pockets without allowing dead spots or stagnant detritus to accumulate.',
+    socialBehaviour: 'Welsfans recommends keeping small groups, while individual keeping is possible; L-Welse describes P. nudiventris as peaceful but notes limited evidence for reliable sexing. Provide several caves and separate feeding locations. Monitor adult males and similarly shaped bottom-dwellers for sparring, especially around preferred retreats. Do not infer that juveniles or wild aggregations prove a mandatory adult group size.',
+    dietAndHealth: 'Omnivorous, with an aufwuchs/periphyton and algae-based component. Welsfans stomach-content data list molluscs, diatoms, periphyton, bryozoans, microcrustaceans, cyanobacteria, plant fibres, chironomid larvae and other insect larvae. Build the captive diet around algae/biofilm and vegetable-rich sinking foods, with suitable invertebrate foods as variety. Avoid a protein-heavy diet or relying on aquarium algae alone. Maintain high oxygen and clean water; watch for wasting, poor grazing, fin damage and stress in low-flow tanks.',
+    lifespanGrowthSourcing: 'Captive lifespan, growth rate and age at maturity are not reliably documented. Sex differences are not securely established: L-Welse reports that strong odontodes occur on the pectoral spine of adults but says these alone do not reliably distinguish sexes. The Brazilian recovery plan and Welsfans list the species as Vulnerable; the recovery-plan assessment is historical and should not be presented as a newly verified current assessment without rechecking IUCN. South African legal status remains unverified.',
+    breeding: 'Welsfans records one reproduction report attributed to Jacqueline H. Bennett-Leaver (Amazonas Nr. 82), but a repeatable captive method, clutch size, incubation period and fry schedule were not verified. Do not present a generic cave-spawning protocol or exact fry foods as established for this species until the original account is checked.',
+    communitySuitability: {
+      verdict: 'Conditional',
+      reason: 'Suitable for a large, mature, well-oxygenated aquarium with strong circulation, stable rockwork and multiple caves. A single adult or carefully planned small group may work; monitor competition and territorial behaviour. Avoid small aquariums and low-flow community setups.'
+    },
+    southAfricaLegal: 'Current South African import, possession, transport and invasive-species status has not been verified for Parancistrus nudiventris. Check current national and provincial requirements before import, transport, sale or possession. Brazilian Vulnerable status and export rules are not South African legal determinations.',
+    unresolved: [
+      'Resolve L176: L-Welse and the Brazilian recovery plan associate it with P. nudiventris, while current Welsfans lists Parancistrus sp. L176 separately.',
+      'Resolve L300/LDA48: CARES and the Brazilian recovery plan associate these with P. nudiventris, while Welsfans currently lists Parancistrus sp. L300/LDA48 as a separate form.',
+      'Do not add L030: older LDA lists group it with Peppermint forms, but AA retains it with Spectracanthicus punctatissimus based on the taxonomic revision.',
+      'Confirm the 17–20 cm versus approximately 25 cm adult-size reports and measurement bases.',
+      'Confirm species-specific GH/KH/TDS targets, minimum footprint width and litre volume.',
+      'Confirm adult feeding portions, juvenile/fry schedules and the original captive breeding report.',
+      'Confirm current IUCN reassessment and South African legal status.'
+    ],
+    sources: [
+      { label: 'Welsfans — Parancistrus nudiventris L031/LDA04', url: 'https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=119' },
+      { label: 'Welsfans — Parancistrus sp. L176', url: 'https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=266' },
+      { label: 'Welsfans — Parancistrus sp. L300/LDA48', url: 'https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=391' },
+      { label: 'L-Welse — Parancistrus nudiventris L031', url: 'https://www.l-welse.com/reviewpost/showproduct.php/product/42/cat/2' },
+      { label: 'L-Welse — Parancistrus nudiventris L176', url: 'https://www.l-welse.com/reviewpost/showproduct.php/product/190/cat/43' },
+      { label: 'Fauna Tropica — Parancistrus nudiventris L031', url: 'https://www.faunatropica.eu/animals/fish/loricariidae/parancistrus-nudiventris-l31/' },
+      { label: 'Aquarium Glaser — Parancistrus nudiventris L031/LDA04', url: 'https://www.aquariumglaser.de/en/10-catfishes/parancistrus-nudiventris-l31-lda4-peppermint-pleco-2/' },
+      { label: 'Brazilian Xingu/Tapajós aquatic species recovery plan — P. nudiventris', url: 'https://www.gov.br/mma/pt-br/composicao/sbc/dpes/planos-de-recuperacao-para-especies-aquaticas-ameacadas-de-extincao/plano_de_recuperacao_peixes_do_xingu_e_tapajos.pdf' },
+      { label: 'CARES Species — Parancistrus nudiventris Rio Xingu', url: 'https://caresspecies.org/caresSpecies/548/' },
+      { label: 'Aquatic Community — Peppermint Pleco species account (secondary cross-check)', url: 'https://www.aquaticcommunity.com/pleco/peppermint.php' }
+    ],
+    feedingNotes: [
+      'Adult feeding frequency: Offer a planned daily feeding routine, preferably when lighting is reduced; no controlled P. nudiventris-specific feed count is published. Split the daily ration into smaller portions if needed to ensure intake without leaving food to decay.',
+      'Juvenile feeding frequency: Provide daily access to small vegetable-rich sinking foods and suitable invertebrate foods; monitor growth and body condition. No validated juvenile schedule is available.',
+      'Fry feeding frequency and first foods: A repeatable species-specific fry-rearing schedule and first-food protocol were not verified; do not invent one from another pleco species.',
+      'Breeding and recovery feeding: During conditioning or recovery, maintain a varied omnivorous diet with a plant/aufwuchs base and suitable invertebrates. No verified conditioning or post-spawning schedule is published.',
+      'Portion sizes and signs of inadequate or excessive feeding: Offer modest portions consumed promptly and adjust to body condition. Underfeeding signs include progressive thinning, hollow abdomen, poor growth or failure to graze. Overfeeding signs include persistent leftovers, bloating, excess waste and declining water quality.',
+      'Food variety, suitable food types, rotation and nutritional balance: Rotate algae/aufwuchs wafers, spirulina-based sinking foods and blanched vegetables with suitable frozen/live molluscs, microcrustaceans, chironomid larvae and other insect larvae. Keep plant/biofilm foods central without making it a strict herbivore.',
+      'Food size, preparation and suitable prepared foods: Use appropriately sized sinking tablets, wafers or pellets; wash and cut vegetables into manageable pieces and thaw frozen foods before feeding. Secure fresh foods on the bottom.',
+      'Natural diet, feeding classification and feeding adaptations: Stomach-content records show an omnivorous diet including periphyton, diatoms, bryozoans, molluscs, microcrustaceans, plant fibres and insect larvae. It is not a wood-eater and should not be kept on algae alone.',
+      'Feeding behaviour, food access and feeding management: A bottom grazer/forager. Place food near sheltered rockwork and caves, provide multiple feeding stations where bottom-dwellers compete, confirm each fish eats and remove uneaten fresh/frozen foods promptly.'
+    ]
+  }),
+
   'pleco-l032': createPlecoResearchDraft({
     id: "pleco-l032",
     identification: "Água Boa Bristlenose — Ancistrus aguaboensis Fisch-Muller, Mazzoni & Weber, 2001, L032. A formally described small Ancistrus from the upper Tocantins basin; it is not simply an unidentified trade Ancistrus.",
