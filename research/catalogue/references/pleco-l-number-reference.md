@@ -271,7 +271,7 @@ The existing Tiger Pleco record now has a 12-section research draft. L002 and L0
 - L461 and L462 are separate Bolivian Ancistrini locality forms from Río El Fuerte and Río Las Cascadas.
 - L048 and L133 are separate Golden Cloud-type records: L048 is the Xingu form and L133 is the described Scobinancistrus pariolispos record.
 - L379 is a Gurupi Hypostomus; L381 is a Gurupi Cochliodon, not another Hypostomus.
-- L319/L323/L324, L429/L489, L405/L498, LDA11/LDA24, L511/L512 and LDA62/LDA87 remain distinct pending species-level evidence; shared river systems or genus labels alone are not synonym evidence.
+- L319 is *Baryancistrus micropunctatus* and remains separate from *B. hadrostomus* L219/L323/L324. L323 and L324 are aliases of L219, not separate catalogue entries. L429/L489 and L405/L498 remain separate locality/code identities; LDA11/LDA24, L511/L512 and LDA62/LDA87 also remain separate pending stronger synonym evidence.
 - LDA93 is the Purus Ancistrus, not a Manaus locality species. L423 and L531 are distinct Portel-region Ancistrus forms.
 - L227 and L229 are Cochliodon forms from Pucallpa and Requena; they are not Hypostomus. L231 remains the separate Peruvian Hypostomus code.
 - L113 is *Megalancistrus parananus*; L234 is a distinct, provisionally unidentified *Megalancistrus* from the São Francisco system. Historical sources that combined the codes are superseded by the locality-based distinction.
@@ -755,3 +755,20 @@ Sources:
 - Brazilian recovery plan for Xingu/Tapajós fishes, *S. pariolispos* range and locality-linked colour variation: https://www.gov.br/mma/pt-br/composicao/sbc/dpes/planos-de-recuperacao-para-especies-aquaticas-ameacadas-de-extincao/plano_de_recuperacao_peixes_do_xingu_e_tapajos.pdf
 - FishBase — *S. pariolispos*, 27 cm TL: https://www.fishbase.org/summary/53555
 - ScotCat — *S. pariolispos*, 25 cm: https://www.scotcat.com/loricariidae/scobinancistrus_pariolispos.htm
+
+
+## 2027-01-02 — Jari Baryancistrus L219/L319/L323/L324 correction
+
+- **Canonical *Baryancistrus hadrostomus* record:** retain L219 as the canonical catalogue ID; L323 and L324 are searchable aliases of this same described species. L-Welse explicitly lists L219, L323 and L324 as synonyms under *B. hadrostomus*. Welsfans' L323/L324 pages identify the same described species and list L219 as a possible identical trade form; the 2019 species description is the taxonomic authority. Do not keep L323 or L324 as independent catalogue records.
+- **L319 is a different species:** *Baryancistrus micropunctatus* (de Oliveira, Rapp Py-Daniel & Oyakawa, 2019), from the Jari/Iratapuru system. It is sympatric with *B. hadrostomus* and is explicitly listed separately in specialist records. Do not merge L319 with L219/L323/L324.
+- **Size and measurement caution:** Welsfans gives L319 about 30 cm total length and a documented standard length of 189.9 mm; Aquarist Atlas gives a scientific size of 15 cm standard length. These are not directly interchangeable measurements. Retain the source-specific SL/TL distinction and do not publish a false averaged value.
+- **L319 husbandry evidence:** Welsfans lists 26–30°C, pH 5.0–7.0, a 200 cm aquarium-length reference and mostly vegetarian feeding; small groups are recommended. The available Aquarist Atlas account describes the species as a periphyton/biofilm grazer by genus/microhabitat inference, not from a published gut-content study. Captive breeding and sex differences remain unverified at species level.
+- **Repository correction:** the clearance register now removes the independent L323/L324 rows, lists L323/L324 as aliases on L219, and upgrades L319 to *B. micropunctatus*. The image backlog now uses the canonical L219 image slot for the L323/L324 alias forms.
+
+Sources:
+- de Oliveira, R.R., Rapp Py-Daniel, L. & Oyakawa, O.T. (2019), “Two New Species of the Armored Catfish Genus *Baryancistrus* ... from Jari River, Amazon Basin, Brazil,” Copeia 107(3):481–492, DOI: https://doi.org/10.1643/CI-19-201
+- L-Welse — *Baryancistrus hadrostomus* L324; synonyms L219/L323/L324: https://www.l-welse.com/reviewpost/showproduct.php/product/339
+- Welsfans — *Baryancistrus micropunctatus* L319: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=410
+- Welsfans — *Baryancistrus hadrostomus* L323: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=414
+- Welsfans — *Baryancistrus hadrostomus* L324: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=415
+- Aquarist Atlas — *Baryancistrus micropunctatus*: https://www.cichlidatlas.com/plecos/baryancistrus-micropunctatus/
