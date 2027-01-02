@@ -25,6 +25,26 @@ const UNRESOLVED_CARIDINA_TRADE_PROFILE: FishDetailedProfile = {
   researchStatus: 'This is a complete cautionary trade profile, not a completed species-level care sheet. Species identity, breeder pedigree and safe numerical care values remain unresolved and must not be invented.'
 };
 
+const UNRESOLVED_NEOCARIDINA_TRADE_PROFILE: FishDetailedProfile = {
+  identification: 'Blue Pearl Shrimp is a blue ornamental Neocaridina trade name. Supplier and specialist sources disagree about its taxonomic placement: some sellers label it N. heteropoda, while specialist references associate Blue Pearl stock with N. palmata or N. zhangjiajiensis. Keep the supplier trade identity provisional and separate from Snowball until breeder provenance resolves it.',
+  origin: 'The wild source of the commercial Blue Pearl line is not established. The possible parent taxa are East Asian freshwater Neocaridina.',
+  habitat: 'Species-level habitat cannot be assigned confidently until the exact parent taxon is verified. General Neocaridina relatives inhabit freshwater streams and vegetated margins.',
+  aquariumRequirements: 'No multi-source, species-specific minimum tank volume or footprint is established for Blue Pearl trade stock. Obtain the breeder’s actual temperature, pH, GH, KH and TDS before purchase. Use a fully cycled, mature, planted freshwater aquarium with stable water, protected filter intakes, oxygenation, moss and grazing cover. Keep a lid and acclimate gradually. Do not assume it has exactly the same tolerance as N. davidi or the soft-water requirements of Caridina Bee shrimp.',
+  substrate: 'No Blue Pearl-specific substrate requirement is verified. Use the breeder’s setup and water chemistry as the starting point; moss, plants, wood and leaf litter provide grazing and shelter.',
+  filtration: 'Sponge filtration or a protected intake is prudent. Maintain biological filtration and oxygenation without strong unprotected suction.',
+  lighting: 'Ordinary planted-aquarium lighting is suitable as a general setup; no line-specific lighting target is verified.',
+  waterParameters: 'No defensible Blue Pearl-specific pH, GH, KH or TDS consensus is available while the taxon is unresolved. Do not copy a single seller range as a species standard. Keep ammonia and nitrite at 0, nitrate low and copper out of the aquarium; match the breeder’s source water gradually.',
+  temperature: 'Not established for this exact trade line. Confirm the breeder’s stable holding temperature and avoid abrupt changes.',
+  feeding: 'Likely a biofilm- and detritus-grazing omnivore like other small Neocaridina, but a line-specific feeding study is unavailable. Offer small amounts of suitable shrimp food, algae-based foods and blanched vegetables; remove leftovers within a few hours and avoid overfeeding.',
+  suitableTankmates: 'A species-focused colony is safest until identity and water requirements are confirmed. Small peaceful fish may leave adults alone but can eat shrimplets; snails are generally safer.',
+  incompatibleSpecies: 'Avoid shrimp-eating fish, crayfish, crabs and other predators. Do not mix with Snowball or other pearl lines for breeding until their identities and compatibility are established.',
+  commonProblems: 'Trade-name misidentification, unknown breeder lineage, abrupt acclimation, copper exposure, unstable water, failed moults and predation on juveniles. Exact lifespan and line-specific disease risks are not established.',
+  communitySuitability: { verdict: 'Conditional', reason: 'A peaceful dwarf-shrimp trade form is likely, but taxon and water needs remain unresolved; a dedicated colony is safest.' },
+  reproduction: { breedingConditions: 'No verified Blue Pearl-specific breeding protocol is available. If stock is a freshwater Neocaridina, direct development is expected, but confirm the parent taxon before applying a precise incubation or clutch-size value.', eggsOrYoung: 'Exact clutch size, incubation period and juvenile size are not established for the supplied trade stock.', parentalCare: 'Female egg-carrying is expected for Neocaridina relatives, but the exact Blue Pearl stock has not been verified.' },
+  southAfricaStatus: 'The supplied South African supplier list uses Blue Pearl/Pol under a Neocaridina heteropoda label. This confirms the trade name only, not the species, lineage, captive-bred provenance or import clearance.',
+  researchStatus: 'Blue Pearl remains a provisional trade identity because supplier taxonomy conflicts with specialist species assignments. Keep separate from Snowball until the breeder or specimen can be identified.'
+};
+
 export const CATALOGUE_SHRIMP_PROFILES: Partial<Record<string, FishDetailedProfile>> = {
   'neocaridina-davidi': {
     identification: 'Cherry Shrimp is the common red selectively bred form of Neocaridina davidi. Blue Dream, Blue Velvet, Blue Jelly, yellow, orange, chocolate, green, black, Bloody Mary, Sakura, Fire Red and Rili names are colour or pattern lines of this same species, not separate species. Colour intensity and grade vary between breeders.',
@@ -560,6 +580,9 @@ export const CATALOGUE_SHRIMP_PROFILES: Partial<Record<string, FishDetailedProfi
     reproduction: { breedingConditions: 'For confirmed C. breviata, reproduction occurs in freshwater. Females carry about 15–30 eggs for roughly 28–32 days; young hatch as miniature benthic shrimp, with no marine larval stage. Keep berried females undisturbed.', eggsOrYoung: 'Shrimplets hatch at about 2 mm and may reach breeding size after roughly 4–5 months. These figures are provisional for C. breviata-like stock.', parentalCare: 'Female carries and fans the eggs until hatching; no extended care after release.' },
     southAfricaStatus: 'The freshwater Bumblebee trade name occurs in aquarium sources and local stock listings, but exact species identification and captive-bred provenance require verification.',
     researchStatus: 'The care values above are a provisional profile for stock resembling C. breviata and follow the TFA guide. Specialist sources warn that the Bumblebee trade name can cover multiple taxa. Retain the cf. identification and do not apply these numbers to unverified animals without checking the breeder’s water.'
+  },
+  'neocaridina-blue-pearl-trade-form': {
+    ...UNRESOLVED_NEOCARIDINA_TRADE_PROFILE
   },
 };
 
