@@ -140,6 +140,24 @@
 - Expanded distribution, rocky/intermediate habitat, strong male/female colour dimorphism, harem behaviour, egg-spot fertilisation, approximately three-week maternal mouthbrooding and post-release female guarding. Plant tolerance differs between Seriously Fish and AquaInfo and is now explicitly treated as variable rather than a fixed rule.
 - Audit remains **in progress**; measurement basis, comfortable group footprint and local trade identity require further confirmation.
 
+### Lake Malawi mbuna — Blue Zebra Cichlid (*Maylandia zebra*)
+- Updated the existing profile in `src/data/freshwater-fish-research-batch-28.ts`; no duplicate entry created.
+- Taxonomy/identity checked: accepted name *Maylandia zebra* is supported by FishBase and the U.S. Fish & Wildlife Service summary; *Metriaclima zebra* and *Pseudotropheus zebra* remain searchable older combinations. Added diagnostic distinction from *M. benetos* and cautions against confusing it with *M. callainos* or *M. estherae*.
+- Adult-size discrepancy: FishBase/USFWS 11.3 cm SL; Seriously Fish 15.2 cm SL; TF&A 10–14 cm with no measurement basis. Profile retains the difference and plans conservatively for a 14–16 cm overall adult.
+- Aquarium footprint: Seriously Fish 120 × 38 cm (~205 L); TF&A 55 US gal minimum/75 preferred; Tropical Fish Co recommends 120 × 45 cm and around 250 L for one adult-planned fish. Profile uses 120 × 45 cm as the starting group footprint and favours 250–300 L or more for several territorial fish.
+- Water cross-check: FishBase 22–28°C/pH about 8.0/GH 9–19; Seriously Fish 22–28°C/pH 7.6–8.6/GH 10–25; TF&A 24–28°C/pH 7.8–8.6/GH 8–15/KH 8–12. Shared practical overlap is recorded, not called an optimum.
+- Breeding discrepancy: Seriously Fish reports average clutches around 10–15 eggs and 3–4 weeks' maternal mouthbrooding; USFWS/FishBase reports up to 60 eggs. Profile preserves typical versus maximum uncertainty rather than flattening the figures. Added male territory, female egg collection, egg-spot fertilisation and fry foods.
+- Audit remains **in progress**; adult maximum, clutch-size range and local trade identity need further confirmation.
+
+### Lake Malawi mbuna — Johanni Cichlid (*Pseudotropheus johannii*)
+- Updated the existing profile in `src/data/freshwater-fish-research-batch-28.ts`; no duplicate record created.
+- Taxonomy discrepancy: current Seriously Fish and FishBase use *Pseudotropheus johannii*; TF&A still uses the older *Melanochromis johannii*. The old combination remains a searchable synonym. Added identity cautions against *P. cyaneorhabdos* (Maingano).
+- Adult-size comparison: FishBase 10.0 cm TL; Seriously Fish 12 cm SL; Mongabay 12 cm male/10.5 cm female without measurement basis; Malawi.si reports wild maxima around 11 cm male/9 cm female and notes captive fish may grow larger; AquaInfo gives males about 10 cm with females slightly smaller. Profile preserves measurement distinctions and uses 10–12 cm as a cautious overall adult planning estimate.
+- Aquarium recommendations range from Seriously Fish 90 × 45 cm (~154 L), Nordiska Ciklidsällskapet 100 cm/200 L, TF&A 55 US gal minimum/75 preferred, to Malawi.si 300 L. Profile recommends 100–120 cm length and around 200–300 L for a harem or mixed group, with the larger end for more tankmates.
+- Water comparison expanded: Seriously Fish 23–27°C/pH 7.6–8.8/GH 10–25; FishBase 22–25°C/pH 8.0/hardness 9–19; AquaInfo 22–26°C/pH 7.5–8.5/GH 12–16; Nordiska 23–28°C/pH 7.5–8.5; TF&A 24–28°C/pH 7.8–8.6/GH 8–15/KH 8–12. Shared practical overlap recorded without presenting it as a proven optimum.
+- Expanded distribution, rocky/intermediate habitat, strong male/female colour dimorphism, harem behaviour, egg-spot fertilisation, approximately three-week maternal mouthbrooding and post-release female guarding. Plant tolerance differs between Seriously Fish and AquaInfo and is now explicitly treated as variable rather than a fixed rule.
+- Audit remains **in progress**; measurement basis, comfortable group footprint and local trade identity require further confirmation.
+
 ## Source hierarchy and conflict handling
 
 Use species-specific peer-reviewed work, recognised taxonomic catalogues and specialist species accounts first; use OATA, aquaculture-extension material and reputable aquarium-care sources as supporting husbandry evidence; use TF&A as a comparison source, not the sole authority. A family guide is context only and must never replace an individual species range.
