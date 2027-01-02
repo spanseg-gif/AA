@@ -1019,3 +1019,25 @@ Sources:
 - L-Welse — Baryancistrus sp. L003: https://www.l-welse.com/reviewpost/showproduct.php/product/12
 - Welsfans — Baryancistrus genus comparison: https://www.suedamerikafans.de/en/wels-datenbank/welsgattung/?gattung=7
 - ScotCat — Baryancistrus niveatus L026: https://www.scotcat.com/loricariidae/baryancistrus_niveatus.htm
+
+
+## 2027-01-02 — Angelicus Pleco L004/L005 combined audit
+
+- **Canonical identity:** retain one Angelicus Pleco record as undescribed *Hypancistrus* sp. L004/L005 from the Rio Tocantins near Cametá, Pará, Brazil. L004 and L005 represent the same population at different growth stages in classic specialist references; L005 remains a searchable alias, not a separate listing. Do not use the false scientific/trade combination *Peckoltia angelicus* as the taxonomic identity.
+- **Locality boundaries:** L028 (Rio Guamá near Ourém) and L073 (Rio do Pará near Portel) are geographically distinct populations. Seriously Fish places the codes within one undescribed Angelicus species complex but explicitly distinguishes the river populations. AA keeps three searchable catalogue records: L004/L005, L028 and L073. Do not add L028 or L073 as aliases of L004.
+- **Look-alike/related forms:** L136 is a Demini *Hypancistrus* group and is not the L004 Tocantins population. Do not merge on the shared Angelicus trade wording alone.
+- **Adult size and footprint:** common adult size is about 12 cm TL; Seriously Fish gives 100 mm SL, while AquaInfo reports 12–15 cm. Keep measurement bases distinct. Seriously Fish recommends a 120 × 30 cm base; Welsfans and L-Welse give 100 cm aquarium length. Retain the larger 120 × 30 cm footprint reference as the conservative baseline.
+- **Water:** use 26–28°C and pH 6.5–7.5 as practical working values. Sources report 24–28°C (AquaInfo), 25–29°C (ScotCat) and 26–30°C (Seriously Fish, Welsfans and L-Welse). GH reports are broad: 1–20 dGH (Seriously Fish) and 0–20 dGH (L-Welse); L-Welse gives KH 0–5 dKH. No reliable TDS target was found.
+- **Flow and layout:** strong current and high oxygenation are required; Seriously Fish suggests filter turnover of 8–12 times per hour. Provide shaded resting areas, smooth rocks, wood and multiple secure caves; keep the water clean and avoid organic waste accumulation.
+- **Diet and feeding:** carnivore-leaning omnivore. Adults become more animal-food oriented; juveniles may accept vegetable matter more readily. Rotate quality sinking foods with brine shrimp, mosquito larvae, insect larvae, mussel and other suitable invertebrates. Do not describe it as an algae cleaner. The profile now uses exactly the nine approved feeding categories and preserves portions, food access, leftovers and signs of under/overfeeding.
+- **Social and breeding:** peaceful with suitable community fish but territorial around caves; small groups are possible with enough shelters. Avoid mixing with other *Hypancistrus* species because hybridisation has been reported. Captive breeding is established; males guard and fan the clutch in caves. Do not copy L028-specific clutch/fry data into the L004/L005 profile without evidence.
+- **Other gaps:** exact captive lifespan, growth rate, population-specific fry schedule, disease predispositions and current South African legal status remain unresolved. Males show broader heads and stronger odontodes; do not invent a sex-specific body-size difference.
+- **Image status:** no L004 image candidate was found in the current image-candidate registry during this audit. Do not use an L028/L073 or L136 photograph as an L004 image without confirming population identity and image rights.
+
+Sources:
+- Seriously Fish — Hypancistrus sp. L004: https://www.seriouslyfish.com/species/hypancistrus-sp-l004
+- ScotCat — Hypancistrus sp. L004/L005: https://www.scotcat.com/loricariidae/hypancistrus_sp_l004.htm
+- Welsfans — Hypancistrus L004: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=89
+- L-Welse — Hypancistrus sp. L005: https://www.l-welse.com/reviewpost/showproduct.php/product/14
+- AquaInfo — Angelicus Pleco L004: https://aquainfo.nl/en/article/hypancistrus-sp-angelicus-pleco-l004/
+- Catfish Codex — L004/L005/L028/L073 locality forms: https://catfishcodex.com/page-one/hypancistrus/hypancistrus-sp-l4-l5-l28-l73/
