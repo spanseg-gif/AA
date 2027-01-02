@@ -161,4 +161,29 @@ export const FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_101: CatalogueResearchCandida
     imageStatus: "cleared",
     imageMatchType: "exact",
   }
-] as CatalogueResearchCandidate[];
+] as CatalogueResearchCandidate[  {
+    id: 'neocaridina-snowball-shrimp',
+    commonName: 'Snowball Shrimp',
+    scientificName: 'Neocaridina cf. zhangjiajiensis / Neocaridina palmata (ornamental trade identity disputed)',
+    category: 'Crustaceans', subcategory: 'Neocaridina shrimp', waterTypes: ['Freshwater'],
+    aliases: ['Snow Ball Shrimp', 'White Pearl Shrimp', 'Blue Pearl Shrimp', 'Blue Pearl/Pol Shrimp', 'Pol Shrimp', 'Neocaridina zhangjiajiensis', 'Neocaridina cf. zhangjiajiensis', 'Neocaridina palmata'],
+    summary: 'A freshwater Neocaridina pearl-shrimp trade group with white Snowball and blue Blue Pearl colour lines. Older trade sources commonly use Neocaridina zhangjiajiensis; some specialist sources identify these lines as N. palmata.',
+    caution: 'Do not merge these pearl shrimp into Neocaridina davidi colour lines. The scientific name used for the aquarium trade is disputed between N. zhangjiajiensis and N. palmata in accessible sources. Supplier labels and colour alone do not establish the exact taxon.',
+    sourceUrl: 'https://www.practicalfishkeeping.co.uk/features/frequently-asked-questions-on-neocaridina-shrimps/',
+    references: [
+      'https://www.practicalfishkeeping.co.uk/features/frequently-asked-questions-on-neocaridina-shrimps/',
+      'https://www.theshrimpfarm.com/blog/index.php/dwarf-shrimp-scientific-names',
+      'https://www.theshrimpfarm.com/blog/index.php/blue-pearl-shrimp-care',
+      'https://www.azaqua.nl/en/shrimps/white-pearl-shrimp',
+      'https://www.tropicalfishandaquariums.com/shrimp/'
+    ],
+    batch: 101, reviewedOn: '2027-01-02', status: 'Research candidate — taxonomic trade identity requires verification',
+    researchNotes: [
+      'The Aqua Marindo list identifies Snowball Shrimp as Neocaridina zhangjiajiensis. Its separate Blue Pearl/Pol label is listed under Neocaridina heteropoda sp; do not assume the supplier has verified the same lineage for both.',
+      'Practical Fishkeeping describes Snowball and Blue Pearl as Neocaridina cf. zhangjiajiensis colour forms. The Shrimp Farm and several specialist shrimp retailers instead identify the pearl lines as N. palmata, noting that older zhangjiajiensis naming persists in the hobby.',
+      'GBIF/Mindat records accept Neocaridina zhangjiajiensis as a species, while some specialist aquarium sources argue that the Snowball/Blue Pearl trade line is N. palmata. Preserve this source conflict rather than silently selecting one name.',
+      'The pearl shrimp lines are freshwater, peaceful, biofilm-grazing omnivores and reproduce by direct development in freshwater. They share broad Neocaridina-style care, but do not copy every N. davidi colour-line detail without checking the selected stock.',
+      'The supplied supplier listings are evidence of trade names only, not proof of specimen identity, colour grade, breeding lineage, captive-bred provenance or import clearance.'
+    ]
+  },
+];
