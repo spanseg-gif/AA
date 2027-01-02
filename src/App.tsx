@@ -1287,8 +1287,11 @@ function App() {
                                           }).filter(item => item.value);
                                         };
                                         // Sex-specific adult sizes are hidden across every fish profile unless species-specific evidence has been explicitly reviewed and approved. Add an ID only after a reliable source establishes a real size difference on a comparable measurement basis.
-                                        const verifiedSexSpecificSizeSpecies = new Set<string>([]);
-                                        const hasVerifiedSexSpecificSizeEvidence = verifiedSexSpecificSizeSpecies.has(profile.id);
+                                        const verifiedSexSpecificSizeSpecies = new Set<string>(['pleco-l014']);
+                                        // Female Corydoradinae are generally broader/deeper-bodied and often larger;
+                                        // retain those species-profile notes instead of suppressing them. Pleco differences
+                                        // remain species-specific: L014 has a documented male/female size and shape difference.
+                                        const hasVerifiedSexSpecificSizeEvidence = /^(hoplisoma-|brochis-|gastrodermus-|osteogaster-|corydoras-|aspidoras-|scleromystax-)/.test(profile.id) || verifiedSexSpecificSizeSpecies.has(profile.id);
                                         const isUnverifiedSexSpecificSize = (label: string, value: string) => {
                                           if (hasVerifiedSexSpecificSizeEvidence) return false;
                                           const combined = (label + ': ' + value).toLowerCase();
