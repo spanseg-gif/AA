@@ -203,6 +203,38 @@
 - Tank: Seriously Fish states 180 × 60 cm base for long-term care. Water: Seriously Fish 24–26°C, pH 7.5–9.0, GH 10–30 dGH; FishBase field pH 7.4–8.4 and hardness 7–30 dH.
 - Added intermediate rock/sand habitat, crevice ambush feeding, solitary or harem options, large-predator compatibility and maternal mouthbrooding for 3–4 weeks. The female guards fry for about a week after release and takes them into her mouth when threatened. No reliable clutch-size figure found.
 
+
+### Lake Malawi peacock — Eureka Red Peacock (*Aulonocara jacobfreibergi*)
+- Expanded the existing candidate profile in `src/data/freshwater-fish-research-batch-113.ts`; no second species or catalogue row created. Eureka Red is retained as a selectively bred colour strain, not a separate species or verified wild locality. Imperial Tropicals associates the line with Otter Point stock; trade labels still require breeder confirmation.
+- Adult size conflict: Seriously Fish 150–170 mm SL; FishBase 15.0 cm TL male/unsexed; TF&A 13–15 cm male and 10–11.5 cm female with measurement protocol not clearly stated. These figures are not averaged. Seriously Fish recommends 120 × 60 cm base (~432 L); TF&A and retail/breeder references include 55 US gal and 120 cm/240 L recommendations. The larger footprint is retained as the specialist adult-group reference, not a universal guarantee.
+- Water cross-check: Seriously Fish 25–29°C/pH 7.5–9.0/GH 10–25; FishBase field 24–26°C/pH 7.5–8.0/hardness 9–19; TF&A 24–28°C/pH 7.8–8.6; another aquarium reference 23–26°C/pH 7.5–8.5. Shared values are narrow and not a proven optimum; KH/TDS remain unresolved.
+- Added southern Lake Malawi locality range, rocky/sand intermediate habitat, benthophagous substrate sifting, fine-sand and rock layout, male colour/territoriality, 1:4–6 group guidance, hybridisation cautions and maternal mouthbrooding. FishBase reports up to about 50 eggs; Seriously Fish reports up to four weeks' holding and fully free-swimming release.
+- Audit remains **in progress**; size, strain provenance, group footprint and reproductive details need further independent corroboration.
+
+### Lake Malawi sand-sifter hap — Rostratus Cichlid (*Fossorochromis rostratus*)
+- Expanded the existing candidate profile in `src/data/freshwater-fish-research-batch-113.ts`; no duplicate species record created. Older combination *Haplochromis rostratus* is retained as a synonym.
+- Adult-size conflict: Seriously Fish 250 mm SL; FishBase 24.4 cm TL; TF&A 23–30 cm without a measurement basis; GCCA breeder account about nine inches for one male and about ten inches as a reported upper size. Do not average or convert. Aquarium guidance also differs: Seriously Fish 150 × 38 cm base; GCCA about 100 US gal for six to eight; TF&A 681 L/180 US gal. The smaller footprint is treated as a published lower reference, not a comfortable group target.
+- Water comparison: Seriously Fish 25–29°C/pH 7.5–8.8/GH 10–25; FishBase field 24–26°C/pH 7.2–8.8/hardness 10–18; TF&A 24–28°C/pH 7.8–8.6. Practical overlap is recorded as 25–26°C, pH 7.8–8.6 and GH 10–18, not a proven optimum. KH/TDS remain unresolved.
+- Added shallow sand habitat, substrate-sifting invertebrate diet, rapid sand-diving when startled, soft/deep sand, open swimming lanes, shoaling and dominant-male territory. Feeding source conflict retained: FishBase and Seriously Fish emphasise invertebrate/sand-sifting feeding and SF says it is not generally a piscivore, while GCCA calls it a piscivore. Brood estimate conflict retained: SF up to about 130 eggs versus FishBase about 50–100 young; both report around three weeks of maternal holding.
+- Audit remains **in progress**; adult size, adult-group footprint, diet wording and brood estimates remain unresolved.
+
+### Lake Malawi hap — Fenestratus Cichlid (*Protomelas fenestratus*)
+- Expanded the existing candidate identity from the supplier intake record into a full species profile in `src/data/freshwater-fish-research-batch-113.ts`; no duplicate row created.
+- Identity: endemic to northern and southwestern Lake Malawi. Keep distinct from *P. taeniolatus* (Red Empress) and the undescribed Protomelas sp. “steveni taiwan reef”. Seriously Fish warns that these similar forms may hybridise; “Taiwan Reef” should not be automatically labelled a subspecies of *P. fenestratus*.
+- Adult size: Seriously Fish 140 mm SL; FishBase 14.0 cm TL male/unsexed. Aquarium footprint from Seriously Fish is 120 × 45 cm (~205 L); a second independent footprint source remains outstanding.
+- Water: Seriously Fish 24–28°C/pH 7.6–8.8/GH 10–25; FishBase field 22–26°C/pH 8.0/hardness 9–19. The overlap is recorded as a practical comparison, not an optimum; KH/TDS unresolved.
+- Added rocky shoreline and sediment-coated rock/sand transition habitat, sediment-blowing feeding behaviour, rock/cave layout, gentle non-breeding temperament, strong male breeding territories, one male with several females and maternal mouthbrooding for around three weeks. Fry accept Artemia nauplii or microworm. No reliable brood-size figure found.
+- Audit remains **in progress**; footprint, sex-specific morphometrics, clutch size and fry-development timing need further evidence.
+
+### Lake Malawi hap — Spilonotus Cichlid (*Protomelas spilonotus*)
+- Expanded the existing candidate record from the supplier intake register into a full species profile in `src/data/freshwater-fish-research-batch-113.ts`; no duplicate record created. Older combinations *Haplochromis spilonotus* and *Cyrtocara spilonotus* are retained as synonyms; “Sulphur Head” is not treated as a separate species or proof of locality.
+- Adult size: FishBase and the African Museum CLOFFA-linked field guide report 16.7 cm TL; AquaInfo gives 16–20 cm without measurement basis, then elsewhere reports wild males around 20 cm and aquarium males up to 25 cm. This internal/source discrepancy is preserved and not averaged. AquaInfo recommends 600 L and 200 cm for multiple pairs, but a second independent footprint source is still needed.
+- Habitat/diet: FishBase and AquaInfo describe sediment-free rocky, steep shoreline habitat, shallow midwater use and feeding on invertebrates and insects falling onto the water. This is not a sand-sifting or aufwuchs-grazing Protomelas.
+- Water: AquaInfo 22–26°C/pH 7.5–8.5/GH 12–16; FishBase field temperature 24–26°C, without a species-specific pH/GH range in the retrieved summary. Temperature overlap is 24–26°C; pH/GH remain single-source aquarium guidance. KH/TDS unresolved.
+- Added male/female colour and fin differences, conspecific territoriality, rocky/midwater layout, carnivorous feeding, and provisional maternal mouthbrooding details. AquaInfo reports 24–40 eggs and release around 21 days, but no independent breeding source confirmed these numbers.
+- Audit remains **in progress**; adult maximum, 600 L/200 cm footprint, brood size and mouthbrooding duration require independent verification.
+
+
 ## Source hierarchy and conflict handling
 
 Use species-specific peer-reviewed work, recognised taxonomic catalogues and specialist species accounts first; use OATA, aquaculture-extension material and reputable aquarium-care sources as supporting husbandry evidence; use TF&A as a comparison source, not the sole authority. A family guide is context only and must never replace an individual species range.
