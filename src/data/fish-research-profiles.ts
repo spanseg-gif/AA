@@ -11114,29 +11114,31 @@ FISH_RESEARCH_PROFILES["pleco-l031"] = createPlecoResearchDraft({
 });
 
 FISH_RESEARCH_PROFILES["pleco-l033"] = createPlecoResearchDraft({
-  id: "pleco-l033", reviewedOn: "2026-12-28",
+  id: "pleco-l033", reviewedOn: "2027-01-02",
   identification: "Lasiancistrus Pleco — undescribed *Lasiancistrus* sp. L033, Loricariidae. Retain the L-number identity because no formal species name was verified. Compared with *Ancistrus*, the genus has a flatter profile and lacks the conspicuous snout tentacles typical of mature male Ancistrus.",
-  adultSizeAndFootprint: "Specialist L-number references report about 15 cm total length. A reliable minimum aquarium footprint was not located; allow a broad bottom area with multiple retreats and do not plan from juvenile size.",
-  originAndHabitat: "Brazil, Pará, in the Rio Tocantins and Rio Araguaia systems near Marabá. Detailed species-level microhabitat, seasonal flow and substrate data remain limited.",
-  waterAndStability: "Published aquarium guidance gives approximately 25–29°C and pH 6.0–7.5. GH, KH and TDS are not established. Maintain stable, clean, well-oxygenated freshwater.",
+  adultSizeAndFootprint: "Welsfans and L-Welse report about 15 cm total length. L-Welse recommends 100 cm for a young pair and 120 cm for a group; Welsfans recommends 120 cm. Use 120 cm aquarium length as the conservative group/adult planning reference with broad floor area, wood, rocks and several caves. Mature males have a thicker first pectoral-fin spine and stronger odontodes; females develop a fuller abdomen when ripe. Do not publish a separate male/female size range.",
+  originAndHabitat: "Brazil, Pará, in the Rio Tocantins downstream of Tucuruí and the Rio Araguaia near Marabá. Welsfans records clear water and both river systems. The fish is associated with flowing habitats and shelters among rocks, wood and crevices; exact seasonal microhabitat details remain limited.",
+  waterAndStability: "Welsfans and L-Welse report 25–29°C. pH reports are 5.5–7.5 (Welsfans) and 6.0–7.5 (L-Welse); use 6.0–7.5 as the practical overlap. L-Welse reports GH 0–20 dGH and KH 0–5 dKH; these are broad published limits, not an optimum. No reliable TDS target is established. Maintain stable, clean, well-oxygenated freshwater.",
   flowOxygenSubstrate: "Use good filtration and moderate to strong circulation, with smooth rockwork, wood and shaded retreats. Keep oxygen levels high and provide sheltered bottom areas.",
-  socialBehaviour: "Relatively manageable in suitable aquaria, but large males may become territorial. Males are reported to have longer pectoral fins and stronger odontodes behind the gill covers and around the snout; no body-size difference is established. Provide more than one retreat.",
+  socialBehaviour: "Welsfans recommends small groups but says individual keeping is possible. L-Welse describes L033 as calm and compatible with other aquarium fish. Provide several caves and visual breaks; males may defend crevices. Mature males have a thicker pectoral spine and stronger odontodes; females have a fuller abdomen when ripe. No separate male/female body-size range is established.",
   dietAndHealth: "Predominantly plant/algal grazing with a varied omnivorous component. Aquarium references include vegetable foods, tablets/pellets, insect larvae, zooplankton and soft wood. Exact natural diet proportions are unknown.",
   lifespanGrowthSourcing: "Captive lifespan, growth rate and species-specific disease sensitivities were not verified. The L033 identity remains undescribed; do not assign it to a named Lasiancistrus species without diagnostic evidence. South African legal status is unverified.",
-  breeding: "No reliable L033-specific captive breeding, clutch, incubation or fry-rearing protocol was found.",
+  breeding: "Captive breeding has been achieved repeatedly. L-Welse describes a hidden cave/rock-crevice spawner; the male guards and defends the clutch until fry hatch. One report describes up to about 30 yellow eggs, with larger females producing larger clutches. Fry accept the same foods as adults in suitably small form; a separate grow-out aquarium or protected breeder box is recommended. More current flow and several slightly cooler water changes are reported as spawning triggers; treat these as keeper observations, not guaranteed requirements.",
   communitySuitability: { verdict: "Conditional", reason: "Potentially compatible with peaceful fish that share warm, oxygen-rich conditions, but adult male territoriality and the need for bottom retreats require adequate floor area and filtration." },
   southAfricaLegal: legalPending,
-  unresolved: ["Confirm exact species identity and whether L033 represents one or more locality forms.", "Verify adult size and aquarium footprint.", "Establish diet proportions, lifespan and disease sensitivities.", "Find captive breeding and fry-rearing observations.", "Check current South African import and possession requirements."],
+  unresolved: ["Confirm exact species identity and whether L033 represents one or more locality forms.", "Verify captive lifespan, growth curve and disease sensitivities.", "Confirm independent GH/KH/TDS and a safe nitrate ceiling.", "Establish age-specific feeding frequency and measured portions.", "Verify repeatable clutch size, incubation and fry survival across more than one breeder.", "Check current South African import and possession requirements."],
   sources: [
     { label: "ScotCat — Lasiancistrus sp. L033", url: "https://www.scotcat.com/loricariidae/lasiancistrus_l33.htm" },
     { label: "Welse.net — L-number list 1–100", url: "https://www.welse.net/seiten/l_nummern_liste1bis100.htm" },
-    { label: "AquaInfo — L-number and LDA-number explanation", url: "https://aquainfo.nl/en/l-numbers-and-lda-numbers-the-explanation/" }
+    { label: "AquaInfo — L-number and LDA-number explanation", url: "https://aquainfo.nl/en/l-numbers-and-lda-numbers-the-explanation/" },
+    { label: "Welsfans — Lasiancistrus sp. L033", url: "https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=121" },
+    { label: "L-Welse — Lasiancistrus sp. L033 breeding and care", url: "https://www.l-welse.com/reviewpost/showproduct.php/product/44/cat/all" }
   ],
   feedingNotes: plecoBatchFeeding(
     "Vegetable-rich sinking foods, algae/aufwuchs, quality tablets and pellets, plus suitable insect larvae, zooplankton and modest soft-wood access.",
-    "No exact L033 feeding timetable is published; provide regular measured meals and observe grazing and body condition.",
-    "Growing fish need frequent access to small sinking foods and grazing surfaces; exact juvenile intervals are unknown.",
-    "No verified fry first-food schedule or captive rearing protocol was located.",
+    "Offer a deliberate daily feed as a practical baseline; no measured L033-specific adult schedule is established.",
+    "Growing juveniles need daily access to small sinking foods and grazing surfaces; exact age-based intervals are unknown.",
+    "L-Welse reports fry accept the same foods as adults in appropriately reduced size; fine foods and small Cyclops/red mosquito larvae are described by breeders. Exact frequency by fry age is unknown.",
     "Distribute food across more than one bottom area so larger males cannot monopolise feeding sites.",
     "Remove uneaten prepared and animal foods promptly and keep rock crevices free of trapped waste."
   )
