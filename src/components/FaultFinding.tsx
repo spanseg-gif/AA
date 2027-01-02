@@ -52,15 +52,25 @@ export default function FaultFinding({ tanks = [] }: Props) {
     .replace(/\bsalt[- ]grain(s)?\b/g, ' white spot ')
     .replace(/\bgrains?\s+of\s+salt\b/g, ' white spot ')
     .replace(/\bwhitespot\b/g, 'white spot');
-  const searchTerms = normaliseSearch(needle)
-    .split(/[^a-z0-9]+/)
-    .filter(term => term.length > 1 && !stopWords.has(term));
+  // Treat separate observations as independent search groups. Within each group,
+  // require its meaningful words to match; across groups, show results for either
+  // symptom so a combined description does not hide relevant investigations.
+  const searchGroups = normaliseSearch(needle)
+    .split(/[,;]|\\b(?:and|also|while|but|plus)\\b/)
+    .map(group => group.split(/[^a-z0-9]+/).filter(term => term.length > 1 && !stopWords.has(term)))
+    .filter(group => group.length > 0);
   const searchable = (values: string[]) => normaliseSearch(values.join(' '));
-  const matches = (values: string[]) => !searchTerms.length || searchTerms.every(term => searchable(values).includes(term));
+  const matches = (values: string[]) => {
+    if (!searchGroups.length) return true;
+    const all = searchable(values);
+    return searchGroups.some(group => group.every(term => all.includes(term)));
+  };
   const relevance = (values: string[]) => {
     const name = searchable([values[0] || '']);
     const all = searchable(values);
-    return searchTerms.reduce((score, term) => score + (name.includes(term) ? 10 : all.includes(term) ? 2 : 0), 0);
+    return searchGroups.reduce((score, group) => score + (group.every(term => all.includes(term))
+      ? group.reduce((groupScore, term) => groupScore + (name.includes(term) ? 10 : 2), 0)
+      : 0), 0);
   };
   const fish = useMemo(() => fishEntries
     .filter(item => matches([item.name, item.group, item.summary, item.signs, item.cause, item.diagnosis, item.treatment]))
@@ -85,7 +95,7 @@ export default function FaultFinding({ tanks = [] }: Props) {
     <section className="selection-block fault-finding-library">
       <span className="eyebrow">AQUARIUM PROBLEM SOLVING</span>
       <h2>Fault Finding</h2>
-      <p>Describe what you can see, what your fish or plants are doing, or what has changed in your aquarium. You do not need to know the diagnosis or technical name. Fault Finding will show possible explanations, checks and practical next steps.</p>
+      <p>Describe one problem or several things happening together. You can mention fish, plants, equipment, water or recent changes in the same description. You do not need to know the diagnosis or technical name.</p>
 
       <section className="fault-tank-reference" aria-label="Optional saved tank background">
         <label htmlFor="fault-tank-select">Use saved tank details (optional)</label>
