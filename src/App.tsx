@@ -514,6 +514,69 @@ function ResearchBatch001() {
 }
 
 
+type SearchableOrganismPickerProps = {
+  records: CanonicalCatalogueRecord[];
+  value: string;
+  label: string;
+  onChange: (value: string) => void;
+};
+
+function SearchableOrganismPicker({ records, value, label, onChange }: SearchableOrganismPickerProps) {
+  const selected = records.find(record => record.id === value);
+  const [query, setQuery] = useState(selected?.commonName ?? '');
+  const [open, setOpen] = useState(false);
+
+  useEffect(() => {
+    setQuery(selected?.commonName ?? '');
+  }, [selected?.id, selected?.commonName]);
+
+  const matches = useMemo(() => {
+    const normalise = (value: string) => value.toLocaleLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g, '');
+    const term = normalise(query.trim());
+    if (!term) return records.slice(0, 30);
+    return records.filter(record => normalise([
+      record.commonName,
+      record.scientificName ?? '',
+      ...(record.aliases ?? []),
+      record.mainCategory ?? '',
+      record.subcategory ?? ''
+    ].join(' ')).includes(term)).slice(0, 30);
+  }, [records, query]);
+
+  return (
+    <label className="species-entry searchable-species-entry">
+      <span>{label}</span>
+      <input
+        type="search"
+        value={query}
+        onFocus={() => setOpen(true)}
+        onChange={event => { setQuery(event.target.value); setOpen(true); if (value) onChange(''); }}
+        placeholder="Search common name, scientific name or alias…"
+        autoComplete="off"
+        aria-label={label + ' search'}
+      />
+      {open && (
+        <div className="species-picker-results" role="listbox" aria-label={label + ' results'}>
+          {matches.length ? matches.map(record => (
+            <button
+              type="button"
+              role="option"
+              aria-selected={record.id === value}
+              key={record.id}
+              onMouseDown={event => event.preventDefault()}
+              onClick={() => { onChange(record.id); setQuery(record.commonName); setOpen(false); }}
+            >
+              <strong>{record.commonName}</strong>
+              <small>{record.scientificName || 'Scientific name not recorded'}{record.aliases?.length ? ' · aliases searchable' : ''}</small>
+            </button>
+          )) : <p>No matching catalogue records. Try a common name, scientific name or alias.</p>}
+        </div>
+      )}
+      {selected && <small className="species-picker-selected">Selected: {selected.commonName}</small>}
+    </label>
+  );
+}
+
 function App() {
   const { user, signOut } = useAuth();
   const [authOpen, setAuthOpen] = useState(false);
@@ -1784,7 +1847,15 @@ function App() {
                       <p>Choose the water type first, then select exactly two organisms or aquarium items. The checker is available for freshwater, marine and brackish aquariums; this standalone check does not use a saved tank.</p>
                       <label className="species-entry"><span>Water type</span><select value={compatibilityWaterType} onChange={event=>setCompatibilityWaterType(event.target.value as WaterType | '')}><option value="">Choose water type…</option><option value="Freshwater">Freshwater</option><option value="Marine">Marine / saltwater</option><option value="Brackish">Brackish</option></select></label>
                       <div className="species-compare-grid">
-                        {compatibilitySpecies.slice(0,2).map((species,index)=><label className="species-entry" key={index}><span>{index===0?'First item':'Second item'}</span><select value={species} onChange={event=>{const next=[...compatibilitySpecies.slice(0,2)];next[index]=event.target.value;setCompatibilitySpecies(next);setCompatibilityMessage('');}}><option value="">Choose an organism or plant…</option>{SELECTABLE_CATALOGUE_ORGANISMS.map(record=><option key={record.id} value={record.id}>{record.commonName}{record.kind==='plant'?' (plant)':record.status==='research-candidate'?' (research candidate)':''}</option>)}</select></label>)}
+                        {compatibilitySpecies.slice(0,2).map((species,index)=>(
+                          <SearchableOrganismPicker
+                            key={index}
+                            records={SELECTABLE_CATALOGUE_ORGANISMS}
+                            value={species}
+                            label={index===0?'First item':'Second item'}
+                            onChange={value=>{const next=[...compatibilitySpecies.slice(0,2)];next[index]=value;setCompatibilitySpecies(next);setCompatibilityMessage('');}}
+                          />
+                        ))}
                       </div>
                       <button className="text-button" onClick={()=>{setCompatibilitySpecies(['','']);setCompatibilityMessage('');}}>Clear both selections</button>
                     </>
