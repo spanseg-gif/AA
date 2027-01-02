@@ -17,7 +17,7 @@ import { TANGANYIKA_FISH_RESEARCH_CANDIDATES_01 } from './tanganyika-fish-resear
 import { MARINE_CRUSTACEAN_RESEARCH_CANDIDATES_110 } from './marine-crustacean-research-candidates-110';
 
 const ALL_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = [...SOURCE_RESEARCH_CANDIDATES, ...TANGANYIKA_FISH_RESEARCH_CANDIDATES_01, ...MARINE_CRUSTACEAN_RESEARCH_CANDIDATES_110];
-import { FOOD_PRODUCT_PREVIEW as SOURCE_FOOD_PRODUCTS, CHEMISTRY_PRODUCT_PREVIEW as SOURCE_CHEMISTRY_PRODUCTS, type AquariumProductPreview } from './aquarium-products';
+import { FOOD_PRODUCT_PREVIEW as SOURCE_FOOD_PRODUCTS, AQUARIUM_PRODUCT_PREVIEW as SOURCE_AQUARIUM_PRODUCTS, type AquariumProductPreview } from './aquarium-products';
 import { TREATMENT_GUIDES as SOURCE_TREATMENT_GUIDES, FOOD_GUIDES as SOURCE_FOOD_GUIDES, FEEDING_GUILDS as SOURCE_FEEDING_GUILDS, LEARNING_SOURCES as SOURCE_LEARNING_SOURCES, type TreatmentGuide, type FoodGuide } from './learning-guides';
 import researchImageCandidates from './research-image-candidates.json';
 import { FRESHWATER_PLANT_BATCH_01, FRESHWATER_PLANT_BATCH_02, FRESHWATER_PLANT_BATCH_03, FRESHWATER_PLANT_BATCH_04, FRESHWATER_PLANT_BATCH_05, FRESHWATER_PLANT_BATCH_06, FRESHWATER_PLANT_BATCH_07, FRESHWATER_PLANT_BATCH_08, FRESHWATER_PLANT_BATCH_09, FRESHWATER_PLANT_BATCH_10, FRESHWATER_PLANT_BATCH_11, FRESHWATER_PLANT_BATCH_12, FRESHWATER_PLANT_BATCH_13, FRESHWATER_PLANT_BATCH_14, FRESHWATER_PLANT_BATCH_15, FRESHWATER_PLANT_BATCH_16, FRESHWATER_PLANT_BATCH_17, type PlantCatalogueRecord } from './plant-catalogue';
@@ -84,13 +84,13 @@ export { WATER_TYPE_CATEGORIES, WATER_TYPES, WATER_TYPE_LABELS, CHEMISTRY_DIRECT
 export type { WaterType } from '../domain/taxonomy';
 export type { FishPreviewRecord, CatalogueResearchCandidate, AquariumProductPreview, TreatmentGuide, FoodGuide, PlantCatalogueRecord };
 
-export type CatalogueRecordKind = 'species' | 'research-candidate' | 'imported-entry' | 'plant' | 'food-product' | 'chemistry-product' | 'food-guide' | 'treatment-guide' | 'chemistry-topic' | 'feeding-guild' | 'educational-source';
+export type CatalogueRecordKind = 'species' | 'research-candidate' | 'imported-entry' | 'plant' | 'food-product' | 'chemistry-product' | 'medical-product' | 'food-guide' | 'treatment-guide' | 'chemistry-topic' | 'feeding-guild' | 'educational-source';
 export type CatalogueReviewStatus = 'research-preview' | 'research-candidate' | 'published' | 'educational-guide' | 'product-reference' | 'legal-review';
 
 export interface CanonicalCatalogueRecord {
   id: string;
   kind: CatalogueRecordKind;
-  domain: 'Organisms' | 'Food' | 'Chemistry' | 'Reference';
+  domain: 'Organisms' | 'Food' | 'Chemistry' | 'Medical Care' | 'Reference';
   categoryId: string;
   parentSubcategoryId?: string;
   parentSubcategory?: string;
@@ -270,8 +270,6 @@ const chemistrySubcategoryById: Record<string, { label: string; id: string; pare
   'tetra-aquasafe': { label: 'Water conditioners', id: 'conditioners', parent: 'water-preparation', parentLabel: 'Water Preparation and Treatment' },
   'seachem-acid-buffer': { label: 'pH and KH buffers', id: 'buffers', parent: 'water-preparation', parentLabel: 'Water Preparation and Treatment' },
   'seachem-clarity': { label: 'Water clarifiers', id: 'clarifiers', parent: 'water-preparation', parentLabel: 'Water Preparation and Treatment' },
-  'sera-costapur': { label: 'Parasite treatments', id: 'parasites', parent: 'fish-health', parentLabel: 'Fish Health Treatments' },
-  'tetra-contraick': { label: 'Parasite treatments', id: 'parasites', parent: 'fish-health', parentLabel: 'Fish Health Treatments' },
 };
 
 const speciesRecords: CanonicalCatalogueRecord[] = SOURCE_FISH_PREVIEW_RECORDS.map(record => {
@@ -1168,7 +1166,28 @@ const foodRecords: CanonicalCatalogueRecord[] = SOURCE_FOOD_PRODUCTS.map(record 
   };
 });
 
-const chemistryRecords: CanonicalCatalogueRecord[] = SOURCE_CHEMISTRY_PRODUCTS.map(record => {
+const medicalRecords: CanonicalCatalogueRecord[] = SOURCE_AQUARIUM_PRODUCTS.filter(record => record.category === 'Medical Care').map(record => ({
+  id: record.id,
+  kind: 'medical-product',
+  domain: 'Medical Care',
+  categoryId: 'medical-care',
+  parentSubcategoryId: 'fish-medications',
+  parentSubcategory: 'Fish medications',
+  mainCategory: 'Medical Care',
+  subcategory: 'Fish medications',
+  subcategoryId: 'fish-medications',
+  commonName: record.name,
+  aliases: [record.brand],
+  waterTypes: [],
+  summary: record.purpose,
+  imageUrl: record.imageUrl,
+  imageSourceUrl: record.imageSourceUrl,
+  evidenceUrl: record.evidenceUrl,
+  status: 'product-reference',
+  sourceRecord: record,
+}));
+
+const chemistryRecords: CanonicalCatalogueRecord[] = SOURCE_AQUARIUM_PRODUCTS.filter(record => record.category === 'Chemistry').map(record => {
   const placement = chemistrySubcategoryById[record.id];
   return {
     id: record.id,
@@ -1315,6 +1334,7 @@ export const AQUARIUM_CATALOG: CanonicalCatalogueRecord[] = [
   ...plantRecords,
   ...foodRecords,
   ...chemistryRecords,
+  ...medicalRecords,
   ...foodGuideRecords,
   ...treatmentGuideRecords,
   ...chemistryTopicRecords,
@@ -1339,6 +1359,7 @@ export const PLANT_PREVIEW_RECORDS = AQUARIUM_CATALOG.filter(record => record.ki
 export const PLANT_LEGAL_REVIEW_RECORDS = AQUARIUM_CATALOG.filter(record => record.kind === 'plant' && record.status === 'legal-review').map(record => record.sourceRecord as PlantCatalogueRecord);
 export const FOOD_PRODUCT_PREVIEW = AQUARIUM_CATALOG.filter(record => record.kind === 'food-product').map(record => record.sourceRecord as AquariumProductPreview);
 export const CHEMISTRY_PRODUCT_PREVIEW = AQUARIUM_CATALOG.filter(record => record.kind === 'chemistry-product').map(record => record.sourceRecord as AquariumProductPreview);
+export const MEDICAL_PRODUCT_PREVIEW = AQUARIUM_CATALOG.filter(record => record.kind === 'medical-product').map(record => record.sourceRecord as AquariumProductPreview);
 export const FOOD_GUIDES = AQUARIUM_CATALOG.filter(record => record.kind === 'food-guide').map(record => record.sourceRecord as FoodGuide);
 export const TREATMENT_GUIDES = AQUARIUM_CATALOG.filter(record => record.kind === 'treatment-guide').map(record => record.sourceRecord as TreatmentGuide);
 export const FEEDING_GUILDS = AQUARIUM_CATALOG.filter(record => record.kind === 'feeding-guild').map(record => record.sourceRecord as typeof SOURCE_FEEDING_GUILDS[number]);
@@ -1412,12 +1433,13 @@ export const CATALOGUE_COUNTS = {
   completedPlantProfiles: 0,
   foodProducts: foodRecords.length,
   chemistryProducts: chemistryRecords.length,
+  medicalProducts: medicalRecords.length,
   foodGuides: foodGuideRecords.length,
   treatmentGuides: treatmentGuideRecords.length,
   chemistryTopics: chemistryTopicRecords.length,
   feedingGuilds: feedingGuildRecords.length,
   educationalSources: learningSourceRecords.length,
-  total: registeredFishRecords.length + researchRecords.filter(record => record.mainCategory !== 'Fish').length + plantRecords.length + foodRecords.length + chemistryRecords.length + foodGuideRecords.length + treatmentGuideRecords.length + chemistryTopicRecords.length + feedingGuildRecords.length + learningSourceRecords.length,
+  total: registeredFishRecords.length + researchRecords.filter(record => record.mainCategory !== 'Fish').length + plantRecords.length + foodRecords.length + chemistryRecords.length + medicalRecords.length + foodGuideRecords.length + treatmentGuideRecords.length + chemistryTopicRecords.length + feedingGuildRecords.length + learningSourceRecords.length,
 };
 
 export function findCatalogueRecord(query: string): CanonicalCatalogueRecord[] {
