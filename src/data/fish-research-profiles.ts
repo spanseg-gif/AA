@@ -3470,7 +3470,7 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
         {
           "label": "Fishkeep — Pseudacanthicus pitanga and LDA118",
           "url": "https://fishkeep.ing/species/pseudacanthicus-pitanga/"
-        }
+        },
         {
           "label": "Welsfans — Pseudacanthicus pitanga L024",
           "url": "https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=109"
@@ -3527,10 +3527,6 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
         {
           "label": "Fauna Tropica — Pseudacanthicus pirarara L025",
           "url": "https://www.faunatropica.eu/animals/fish/loricariidae/pseudacanthicus-pirarara-l25/"
-        }
-        {
-          "label": "Welsfans — Pseudacanthicus pirarara L025",
-          "url": "https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=110"
         },
         {
           "label": "L-Welse — Pseudacanthicus pirarara L025",
