@@ -417,9 +417,6 @@ function expandShrimpTradeListings(records: CatalogueResearchCandidate[]): Catal
       { name: 'Yellow King Kong Shrimp', aliases: ['Yellow King Kong'] },
       { name: 'Zebra Pinto Shrimp', aliases: ['Zebra Pinto'] },
     ],
-    'neocaridina-snowball-shrimp': [
-      { name: 'Blue Pearl Shrimp', aliases: ['Blue Pearl/Pol Shrimp', 'Blue Pearl', 'Pol Shrimp'] },
-    ],
     'caridina-tiger-trade-shrimp': [
       { name: 'Red Fancy Tiger Shrimp', aliases: ['Red Fancy Tiger'] },
       { name: 'Tangerine Tiger Shrimp', aliases: ['Tangerine Tiger'] },
