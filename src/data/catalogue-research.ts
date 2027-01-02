@@ -4987,7 +4987,7 @@ const MARINE_ANEMONE_RESEARCH_CANDIDATES_106 = ([
       'https://www.theshrimpfarm.com/posts/whisker-shrimp-care/',
       'https://www.blackwaterbotanicalaquariums.co.uk/knowledge/lanchesters-glass-shrimp-macrobrachium-lanchesteri-habitat-and-care/',
       'https://www.jstor.org/stable/20103944'
-    ],
+    , 'https://tropicalfishandaquariums.com/shrimp/whisker-shrimp/'],
     researchNotes: [
       'Tropical Fish & Aquariums lists Macrobrachium lanchesteri as Whisker Shrimp and distinguishes it from the Palaemonid ghost shrimp group. It reports a 22–28°C range, pH 6.5–7.8, a 10-gallon minimum and a semi-aggressive predator/scavenger lifestyle. These are secondary care-guide values, not yet an AA consensus.',
       'The Shrimp Farm identifies the species as native to Southeast Asia, especially Malaysia, Singapore, Thailand, Brunei and Laos, inhabiting shallow slow-flowing waters, rice paddies, ditches, ponds and reservoirs. It reports adults usually around 3.8 cm and occasionally up to 6.4 cm excluding claws.',
