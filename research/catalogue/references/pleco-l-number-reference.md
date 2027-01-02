@@ -226,8 +226,12 @@ The Tiger Pleco profile remains **research-incomplete** because several species-
 
 - AA now uses one canonical Galaxy Pleco entry for L007/L029. L007 is historically recorded as Leporacanthicus cf. galaxias and associated with the Rio Guamá; L029 is usually listed as L. galaxias. The trade codes remain searchable aliases on the one entry, while reported differences in spots, snout and dorsal-fin profile are preserved as uncertain variation.
 - Evidence conflicts: Seriously Fish treats L007 as an undescribed cf. form with larger spots, shorter snout and higher dorsal fin; ScotCat discusses the possibility that differences may represent age/size variation. AA groups both trade identifiers in one canonical entry by user decision, without claiming that all sources establish formal taxonomic synonymy.
-- L007 sources suggest a size around 25 cm, but do not consistently specify whether this is standard or total length; 26–30°C and carnivorous feeding are reported. Provide strong flow, high oxygen, large base, secure shelters and meaty invertebrate foods. L007-specific breeding evidence remains unresolved.
+- **Size and footprint:** L007-specific reports are around 25 cm, while Welsfans gives about 30 cm for L. galaxias/L029. Keep standard and total length separate. The profile plans for about 25 cm for L007 and up to 30 cm for L029; Welsfans/L-Welse support a 150 cm tank length as a conservative shared recommendation. Seriously Fish lists a 120 × 45 × 45 cm base (~243 L) for L029.
+- **Water:** L007 sources include 26–30°C and 27–30°C; ScotCat/Welsfans give 25–29°C and 26–29°C for L. galaxias. The profile uses 26–29°C and pH 6.0–7.2 as a practical shared range. Seriously Fish's 22–26°C figure for described L. galaxias is retained as a conflicting outlier, not averaged into L007-specific guidance.
+- **Diet and breeding:** carnivorous, with snails, mussels and crustaceans among suitable foods; not an algae-cleaner. L029 has been bred in the hobby, but detailed protocols are sparse; L007-specific captive breeding remains unverified.
 - Sources: Seriously Fish, Fauna Tropica, ScotCat species page and factsheet.
+
+- **Feeding structure:** the app profile uses exactly the nine approved feeding categories, including daily routines, age-based access, portions, food preparation, competition, leftovers and under/overfeeding signs.
 
 ### L008 Leopard Peckoltia
 
