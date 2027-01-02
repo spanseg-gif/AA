@@ -861,6 +861,7 @@ const registeredFishAliasOverrides: Record<string, string[]> = {
   'lepomis-gibbosus': ["Pumpkinseed Sunfish","Pumpkinseed"],
   'trinectes-maculatus': ["Freshwater Flounder","Hogchoker"],
   'pseudetroplus-maculatus': ["Orange Chromide","Spotted Chromide","Red Chromide","Etroplus maculatus","Chaetodon maculatus"],
+  'astronotus-ocellatus': ["Oscar","Tiger Oscar","Red Oscar","Velvet Cichlid","Marble Cichlid"],
   'labroides-dimidiatus': ["Bluestreak Cleaner Wrasse","Cleaner Wrasse"],
   'calloplesiops-altivelis': ["Marine Betta","Comet"],
   'acanthurus-leucosternon': ["Powder Blue Tang"],
