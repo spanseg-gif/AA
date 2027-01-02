@@ -3,6 +3,7 @@ import type { TreatmentGuide } from './learning-guides';
 export const EQUIPMENT_GUIDES: TreatmentGuide[] = [
   {
     id: 'filter-not-working',
+    searchTerms: ['filter not running', 'filter stopped', 'filter noise', 'noisy filter', 'rattling', 'grinding', 'weak flow', 'low flow', 'no water output', 'pump motor', 'impeller', 'clogged', 'blocked', 'leaking filter'],
     category: 'Equipment & filtration',
     title: 'Filter stopped working, is noisy or has weak flow',
     whatItMeans: 'A filter that stops, rattles, hums without moving water, leaks or produces a weaker return can have a power, blockage, priming, impeller, seal or motor problem. Weak output is not always a failed motor: a clogged intake or media can restrict flow. A filter fault can also reduce oxygen exchange and interrupt biological filtration.',
@@ -41,6 +42,7 @@ export const EQUIPMENT_GUIDES: TreatmentGuide[] = [
   },
   {
     id: 'heater-not-working',
+    searchTerms: ['heater not heating', 'water too cold', 'water too hot', 'overheating', 'heater stuck on', 'thermostat', 'temperature fluctuating', 'temperature swings'],
     category: 'Equipment & filtration',
     title: 'Aquarium heater is not heating, overheating or giving strange readings',
     whatItMeans: 'A heater problem may be caused by an incorrect setting, insufficient wattage for the room conditions, poor water movement around the heater, a misplaced temperature sensor or a failed thermostat. A separate thermometer helps distinguish the heater display or setting from the actual aquarium temperature.',
@@ -78,6 +80,7 @@ export const EQUIPMENT_GUIDES: TreatmentGuide[] = [
   },
   {
     id: 'water-flow-problem',
+    searchTerms: ['weak circulation', 'dead spots', 'stagnant water', 'no movement', 'water current', 'too much flow', 'poor surface movement'],
     category: 'Equipment & filtration',
     title: 'Weak water movement, stagnant areas or uneven circulation',
     whatItMeans: 'Water can be moving at the filter outlet while parts of the aquarium remain poorly circulated. Flow depends on filter output, outlet direction, tank shape, décor, plant growth and the needs of the animals. Weak circulation can leave debris trapped and reduce oxygen exchange, but stronger flow is not automatically better for every species.',
@@ -114,6 +117,7 @@ export const EQUIPMENT_GUIDES: TreatmentGuide[] = [
   },
   {
     id: 'lighting-fault',
+    searchTerms: ['light not turning on', 'flickering light', 'timer wrong', 'light schedule', 'light keeps turning off', 'dark aquarium', 'plant light'],
     category: 'Equipment & filtration',
     title: 'Aquarium light is not turning on, flickering or running at the wrong time',
     whatItMeans: 'A light that stays off, flickers, changes brightness or runs at unexpected times may have a power, adapter, timer, controller, connection or light-unit fault. Plant symptoms alone do not prove that the light has failed; check the unit and its schedule separately.',
@@ -150,6 +154,7 @@ export const EQUIPMENT_GUIDES: TreatmentGuide[] = [
   },
   {
     id: 'biofilter-cycle',
+    searchTerms: ['new tank', 'not cycled', 'cycling', 'ammonia spike', 'nitrite spike', 'filter bacteria', 'biological filtration', 'cycle crash', 'new filter'],
     category: 'Equipment & filtration',
     title: 'Aquarium is not cycled or the biological filter may have been damaged',
     whatItMeans: 'A new aquarium or a disrupted filter may not yet have enough nitrifying bacteria to process fish waste. These bacteria colonise filter media and other wet surfaces, need oxygen and water flow, and convert ammonia to nitrite and then nitrate. Detectable ammonia or nitrite can also occur after overstocking, overfeeding, medication, power loss or aggressive filter cleaning.',
@@ -188,6 +193,7 @@ export const EQUIPMENT_GUIDES: TreatmentGuide[] = [
   },
   {
     id: 'power-outage',
+    searchTerms: ['power cut', 'power outage', 'blackout', 'electricity off', 'equipment stopped', 'filter stopped during outage'],
     category: 'Equipment & filtration',
     title: 'Power cut or several aquarium devices have stopped',
     whatItMeans: 'When several devices stop together, the cause may be a power outage, tripped safety switch, timer or shared power supply rather than separate equipment failures. The main short-term risks are loss of aeration, circulation, temperature control and biological filtration.',
