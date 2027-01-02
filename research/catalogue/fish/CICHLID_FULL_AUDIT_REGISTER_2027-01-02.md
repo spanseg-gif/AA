@@ -84,6 +84,17 @@
 - Connected the existing African cichlid research batch 28 to the canonical catalogue. Before this correction, the batch file existed but was not imported by the app's catalogue read model.
 - Status remains **in progress**; KH/TDS and reliable captive-trade size comparisons remain unresolved, and the full mbuna group is not signed off.
 
+### West African riverine cichlid — Three-spot Jewel Cichlid (*Rubricatochromis bimaculatus*)
+- Updated the existing batch-28 profile; no duplicate catalogue entry was created.
+- Corrected the identity evidence: the 2022 revision uses *Rubricatochromis bimaculatus* (formerly *Hemichromis bimaculatus*). Confirm the third dark blotch on the caudal-fin base; *R. lifalili* has two. The common name Jewel Cichlid alone is insufficient for image or trade identification.
+- Preserved adult-size differences: FishBase 13.6 cm SL, Seriously Fish 150 mm SL, FishBase common length 7.5 cm TL, and other captive-care estimates around 12–15 cm with inconsistent measurement labels.
+- Updated aquarium guidance: Seriously Fish 120 × 30 cm base / about 108 L; FishBase cites 100 cm minimum length; AquaInfo recommends 120 cm. The profile treats 120 cm as the more defensible starting footprint for an adult pair, not a guaranteed comfortable size.
+- Preserved water-source differences: Seriously Fish 22–28°C, pH 6.0–7.8, GH 4–18 dGH; TF&A 22–28°C, pH 6.0–7.5, GH 4–15 dGH; FishBase field range pH 6.5–7.5, hardness 4–16 dH; AquaInfo 21–25°C, pH 7.0–7.5, GH 8–12. The profile states a practical overlap without presenting it as a proven optimum. KH/TDS remain unresolved.
+- Expanded habitat, digging, secure planting, spawning-surface and brood-pit layout; confirmed pair-forming behaviour, difficult adult pairing, risk of male harassment, and severe spawning aggression.
+- Expanded substrate spawning: female lays eggs in lines, male fertilises; reported clutch sizes differ (up to about 600 versus roughly 300–500). Male typically defends while female tends eggs, with possible role swapping; parents transfer larvae to shallow pits and move them repeatedly. Seriously Fish reports hatch at about 48 hours, AquaInfo 3–4 days; conflict retained. Added free-swimming fry foods and extended biparental care.
+- Species-specific TDS/KH, maturity age, and reliable sex-specific size ranges remain unresolved. Trade identity stays provisional until the third spot is verified.
+- The cichlid audit remains open; this individual profile is expanded but not signed off as a complete app-level verification.
+
 ## Source hierarchy and conflict handling
 
 Use species-specific peer-reviewed work, recognised taxonomic catalogues and specialist species accounts first; use OATA, aquaculture-extension material and reputable aquarium-care sources as supporting husbandry evidence; use TF&A as a comparison source, not the sole authority. A family guide is context only and must never replace an individual species range.
