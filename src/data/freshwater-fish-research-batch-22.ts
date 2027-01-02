@@ -46,7 +46,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_22: Record<string, FishResearchProfi
     "status": "research-incomplete",
     "reviewedOn": "2027-01-01",
     "identification": "Almorha Loach — Botia almorhae Gray, 1831; distinguish from the separate Botia lohachata already listed in AA.",
-    "adult size": "10–13 cm typical; older, well-grown individuals may reach about 15 cm. TFA tank guidance for its Yoyo Loach account: minimum 151 L (40 US gal), with 208 L (55 US gal) preferred for a group of 6+. This is conditional on the fish actually being B. almorhae; trade identification is often confused with Botia lohachata.",
+    "adultSizeAndFootprint": "Typical adult size: 10–13 cm; older, well-grown individuals may reach about 15 cm. TFA tank guidance for its Yoyo Loach account: minimum 151 L (40 US gal), with 208 L (55 US gal) preferred for a group of 6+. This is conditional on the fish actually being B. almorhae; trade identification is often confused with Botia lohachata.",
     "originAndHabitat": "Upper Indus basin and Himalayan foothill rivers in India, Pakistan and Nepal; flowing, rocky freshwater streams.",
     "waterAndStability": "Freshwater. TFA gives 24–28°C, pH 6.0–7.5, GH 5–12 dGH and KH 2–8 dKH.",
     "flowOxygenSubstrate": "Long mature aquarium with smooth rocks, caves, driftwood, open swimming lanes and strong filtration. Moderate current and good oxygenation.",
