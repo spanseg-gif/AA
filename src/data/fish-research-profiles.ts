@@ -39,6 +39,7 @@ import { FRESHWATER_FISH_RESEARCH_BATCH_31 } from './freshwater-fish-research-ba
 import { FRESHWATER_FISH_RESEARCH_BATCH_32 } from './freshwater-fish-research-batch-32';
 import { FRESHWATER_FISH_RESEARCH_BATCH_34 } from './freshwater-fish-research-batch-34';
 import { FRESHWATER_FISH_RESEARCH_BATCH_112 } from './freshwater-fish-research-batch-112';
+import { FRESHWATER_FISH_RESEARCH_BATCH_113 } from './freshwater-fish-research-batch-113';
 export type FishResearchProfile = {
   id: string;
   status: 'researched-draft' | 'research-incomplete';
@@ -11757,6 +11758,7 @@ Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_30);
 Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_31);
 Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_32);
 Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_112);
+Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_113);
 
 
 const TFA_AFRICAN_CICHLID_BATCH_01_IDS = [
@@ -12337,5 +12339,284 @@ applyTfaGroupCrossCheck(
     "Bluestreak Cleaner Wrasse is an expert-only specialist feeder that often starves in aquaria. Buy only a fish already eating prepared foods and provide several tiny feedings daily.",
     "Marine Betta is shy and nocturnal, needs deep caves and may swallow small fish or shrimp. Lionfish has venomous spines and should be moved with tools, never handled directly.",
     "TF&A's Damselfish and Squirrelfish entries are family-level, and Seahorses is genus-level Hippocampus. AA does not create generic placeholders without an identified species."
+  ]
+);
+
+
+// Tropical Fish & Aquariums cross-check — batch 02 (50 individual fish guides).
+// The three genus/group pages are applied to the relevant existing species records,
+// not turned into generic catalogue fish.
+const TFA_BARBS_BATCH_02_IDS = [
+  "enteromius-fasciolatus", "dawkinsia-assimilis", "amatolacypris-trevelyani",
+  "puntius-titteya", "desmopuntius-endecanalis", "eirmotus-octozona",
+  "dawkinsia-filamentosa", "dawkinsia-denisonii", "desmopuntius-pentazona",
+  "dawkinsia-arulius", "barbodes-semifasciolatus", "barbonymus-gonionotus",
+  "desmopuntius-rhomboocellatus", "striuntius-lateristriga", "dawkinsia-tambraparniei",
+  "barbonymus-schwanenfeldii", "haludaria-fasciata", "enteromius-unitaeniatus",
+  "puntigrus-tetrazona", "barbodes-everetti", "pethia-padamya", "oliotius-oligolepis",
+  "pethia-conchonius", "pethia-nigrofasciata"
+];
+applyTfaGroupCrossCheck(
+  TFA_BARBS_BATCH_02_IDS,
+  "Tropical Fish & Aquariums — barbs group comparison, batch 02",
+  "https://tropicalfishandaquariums.com/barbs/",
+  [
+    "Barb care is species-specific: adult size ranges from small 4–5 cm species to large 25–35 cm river fish. Do not apply a generic barb tank size, temperature or group recommendation to every entry.",
+    "Keep true shoaling species in a proper same-species group. TF&A commonly gives six as a starting point and eight or more for some small species; larger active species need a larger footprint and more swimming room.",
+    "Cool-water and hill-stream species need cooler, oxygen-rich water. Peat-swamp species may prefer soft, acidic water. Match temperature, flow and chemistry to the individual species.",
+    "Most barbs are omnivores. Offer quality prepared foods with suitable vegetable matter and appropriately sized frozen/live foods; feed measured portions and remove leftovers.",
+    "Fin-nipping depends on species and group structure. Do not apply Tiger Barb behaviour to peaceful species without species-specific evidence."
+  ]
+);
+
+const TFA_CORYDORAS_GROUP_IDS = [
+  "corydoras-adolfoi", "hoplisoma-axelrodi", "hoplisoma-metae", "scleromystax-barbatus",
+  "osteogaster-aenea", "aspidoras-raimundi", "brochis-splendens", "osteogaster-sp-cw010",
+  "hoplisoma-julii", "corydoras-septentrionalis", "hoplisoma-oiapoquense", "osteogaster-cw023",
+  "hoplisoma-panda", "hoplisoma-paleatum", "gastrodermus-pygmaeus", "osteogaster-rabauti",
+  "hoplisoma-simile", "brochis-arcuata", "hoplisoma-sterbai", "gastrodermus-hastatus",
+  "hoplisoma-trilineatum", "corydoras-elisae", "corydoras-acutus", "brochis-agassizii",
+  "hoplisoma-armatum", "hoplisoma-cruziense", "brochis-delphax", "hoplisoma-duplicareum",
+  "gastrodermus-elegans", "hoplisoma-griseum", "hoplisoma-guianense", "hoplisoma-habrosum",
+  "corydoras-ornatus", "brochis-robineae", "osteogaster-sp-cw009", "brochis-haraldschultzi",
+  "brochis-imitator", "hoplisoma-kanei", "brochis-leopardus", "hoplisoma-leucomelas",
+  "hoplisoma-loxozonum", "osteogaster-melanotaenia", "hoplisoma-melini", "gastrodermus-napoensis",
+  "hoplisoma-nattereri", "brochis-pantanalensis", "hoplisoma-punctatum", "brochis-reticulata",
+  "hoplisoma-schwartzi", "brochis-seussi", "corydoras-simulatus", "gastrodermus-undulatus",
+  "osteogaster-zygata"
+];
+applyTfaGroupCrossCheck(
+  TFA_CORYDORAS_GROUP_IDS,
+  "Tropical Fish & Aquariums — Corydoras genus-level comparison",
+  "https://tropicalfishandaquariums.com/catfish/corydoras/",
+  [
+    "The genus-level guide is a useful shared reference for body armour, bottom-foraging behaviour, same-species shoaling, substrate cleanliness and intestinal air-gulping, but it is not a substitute for species-specific care.",
+    "TF&A recommends groups of six or more and often ten or more. AA's already-approved Corydoras baseline remains a minimum of four, preferably six of the same species; do not silently replace the approved baseline with a single external guide's larger recommendation.",
+    "Fine sand or smooth, clean substrate protects barbels. Dirty substrate and trapped food can contribute to barbel erosion; cories are not cleanup crews and need dedicated sinking food.",
+    "Most cories are peaceful egg scatterers. Adults may eat eggs; protect eggs and provide suitable tiny first foods. Breeding temperatures and fry schedules vary by species.",
+    "Corydoras species do not share one temperature range. Peppered Cory is cooler-water adapted, while Sterbai and Adolfoi prefer the warmer end. Preserve the individual species range.",
+    "Corydoras periodically gulp air and absorb oxygen through the posterior intestine; this is normal behaviour and is not a labyrinth organ."
+  ]
+);
+
+const TFA_CATFISH_GROUP_IDS = [
+  "megalechis-thoracata", "kryptopterus-vitreolus", "pareutropius-debauwi",
+  "pareutropius-buffei", "synodontis-nigriventris", "bunocephalus-coracoideus",
+  "pimelodus-pictus", "synodontis-multipunctatus", "platydoras-armatulus",
+  "pangasianodon-hypophthalmus", "phractocephalus-hemioliopterus",
+  "ictalurus-punctatus", "pseudoplatystoma-fasciatum", "microglanis-iheringi",
+  "horabagrus-brachysoma", "agamyxis-pectinifrons", "platystacus-cotylephorus",
+  "ariopsis-seemanni", "plotosus-canius"
+];
+applyTfaGroupCrossCheck(
+  [...TFA_CATFISH_GROUP_IDS, ...TFA_CORYDORAS_GROUP_IDS],
+  "Tropical Fish & Aquariums — catfish group comparison, batch 02",
+  "https://tropicalfishandaquariums.com/catfish/",
+  [
+    "Catfish are not a single care group. Adult size ranges from tiny dwarf cories to fish exceeding one metre; feeding level, current, substrate, social needs and water temperature must remain species-specific.",
+    "Many catfish need caves, wood, sand or shaded resting places. Nocturnal species may need food delivered after lights out; fast tank mates can outcompete slow bottom feeders.",
+    "Do not label catfish as tank cleaners. Provide a complete species-appropriate diet and verify that each fish receives enough food.",
+    "Predatory catfish can swallow tank mates that fit in their mouths. Adult size and mouth size must be reflected in compatibility and tank planning.",
+    "Large species such as Redtail Catfish, Iridescent Shark, Tiger Shovelnose and Channel Catfish become far too large for ordinary home aquariums. Do not promote their juvenile shop size as a home-tank suitability guide."
+  ]
+);
+
+applyTfaGroupCrossCheck(
+  ["pleco-lda23"],
+  "Tropical Fish & Aquariums — Otocinclus genus guide comparison",
+  "https://tropicalfishandaquariums.com/catfish/otocinclus/",
+  [
+    "The TF&A page is genus-level, not an exact species profile. Apply its mature, planted aquarium and group-living guidance cautiously to Otocinclus vittatus (LDA23), not as a new generic Otocinclus catalogue record.",
+    "New Otocinclus often starve after import or after the initial biofilm is exhausted. Provide mature grazing surfaces and supplement with suitable algae-based foods and vegetables; do not rely on visible algae alone.",
+    "A group of six or more is the TF&A baseline. Verify species-specific adult size and water values before publishing them for an individual Otocinclus."
+  ]
+);
+
+applyTfaGroupCrossCheck(
+  ["synodontis-nigriventris", "synodontis-multipunctatus"],
+  "Tropical Fish & Aquariums — Synodontis genus guide comparison",
+  "https://tropicalfishandaquariums.com/catfish/synodontis/",
+  [
+    "The Synodontis page is genus-level. It must not be treated as one generic species record or used to give every Synodontis the same adult size, group size or temperament.",
+    "The genus guide describes many species as nocturnal cave users, but lake origin, adult size, diet and social structure differ. Cuckoo Catfish is a Lake Tanganyika mouthbrood-parasite; Upside-down Catfish is a smaller Congo species with distinctive inverted swimming."
+  ]
+);
+
+applyTfaGroupCrossCheck(
+  ["farlowella-spp"],
+  "Tropical Fish & Aquariums — Farlowella genus guide comparison",
+  "https://tropicalfishandaquariums.com/catfish/twig-catfish/",
+  [
+    "TF&A's twig-catfish page is genus-level Farlowella guidance, not one exact species. Retain the existing Farlowella spp. group record rather than creating a generic duplicate.",
+    "Twig catfish are elongated, slow-feeding Loricariids that need a mature aquarium, stable clean oxygenated water, grazing surfaces and supplementary vegetable foods. Do not assume biofilm alone is sufficient."
+  ]
+);
+
+const TFA_BATCH_02_SPECIES_NOTES: Array<{id:string;label:string;url:string;notes:string[]}> = [
+  { id:"dawkinsia-filamentosa", label:"Filament Barb", url:"https://tropicalfishandaquariums.com/barbs/filament-barb/", notes:[
+    "TF&A reports adults around 10–13 cm, 21–25°C, pH 6.5–7.5 and GH 5–15 dGH. It recommends at least six, preferably eight, in a long, well-oxygenated tank; active fish may nip slow long-finned tank mates.",
+    "The page distinguishes adult filament-barb markings from the barred juvenile pattern and warns against confusing the species with Arulius Barb or Dawkinsia singhala."
+  ]},
+  { id:"dawkinsia-denisonii", label:"Denison Barb", url:"https://tropicalfishandaquariums.com/barbs/denison-barb/", notes:[
+    "TF&A uses Sahyadria denisonii, while current taxonomic sources including Seriously Fish and the Catalog of Fishes report Dawkinsia denisonii. Retain Sahyadria denisonii as a synonym/search term, not a second record.",
+    "TF&A reports about 10–15 cm, 21–25°C, pH 6.5–7.5 and at least six in a long, highly oxygenated aquarium. Fluval supports a 55 US gal / 220 L setup and high oxygenation; Serious Fish gives 120 × 45 cm and 15–25°C. The lower temperature limit remains a point to reconcile."
+  ]},
+  { id:"desmopuntius-pentazona", label:"Five-banded Barb", url:"https://tropicalfishandaquariums.com/barbs/five-banded-barb/", notes:[
+    "TF&A describes a small, peaceful species around 4–5 cm, best kept in a group of eight or more, at 23–27°C and pH 5.5–6.8. Its softer, acidic-water preference should not be replaced with generic barb parameters."
+  ]},
+  { id:"desmopuntius-rhomboocellatus", label:"Snakeskin Barb", url:"https://tropicalfishandaquariums.com/barbs/snakeskin-barb/", notes:[
+    "TF&A identifies a peaceful peat-swamp species around 4–5 cm, with a group of eight or more, 23–26°C and pH 5.0–6.5. Stable soft, acidic water is a key distinction from many other barbs."
+  ]},
+  { id:"puntigrus-tetrazona", label:"Tiger Barb", url:"https://tropicalfishandaquariums.com/barbs/tiger-barb/", notes:[
+    "TF&A reports 5–7.5 cm, 23–27°C and a group of at least six. Fin-nipping risk is linked to group size and activity; do not recommend slow, long-finned tank mates.",
+    "The separate Green Tiger / Moss Barb guide identifies the same species, Puntigrus tetrazona, as a captive-bred colour form. Keep it as a searchable form/alias, not a second species."
+  ]},
+  { id:"puntigrus-tetrazona", label:"Green Tiger Barb (Moss Barb) colour-form cross-check", url:"https://tropicalfishandaquariums.com/barbs/green-tiger-barb/", notes:[
+    "TF&A explicitly identifies Green Tiger Barb / Moss Barb as a captive-bred colour form of Puntigrus tetrazona. Merge it with Tiger Barb and do not create a separate species record."
+  ]},
+  { id:"barbodes-semifasciolatus", label:"Gold Barb", url:"https://tropicalfishandaquariums.com/barbs/gold-barb/", notes:[
+    "TF&A describes a peaceful, hardy barb around 6–7.5 cm, with a group of six or more and a cooler preferred range of 20–24°C. Do not apply the warmer tropical range of other barbs automatically."
+  ]},
+  { id:"pethia-conchonius", label:"Rosy Barb", url:"https://tropicalfishandaquariums.com/barbs/rosy-barb/", notes:[
+    "TF&A reports about 7.5–10 cm, 18–24°C and a group of at least five, with a larger aquarium footprint than small barbs. It is a cooler-water active species, not a default 25–28°C tropical barb."
+  ]},
+  { id:"pethia-padamya", label:"Odessa Barb", url:"https://tropicalfishandaquariums.com/barbs/odessa-barb/", notes:[
+    "TF&A reports about 5–6 cm, 21–26°C, pH 6.5–7.5 and six or more, with ten or more preferred in its at-a-glance guidance. Males develop a broad red lateral band."
+  ]},
+  { id:"haludaria-fasciata", label:"Melon Barb", url:"https://tropicalfishandaquariums.com/barbs/melon-barb/", notes:[
+    "TF&A reports a small, peaceful Western Ghats barb around 5–6 cm, 22–26°C and pH 6.0–7.5, recommending a group of at least six. Keep the current accepted name Haludaria fasciata; historical Puntius labels are not separate species."
+  ]},
+  { id:"striuntius-lateristriga", label:"Spanner Barb", url:"https://tropicalfishandaquariums.com/barbs/spanner-barb/", notes:[
+    "TF&A uses Barbodes lateristriga, but current FishBase, GBIF, WoRMS and the 2026 Catalog of Fishes treatment support Striuntius lateristriga. Keep the existing AA record and retain Barbodes lateristriga as a synonym/search term.",
+    "TF&A describes a larger 11–15 cm active barb and recommends five or more in a 208 L / 55 US gal tank. FishBase records a maximum of 18.6 cm total length and a clear, rocky mountain-stream habitat; verify adult footprint before using a smaller minimum."
+  ]},
+  { id:"barbonymus-schwanenfeldii", label:"Tinfoil Barb", url:"https://tropicalfishandaquariums.com/barbs/tinfoil-barb/", notes:[
+    "TF&A reports 25–33 cm, 8–10 years and a group of five needing at least 473 L / 125 US gal. It is a large, fast schooling fish with a plant-rich omnivorous diet; juvenile shop size is misleading."
+  ]},
+  { id:"barbonymus-gonionotus", label:"Silver Barb", url:"https://tropicalfishandaquariums.com/barbs/silver-barb/", notes:[
+    "TF&A reports 25–35 cm and 6–10 years, with five or more requiring at least 473 L / 125 US gal. Its plant-rich diet and adult size make it unsuitable for small community aquariums."
+  ]},
+  { id:"gastrodermus-pygmaeus", label:"Pygmy Corydoras", url:"https://tropicalfishandaquariums.com/catfish/pygmy-corydoras/", notes:[
+    "TF&A reports 2–2.5 cm, 22–26°C and a group of six or more, with ten or more preferred. Unlike most cories, it regularly schools in mid-water as well as foraging near the bottom; feed tiny foods and ensure it is not outcompeted.",
+    "TF&A notes the newer combination Gastrodermus pygmaeus while many databases and trade labels retain Corydoras pygmaeus. These names refer to the same species."
+  ]},
+  { id:"hoplisoma-habrosum", label:"Habrosus Corydoras", url:"https://tropicalfishandaquariums.com/catfish/habrosus-corydoras/", notes:[
+    "TF&A reports 2–2.5 cm, 22–26°C and six or more, with ten or more preferred. Unlike Pygmy Cory, Habrosus remains a bottom-foraging dwarf cory; provide fine sand and tiny sinking foods."
+  ]},
+  { id:"hoplisoma-panda", label:"Panda Cory", url:"https://tropicalfishandaquariums.com/catfish/panda-corydoras/", notes:[
+    "TF&A reports 4–5 cm, 21–25°C and six or more. Newly imported fish may be more delicate; stable, mature water and a soft substrate are important."
+  ]},
+  { id:"osteogaster-aenea", label:"Bronze Cory", url:"https://tropicalfishandaquariums.com/catfish/bronze-corydoras/", notes:[
+    "TF&A reports 6–7.5 cm, 22–26°C and six or more, with ten or more suggested in its at-a-glance guidance. The guide uses Corydoras aeneus; AA retains the newer combination Osteogaster aenea for the same species."
+  ]},
+  { id:"hoplisoma-julii", label:"Julii Cory", url:"https://tropicalfishandaquariums.com/catfish/julii-corydoras/", notes:[
+    "TF&A reports 5–6 cm, 22–26°C and six or more. It warns that many fish sold as Julii Cory are actually the similar Three-lined Cory (Corydoras trilineatus). Keep AA's Julii and Three-lined records separate; verify the pattern before assigning an exact identity."
+  ]},
+  { id:"brochis-arcuata", label:"Skunk Cory", url:"https://tropicalfishandaquariums.com/catfish/skunk-corydoras/", notes:[
+    "TF&A reports 4–5 cm, 22–26°C and a group of six or more, with eight preferred. It uses Corydoras arcuatus; AA's Brochis arcuata is the same species under the newer genus combination."
+  ]},
+  { id:"corydoras-adolfoi", label:"Adolfo's Cory", url:"https://tropicalfishandaquariums.com/catfish/adolfoi-corydoras/", notes:[
+    "TF&A reports 4.5–5.5 cm, 22–26°C and pH 5.5–7.0, recommending a group of six or more. It prefers soft, acidic water; AA's Hoplisoma adolfoi combination refers to the same species."
+  ]},
+  { id:"hoplisoma-sterbai", label:"Sterbai Cory", url:"https://tropicalfishandaquariums.com/catfish/sterbai-corydoras/", notes:[
+    "TF&A reports 6–7 cm and a preferred 24–27°C, with a group of six or more. Its warmer preference is useful when comparing it with cooler-water cories such as Peppered Cory."
+  ]},
+  { id:"hoplisoma-paleatum", label:"Peppered Cory", url:"https://tropicalfishandaquariums.com/catfish/peppered-corydoras/", notes:[
+    "TF&A reports 6–7.5 cm and a cooler preferred range of 19–24°C, with six or more and ten or more suggested for a larger shoal. Do not apply the common tropical Corydoras temperature range to this species."
+  ]},
+  { id:"brochis-splendens", label:"Emerald Green Cory", url:"https://tropicalfishandaquariums.com/catfish/emerald-green-cory/", notes:[
+    "TF&A reports 7–9 cm, 22–27°C and six or more, with a 110 L / 29 US gal starting volume. It is Brochis splendens, a larger relative of true Corydoras; retain its separate genus and do not use small-cory tank guidance."
+  ]},
+  { id:"kryptopterus-vitreolus", label:"Glass Catfish", url:"https://tropicalfishandaquariums.com/catfish/glass-catfish/", notes:[
+    "TF&A identifies Kryptopterus vitreolus and reports 6.5–7.5 cm, 24–27°C, a group of six or more and a 114 L / 30 US gal starting volume. It is a delicate schooling mid-water catfish, not a solitary display fish."
+  ]},
+  { id:"pareutropius-debauwi", label:"African Glass Catfish", url:"https://tropicalfishandaquariums.com/catfish/african-glass-catfish/", notes:[
+    "TF&A reports 7.5–8 cm, 24–27°C, a group of six or more and a 114 L / 30 US gal starting volume. Distinguish it from the Three-striped African Glass Catfish, Pareutropius buffei, which remains a separate AA record."
+  ]},
+  { id:"synodontis-nigriventris", label:"Upside-down Catfish", url:"https://tropicalfishandaquariums.com/catfish/upside-down-catfish/", notes:[
+    "TF&A reports 8–10 cm, 22–26°C and a group of three or more in about 114 L / 30 US gal. Provide caves, broad leaves and shaded retreats; inverted swimming is normal for this species."
+  ]},
+  { id:"bunocephalus-coracoideus", label:"Banjo Catfish", url:"https://tropicalfishandaquariums.com/catfish/banjo-catfish/", notes:[
+    "TF&A reports 10–13 cm, 22–27°C and 8–12 years, with a 76 L / 20 US gal long tank for one fish. Fine, soft sand, leaf litter and low light are central to its nocturnal burrowing behaviour.",
+    "Feed sinking meaty foods after lights out and check that faster tank mates do not take the entire ration. It is peaceful but may swallow very small sleeping fish or shrimp."
+  ]},
+  { id:"pimelodus-pictus", label:"Pictus Catfish", url:"https://tropicalfishandaquariums.com/catfish/pictus-catfish/", notes:[
+    "TF&A reports 10–13 cm, 24–27°C and a group of three or more in a long tank of about 208 L / 55 US gal. It is a fast, active predator and may eat fish small enough to swallow."
+  ]},
+  { id:"synodontis-multipunctatus", label:"Cuckoo Catfish", url:"https://tropicalfishandaquariums.com/catfish/cuckoo-catfish/", notes:[
+    "TF&A reports 10–15 cm, 24–27°C and a group of three or more in about 208 L / 55 US gal with hard, alkaline Lake Tanganyika water. Its distinctive breeding strategy involves parasitising mouthbrooding cichlids; do not apply this to other Synodontis."
+  ]},
+  { id:"megalechis-thoracata", label:"Hoplo Catfish", url:"https://tropicalfishandaquariums.com/catfish/hoplo-catfish/", notes:[
+    "TF&A reports 10–15 cm, 22–27°C and 10–15 years, recommending at least 151 L / 40 US gal. It is a peaceful, armoured South American catfish that builds a bubble nest and can gulp air at the surface."
+  ]},
+  { id:"farlowella-spp", label:"Twig Catfish (Farlowella group)", url:"https://tropicalfishandaquariums.com/catfish/twig-catfish/", notes:[
+    "TF&A reports 15–20 cm, 23–26°C and at least 114 L / 30 US gal for a mature aquarium. Provide stable, oxygen-rich water, established biofilm and supplementary vegetables; do not assume algae alone meets its dietary needs."
+  ]},
+  { id:"platydoras-armatulus", label:"Striped Raphael Catfish", url:"https://tropicalfishandaquariums.com/catfish/striped-raphael-catfish/", notes:[
+    "TF&A reports 15–20 cm, 24–28°C and a 151 L / 40 US gal minimum with caves. It is nocturnal and may swallow small tank mates; plan compatibility around adult mouth size."
+  ]},
+  { id:"pangasianodon-hypophthalmus", label:"Iridescent Shark", url:"https://tropicalfishandaquariums.com/catfish/iridescent-shark/", notes:[
+    "TF&A reports 90–120 cm in captivity, 10–15 years and at least 1,136 L / 300 US gal for an adult. It is a pangasiid catfish, not a shark, and is unsuitable for ordinary home aquariums despite being sold as a small juvenile."
+  ]},
+  { id:"phractocephalus-hemioliopterus", label:"Redtail Catfish", url:"https://tropicalfishandaquariums.com/catfish/red-tail-catfish/", notes:[
+    "TF&A reports 90–120 cm in captivity, 15–20 years and at least 3,785 L / 1,000 US gal for an adult. This is a giant predator that will swallow tank mates that fit in its mouth; juvenile shop size must not be used to imply home-aquarium suitability."
+  ]},
+  { id:"osteogaster-sp-cw010", label:"Gold Laser Cory (CW010)", url:"https://tropicalfishandaquariums.com/catfish/laser-cory/", notes:[
+    "The sitemap/category card calls this Green Laser Cory, but the dedicated guide's title and scientific line identify Corydoras sp. CW010, explicitly the Gold Laser. AA already has Gold Laser CW010 and Green Laser CW009 as separate records. Apply this page to CW010 only; do not rename it CW009 or merge the two."
+  ]},
+  { id:"hoplisoma-metae", label:"Bandit Cory", url:"https://tropicalfishandaquariums.com/catfish/metae-corydoras/", notes:[
+    "TF&A reports 4–5 cm, 22–26°C and six or more, with eight preferred in its at-a-glance guidance. Provide fine sand, cover and a mature, stable aquarium."
+  ]},
+  { id:"ictalurus-punctatus", label:"Channel Catfish", url:"https://tropicalfishandaquariums.com/catfish/channel-catfish/", notes:[
+    "TF&A reports 38–61 cm in captivity, 10–20 years and at least 681 L / 180 US gal for one adult, with 18–26°C water. This large North American catfish is not suitable for ordinary community aquariums."
+  ]},
+  { id:"hoplisoma-melini", label:"Melini Cory", url:"https://tropicalfishandaquariums.com/catfish/melini-corydoras/", notes:[
+    "TF&A reports 4–5 cm, 22–26°C and a group of six in at least 76 L / 20 US gal, with soft water. Preserve its species identity separately from similar striped Corydoras."
+  ]},
+  { id:"hoplisoma-simile", label:"Similis Cory", url:"https://tropicalfishandaquariums.com/catfish/similis-corydoras/", notes:[
+    "TF&A reports 4–5 cm, 22–26°C and a group of six in at least 76 L / 20 US gal. It identifies the upper Madeira basin as the native range; retain AA's Hoplisoma simile combination."
+  ]},
+  { id:"pseudoplatystoma-fasciatum", label:"Tiger Shovelnose Catfish", url:"https://tropicalfishandaquariums.com/catfish/tiger-shovelnose-catfish/", notes:[
+    "TF&A reports 60–90 cm in captivity, 15–20 years and at least 1,136 L / 300 US gal for an adult. It is a large river predator and will eat any fish it can swallow; juvenile size is not a realistic home-tank guide."
+  ]},
+  { id:"microglanis-iheringi", label:"South American Bumblebee Catfish", url:"https://tropicalfishandaquariums.com/catfish/bumblebee-catfish/", notes:[
+    "TF&A identifies Microglanis iheringi, matching AA's existing South American Bumblebee Catfish. It reports 6–7.5 cm, 22–25°C and about 76 L / 20 US gal for one fish. It is nocturnal, uses caves and has a surprisingly wide mouth; do not create a second generic Bumblebee Catfish record."
+  ]},
+  { id:"brochis-delphax", label:"Delphax Cory", url:"https://tropicalfishandaquariums.com/catfish/delphax-corydoras/", notes:[
+    "TF&A reports 4.5–5.5 cm, 22–26°C and a group of at least six in 76 L / 20 US gal or more, with soft, slightly acidic water and fine sand. AA retains Brochis delphax as its current genus combination."
+  ]},
+  { id:"corydoras-ornatus", label:"Ornatus Cory", url:"https://tropicalfishandaquariums.com/catfish/ornatus-corydoras/", notes:[
+    "TF&A reports 5–6 cm, 22–26°C and a group of six in at least 76 L / 20 US gal. It describes a black flank band and dark dorsal marking; keep the Ornatus identity distinct from similarly striped species."
+  ]},
+  { id:"brochis-robineae", label:"Flagtail Cory", url:"https://tropicalfishandaquariums.com/catfish/robinae-corydoras/", notes:[
+    "TF&A reports 5–6 cm, 22–26°C and a group of six in at least 76 L / 20 US gal, with soft water. It notes the alternate spelling robinae; AA retains Brochis robineae."
+  ]},
+  { id:"horabagrus-brachysoma", label:"Sun Catfish", url:"https://tropicalfishandaquariums.com/catfish/sun-catfish/", notes:[
+    "TF&A reports 25–30 cm in aquariums, 10–15 years and at least 284 L / 75 US gal, at 22–26°C. It is a predatory catfish that will eat small tank mates; preserve its large adult-size and compatibility warnings."
+  ]},
+  { id:"blood-dragon-hybrid", label:"Blood Dragon Cichlid", url:"https://tropicalfishandaquariums.com/central-american-cichlids/blood-dragon-cichlid/", notes:[
+    "TF&A describes a man-made Central American hybrid with unpublished parentage and no scientific species name. It is distinct from AA's Dragon Blood Peacock, which is an Aulonocara trade hybrid; do not merge the two.",
+    "TF&A reports 20–25 cm, 24–28°C, pH 6.5–7.8 and a 208 L / 55 US gal minimum for one adult, with 75 US gal for a robust community. Territoriality varies, and solitary housing is often the safer plan.",
+    "The guide distinguishes Blood Dragon from Blood Parrot by its normally closing mouth. Treat the trade name cautiously because sellers may apply it to other red hybrids."
+  ]},
+  { id:"blood-parrot-hybrid", label:"Blood Parrot Cichlid", url:"https://tropicalfishandaquariums.com/central-american-cichlids/blood-parrot-cichlid/", notes:[
+    "TF&A describes a man-made hybrid with no accepted scientific species name, typically 18–20 cm, 24–27°C and pH 6.5–7.5. Its 151 L / 40 US gal figure for one adult is a secondary starting point, not an independently verified final tank recommendation.",
+    "The small beak-like mouth cannot close fully. Use small, soft or slow-sinking foods and make sure faster tank mates do not take the ration; two or three small meals may be more practical than one large feed.",
+    "TF&A reports that most males are infertile and eggs often fail. Do not present breeding as reliably productive or recommend hybridising with pure species."
+  ]}
+];
+for (const entry of TFA_BATCH_02_SPECIES_NOTES) {
+  applyTfaGroupCrossCheck([entry.id], "Tropical Fish & Aquariums — " + entry.label + " species cross-check (batch 02)", entry.url, entry.notes);
+}
+
+const TFA_CENTRAL_AMERICAN_HYBRID_IDS = ["blood-dragon-hybrid", "blood-parrot-hybrid", "flowerhorn-hybrid"];
+applyTfaGroupCrossCheck(
+  TFA_CENTRAL_AMERICAN_HYBRID_IDS,
+  "Tropical Fish & Aquariums — Central American cichlid group comparison",
+  "https://tropicalfishandaquariums.com/central-american-cichlids/",
+  [
+    "The category guide distinguishes true Central American species from man-made hybrids such as Blood Parrot and Flowerhorn; Blood Dragon is also described as a hybrid with unpublished parentage. Do not assign a scientific binomial or merge different trade hybrids.",
+    "Large Central American cichlids vary widely in adult size, temperature and aggression. The group's 21–29°C and pH 6.5–8.0 summary is only a broad orientation; each hybrid's own profile takes priority.",
+    "Territorial behaviour increases during spawning. Tankmates must be assessed by adult size, temperament and feeding speed; a hybrid that is calm as a juvenile may become territorial as an adult."
   ]
 );
