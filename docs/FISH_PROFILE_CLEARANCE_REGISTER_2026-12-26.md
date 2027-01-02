@@ -500,7 +500,7 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Siamese fighting fish (Betta)** — *Betta splendens* · Bettas · Freshwater · `betta-splendens`
 - **Crescent Betta** — *Betta imbellis* · Bettas · Freshwater · `betta-imbellis`
 - **Emerald Betta** — *Betta smaragdina* · Bettas · Freshwater · `betta-smaragdina`
-- **Mahachai Betta** — *Betta mahachaiensis* · Bettas · Brackish · `betta-mahachaiensis`
+- **Mahachai Betta** — *Betta mahachaiensis* · Bettas · Freshwater · `betta-mahachaiensis`
 - **White-seam Betta** — *Betta albimarginata* · Bettas · Freshwater · `betta-albimarginata`
 - **Snakehead Betta** — *Betta channoides* · Bettas · Freshwater · `betta-channoides`
 - **Brunei Beauty** — *Betta macrostoma* · Bettas · Freshwater · `betta-macrostoma`
