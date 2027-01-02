@@ -15,7 +15,7 @@ export default function FaultFinding() {
   const matches = (values: string[]) => !needle || values.join(' ').toLowerCase().includes(needle);
   const fish = useMemo(() => fishEntries.filter(item => matches([item.name, item.group, item.summary, item.signs, item.cause, item.diagnosis, item.treatment])), [needle]);
   const plants = useMemo(() => plantEntries.filter(item => matches([item.name, item.group, item.summary, item.signs, item.cause, item.diagnosis, item.treatment])), [needle]);
-  const water = useMemo(() => TREATMENT_GUIDES.filter(item => matches([item.title, item.whatItMeans, item.firstSteps.join(' '), item.cautions.join(' ')])), [needle]);
+  const water = useMemo(() => TREATMENT_GUIDES.filter(item => item.id !== 'white-spots' && matches([item.title, item.whatItMeans, item.firstSteps.join(' '), item.cautions.join(' ')])), [needle]);
 
   const showFish = filter === 'All' || filter === 'Fish health';
   const showPlants = filter === 'All' || filter === 'Plant health';
