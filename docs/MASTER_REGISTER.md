@@ -2474,3 +2474,10 @@ Batch 91 contains 15 unique Freshwater-only fish: Glowlight Danio, Three-spot Go
 - Added Goldie Pleco L014 to the renderer's species-specific verified-sex-difference exception based on specialist documentation; this is not a genus-wide pleco rule.
 - Explicitly rejected a blanket claim that all male plecos are larger. Record species-specific differences such as head profile and odontode development only when sourced; publish separate male/female lengths only where comparable measurements exist.
 - Full audit and evidence: `research/catalogue/fish/SEX_SPECIFIC_SIZE_AND_IDENTIFICATION_AUDIT_2027-01-02.md`.
+
+
+## 2027-01-02 — Gold Nugget Pleco L-number alias correction
+
+- Applied the Tropical Fish & Aquariums glossary cross-check to the existing Gold Nugget Pleco record; added **L081** as a searchable alias alongside L018, L085, L177 and LDA060.
+- Cross-checked the L081 assignment against current specialist references, including Seriously Fish and ScotCat, which identify it as *Baryancistrus xanthellus*. Older hobby references differ on whether L081 should remain a provisional small-spot form, so the historical disagreement is retained in the internal reference note.
+- Updated the runtime alias map and catalogue-population regression expectation. No new fish record or duplicate was created; all five identifiers resolve to the existing Gold Nugget Pleco entry.
