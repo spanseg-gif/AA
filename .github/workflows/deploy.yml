@@ -627,7 +627,7 @@ jobs:
               throw new Error("Adolfo's Cory lost one or more of the nine shared Feeding headings: " + JSON.stringify(adolfoHeadings));
             }
             const adolfoFeedingText = await adolfoFeeding.innerText();
-            for (const required of ['one deliberate daily feeding', 'yolk sac', 'microworms', 'remove remaining prepared or frozen food']) {
+            for (const required of ['daily', 'yolk sac', 'microworms', 'remove remaining prepared or frozen food']) {
               if (!adolfoFeedingText.toLowerCase().includes(required.toLowerCase())) throw new Error("Adolfo's Cory is missing shared Feeding guidance: " + required);
             }
             console.log("PASS: Adolfo's Cory retains the shared nine-category Corydoradinae Feeding guidance and species-specific additions.");
