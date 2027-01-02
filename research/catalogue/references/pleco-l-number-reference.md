@@ -1248,3 +1248,24 @@ Sources:
 - AquaInfo — Candy Striped Pleco L015: https://aquainfo.nl/en/article/peckoltia-vittata-candy-striped-pleco-l015/
 - Aquatropics — L015 care sheet: https://aquatropics.co.uk/shop/l015-peckoltia-vittata-candy-stripe-peckoltia-cf-vittata-candy-stripe-6-7cm/
 - Abyss Aquatics — L015 feeding and sexing notes: https://www.abyssaquatics.co.uk/product/candy-stripe-pleco-l015/
+
+
+## 2027-01-02 — L017 Wolverine Pleco combined audit
+
+- **Identity:** retain *Hopliancistrus wolverine* de Oliveira et al., 2021 as the formal species identity for Wolverine Pleco L017. The L017 number was historically assigned to a different *Pseudancistrus* fish, now *Pseudancistrus asurini* L067, before being reassigned to *H. wolverine*. L017 and L067 must remain separate.
+- **LDA15:** Welsfans' *Hopliancistrus* genus table and some modern aquarium references pair LDA15 with *H. wolverine*, but the original LDA15 assignment has not been confirmed from a primary code register. Keep LDA15 out of the public alias list for now; retain it as an unresolved possible alias, not as a synonym or separate fish entry.
+- **Adult size and footprint:** ScotCat and L-Welse report about 15 cm TL; FishBase records 18.2 cm SL; Welsfans' genus table reports up to about 22 cm TL for the L017/LDA15 form. Keep SL and TL separate and plan conservatively for a fish approaching 22 cm TL. L-Welse recommends 120 cm aquarium length; Welsfans lists 150 cm. Use 150 cm as the conservative adult planning length; no dependable minimum volume in litres is established.
+- **Water:** use 27–30°C as the conservative temperature overlap (ScotCat 26–30°C; L-Welse 27–30°C). pH sources overlap at about 6.0–7.0 (ScotCat 6.0–7.0; L-Welse 5.5–7.5). L-Welse gives GH 0–20 dGH and KH 0–5 dKH; these are broad single-source ranges. No reliable TDS target was found.
+- **Habitat and behaviour:** middle/lower Rio Xingu and lower Rio Iriri rapids, with rocks and crevices in flowing, oxygen-rich water. Generally peaceful toward other species; provide several caves, visual breaks, steady current and reliable filtration. Its cheek hooks and fin spines can snag in nets, so guide it into a container for transfers.
+- **Diet and feeding:** omnivorous aufwuchs/biofilm grazer. Offer complete sinking foods, vegetables and small live/frozen invertebrates such as Cyclops, Daphnia and brine shrimp. Do not rely on algae alone.
+- **Breeding:** no verified captive spawning report for *H. wolverine* was found in the reviewed specialist sources. Cave spawning and male guarding are inferred from related Hopliancistrus, not confirmed species-specific facts. Egg count, incubation, fry development and first foods remain unresolved.
+- **Other gaps:** captive lifespan/growth curve, sex-specific growth, independent GH/KH/TDS confirmation, feeding frequency/portions, South African legal status and the LDA15 code assignment remain unresolved.
+- **Image status:** no L017 image candidate was found in the current image-candidate registry during this audit. Confirm the fish is *H. wolverine*, not L067 *Pseudancistrus asurini*, before using an image.
+
+Sources:
+- ScotCat — *Hopliancistrus wolverine*: https://www.scotcat.com/loricariidae/hopliancistrus_wolverine.htm
+- Oliveira et al. 2021 — *Hopliancistrus* revision: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0244894
+- L-Welse — *Hopliancistrus wolverine* L017: https://www.l-welse.com/reviewpost/showproduct.php/product/26/cat/39
+- Welsfans — *Hopliancistrus* genus table: https://www.suedamerikafans.de/en/wels-datenbank/welsgattung/?gattung=22
+- FishBase — *Hopliancistrus wolverine*: https://www.fishbase.se/summary/69951
+- Aquarist Atlas — *Hopliancistrus wolverine*: https://www.cichlidatlas.com/plecos/hopliancistrus-wolverine/
