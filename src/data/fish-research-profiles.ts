@@ -3054,14 +3054,15 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
 
   'pleco-l011': createPlecoResearchDraft({
       "id": "pleco-l011",
+      "reviewedOn": "2027-01-02",
       "identification": "Red-fin Thresher Pleco — Aphanotorulus cf. emarginatus (Valenciennes, 1840). L011 (Rio Xingu), L035 (Rio Araguaia), L108 (Rio Napo), L116 (Rio Trombetas) and L131 (Rio Tapajós) are treated as locality forms within the A. cf. emarginatus group. Keep each locality visible; specialist sources note that some numbered forms may represent distinct species or geographic colour forms.",
-      "adultSizeAndFootprint": "Up to about 40 cm standard length is reported; do not confuse SL with total length. A 120 × 45 cm base is described as barely adequate for one fish, not a comfortable universal minimum. Plan substantially larger for adults and multiple fish.",
+      "adultSizeAndFootprint": "Seriously Fish reports up to 400 mm standard length; Welsfans lists about 50 cm total length and a 200 cm aquarium recommendation. Aquarium Glaser reports L011 can reach around 40 cm. Keep standard length and total length separate. Use 200 cm aquarium length as the conservative adult planning recommendation; a 120 × 45 × 45 cm base (about 243 L) is described by Seriously Fish as barely adequate for one fish, not a comfortable universal minimum.",
       "originAndHabitat": "Amazon region of Brazil, Ecuador, Peru and Bolivia. The L-number forms have distinct river localities. Inhabits flowing, highly oxygenated water over sand, rocks and stones.",
-      "waterAndStability": "Published temperature 25–29°C; pH about 6.0–7.5; one reference gives 5–10 dGH. KH/TDS consensus is limited. Maintain stable clean water, ammonia/nitrite 0 and low nitrate.",
+      "waterAndStability": "Use 26–28°C as the practical working range: Seriously Fish reports 25–28°C, Welsfans 25–29°C and Aquarium Glaser gives 26–30°C for the Xingu L011 form. pH sources overlap at 6.4–7.2 (Seriously Fish 6.4–7.2; ScotCat 6.0–7.5). Seriously Fish reports GH 5–10 dGH. No dependable KH or TDS target is established. Maintain clean, stable, well-oxygenated flowing water, ammonia 0, nitrite 0 and low nitrate.",
       "flowOxygenSubstrate": "Strong circulation and high oxygenation; broad sandy bottom, smooth stones, shaded retreats and substantial filtration. Leave open floor and swimming space.",
-      "socialBehaviour": "Surprisingly peaceful and relatively non-territorial, but smaller tankmates may be intimidated by its size. Group keeping only where footprint and filtration are adequate.",
-      "dietAndHealth": "Omnivorous and generally unfussy; include vegetables, complete sinking foods and suitable frozen invertebrates. Inspect new imports for rounded abdomen and non-sunken eyes; emaciation is a recognised concern.",
-      "lifespanGrowthSourcing": "Captive lifespan/growth unknown. Very large adult; confirm L-code and locality. South African legal status unverified.",
+      "socialBehaviour": "Specialist sources describe the group as peaceful and relatively non-territorial. Group keeping may be possible where the very large footprint and filtration are adequate, but the fish's size can intimidate smaller tankmates. Provide open floor space and avoid overcrowding.",
+      "dietAndHealth": "Omnivorous and generally unfussy. Offer suitable vegetables and algae/aufwuchs foods alongside complete sinking foods and appropriate frozen invertebrates. Aquarium Glaser describes L011 as an effective algae grazer in suitable cichlid aquariums, but it still needs a varied deliberate diet. Inspect new imports for a rounded abdomen and non-sunken eyes; emaciation is a recognised concern.",
+      "lifespanGrowthSourcing": "Captive lifespan is not established in a controlled species-specific study; Aquarium Glaser reports aquarium longevity of decades. Adult growth and maximum total length remain uncertain because source measurements differ. Confirm L-code and locality. South African legal status unverified.",
       "breeding": "Captive reproduction is unreported in the reviewed specialist account; do not infer cave spawning from other loricariids.",
       "communitySuitability": {
         "verdict": "Conditional",
@@ -3069,10 +3070,11 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
       },
       "southAfricaLegal": "Current South African import, possession, transport and invasive-species status has not been verified. Check current national and provincial requirements before import, transport, sale or possession.",
       "unresolved": [
-        "Captive lifespan/growth and adult footprint.",
-        "GH/KH/TDS; portions and age-specific feeding.",
-        "Captive breeding/fry.",
-        "Whether L131 belongs; not added.",
+        "Exact adult total length and growth curve; source measurements include 400 mm SL and about 50 cm TL.",
+        "KH/TDS and validated nitrate ceiling.",
+        "Age-specific feeding schedules and measured portions.",
+        "Captive breeding, clutch, incubation and fry details.",
+        "Whether other forms such as L153 belong in the AA locality group; do not add without a separate identity decision.",
         "South African legal status."
       ],
       "sources": [
@@ -3083,19 +3085,30 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
         {
           "label": "ScotCat — Aphanotorulus emarginatus",
           "url": "https://www.scotcat.com/loricariidae/aphanotorulus_emarginatus.htm"
+        },
+        {
+          "label": "Welsfans — Aphanotorulus emarginatus group and locality forms",
+          "url": "https://www.suedamerikafans.de/en/wels-datenbank/arten-gruppe/?artgruppe_name=Aphanotorulus+emarginatus"
+        },
+        {
+          "label": "Aquarium Glaser — Aphanotorulus sp. L011",
+          "url": "https://www.aquariumglaser.de/en/10-catfishes/aphanotorulus-sp-l11-2/"
+        },
+        {
+          "label": "Ray & Armbruster 2016 — Aphanotorulus revision",
+          "url": "https://www.mapress.com/zt/article/view/zootaxa.4072.5.1/4170"
         }
-      ],
+      ]
       "feedingNotes": [
-        "Adult feeding frequency: A deliberate daily feed is a practical husbandry baseline; no species-specific frequency trial was found.",
-        "Juvenile feeding frequency: Offer suitable food daily and monitor body condition and access; no separate validated juvenile schedule was found.",
-        "Fry feeding frequency: Species-specific fry frequency and first foods are not established; do not copy a generic pleco schedule.",
-        "Suitable food types: Vegetable matter, complete sinking catfish foods and suitable frozen invertebrates.",
-        "Feeding behaviour and method: Large bottom-forager; spread food over accessible sand/rock and avoid competition.",
-        "Portion sizes: No measured species-specific portion is published; begin modestly and adjust to intake and body condition.",
-        "Feeding access in community aquariums: Use multiple feeding points where other bottom-dwellers compete and confirm that each fish reaches the food.",
-        "Leftover food and removal: Remove uneaten fresh or frozen food promptly, including food trapped in caves or rockwork.",
-        "Signs of underfeeding: Progressive thinning, hollow abdomen, sunken eyes, poor growth or failure to reach food.",
-        "Signs of overfeeding: Persistent leftovers, excess waste, rising nitrate, bloating or deteriorating water quality."
+        "Adult feeding frequency: Offer a deliberate daily feed as a practical starting routine; no L011-specific feeding-frequency trial was found. Adjust to actual intake and body condition.",
+        "Juvenile feeding frequency: Provide reliable daily access to suitable plant-based and complete sinking foods; a separate validated juvenile schedule is not available.",
+        "Fry feeding frequency and first foods: No reliable L011-specific fry-feeding schedule or first-food report was found; do not infer one from another loricariid.",
+        "Breeding and recovery feeding: No species-specific conditioning or post-spawning feeding schedule is established; maintain a varied omnivorous diet if conditioning is attempted.",
+        "Portion sizes and signs of inadequate or excessive feeding: No measured ration is published. Offer amounts consumed without persistent leftovers and adjust to body condition. Underfeeding signs include thinning, hollow abdomen, sunken eyes and poor growth. Overfeeding signs include persistent leftovers, excess waste and deteriorating water quality.",
+        "Food variety, suitable food types, rotation and nutritional balance: Omnivorous grazer/forager. Rotate vegetables, suitable algae/aufwuchs foods, complete sinking catfish foods and appropriate frozen invertebrates; do not rely on aquarium algae alone.",
+        "Food size, preparation and suitable prepared foods: Use manageable sinking tablets, wafers or pellets; cut vegetables into pieces that can be grazed on the bottom and thaw frozen foods before offering.",
+        "Natural diet, feeding classification and feeding adaptations: Specialist aquarium sources classify it as omnivorous; Aquarium Glaser reports strong algae-grazing behaviour in L011. The exact wild diet proportions are not established.",
+        "Feeding behaviour, food access and feeding management: A large bottom-forager. Spread food over accessible sand and rock, provide more than one feeding area in a group, confirm subordinate fish can feed, and remove uneaten fresh or frozen food promptly."
       ]
     }),
 
