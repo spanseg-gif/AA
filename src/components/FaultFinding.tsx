@@ -7,9 +7,22 @@ type Filter = 'All' | 'Fish health' | 'Plant health' | 'Water and chemistry';
 
 const filters: Filter[] = ['All', 'Fish health', 'Plant health', 'Water and chemistry'];
 
-export default function FaultFinding() {
+type TankBackground = {
+  id: string; name: string; waterType?: string; volume?: string; length?: string; width?: string; height?: string;
+  fish?: { id: string; name: string; quantity: number; group?: string }[];
+  plants?: string;
+  plantEntries?: { id: string; name: string; quantity?: number; notes?: string }[];
+  equipment?: string; readings?: string; treatments?: string; history?: string; parameters?: Record<string, string>;
+};
+
+type Props = { tanks?: TankBackground[] };
+
+export default function FaultFinding({ tanks = [] }: Props) {
   const [query, setQuery] = useState('');
   const [filter, setFilter] = useState<Filter>('All');
+  const [selectedTankId, setSelectedTankId] = useState('');
+  const [problem, setProblem] = useState('');
+  const selectedTank = tanks.find(tank => tank.id === selectedTankId);
   const needle = query.trim().toLowerCase();
 
   const matches = (values: string[]) => !needle || values.join(' ').toLowerCase().includes(needle);
@@ -27,6 +40,32 @@ export default function FaultFinding() {
       <span className="eyebrow">AQUARIUM PROBLEM SOLVING</span>
       <h2>Fault Finding</h2>
       <p>Find a problem, check the likely causes and follow practical steps. This guide brings together relevant fish health, plant health and water chemistry information.</p>
+
+      <section className="fault-tank-reference" aria-label="Optional saved tank background">
+        <label htmlFor="fault-tank-select">Use saved tank details (optional)</label>
+        <select id="fault-tank-select" value={selectedTankId} onChange={event => setSelectedTankId(event.target.value)}>
+          <option value="">Continue without a tank</option>
+          {tanks.map((tank, index) => <option key={tank.id} value={tank.id}>Tank {index + 1} · {tank.name}</option>)}
+        </select>
+        {selectedTank && <div className="fault-tank-context">
+          <strong>Saved background · Tank {tanks.findIndex(tank => tank.id === selectedTank.id) + 1} · {selectedTank.name}</strong>
+          <p>{[selectedTank.waterType, selectedTank.volume ? selectedTank.volume + ' L' : '', selectedTank.length && selectedTank.width && selectedTank.height ? selectedTank.length + ' × ' + selectedTank.width + ' × ' + selectedTank.height + ' cm' : ''].filter(Boolean).join(' · ') || 'Tank type and size not recorded.'}</p>
+          {Object.entries(selectedTank.parameters || {}).filter(([, value]) => Boolean(value)).length > 0 && <p><b>Saved water readings:</b> {Object.entries(selectedTank.parameters || {}).filter(([, value]) => Boolean(value)).map(([key, value]) => key.toUpperCase() + ': ' + value).join(' · ')}</p>}
+          {(selectedTank.fish || []).length > 0 && <p><b>Animals:</b> {selectedTank.fish!.map(item => item.quantity + ' × ' + item.name).join(', ')}</p>}
+          {(selectedTank.plantEntries || []).length > 0 && <p><b>Plants:</b> {selectedTank.plantEntries!.map(item => (item.quantity || 1) + ' × ' + item.name).join(', ')}</p>}
+          {selectedTank.equipment && <p><b>Equipment:</b> {selectedTank.equipment}</p>}
+          {selectedTank.readings && <p><b>Other test notes:</b> {selectedTank.readings}</p>}
+          {selectedTank.treatments && <p><b>Treatment notes:</b> {selectedTank.treatments}</p>}
+          {selectedTank.history && <p><b>Maintenance notes:</b> {selectedTank.history}</p>}
+          <small>These saved details are background only. Check current conditions before making changes; missing information is not assumed.</small>
+        </div>}
+      </section>
+
+      <section className="fault-problem-entry">
+        <label htmlFor="fault-problem-description">What is happening?</label>
+        <textarea id="fault-problem-description" value={problem} onChange={event => setProblem(event.target.value)} placeholder="Describe the problem or symptoms…" rows={3} />
+        <button type="button" onClick={() => setQuery(problem.trim())} disabled={!problem.trim()}>Find relevant topics</button>
+      </section>
 
       <label className="fault-library-search">
         <Search size={17} />
