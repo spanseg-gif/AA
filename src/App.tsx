@@ -69,7 +69,8 @@ const FISH_CATALOGUE_RECORDS: CanonicalCatalogueRecord[] = [
 ].filter(record => !isHomeKeepingProhibited(record.researchProfile?.southAfricaLegal || (record.sourceRecord as any)?.profile?.southAfricaStatus || (record.sourceRecord as any)?.southAfricaRegulatoryReview));
 const ACTIVE_CATALOGUE_RESEARCH_CANDIDATES = BASE_CATALOGUE_RESEARCH_CANDIDATES.filter(candidate => !isHomeKeepingProhibited(candidate.profile?.southAfricaStatus));
 const SELECTABLE_CATALOGUE_ORGANISMS = AQUARIUM_CATALOG.filter(record => record.status !== 'legal-review' && (record.mainCategory !== 'Fish' || record.status === 'published') && (record.kind === 'species' || record.kind === 'research-candidate' || record.kind === 'plant')).sort((a,b) => String(a.commonName ?? '').localeCompare(String(b.commonName ?? '')));
-type Page = 'Home' | 'Project Progress' | 'Research Library' | 'Fresh Water' | 'Marine Water' | 'Brackish Water' | 'Chemistry' | 'Food' | 'AI Search' | 'My Aquarium' | 'Beginner Tank' | 'Fault Finding' | 'Plant Health' | 'Compatibility Checker' | 'Medical';
+type Page = 'Home' | 'Project Progress' | 'Research Library' | 'Fresh Water' | 'Marine Water' | 'Brackish Water' | 'Chemistry' | 'Food' | 'AI Search' | 'My Aquarium' | 'Beginner Tank' | 'Fault Finding' | 'Plant Health' | 'Compatibility Checker' | 'Medical Care';
+const CHEMISTRY_TREATMENT_GUIDES = TREATMENT_GUIDES.filter(guide => guide.id !== 'white-spots');
 const primaryPages: { name: Page; icon: typeof Fish; description: string }[] = [
   { name: 'Fresh Water', icon: Waves, description: 'Explore freshwater fish, crustaceans, snails, plants and other life.' },
   { name: 'Marine Water', icon: Fish, description: 'Explore marine fish, reef life, corals, anemones and invertebrates.' },
@@ -552,7 +553,7 @@ function App() {
   const [chemistryDirectoryCategory, setChemistryDirectoryCategory] = useState('');
   const [chemistryDirectorySubcategory, setChemistryDirectorySubcategory] = useState('');
   const [chemistryDirectorySearch, setChemistryDirectorySearch] = useState('');
-  const [treatmentTopic, setTreatmentTopic] = useState('white-spots');
+  const [treatmentTopic, setTreatmentTopic] = useState('high-ph');
   const [foodTopic, setFoodTopic] = useState('spirulina');
   const [foodSpeciesId, setFoodSpeciesId] = useState('poecilia-reticulata');
   const [beginnerTopic, setBeginnerTopic] = useState('water-types');
@@ -789,7 +790,7 @@ function App() {
     .filter(record => [record.commonName, record.scientificName || '', ...record.aliases].join(' ').toLowerCase().includes(directorySearch.toLowerCase()))
     .sort((a, b) => String(a.commonName ?? '').localeCompare(String(b.commonName ?? ''), undefined, { sensitivity: 'base', numeric: true }));
   const displayedFishGroupRecords = selectedOrganism?.kind === 'catalogue' ? filteredFishGroupRecords.filter(record => record.id === selectedOrganism.id) : filteredFishGroupRecords;
-  const selectedTreatmentGuide = TREATMENT_GUIDES.find(item => item.id === treatmentTopic) ?? TREATMENT_GUIDES[0];
+  const selectedTreatmentGuide = CHEMISTRY_TREATMENT_GUIDES.find(item => item.id === treatmentTopic) ?? CHEMISTRY_TREATMENT_GUIDES[0];
   const selectedFoodGuide = FOOD_GUIDES.find(item => item.id === foodTopic) ?? FOOD_GUIDES[0];
   const selectedFoodFish = FISH_PREVIEW_RECORDS.find(item => item.id === foodSpeciesId) ?? FISH_PREVIEW_RECORDS[0];
   const selectedCompatibilityTank = tanks.find(t => t.id === selectedTankId);
@@ -858,7 +859,7 @@ function App() {
           <button className={`nav-item ${active === 'Compatibility Checker' ? 'selected' : ''}`} onClick={() => navigate('Compatibility Checker')}><HeartPulse size={18} /><span>Compatibility Checker</span></button>
           <div className="nav-divider" />
           <div className="nav-label">MEDICAL</div>
-          <button className={`nav-item ${active === 'Medical' ? 'selected' : ''}`} onClick={() => navigate('Medical')}><HeartPulse size={18} /><span>Medical</span></button>
+          <button className={`nav-item ${active === 'Medical' ? 'selected' : ''}`} onClick={() => navigate('Medical Care')}><HeartPulse size={18} /><span>Medical</span></button>
           <div className="sidebar-foot"><span className="status-dot" /> GitHub development preview</div>
         </aside>
 
@@ -1480,7 +1481,7 @@ function App() {
                       <div className="chemistry-hub-grid">
                         <button className="chemistry-hub-card" onClick={() => setChemistrySection('parameters')}><FlaskConical size={22}/><span><strong>Water Parameters</strong><small>Testing, readings and what each result means.</small></span><ChevronRight size={18}/></button>
                         <button className="chemistry-hub-card" onClick={() => { setChemistryDirectoryCategory(''); setChemistryDirectorySubcategory(''); setChemistryDirectorySearch(''); setChemistrySection('care'); }}><Droplets size={22}/><span><strong>Water Care and Preparation</strong><small>Conditioners, filtration support, minerals, buffers and water preparation.</small></span><ChevronRight size={18}/></button>
-                        <button className="chemistry-hub-card" onClick={() => setChemistrySection('treatments')}><HeartPulse size={22}/><span><strong>Medicines, Plant Care and Safety</strong><small>Fish treatments, plant products and invertebrate precautions.</small></span><ChevronRight size={18}/></button>
+                        <button className="chemistry-hub-card" onClick={() => setChemistrySection('treatments')}><HeartPulse size={22}/><span><strong>Plant Care and Invertebrate Safety</strong><small>Plant products, algae management and treatment precautions for shrimp and other invertebrates.</small></span><ChevronRight size={18}/></button>
                       </div>
                     </section>
                   ) : (
@@ -1591,7 +1592,7 @@ function App() {
                     <div className="treatment-finder">
                       <h3>What are you trying to solve?</h3>
                       <p>Choose the symptom or test result. The guide explains what to check first and whether a product is actually needed.</p>
-                      <div className="treatment-topic-grid">{TREATMENT_GUIDES.map(guide => <button key={guide.id} className={treatmentTopic === guide.id ? 'treatment-topic active' : 'treatment-topic'} onClick={() => setTreatmentTopic(guide.id)}>{guide.title}</button>)}</div>
+                      <div className="treatment-topic-grid">{CHEMISTRY_TREATMENT_GUIDES.map(guide => <button key={guide.id} className={treatmentTopic === guide.id ? 'treatment-topic active' : 'treatment-topic'} onClick={() => setTreatmentTopic(guide.id)}>{guide.title}</button>)}</div>
                       <article className="treatment-guide-card">
                         <span className="eyebrow">BEGINNER ACTION GUIDE</span>
                         <h3>{selectedTreatmentGuide.title}</h3>
@@ -1608,7 +1609,7 @@ function App() {
                       </article>
                     </div>
                     <div className="treatment-tabs" role="tablist" aria-label="Treatment categories">
-                      {['Water','Fish','Plants','Shrimp and other invertebrates'].map(tab => <button role="tab" aria-selected={chemistryTreatmentTab === tab} className={chemistryTreatmentTab === tab ? 'treatment-tab active' : 'treatment-tab'} key={tab} onClick={() => setChemistryTreatmentTab(tab)}>{tab}</button>)}
+                      {['Water','Plants','Shrimp and other invertebrates'].map(tab => <button role="tab" aria-selected={chemistryTreatmentTab === tab} className={chemistryTreatmentTab === tab ? 'treatment-tab active' : 'treatment-tab'} key={tab} onClick={() => setChemistryTreatmentTab(tab)}>{tab}</button>)}
                     </div>
                     {chemistryTreatmentTab === 'Water' && <div className="treatment-content">
                       <h3>Water treatments</h3>
@@ -1620,19 +1621,6 @@ function App() {
                       </div>
                       <h3 className="product-preview-title">Water care products — what each one is for</h3>
                       <div className="product-preview-grid">{getCatalogueRecords('Chemistry').filter(record => record.kind === 'chemistry-product' && ['conditioners','buffers','clarifiers'].includes(record.subcategoryId)).map(record => <ProductPreviewCard key={record.id} product={record.sourceRecord as AquariumProductPreview} />)}</div>
-                    </div>}
-                    {chemistryTreatmentTab === 'Fish' && <div className="treatment-content">
-                      <h3>Fish treatments</h3>
-                      <p>Choose treatment only after checking symptoms, water quality and likely cause. Poor water quality can look like disease, and medication will not correct an uncycled tank or faulty filter.</p>
-                      <div className="treatment-example-grid">
-                        <article><strong>External parasite treatments</strong><p>Examples include products labelled for specific external parasites such as white-spot/ich. Confirm the diagnosis and the product's species and temperature instructions first.</p><span className="treatment-tag">Example category · parasite treatment</span></article>
-                        <article><strong>Antibacterial treatments</strong><p>Some products are labelled for particular bacterial infections or external lesions. Similar symptoms can have different causes; avoid preventive or guess-based medication.</p><span className="treatment-tag">Example category · bacterial conditions</span></article>
-                        <article><strong>Supportive care</strong><p>Clean, stable, well-oxygenated water and an appropriate quarantine setup can be important. Salt is not a universal fish remedy and is unsuitable for some tankmates and plants.</p><span className="treatment-tag">Example category · supportive care</span></article>
-                      </div>
-                      <div className="treatment-warning"><AlertCircle size={18}/><span><strong>Cross-species warning:</strong> Some fish medicines, especially products containing copper or other invertebrate-toxic ingredients, can kill shrimp, snails and other invertebrates. Some treatments can also affect the biological filter. Check the active ingredient and label before treating a mixed tank; a separate hospital tank may be necessary.</span></div>
-                      <h3 className="product-preview-title">Fish medicine product references</h3>
-                      <div className="product-preview-grid">{getCatalogueRecords('Chemistry','parasites').filter(record => record.kind === 'chemistry-product').map(record => <ProductPreviewCard key={record.id} product={record.sourceRecord as AquariumProductPreview} />)}</div>
-                      <p className="topic-help">These are examples, not a recommendation to medicate without confirming the disease. Read the exact bottle label, check all inhabitants and use the full labelled course.</p>
                     </div>}
                     {chemistryTreatmentTab === 'Plants' && <div className="treatment-content">
                       <h3>Plant treatments and supplements</h3>
@@ -1718,7 +1706,7 @@ function App() {
                 </div>
               )}
 
-              {active === 'Medical' && <Medical />}
+              {active === 'Medical Care' && <Medical />}
 
               {active === 'Fault Finding' && (
                 <FaultFinding tanks={tanks} selectedTankId={selectedTankId} onSelectTank={setSelectedTankId} onOpenMyAquarium={() => navigate('My Aquarium')} onOpenPlantHealth={() => navigate('Plant Health')} />
