@@ -1444,3 +1444,18 @@ Sources:
 - **Image status:** no rights-cleared exact-taxon image candidate was attached during this pass.
 - **Sources:** Welsfans L031 — https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=119 ; Welsfans L176 — https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=266 ; Welsfans L300/LDA48 — https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=391 ; L-Welse L031 — https://www.l-welse.com/reviewpost/showproduct.php/product/42/cat/2 ; L-Welse L176 — https://www.l-welse.com/reviewpost/showproduct.php/product/190/cat/43 ; Fauna Tropica — https://www.faunatropica.eu/animals/fish/loricariidae/parancistrus-nudiventris-l31/ ; Aquarium Glaser — https://www.aquariumglaser.de/en/10-catfishes/parancistrus-nudiventris-l31-lda4-peppermint-pleco-2/ ; Brazilian recovery plan — https://www.gov.br/mma/pt-br/composicao/sbc/dpes/planos-de-recuperacao-para-especies-aquaticas-ameacadas-de-extincao/plano_de_recuperacao_peixes_do_xingu_e_tapajos.pdf ; CARES — https://caresspecies.org/caresSpecies/548/
 
+
+
+## 2027-01-02 — Peppermint Pleco L031 combined audit
+
+- **Identity:** *Parancistrus nudiventris* Rapp Py-Daniel & Zuanon, 2005. AA retains one Peppermint Pleco record with L031, L176, L300, LDA04 and LDA48 searchable, while preserving locality uncertainty. Welsfans separates L300/LDA48 from L031/LDA04; L-Welse groups L031/L176/L300/LDA004. Do not hide the disagreement.
+- **Adult size and tank:** ScotCat/Welsfans report about 25 cm TL; Welsfans documents 175 mm SL; FishBase 22 cm TL; L-Welse reports over 25 cm. Plan for about 25 cm TL and 150 cm aquarium length. No reliable minimum litre volume established.
+- **Water:** 27–29°C and pH 6.5–7.0 practical overlap across ScotCat, Welsfans and L-Welse. L-Welse gives GH 0–20 dGH and KH 0–5 dKH as broad ranges; TDS unverified.
+- **Habitat:** endemic to the Rio Xingu, Volta Grande region, with rocky rapids and bedrock crevices. The Brazilian recovery plan records Porto de Moz to Altamira and no confirmed Rio Iriri occurrence; strong current and high oxygen are essential.
+- **Diet:** omnivorous aufwuchs/periphyton grazer; diatoms, bryozoans, plant fibres, molluscs and small invertebrates appear in gut-content records. Keep a plant/aufwuchs-dominant base with small animal foods as supplements.
+- **Behaviour and breeding:** mainly solitary or pairs; adult males may be territorial. Welsfans lists a breeding report, but repeatable clutch, incubation and fry protocols remain unverified.
+- **Conservation:** Vulnerable (VU A3c) in the 2022 IUCN assessment; dam-related habitat loss is a major threat.
+- **Feeding structure:** profile uses the shared nine-category feeding helper.
+- **Legal:** current South African legal status remains unverified.
+
+Sources: ScotCat https://www.scotcat.com/loricariidae/parancistrus_nudiventris.htm ; Welsfans L031 https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=119 ; Welsfans L300/LDA48 https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=391 ; L-Welse L031 https://www.l-welse.com/reviewpost/showproduct.php/product/42/cat/43 ; L-Welse L176/L300 https://www.l-welse.com/reviewpost/showproduct.php/product/190/cat/43 ; Brazilian Xingu/Tapajós recovery plan https://www.gov.br/mma/pt-br/composicao/sbc/dpes/planos-de-recuperacao-para-especies-aquaticas-ameacadas-de-extincao/plano_de_recuperacao_peixes_do_xingu_e_tapajos.pdf
