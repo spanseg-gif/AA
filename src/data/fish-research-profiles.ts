@@ -7690,6 +7690,7 @@ FISH_RESEARCH_PROFILES["pleco-l405"] = createPlecoResearchDraft({
       "label": "L-Welse — Peckoltia sp. L405",
       "url": "https://www.l-welse.com/reviewpost/showproduct.php/product/709"
     },
+    { "label": "Welsfans — Peckoltia genus list (temperature and locality; no L405-specific pH)", "url": "https://www.suedamerikafans.de/en/wels-datenbank/welsgattung/?gattung_name=peckoltia" },
     {
       "label": "AquaInfo — L-number and LDA-number explanation",
       "url": "https://aquainfo.nl/en/l-numbers-and-lda-numbers-the-explanation/"
