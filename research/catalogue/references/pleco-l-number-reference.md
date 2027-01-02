@@ -890,3 +890,55 @@ Sources:
 - L-Welse — Peckoltia sp. L405: https://www.l-welse.com/reviewpost/showproduct.php/product/709
 - Welsfans — Peckoltia cf. brevis L498: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=2480
 - Welsfans — Peckoltia genus list, including L405/L498: https://www.suedamerikafans.de/en/wels-datenbank/welsgattung/?gattung_name=peckoltia
+
+
+## 2027-01-02 — Welsfans audit: L019, L043, L127, L136, L350 and L462
+
+The user-supplied Südamerikafans / Welsfans L-Wels database was checked directly against these six open pleco audit records. The entries below are source reconciliation, not a claim that every 12-section care profile is complete. Welsfans' recommended aquarium length is recorded as a source reference, not automatically converted into a universal minimum volume.
+
+### L019 — Xingu Baryancistrus
+- **Identity:** retain *Baryancistrus* sp. L019; do not invent a species epithet. Welsfans identifies the Rio Xingu near Altamira, Brazil, as the origin.
+- **Welsfans data:** approx. 40 cm TL; 250 cm aquarium-length reference; 26–30°C; pH 5.0–7.0; clear water; predominantly vegetarian; plants are eaten; small-group keeping recommended, individual keeping possible; captive breeding unknown.
+- **Cross-source conflict:** ScotCat gives approx. 30 cm TL and 25–30°C, pH 6.0–7.2. Do not silently collapse 30 and 40 cm into a false exact size. Retain source-specific estimates and plan conservatively for the larger adult size and substantial footprint.
+- **Profile openings to check:** explicit TL vs SL; aquarium footprint and volume in litres; GH/KH/TDS; current/oxygenation; cave requirements; practical feeding frequency and portion guidance; species-specific sexing and breeding evidence; lifespan and conservation status.
+
+### L043 — Mana Bristlenose / L043
+- **Identity correction required:** Welsfans identifies this as *Ancistrus cf. leucostictus* L043, not an established *Ancistrus* species. Retain the cf. qualifier and do not upgrade it to *A. leucostictus* without stronger evidence. Origin is La Mana River, French Guiana.
+- **Welsfans data:** approx. 15 cm TL; 100 cm aquarium-length reference; 24–28°C; pH 6.0–8.0; predominantly herbivorous; small-group keeping recommended, individual keeping possible; breeding unknown; males have more and larger head tentacles; yellow caudal-fin edging is noted.
+- **Cross-source check:** the specialist listing distinguishes L043 from *Ancistrus leucostictus* itself (listed separately from the Essequibo River). Do not merge them merely because the names are similar.
+- **Profile openings to check:** GH/KH/TDS; SL vs TL; substrate/current/habitat detail; exact cave and breeding observations; feeding schedule and balanced vegetable/complete-food guidance; lifespan and conservation status.
+
+### L127 — Lujan's Peckoltia
+- **Identity:** *Peckoltia lujani*; L127 and L207 are one species and must remain one canonical record. Welsfans confirms the same species name and synonym allocation.
+- **Welsfans data:** approx. 16 cm TL; documented SL 75.1 mm; 100 cm aquarium-length reference; 25–29°C; pH 5.5–7.5; Orinoco basin, Venezuela; clear-water habitat; omnivorous; small groups recommended, individual keeping possible; sexual maturity reported from approx. 9 cm; genus-level odontode differences are described.
+- **Profile openings to check:** keep SL and TL distinct; reconcile source-specific tank dimensions/volume in litres; GH/KH/TDS; feeding frequency, portions and animal/plant balance; cave/breeding details and egg/fry data; lifespan and conservation status. Do not duplicate L207 as a separate fish.
+
+### L136 — Demini Angelicus Pleco group
+- **Identity caution:** Welsfans has separate records for L136/LDA5, L136/LDA6 and L136c. ScotCat describes L136a as LDA05 and L136b as LDA06, with L136c as a distinct spotting form; it also warns identification is difficult. AA's current catalogue aliases should not imply that every L136 suffix or LDA code is interchangeable without qualification. Preserve the user's existing one-profile grouping only if the app explains these are colour/pattern forms of the Demini *Hypancistrus* group, not proven identical specimens.
+- **Welsfans data (L136/LDA5 and LDA6):** approx. 12 cm TL; 80 cm aquarium-length reference; 26–29°C; pH 5.5–7.5; Rio Demini, middle Rio Negro basin, Brazil; clear water; omnivorous with vegetables, pleco chips and frozen foods including mosquito larvae; small groups recommended, individual keeping possible; males with stronger/longer odontodes and broader head, females with wider waist; captive breeding recorded as multiple; hybridisation with *H. seideli* (L333) is reported.
+- **Cross-source conflict:** ScotCat gives 25–29°C and pH 6.0–7.2, and confirms approx. 12 cm. Keep the overlap rather than presenting one source's outer limits as consensus.
+- **Profile openings to check:** document L136a/b/c and LDA05/06 mapping carefully; GH/KH/TDS; exact aquarium footprint/volume; food frequency/portion/access; breeding details and hybridisation caution; lifespan and conservation status. Do not show sex-specific size unless a real size difference is documented.
+
+### L350 — Coal Pleco / Peruvian Lyre-tail
+- **Identity:** Welsfans records *Peckoltia pankimpuju* L350, with genus placement marked uncertain (incertae sedis), and lists *Hemiancistrus pankimpuju* as a synonym. Retain the species name with the taxonomic uncertainty note; do not remove it or replace it with an unsupported generic name.
+- **Welsfans data:** approx. 50 cm TL; documented SL 130.1 mm; 200 cm aquarium-length reference; 23–27°C; pH 6.0–8.0; upper Amazon / Ucayali–Marañón region, Peru; strong current, large stones/rocks; predominantly vegetarian; small-group keeping recommended, individual possible.
+- **Major size conflict:** ScotCat reports 13 cm, while Welsfans lists approx. 50 cm TL but only 130.1 mm documented SL. These figures are not directly reconcilable from the database alone. Keep the 13 cm hobby account as a conflicting report, distinguish measured SL from estimated TL, and do not publish a falsely settled adult maximum. The identity of dark trade specimens also needs caution where source photographs/forms differ.
+- **Profile openings to check:** adult size uncertainty and specimen identity; GH/KH/TDS; convert aquarium-length reference to a reasoned footprint/volume recommendation in litres without pretending it is a Welsfans volume; feeding detail and frequency; breeding/lifespan evidence; conservation status and current South African legal status.
+
+### L462 — Las Cascadas Mountain Pleco
+- **Identity:** retain *Ancistrini* sp. L462; it is not described to genus/species level in Welsfans. Do not label it *Ancistrus* without evidence. Origin is Río Las Cascadas, Santa Cruz, Bolivia, in the Río Grande–Mamoré–Madeira–Amazonas system, at about 1,300 m elevation.
+- **Welsfans data:** approx. 10 cm TL; 80 cm aquarium-length reference; small-group keeping recommended, individual keeping possible; plant-eating and captive breeding are unknown; L461 is listed as a similar catfish, not a synonym.
+- **Profile openings:** Welsfans does not supply temperature, pH, GH, KH, TDS, diet, or breeding evidence for L462. Do not borrow L461 values or generic Ancistrus parameters as species-specific facts. Seek locality/habitat evidence and mark unavailable values unresolved. Keep L461 and L462 as separate entries unless a taxonomic source establishes synonymy.
+
+### Sources checked
+- Welsfans — L019: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=104
+- ScotCat — L019: https://www.scotcat.com/loricariidae/baryancistrus_sp_l19.htm
+- Welsfans — L043: https://www.suedamerikafans.de/wels-datenbank/welsart/?art=128
+- Welsfans — L127/L207: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=215
+- Welsfans — L136/LDA5: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=224
+- Welsfans — L136/LDA6: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=225
+- Welsfans — L136c: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=226
+- ScotCat — L136 group: https://www.scotcat.com/loricariidae/hypancistrus_sp_l136.htm
+- Welsfans — L350: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=441
+- ScotCat — L350: https://www.scotcat.com/loricariidae/peckoltia_pankimpuju.htm
+- Welsfans — L462: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=1614
