@@ -634,3 +634,19 @@ Sources:
 - Welsfans — *Pseudorinelepis* sp. L152 / Orinoco Pinecone Pleco: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=242
 - Aquarium Glaser — L095 and L152 are distinct locality forms: https://www.aquariumglaser.de/fischarchiv/pseudorinelepis-sp-l95a/
 - Catfish Codex — L197/L269 Pineapple Pleco trade-name overlap: https://catfishcodex.com/page-one/spectracanthicus/spectracanthicus-immaculatus-l269/
+
+
+## 2027-01-02 — L027 Royal Panaque locality group versus L488 Aripuanã form
+
+- **Keep L027 and L488 as separate catalogue identities. Do not merge L488 into the L027 locality group or make it an L027 alias.** L027 is a locality-coded complex of large striped Royal Panaque populations associated with the Xingu, Tapajós, Tocantins, Araguaia and related rivers. The Rio Aripuanã L488 form was separately introduced in DATZ 09/2016 and is treated as its own L-number by L-Welse and Welsfans.
+- **L488 identity remains qualified:** L-Welse lists *Panaque* sp. L488 from the Rio Aripuanã and describes a dentition pattern that differs from the named *P. armbrusteri* populations; it notes L488 resembles the *P. nigrolineatus* group in reduced tooth count and tooth-row arrangement. Welsfans groups it as *Panaque cf. armbrusteri* L488. Retain the app's provisional *Panaque* cf. identification as disputed, rather than upgrading it to *P. armbrusteri* or equating it with L027.
+- **L027 is not one uniform locality population.** Keep locality qualifiers (Xingu, Tapajós, Tocantins, Araguaia and other named forms) where known. The 2010 description of *Panaque armbrusteri* is based on the Tapajós population; sources discuss possible related Xingu/Tocantins/Araguaia populations but leave some as *cf.* forms. Do not collapse all L027 trade forms into the formally described Tapajós species without locality evidence.
+- **Size caution:** specialist sources give large adult sizes for this group (often 40–60 cm), but reported figures differ by source and locality. Do not use a single 35 cm retailer value as the group-wide maximum. The Aripuanã L488 record is reported around 40 cm in L-Welse, while Welsfans lists 60 cm; preserve the conflict until species-level evidence resolves it.
+
+Sources:
+- L-Welse — *Panaque* sp. L488, Rio Aripuanã, diagnostic dentition and husbandry: https://www.l-welse.com/reviewpost/showproduct.php/product/2199/cat/all
+- Welsfans — Panaque genus/L-number comparison, separating *P. armbrusteri* L27 from *Panaque cf. armbrusteri* L488: https://www.suedamerikafans.de/en/wels-datenbank/welsgattung/?gattung_name=Panaque
+- Welsfans — L-number index, L488 locality and size: https://www.suedamerikafans.de/en/wels-datenbank/l-nummern/
+- DATZ 09/2016 summary — L488 first introduced as a new Rio Madeira Panaque form: https://www.suedamerikafans.de/en/datz-092016-wels-presseschau/
+- Lujan, Hidalgo & Stewart (2010), *Panaque armbrusteri* description; L-Welse entry for Xingu form: https://www.l-welse.com/reviewpost/showproduct.php/product/38/cat/42
+- Aquarium Glaser — Royal Panaque locality populations and L488 distinction: https://www.aquariumglaser.de/en/10-catfishes/l330-scientifically-described-panaque-nigrolineatus-laurafabianae/
