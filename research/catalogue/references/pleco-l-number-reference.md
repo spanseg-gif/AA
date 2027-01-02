@@ -1482,3 +1482,22 @@ Sources:
 - Interaquaristik — L031 tank and water data: https://www.interaquaristik.fr/L-31-Parancistrus-nudiventris/AKI00950
 - Brazilian 2012 ornamental-fish list: https://www.ablaquariofilia.org.br/IN-1.pdf#page=29
 - Brazilian Xingu and Tapajós recovery plan: https://www.gov.br/mma/pt-br/composicao/sbc/dpes/planos-de-recuperacao-para-especies-aquaticas-ameacadas-de-extincao/plano_de_recuperacao_peixes_do_xingu_e_tapajos.pdf
+
+
+## 2027-01-02 — L033 Lasiancistrus Pleco combined audit
+
+- **Identity:** retain undescribed *Lasiancistrus* sp. L033 as one species-level L-number entry; no formal binomial has been verified. The fish is distinct from *Ancistrus* species and has a flatter body profile without the prominent male Ancistrus snout tentacles.
+- **Origin:** Rio Tocantins downstream of Tucuruí and Rio Araguaia near Marabá, Pará/Tocantins, Brazil. Welsfans records both rivers and clear water; L-Welse records the original DATZ locality in the Rio Araguaia.
+- **Adult size and footprint:** Welsfans and L-Welse report about 15 cm TL. L-Welse recommends 100 cm for a young pair and 120 cm for a group; Welsfans recommends 120 cm. Use 120 cm aquarium length as the conservative group/adult planning reference with broad floor area, wood, rocks and several caves.
+- **Water:** Welsfans/L-Welse report 25–29°C. pH is 5.5–7.5 (Welsfans) and 6.0–7.5 (L-Welse); use 6.0–7.5 as the practical overlap. L-Welse reports GH 0–20 dGH and KH 0–5 dKH; these are broad published limits, not an optimum. No reliable TDS target is established.
+- **Social and sexing:** Welsfans recommends small groups but says individual keeping is possible. L-Welse describes L033 as calm and compatible with other aquarium fish. Mature males have a thicker first pectoral-fin spine and stronger odontodes; females develop a fuller abdomen when ripe. Provide several caves and visual breaks.
+- **Diet and feeding:** predominantly vegetarian/aufwuchs grazer with an omnivorous captive feeding response. Use vegetable-rich sinking foods, algae/aufwuchs, quality tablets and pellets, suitable insect larvae and zooplankton; wood may be rasped. The app profile now uses exactly the nine approved feeding categories.
+- **Breeding:** captive breeding has been achieved repeatedly. L-Welse describes a hidden cave/rock-crevice spawner; the male guards the clutch until fry hatch. One breeder reports up to about 30 yellow eggs, with larger females producing larger clutches. Fry accept the same foods as adults in suitably small form; a separate grow-out tank or protected breeder box is recommended. More current flow and several slightly cooler water changes are keeper observations, not guaranteed triggers.
+- **Other gaps:** captive lifespan, growth curve, species-level disease sensitivities, age-specific feeding frequency, repeatable clutch/incubation data and current South African legal status remain unresolved.
+- **Image status:** no L033 image assignment was confirmed in the current image-candidate registry during this audit.
+
+Sources:
+- Welsfans — *Lasiancistrus* sp. L033: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=121
+- L-Welse — *Lasiancistrus* sp. L033: https://www.l-welse.com/reviewpost/showproduct.php/product/44/cat/all
+- ScotCat — *Lasiancistrus* sp. L033: https://www.scotcat.com/loricariidae/lasiancistrus_l33.htm
+- Welse.net — L-number list 1–100: https://www.welse.net/seiten/l_nummern_liste1bis100.htm
