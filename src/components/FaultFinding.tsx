@@ -29,6 +29,10 @@ export default function FaultFinding({ tanks = [] }: Props) {
     .replace(/\b(ich|ick|ichthyophthirius multifiliis)\b/g, ' white spot ')
     .replace(/\bwhite\s+spots?\b/g, ' white spot ')
     .replace(/\bspots\b/g, 'spot')
+    .replace(/\b(plants|leaves|leaves)\b/g, 'plant leaf')
+    .replace(/\bdying|die|dead|wilting|wilt\b/g, 'melt deteriorating')
+    .replace(/\byellowing\b/g, 'yellow')
+    .replace(/\bgreening\b/g, 'green')
     .replace(/\bsalt[- ]grain(s)?\b/g, ' white spot ')
     .replace(/\bgrains?\s+of\s+salt\b/g, ' white spot ')
     .replace(/\bwhitespot\b/g, 'white spot');
