@@ -63,16 +63,16 @@ export default function FaultFinding({ tanks = [] }: Props) {
     return searchTerms.reduce((score, term) => score + (name.includes(term) ? 10 : all.includes(term) ? 2 : 0), 0);
   };
   const fish = useMemo(() => fishEntries
-    .filter(item => matches(['plant', item.name, item.group, item.summary, item.signs, item.cause, item.diagnosis, item.treatment]))
-    .sort((a, b) => relevance([b.name, 'plant', b.group, b.summary, b.signs, b.cause, b.diagnosis, b.treatment]) - relevance([a.name, 'plant', a.group, a.summary, a.signs, a.cause, a.diagnosis, a.treatment])), [needle]);
+    .filter(item => matches([item.name, item.group, item.summary, item.signs, item.cause, item.diagnosis, item.treatment]))
+    .sort((a, b) => relevance([b.name, b.group, b.summary, b.signs, b.cause, b.diagnosis, b.treatment]) - relevance([a.name, a.group, a.summary, a.signs, a.cause, a.diagnosis, a.treatment])), [needle]);
   const plants = useMemo(() => plantEntries
     .filter(item => matches([item.name, item.group, item.summary, item.signs, item.cause, item.diagnosis, item.treatment]))
     .sort((a, b) => relevance([b.name, b.group, b.summary, b.signs, b.cause, b.diagnosis, b.treatment]) - relevance([a.name, a.group, a.summary, a.signs, a.cause, a.diagnosis, a.treatment])), [needle]);
   const equipment = useMemo(() => [...TREATMENT_GUIDES, ...EQUIPMENT_GUIDES]
-    .filter(item => item.category === 'Equipment & filtration' && matches([item.title, item.whatItMeans, item.searchTerms?.join(' ') || '', item.firstSteps.join(' '), item.cautions.join(' '), item.correctiveActions?.join(' ') || '', item.preventativeActions?.join(' ') || '']))
+    .filter(item => item.category === 'Equipment & filtration' && matches([item.title, item.whatItMeans, item.searchTerms?.join(' ') || '', item.firstSteps.join(' '), item.cautions.join(' '), item.correctiveActions?.join(' ') || '', item.preventativeActions?.join(' ') || '', item.visualComparison?.map(visual => [visual.label, visual.appearance, visual.usualLocation, visual.distinguishingClue].join(' ')).join(' ') || '']))
     .sort((a, b) => relevance([b.title, b.whatItMeans, b.searchTerms?.join(' ') || '', b.firstSteps.join(' '), b.cautions.join(' ')]) - relevance([a.title, a.whatItMeans, a.searchTerms?.join(' ') || '', a.firstSteps.join(' '), a.cautions.join(' ')])), [needle]);
   const water = useMemo(() => TREATMENT_GUIDES
-    .filter(item => item.id !== 'white-spots' && item.category !== 'Equipment & filtration' && matches([item.title, item.whatItMeans, item.firstSteps.join(' '), item.cautions.join(' '), item.correctiveActions?.join(' ') || '', item.preventativeActions?.join(' ') || '']))
+    .filter(item => item.id !== 'white-spots' && item.category !== 'Equipment & filtration' && matches([item.title, item.whatItMeans, item.firstSteps.join(' '), item.cautions.join(' '), item.correctiveActions?.join(' ') || '', item.preventativeActions?.join(' ') || '', item.visualComparison?.map(visual => [visual.label, visual.appearance, visual.usualLocation, visual.distinguishingClue].join(' ')).join(' ') || '']))
     .sort((a, b) => relevance([b.title, b.whatItMeans, b.firstSteps.join(' '), b.cautions.join(' ')]) - relevance([a.title, a.whatItMeans, a.firstSteps.join(' '), a.cautions.join(' ')])), [needle]);
 
   const showFish = filter === 'All' || filter === 'Fish health';
@@ -158,7 +158,8 @@ export default function FaultFinding({ tanks = [] }: Props) {
             <h4>Signs</h4><p>{item.signs}</p>
             <h4>Possible cause</h4><p>{item.cause}</p>
             <h4>Checks</h4><p>{item.diagnosis}</p>
-            <h4>What to do</h4><p>{item.treatment}</p>
+            <h4>Corrective actions</h4><p>{item.treatment}</p>
+            <h4>Preventative actions</h4><ul>{(MEDICAL_PREVENTION_ACTIONS[item.id] || ['Maintain stable, species-appropriate water quality and good aquarium hygiene; monitor regularly and investigate changes early.']).map((action, index) => <li key={index}>{action}</li>)}</ul>
             <h4>Expected recovery</h4><p>{item.outcome}</p>
             {item.sources.length > 0 && <p className="fault-library-sources">References: {item.sources.map((source, index) => <span key={source.url}>{index > 0 ? ' · ' : ''}<a href={source.url} target="_blank" rel="noreferrer">{source.label}</a></span>)}</p>}
           </details>
