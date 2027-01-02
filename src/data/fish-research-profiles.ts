@@ -3369,15 +3369,16 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
 
   'pleco-l020': createPlecoResearchDraft({
       "id": "pleco-l020",
+      "reviewedOn": "2027-01-02",
       "identification": "Polka-dot Pleco — Spectracanthicus zuanoni Chamon & Rapp Py-Daniel, 2014. L020 and L354 are associated trade identifiers.",
-      "adultSizeAndFootprint": "Approximately 12–15 cm total length is reported; do not confuse SL and TL. Provide long footprint, multiple caves and open rock surfaces.",
-      "originAndHabitat": "Rio Xingu basin near Altamira and Belo Monte, Pará, Brazil. Nocturnal/crepuscular; rocky backwaters and strong currents; adults shelter under boulders, juveniles beneath rocks.",
-      "waterAndStability": "Published temperature 25–30°C; pH 6.0–7.2; one source gives hardness up to about 15 dH. KH/TDS unresolved. Maintain stable warm oxygen-rich water.",
-      "flowOxygenSubstrate": "Strong oxygenation; brisk current plus calmer resting areas. Use stable rocks, boulders, wood and multiple crevices; maintain open rock surfaces for grazing.",
-      "socialBehaviour": "Group keeping reported where each fish has a secure retreat. Shelter shortage can trigger fights and injuries. Mostly nocturnal and shelters by day.",
+      "adultSizeAndFootprint": "Welsfans reports about 13 cm total length and a 100 cm aquarium-length recommendation for L020; for L354 it reports about 20 cm total length and 150 cm aquarium length. Keep the Rio Xingu L020 and Rio Iriri L354 locality forms together under the described species, but plan for the larger L354 form: use up to 20 cm TL and 150 cm aquarium length with a broad floor area, caves and open rock surfaces. Welsfans documents a 129 mm SL specimen; do not confuse SL and TL. No reliable minimum volume in litres is established."
+      "originAndHabitat": "L020 is recorded from the Rio Xingu near Altamira, Pará, Brazil; L354 is the Rio Iriri/middle Rio Xingu locality form. Both occur in clear, shallow water beneath stones and boulders, with strong current over rocky substrate. Nocturnal/crepuscular; juveniles and adults shelter under rocks."
+      "waterAndStability": "Use 26–30°C as the practical working temperature range (Welsfans 26–30°C; Fishkeeper/AquaInfo 25–30°C). pH reports overlap at approximately 6.0–7.0 (Welsfans 5.0–7.0; Fishkeeper/AquaInfo 6.0–7.2). A single aquarium source reports hardness up to about 15 dH; no reliable multi-source GH, KH or TDS target is established. Maintain stable, clean, highly oxygenated water."
+      "flowOxygenSubstrate": "Provide strong oxygenation and brisk current with calmer resting areas. Use stable smooth rocks, boulders, wood and multiple crevices; maintain open rock surfaces for periphyton grazing. Secure heavy décor and avoid stagnant pockets."
+      "socialBehaviour": "Welsfans recommends small groups but says individual keeping is possible. Provide a separate secure retreat for each fish; shelter shortage can trigger fights and injuries. Mostly nocturnal and shelters by day. No obligatory shoal size is established."
       "dietAndHealth": "Omnivorous grazer feeding on periphyton on rock surfaces. Offer aufwuchs-based foods, complete sinking foods and suitable supplementary animal foods; do not rely on algae alone.",
       "lifespanGrowthSourcing": "Captive lifespan/growth unknown. L020 and L354 are associated with the described species. South African legal status unverified.",
-      "breeding": "Taxonomic paper does not provide a complete captive breeding protocol; courtship, spawning site, clutch, incubation and fry foods unresolved.",
+      "breeding": "Welsfans records captive breeding for the L354 locality form at L-Wels.Tage 2009, but no repeatable protocol, clutch, incubation or fry-food details are provided. Do not transfer that single report into a guaranteed L020 breeding protocol."
       "communitySuitability": {
         "verdict": "Conditional",
         "reason": "Potentially suitable with peaceful fish tolerant of warm oxygen-rich water if each specimen has a secure retreat. Avoid aggressive bottom-dwellers and crowded layouts."
@@ -3399,20 +3400,31 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
         },
         {
           "label": "AquaInfo — Spectracanthicus zuanoni L020",
-          "url": "https://aquainfo.nl/en/article/spectracanthicus-zuanoni-l020/"
+          "url": "https://aquainfo.nl/en/article/spectracanthicus-zuanoni-l020/",
+        },
+        {
+          "label": "Welsfans — Spectracanthicus zuanoni L020",
+          "url": "https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=105"
+        },
+        {
+          "label": "Welsfans — Spectracanthicus zuanoni L354",
+          "url": "https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=445"
+        },
+        {
+          "label": "L-Welse — Spectracanthicus zuanoni L020/L354",
+          "url": "https://www.l-welse.com/reviewpost/showproduct.php/product/30"
         }
       ],
       "feedingNotes": [
-        "Adult feeding frequency: A deliberate daily feed is a practical husbandry baseline; no species-specific frequency trial was found.",
-        "Juvenile feeding frequency: Offer suitable food daily and monitor body condition and access; no separate validated juvenile schedule was found.",
-        "Fry feeding frequency: Species-specific fry frequency and first foods are not established; do not copy a generic pleco schedule.",
-        "Suitable food types: Periphyton/aufwuchs foods, complete sinking foods and suitable supplementary animal foods.",
-        "Feeding behaviour and method: Nocturnal grazer; offer sinking foods after lights dim if needed.",
-        "Portion sizes: No measured species-specific portion is published; begin modestly and adjust to intake and body condition.",
-        "Feeding access in community aquariums: Use multiple feeding points where other bottom-dwellers compete and confirm that each fish reaches the food.",
-        "Leftover food and removal: Remove uneaten fresh or frozen food promptly, including food trapped in caves or rockwork.",
-        "Signs of underfeeding: Progressive thinning, hollow abdomen, sunken eyes, poor growth or failure to reach food.",
-        "Signs of overfeeding: Persistent leftovers, excess waste, rising nitrate, bloating or deteriorating water quality."
+        "Adult feeding frequency: Provide a deliberate daily feeding routine, preferably after lights dim when the fish is active. No controlled L020-specific frequency trial was found.",
+        "Juvenile feeding frequency: Offer suitable foods daily and monitor body condition and access; no validated juvenile schedule is available.",
+        "Fry feeding frequency and first foods: No dependable L020/L354-specific fry schedule or first-food protocol was found; do not copy a generic loricariid schedule.",
+        "Breeding and recovery feeding: Maintain a varied omnivorous grazer diet during conditioning and recovery; exact L020/L354-specific schedules are not published.",
+        "Portion sizes and signs of inadequate or excessive feeding: No measured ration is established. Offer modest portions that are eaten without persistent leftovers and adjust to body condition. Underfeeding signs include progressive thinning, hollow abdomen, poor growth or failure to graze. Overfeeding signs include persistent leftovers, excess waste and deteriorating water quality.",
+        "Food variety, suitable food types, rotation and nutritional balance: Omnivorous periphyton grazer. Use aufwuchs-based foods, complete sinking foods and suitable supplementary animal foods such as small frozen invertebrates. Do not rely on algae alone.",
+        "Food size, preparation and suitable prepared foods: Use sinking tablets, wafers or pellets that reach the bottom; thaw frozen foods and portion them small enough to be consumed promptly.",
+        "Natural diet, feeding classification and feeding adaptations: Welsfans records periphyton as a natural food source and classifies the species as omnivorous. It grazes rock surfaces but also needs deliberate supplementary foods in aquaria.",
+        "Feeding behaviour, food access and feeding management: Mostly nocturnal/crepuscular. Place food on open rock and sheltered bottom areas, use multiple feeding stations if kept in a group, confirm each fish reaches food and remove leftovers promptly."
       ]
     }),
 
