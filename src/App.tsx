@@ -19,6 +19,7 @@ import {
 import MyAquarium from './components/MyAquarium';
 import CompatibilityAssessment from './components/CompatibilityAssessment';
 import AquaticPlantHealth from './components/AquaticPlantHealth';
+import Medical from './components/Medical';
 import FaultFinding from './components/FaultFinding';
 import { useAuth } from './auth/AuthContext';
 import { FISH_APPEARANCE_PROFILES, type FishAppearancePhoto } from './data/fish-appearance-profiles';
@@ -68,7 +69,7 @@ const FISH_CATALOGUE_RECORDS: CanonicalCatalogueRecord[] = [
 ].filter(record => !isHomeKeepingProhibited(record.researchProfile?.southAfricaLegal || (record.sourceRecord as any)?.profile?.southAfricaStatus || (record.sourceRecord as any)?.southAfricaRegulatoryReview));
 const ACTIVE_CATALOGUE_RESEARCH_CANDIDATES = BASE_CATALOGUE_RESEARCH_CANDIDATES.filter(candidate => !isHomeKeepingProhibited(candidate.profile?.southAfricaStatus));
 const SELECTABLE_CATALOGUE_ORGANISMS = AQUARIUM_CATALOG.filter(record => record.status !== 'legal-review' && (record.mainCategory !== 'Fish' || record.status === 'published') && (record.kind === 'species' || record.kind === 'research-candidate' || record.kind === 'plant')).sort((a,b) => String(a.commonName ?? '').localeCompare(String(b.commonName ?? '')));
-type Page = 'Home' | 'Project Progress' | 'Research Library' | 'Fresh Water' | 'Marine Water' | 'Brackish Water' | 'Chemistry' | 'Food' | 'AI Search' | 'My Aquarium' | 'Beginner Tank' | 'Fault Finding' | 'Plant Health' | 'Compatibility Checker';
+type Page = 'Home' | 'Project Progress' | 'Research Library' | 'Fresh Water' | 'Marine Water' | 'Brackish Water' | 'Chemistry' | 'Food' | 'AI Search' | 'My Aquarium' | 'Beginner Tank' | 'Fault Finding' | 'Plant Health' | 'Compatibility Checker' | 'Medical';
 const primaryPages: { name: Page; icon: typeof Fish; description: string }[] = [
   { name: 'Fresh Water', icon: Waves, description: 'Explore freshwater fish, crustaceans, snails, plants and other life.' },
   { name: 'Marine Water', icon: Fish, description: 'Explore marine fish, reef life, corals, anemones and invertebrates.' },
@@ -854,6 +855,9 @@ function App() {
           <button className={`nav-item ${active === 'Fault Finding' ? 'selected' : ''}`} onClick={() => navigate('Fault Finding')}><AlertCircle size={18} /><span>Fault Finding</span></button>
           <button className={`nav-item ${active === 'Plant Health' ? 'selected' : ''}`} onClick={() => navigate('Plant Health')}><Leaf size={18} /><span>Plant Health</span></button>
           <button className={`nav-item ${active === 'Compatibility Checker' ? 'selected' : ''}`} onClick={() => navigate('Compatibility Checker')}><HeartPulse size={18} /><span>Compatibility Checker</span></button>
+          <div className="nav-divider" />
+          <div className="nav-label">MEDICAL</div>
+          <button className={`nav-item ${active === 'Medical' ? 'selected' : ''}`} onClick={() => navigate('Medical')}><HeartPulse size={18} /><span>Medical</span></button>
           <div className="sidebar-foot"><span className="status-dot" /> GitHub development preview</div>
         </aside>
 
@@ -1712,6 +1716,8 @@ function App() {
                   </div>
                 </div>
               )}
+
+              {active === 'Medical' && <Medical />}
 
               {active === 'Fault Finding' && (
                 <FaultFinding tanks={tanks} selectedTankId={selectedTankId} onSelectTank={setSelectedTankId} onOpenMyAquarium={() => navigate('My Aquarium')} onOpenPlantHealth={() => navigate('Plant Health')} />
