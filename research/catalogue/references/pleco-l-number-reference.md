@@ -93,7 +93,7 @@ The following identities are now connected to existing app records or searchable
 
 | Canonical app record | Identity / common name | Codes and aliases added or retained |
 |---|---|---|
-| `pleco-l001` | Gold Spot Pleco — *Pterygoplichthys joselimaianus* | L001; L022 is recorded by AquaInfo as a linked allocation and retained as a searchable historical alias |
+| `pleco-l001` | Gold Spot Pleco — *Pterygoplichthys joselimaianus* | L001 and L022 are assigned to the same described species; ScotCat says they are probably the same, while Welsfans maintains separate L-number/locality pages. Keep L022 searchable under the shared species record, but retain the supplied L-code because the colour and collection-area forms differ. |
 | `pleco-l002` | Tiger Pleco / Tiger Peckoltia — *Panaqolus* sp. | L002 and L074; older sources use *Panaque* sp., but current specialist references place the form in *Panaqolus* |
 | `pleco-l003` | Kieser / Kaiser Pleco — *Baryancistrus* sp. | L003 |
 | `pleco-l004` | Angelicus Pleco — *Hypancistrus* sp. | L004 and L005; AquaInfo describes juvenile/adult forms. L028 and L073 remain separate related forms, not synonyms. |
