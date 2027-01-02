@@ -2432,14 +2432,15 @@
     "imageNotes": "Wikimedia Commons file is captioned Acanthopagrus berda (Forsskål, 1775), 640 × 426 px, by BEDO (Thailand), CC BY-SA 4.0. Retain the supplied identity as a lead and display provisionally."
   },
   "sarotherodon-melanotheron": {
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sarotherodon_melanotheron_248878877.jpg?width=900",
-    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Sarotherodon_melanotheron_248878877.jpg",
-    "imageCredit": "ktakahashi",
-    "imageLicense": "CC BY 4.0",
-    "imageStatus": "needs_review",
-    "imageReviewedAt": "2026-12-28",
+    "imageUrl": "/AA/images/catalogue/user-uploads/sarotherodon-melanotheron-main-20270102134615-2c5dc59dd4.webp",
+    "imageSourceUrl": "https://spanseg-gif.github.io/AA/images/catalogue/user-uploads/sarotherodon-melanotheron-main-20270102134615-2c5dc59dd4.webp",
+    "imageCredit": "Aquarium Adventures (AI-generated)",
+    "imageLicense": "Reuse permission granted by Aquarium Adventures — may be reused anywhere, at any time.",
+    "imageStatus": "generated_ai_user_confirmed_exact",
+    "imageReviewedAt": "2027-01-02",
     "imageIdentityStatus": "unconfirmed",
-    "imageNotes": "Wikimedia Commons/iNaturalist photograph is captioned Blackchin Tilapia (Sarotherodon melanotheron), 1,125 × 2,001 px. The iNaturalist Review Bot confirmed CC BY 4.0. Retain the uploader's label as provisional pending visual review."
+    "imageNotes": "Exact species match confirmed by the Aquarium Adventures project owner. GitHub file: /AA/images/catalogue/user-uploads/sarotherodon-melanotheron-main-20270102134615-2c5dc59dd4.webp",
+    "imageMatchType": "exact"
   },
   "lutjanus-argentimaculatus": {
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lutjanus_argentimaculatus_509022025.jpg?width=900",
@@ -3359,13 +3360,14 @@
     "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Trichopsis pumila. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
   },
   "cleithracara-maronii": {
-    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/429187319/medium.jpg",
-    "imageSourceUrl": "https://www.inaturalist.org/observations/240863518",
-    "imageCredit": "(c) Thibaud Aronson, some rights reserved (CC BY-SA)",
-    "imageLicense": "CC BY-SA (version recorded by iNaturalist)",
-    "imageStatus": "needs_review",
-    "imageReviewedAt": "2026-12-30",
-    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Cleithracara maronii. Photo licence code: cc-by-sa. Review the visible specimen against the species diagnosis before promoting to cleared."
+    "imageUrl": "/AA/images/catalogue/user-uploads/cleithracara-maronii-main-20270102164640-1b94ee3564.webp",
+    "imageSourceUrl": "https://spanseg-gif.github.io/AA/images/catalogue/user-uploads/cleithracara-maronii-main-20270102164640-1b94ee3564.webp",
+    "imageCredit": "Aquarium Adventures (AI-generated)",
+    "imageLicense": "Reuse permission granted by Aquarium Adventures — may be reused anywhere, at any time.",
+    "imageStatus": "generated_ai_user_confirmed_exact",
+    "imageReviewedAt": "2027-01-02",
+    "imageNotes": "Exact species match confirmed by the Aquarium Adventures project owner. GitHub file: /AA/images/catalogue/user-uploads/cleithracara-maronii-main-20270102164640-1b94ee3564.webp",
+    "imageMatchType": "exact"
   },
   "pangio-myersi": {
     "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Piskorki.jpg/1280px-Piskorki.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
