@@ -112,7 +112,7 @@ export const FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_101: CatalogueResearchCandida
     id: 'caridina-babaulti',
     commonName: 'Green Babaulti Shrimp',
     scientificName: 'Caridina cf. babaulti Bouvier, 1918 (aquarium stock identity to verify)',
-    category: 'Crustaceans', subcategory: 'Caridina shrimp', waterTypes: ['Freshwater'],
+    category: 'Crustaceans', subcategory: 'Amano shrimp', waterTypes: ['Freshwater'],
     aliases: ['Babaulti Shrimp', 'Green Dwarf Shrimp', 'Green Babaulti'],
     summary: 'A green-patterned Indian freshwater Caridina trade shrimp. The “cf.” designation is retained because commercial stock identification and colour-line naming are not always consistent.',
     caution: 'Do not confuse Green Babaulti with green Neocaridina colour lines or assume every shrimp sold as “Babaulti” is the same species. Retail sources disagree about adding aquarium salt or maintaining low brackish conditions; natural water type remains Freshwater, and no brackish classification is assigned from that hobby advice. ',
