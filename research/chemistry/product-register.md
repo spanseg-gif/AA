@@ -1,4 +1,4 @@
-# Aquarium Adventures — Central Chemistry, Products and Treatments Register
+# Aquarium Adventures — Central Aquarium Product Register
 
 **Register ID:** AA-CPR-001  
 **Version:** 1.0  
@@ -12,7 +12,7 @@ Maintain one central, canonical record for each aquarium chemical, treatment, me
 
 **Contextual discovery and detailed reference are separate:**
 - Users may discover a product in Plants, Fish Nutrition, Fish Health, Shrimp/Invertebrate Health, Water Preparation, Water Clarity, Algae Control or another relevant section.
-- The complete product reference page is centrally maintained and reachable through **Chemistry → Products** (with suitable filters/categories).
+- The canonical product identity is maintained once. Water-care, water-parameter and test products are discovered under **Chemistry**; fish medicines are discovered under **Medical Care** alongside the relevant disease guidance.
 - Contextual sections show a concise explanation and a link to the same canonical product record.
 - A product can have multiple context links. Updating the canonical record updates all its appearances.
 - Do not create a second product record for a second brand, pack size, formula or regional version when it is genuinely the same product identity; use variants/pack-size records where formulation or label differences matter. Different formulations must not be silently merged.
@@ -21,7 +21,7 @@ This is a requirements register, not proof that the product library or all its p
 
 ## 2. Product library taxonomy
 
-The Chemistry product library must be searchable and filterable by function, product type, target problem/organism, water type, active ingredient and brand.
+The Chemistry product library covers water preparation, water chemistry, clarity, filtration support and testing. It must be searchable by function, product type, target problem, water type, active ingredient and brand. Fish medicines are excluded from Chemistry and surfaced in Medical Care.
 
 ### 2.1 Water preparation and conditioning
 - Dechlorinators and chloramine conditioners.
@@ -62,7 +62,7 @@ The Chemistry product library must be searchable and filterable by function, pro
 - Connect to Food → Fish Nutrition, species diet profiles and relevant Fish Health guidance.
 - Distinguish a nutritional supplement from a medicine. A product marketed as a “tonic” may actually be a medication; classify by active ingredients, intended use and label, not the word tonic.
 
-### 2.6 Fish medications and disease treatments
+### 2.6 Fish medications and disease treatments — Medical Care
 - Protozoan/ectoparasite treatments, including freshwater Ich/white spot and marine Cryptocaryon treatments.
 - Flukes and other external parasites.
 - Internal parasites and worms.
@@ -71,7 +71,7 @@ The Chemistry product library must be searchable and filterable by function, pro
 - Velvet and other disease-specific treatments.
 - Wound/external treatments and other label-supported indications.
 - Quarantine and supportive-care products, classified separately from medicines where appropriate.
-- Connect to Fish Health, symptom/disease guides, species profiles and tank treatment history.
+- Connect to Medical Care disease entries, species profiles and tank treatment history. Keep the medicine reference in Medical Care, not Chemistry.
 - Never diagnose Ich from white spots alone. Distinguish freshwater `Ichthyophthirius multifiliis` from marine `Cryptocaryon irritans`; never imply that a freshwater treatment is suitable for marine disease or vice versa without explicit label/evidence support.
 
 ### 2.7 Shrimp, snail, coral and other invertebrate products
@@ -161,7 +161,7 @@ These are intake entries, not fully researched or approved product recommendatio
 | CPR-0005 | Seachem Neutral Regulator | pH buffer/regulator; verify composition, water context and interactions | Water Chemistry; Chemistry | Research pending |
 | CPR-0006 | Dolphin Cloudiness Remover Special | Clarifier/cloudiness product candidate; exact name/formula and mechanism must be verified | Water Clarity; Chemistry; Fault Finding | Identity/formula verification required |
 | CPR-0007 | General tonics (product-specific intake) | Unclassified until exact brand/product/label known; could be supplement or medicine | Food → Fish Nutrition; Chemistry; possibly Fish Health | Exact product identity required |
-| CPR-0008 | Ich / white-spot treatments (product-specific intake) | Disease-treatment category; split freshwater Ich and marine Cryptocaryon | Fish Health; Chemistry → Fish Medication | Category established; products research pending |
+| CPR-0008 | Ich / white-spot treatments (product-specific intake) | Disease-treatment category; split freshwater Ich and marine Cryptocaryon | Medical Care → Fish Medications | Category established; products research pending |
 
 Add further products as separate canonical entries after duplicate and variant checks. Do not create a fictitious generic “General Tonic” brand record or generic Ich medicine record.
 
