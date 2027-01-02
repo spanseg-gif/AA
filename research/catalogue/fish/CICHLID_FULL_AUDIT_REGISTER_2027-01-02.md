@@ -53,6 +53,14 @@
 - Added peer-reviewed reproductive/population studies to the profile sources.
 - Kept the genus/species and hybrid identity caution intact.
 
+### Lake Malawi predator haps — Livingstoni Cichlid (*Nimbochromis livingstonii*)
+- Expanded size evidence: FishBase 25 cm TL male/unsexed and 20 cm TL female; Seriously Fish 250 mm SL. Measurement bases kept distinct.
+- Preserved major aquarium-footprint differences: Seriously Fish 120 × 45 cm, other specialist references 150 cm/90–110 US gal or 200 cm, and existing TF&A guidance 125 US gal. Profile treats the smallest published figure as a minimum reference, not a comfortable adult recommendation.
+- Expanded water comparisons across Seriously Fish, FishBase and specialist aquarium sources; KH/TDS remain unresolved.
+- Added ambush/piscivore ecology, soft substrate and Vallisneria habitat, male size/blue breeding colour, solitary behaviour and prey-size compatibility.
+- Expanded breeding: one male with 3–6 females, male flat-rock or sand-pit site selection, female batch egg deposition and collection, fertilisation sequence, up to about 100 eggs, approximately 21–24 days maternal mouthbrooding, stress-related early release, and Artemia first food.
+- Lifespan, maturity age and growth curve remain unresolved. This species is a predator hap, not an mbuna; it is recorded separately from the mbuna group.
+
 ### Lake Malawi mbuna — Kenyi Cichlid (*Maylandia lombardoi*)
 - Replaced the broad 12–13 cm TL estimate with source-separated adult size evidence: FishBase/USFWS 8.7 cm SL versus Seriously Fish 150 mm SL; TF&A's 10–13 cm figure remains measurement-unspecified. The conflict is unresolved and the profile uses the larger specialist figure for conservative space planning.
 - Added 120 × 45 × 38 cm / approximately 205 L absolute-minimum footprint from Seriously Fish and preserved TF&A's 55 US gal minimum / 75 US gal preferred recommendation.
