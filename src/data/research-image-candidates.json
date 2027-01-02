@@ -4539,5 +4539,17 @@
     "imageStatus": "needs_review",
     "imageReviewedAt": "2027-01-01",
     "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Percnon gibbesi. Photo licence code: cc-by-sa. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "caridina-breviata": {
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Bumblebee_shrimp_%28Gnathophyllum_americanum%29_%2824408569456%29.jpg/1280px-Bumblebee_shrimp_%28Gnathophyllum_americanum%29_%2824408569456%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Bumblebee_shrimp_(Gnathophyllum_americanum)_(24408569456).jpg",
+    "imageCredit": "Rickard Zerpe",
+    "imageLicense": "CC BY-SA 2.0",
+    "imageStatus": "needs_review",
+    "imageMatchType": "lookalike",
+    "imageTargetId": "caridina-breviata",
+    "imageTargetScientificName": "Caridina breviata N.K. Ng & Cai, 2000",
+    "imageReviewedAt": "2027-01-02",
+    "imageNotes": "Provisional common-name or alias match. Treat as a lookalike candidate only and confirm the species visually before use."
   }
 }
