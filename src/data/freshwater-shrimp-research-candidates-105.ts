@@ -131,4 +131,30 @@ export const FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_105: CatalogueResearchCandida
       'No verified South African captive-bred provenance or lawful import clearance is established for any individual Tiger line.'
     ]
   },
+  {
+    id: 'caridina-snow-zebra-trade',
+    commonName: 'Snow Zebra Shrimp',
+    scientificName: 'Caridina sp. (Sulawesi trade identity unresolved)',
+    category: 'Crustaceans',
+    subcategory: 'Sulawesi Caridina',
+    waterTypes: ['Freshwater'],
+    aliases: ['Sulawesi Snow Zebra', 'Snow Zebra Sulawesi Shrimp', 'Black and White Sulawesi Shrimp'],
+    summary: 'A black-and-white banded Sulawesi freshwater shrimp sold under the trade name Snow Zebra. The exact species behind this name is not settled, so this is a trade listing rather than a formal species identification.',
+    caution: 'Do not assign this shrimp to Caridina dennerli, C. woltereckae or another named species from appearance alone. The trade name is not a taxon. Use the general Sulawesi habitat guidance only as a provisional starting point; obtain the breeder’s exact identification and locality before treating species-specific care or conservation status as established.',
+    sourceUrl: 'https://tropicalfishandaquariums.com/shrimp/sulawesi-shrimp/',
+    batch: 105,
+    reviewedOn: '2027-01-02',
+    status: 'Research candidate — trade identity unresolved',
+    references: [
+      'https://tropicalfishandaquariums.com/shrimp/sulawesi-shrimp/',
+      'https://www.practicalfishkeeping.co.uk/features/the-jewels-of-sulawesi',
+      'https://www.keybiodiversityareas.org/en/site/factsheet/16384/assessment'
+    ],
+    researchNotes: [
+      'The trade guide describes Snow Zebra as black-and-white banded and states that the exact species behind the name is not settled.',
+      'Do not create a scientific species name from the trade label. Retain Caridina sp. only as a provisional genus-level placement.',
+      'The guide places Snow Zebra among Sulawesi lake shrimp and says the group shares warm, soft-to-moderately mineralised alkaline lake water. Apply only as a cautious provisional group range, not as a verified species optimum.',
+      'No verified breeder provenance, exact lake locality, captive-bred status or species-level conservation assessment is available for this trade name.'
+    ]
+  },
 ];
