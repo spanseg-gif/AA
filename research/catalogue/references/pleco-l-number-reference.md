@@ -206,11 +206,13 @@ The Tiger Pleco profile remains **research-incomplete** because several species-
 
 ### L004/L005 Angelicus Pleco
 
-- L004 and L005 are the same Rio Tocantins population near Cametá, with L004 described as juvenile form and L005 as adult form in classic L-number references. AA keeps L005 as an alias of L004.
+- L004 and L005 are the same Rio Tocantins population near Cametá, with L004 described as juvenile form and L005 as adult form in specialist sources. AA keeps L005 as an alias of L004.
 - L028 (Rio Guamá) and L073 (Rio do Pará) are distinct geographic populations and remain separate catalogue identities; do not alias them to L004 without stronger taxonomic evidence.
 - Correct identity is Hypancistrus sp.; “Peckoltia angelicus” is an incorrect trade name.
 - Size reports: approximately 10 cm standard length / 12 cm total length, with some sources reporting 12–15 cm. Temperature 25–30°C; pH 5.5–7.5; strong current and high oxygenation. Cave-spawner; male brood care; captive breeding reported.
 - Sources: Seriously Fish, ScotCat, AquaInfo, Catfish Codex.
+
+- **Feeding structure:** the app profile now uses exactly the nine approved feeding categories; fry-specific first foods, measured portions and conditioning schedules remain unresolved.
 
 ### L006 Brown Dot Peckoltia
 
