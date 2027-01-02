@@ -995,3 +995,22 @@ Sources:
 - Tropical Fish Site — L002 care and breeding: https://www.tropicalfishsite.com/tiger-peckoltia-panaque-sp-l002/
 - Tropical Fish & Aquariums — conflicting L002/*P. tankei* assignment: https://tropicalfishandaquariums.com/plecos/tiger-pleco/
 - PLOS ONE — description of *Panaqolus tankei* from the Xingu: https://pmc.ncbi.nlm.nih.gov/articles/PMC5102395/
+
+
+## 2027-01-02 — L003 Kieser Pleco combined audit
+
+- **Identity and catalogue:** retain one Kieser Pleco record as *Baryancistrus* sp. L003 from the Rio Tocantins drainage near Cametá, Pará, Brazil. The species remains undescribed; do not assign a binomial. Keep Kaiser Pleco as a spelling/trade-name alias only. L026 is *Baryancistrus niveatus*, a separate look-alike; do not merge it with L003.
+- **Adult size and footprint:** ScotCat reports about 25 cm TL, Welsfans about 30 cm TL and L-Welse more than 20 cm. Retain 25–30 cm TL as the working adult range rather than a falsely exact maximum. Welsfans and L-Welse both give a 150 cm aquarium-length recommendation; treat this as a source reference, with broad floor area, secure retreats and filtration also required. No verified L003-specific minimum volume in litres was found.
+- **Water:** ScotCat reports 26–30°C and pH 6.5–7.2; Welsfans 25–29°C and pH 5.5–7.5; L-Welse 24–28°C and pH 6–8. The three-source overlap is 26–28°C and pH 6.5–7.2. GH, KH and TDS remain unverified.
+- **Habitat and setup:** Welsfans records clear water and Rio Tocantins origin. L-Welse emphasises oxygen-rich water, wood and regular food access. Provide strong flow and high oxygenation with quieter refuges, stable wood/rock/cave structures and efficient filtration.
+- **Social behaviour:** ScotCat warns that adults can be extremely territorial, especially toward other Baryancistrus. Welsfans recommends small groups but says individual keeping is possible. Keep a single adult as the lower-risk default; only attempt a small group with a very large footprint, separated retreats and multiple feeding stations.
+- **Diet and feeding:** Welsfans and L-Welse classify the fish as predominantly vegetarian; ScotCat lists vegetables plus frozen bloodworm, insect larvae and prawn/shrimp foods. Use a plant-focused grazer diet, with animal foods as occasional supplements. L-Welse recommends several feeds per day for Baryancistrus; treat this as specialist husbandry guidance rather than a measured L003-specific schedule. The app profile now has exactly the nine approved feeding categories and includes portions, access, leftovers and under/overfeeding signs.
+- **Breeding and other gaps:** Welsfans marks breeding unknown; no reliable species-specific captive breeding, egg, fry, lifespan or first-food details were found. Sexing clues include a broader/longer male head and longer pectoral-fin spines; do not invent a male/female body-size difference. South African legal status remains unverified.
+- **Image status:** no L003 image assignment was found in the current research image candidate registry during this audit. Do not reuse an L026 or other Baryancistrus photo as an L003 image without an exact identity check and rights metadata.
+
+Sources:
+- ScotCat — Baryancistrus sp. L003: https://www.scotcat.com/loricariidae/baryancistrus_l03.htm
+- Welsfans — Baryancistrus sp. L003: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=82
+- L-Welse — Baryancistrus sp. L003: https://www.l-welse.com/reviewpost/showproduct.php/product/12
+- Welsfans — Baryancistrus genus comparison: https://www.suedamerikafans.de/en/wels-datenbank/welsgattung/?gattung=7
+- ScotCat — Baryancistrus niveatus L026: https://www.scotcat.com/loricariidae/baryancistrus_niveatus.htm
