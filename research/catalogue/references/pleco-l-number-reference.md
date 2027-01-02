@@ -128,26 +128,31 @@ The following identities are now connected to existing app records or searchable
 - Aquarist Atlas — Plecos: https://www.aquaristatlas.com/plecos/
 - AquaInfo — L-Numbers and LDA-numbers? The explanation!: https://aquainfo.nl/en/l-numbers-and-lda-numbers-the-explanation/
 
-## L001 care-research application — 27 December 2026
+## L001 care-research application — updated 2 January 2027
 
-The existing Gold Spot Pleco (L001) profile now has a 12-section research draft applied. The record remains research-incomplete while the unresolved fields below are checked.
+The Gold Spot Pleco (L001) profile retains all 12 main sections and remains **research-incomplete**. This audit checked identity, L-number relationships, size, tank planning, water, behaviour, feeding, breeding and source coverage together.
 
-- **Adult size:** Sources vary from approximately 30–35 cm to 40 cm and up to 50 cm total length. A documented standard-length measurement must not be mistaken for total length. The app plans conservatively around 40–50 cm TL.
-- **Aquarium footprint:** Published minimums vary substantially. The profile treats 250 L / 150 cm as a lower-end reference and recommends planning for an adult tank at least 180 cm long with a broad footprint and roughly 450–570 L or more. Volume alone is not a guarantee of suitability.
-- **Water:** The practical overlap is about 25–29°C and pH 6.5–7.2. GH values differ by source; KH and TDS remain unverified.
-- **Diet:** Omnivorous grazer/forager; algae and biofilm are not a complete diet. The profile includes vegetable matter, complete sinking foods and occasional animal-protein foods, plus feeding-access and leftover-removal guidance.
-- **Behaviour:** Generally peaceful with suitable community fish, but mature individuals may become territorial with their own kind and similarly sized loricariids.
-- **Breeding:** Natural nesting is associated with burrows in muddy riverbanks; home-aquarium breeding is considered very difficult. Egg counts, incubation and fry care remain unresolved.
-- **Sexing:** Males are reported to have larger fins, especially the dorsal fin. No reliable sex-specific body-size difference has been established, so the profile uses one shared adult-size estimate.
-- **Conservation/legal:** Least Concern is reported in the 2022 assessment cited by specialist catfish references. Current South African import and possession status remains unverified.
+- **Identity and L022:** *Pterygoplichthys joselimaianus* (Weber, 1991) is supported by FishBase, ScotCat and Welsfans. ScotCat says L001 and L022 are probably the same species, while Welsfans maintains separate L-number pages and records differing colour forms. The catalogue retains L022 as a searchable alias, but the profile now explains that the allocation is generally accepted rather than treating every locality assignment as fully resolved.
+- **Adult size:** ScotCat reports about 40 cm total length; Welsfans reports approximately 50 cm total length and documents 307 mm standard length. FishBase records 39.5 cm standard length. Fishkeeper and Fishkeeping give lower figures of 35 cm and 30 cm respectively. These values use different sources and sometimes different measurement bases; the profile plans for a large adult and does not present 30–35 cm as a guaranteed maximum.
+- **Aquarium footprint:** Welsfans lists 150 cm, while ScotCat advises adult aquaria over 180 cm because mature fish become boisterous and territorial. The profile uses at least 180 cm as a conservative adult planning length. The 450–570 L range is an illustrative planning guide, not a published species-specific minimum; footprint, filtration and stocking remain decisive.
+- **Water:** Temperature sources overlap around 26–29°C (ScotCat 25–29°C; FishBase 24–29°C; Welsfans 26–30°C). ScotCat gives pH 6.5–7.2, while Welsfans lists a broader pH 5.0–7.5 range. Hardness sources conflict: Fishkeeping reports 3–10 dGH and Fishkeeper says the fish acclimatises up to 20 dH. KH and TDS remain unverified.
+- **Origin and habitat:** Tocantins basin, Brazil, including Rio Tocantins and connected Araguaia tributaries; Welsfans describes the water type as clear water.
+- **Diet and feeding:** Welsfans classifies the species as mostly omnivorous and records detritus in gut examination. Algae and biofilm are supplementary, not a complete diet. The app feeding notes have been reorganised into the approved nine categories, including age-based frequency, portions, food variety/preparation, food access, leftover removal and under/overfeeding signs.
+- **Behaviour and social care:** Welsfans says small groups are recommended and individual keeping is possible; ScotCat warns that adults become boisterous and territorial and recommends large single-species aquaria. The profile presents a single adult as the lower-risk home-aquarium default, with groups conditional on exceptional space and separate shelters.
+- **Breeding:** Fishkeeping reports natural nesting tunnels excavated into muddy riverbanks; ScotCat and Welsfans report pond breeding for the aquarium trade. Precise spawning, egg, incubation and fry-care details remain unresolved.
+- **Sexing and lifespan:** Males are reported to have larger fins, especially the dorsal fin, but no reliable sex-specific body-size difference is established. The fish is described as long-lived, but a dependable species-specific captive lifespan in years remains unverified.
+- **Conservation/legal:** FishBase records Least Concern (assessed 2018), and ScotCat cites the 2022 IUCN assessment as Least Concern. Current South African import and possession status remains unverified.
 
 ### L001 source list
 
+- FishBase — *Pterygoplichthys joselimaianus*: https://www.fishbase.org/summary/Pterygoplichthys-joselimaianus
 - ScotCat — *Pterygoplichthys joselimaianus*: https://www.scotcat.com/loricariidae/pterygoplichthys_joselimaianus.htm
+- Welsfans — L001: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=86
+- Welsfans — L022: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=107
 - Fishkeeping — Gold Spot Pleco L001/L022 care sheet: https://www.fishkeeping.co.uk/modules/caresheets/caresheet.php?caresheetID=94
-- Glass & Gill — Gold Spot Pleco care and keeping: https://www.glassandgill.co.za/products/gold-spot-pleco
 - Fishkeeper — Marbled Sailfin Plec L001/L022: https://www.fishkeeper.co.uk/fish/freshwater/catfish/marbled-sailfin-plec-l001-l022
-- Welsfans — Pterygoplichthys joselimaianus L001: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=86
+- Glass & Gill — Gold Spot Pleco care and keeping: https://www.glassandgill.co.za/products/gold-spot-pleco
+- AquaInfo — *Pterygoplichthys joselimaianus* L001/L022: https://aquainfo.nl/artikel/pterygoplichthys-joselimaianus-l001/
 
 ## L002 care-research application — 27 December 2026
 
