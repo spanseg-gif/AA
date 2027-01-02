@@ -3067,14 +3067,13 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
       "feedingNotes": [
         "Adult feeding frequency: A deliberate daily feed is a practical husbandry baseline; no species-specific frequency trial was found.",
         "Juvenile feeding frequency: Offer suitable food daily and monitor body condition and access; no separate validated juvenile schedule was found.",
-        "Fry feeding frequency: Species-specific fry frequency and first foods are not established; do not copy a generic pleco schedule.",
-        "Suitable food types: Vegetable matter, complete sinking catfish foods and suitable frozen foods in a varied omnivorous diet.",
-        "Feeding behaviour and method: Grazes submerged surfaces; supplement periphyton with sinking foods.",
-        "Portion sizes: No measured species-specific portion is published; begin modestly and adjust to intake and body condition.",
-        "Feeding access in community aquariums: Use multiple feeding points where other bottom-dwellers compete and confirm that each fish reaches the food.",
-        "Leftover food and removal: Remove uneaten fresh or frozen food promptly, including food trapped in caves or rockwork.",
-        "Signs of underfeeding: Progressive thinning, hollow abdomen, sunken eyes, poor growth or failure to reach food.",
-        "Signs of overfeeding: Persistent leftovers, excess waste, rising nitrate, bloating or deteriorating water quality."
+        "Fry feeding frequency and first foods: Species-specific fry frequency and first foods are not established; do not copy a generic pleco schedule.",
+        "Breeding and recovery feeding: No species-specific conditioning, spawning-period or post-spawning recovery schedule is established; maintain the normal varied diet and body condition.",
+        "Portion sizes and signs of inadequate or excessive feeding: No measured species-specific portion is published; begin modestly and adjust to intake and body condition. Underfeeding signs include progressive thinning, hollow abdomen, sunken eyes, poor growth or failure to reach food. Overfeeding signs include persistent leftovers, excess waste, rising nitrate, bloating or deteriorating water quality.",
+        "Food variety, suitable food types, rotation and nutritional balance: Omnivorous diet with vegetable matter, complete sinking catfish foods and suitable frozen foods; rotate items rather than relying on one food.",
+        "Food size, preparation and suitable prepared foods: Use appropriately sized sinking tablets/pellets and portion vegetables or frozen foods so the fish can consume them; no species-specific preparation method is established.",
+        "Natural diet, feeding classification and feeding adaptations: Omnivorous; grazes submerged surfaces, so supplement natural periphyton with deliberate sinking foods.",
+        "Feeding behaviour, food access and feeding management: Use multiple feeding points where other bottom-dwellers compete, confirm the fish reaches food, and promptly remove uneaten fresh or frozen food from caves and rockwork."
       ]
     }),
 
