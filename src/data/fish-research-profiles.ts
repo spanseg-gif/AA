@@ -10900,34 +10900,38 @@ FISH_RESEARCH_PROFILES["pleco-l142"] = createPlecoResearchDraft({
 
 // Pleco research batch — next ten outstanding canonical identities, 28 December 2026.
 FISH_RESEARCH_PROFILES["pleco-l012"] = createPlecoResearchDraft({
-  id: "pleco-l012", reviewedOn: "2026-12-28",
-  identification: "Gainsboro Pleco — *Ancistomus feldbergae* (Oliveira, Rapp Py-Daniel, Zuanon & Rocha, 2012), Loricariidae. L012 is the adult form and L013 the juvenile form of the same Rio Xingu population; retain L013 as an alias, not a second species. L163 is a separate, similar-looking Rio do Pará form and is sometimes incorrectly sold under the L163 label.",
-  adultSizeAndFootprint: "Published estimates range from about 17 cm to 20 cm total length. Plan around the larger estimate and a long aquarium footprint; a 150 cm tank-length reference is reported. Do not plan from juvenile L013 size.",
-  originAndHabitat: "Rio Xingu basin, Pará, Brazil; type locality is the Rio Xingu near Ilha de Babaquara upstream of Altamira. Recorded in rocky, flowing river habitat with crevices and shelter. Do not merge the separate Rio do Pará L163 form into this locality.",
-  waterAndStability: "Published aquarium references cluster around 25–29°C and pH 6.0–7.5; another care account reports 26–30°C and pH 5–7. GH, KH and TDS limits are not established. Keep stable, clean, well-oxygenated water rather than chasing extremes.",
-  flowOxygenSubstrate: "Provide strong but not exhausting circulation, high oxygenation, smooth rockwork, driftwood and several secure caves. Leave open bottom routes and avoid unstable hardscape.",
-  socialBehaviour: "Generally described as peaceful, but mature males can be territorial around caves. Males develop broader heads and stronger odontodes; no distinct male/female body-size difference is established. Provide several caves and broken sightlines if kept with other bottom-dwellers.",
-  dietAndHealth: "Omnivorous with a slight preference for meaty foods in some aquarium accounts. Offer quality sinking foods with suitable frozen/live invertebrates and some vegetable matter. Ensure food reaches the bottom and monitor body condition.",
-  lifespanGrowthSourcing: "A reliable captive lifespan and growth curve were not verified. Confirm L012/L013 identity carefully; L163 is a similar-looking but separate trade form. Current South African legal and import status is unverified.",
-  breeding: "Cave-spawning is reported, with the male guarding the eggs/young. Detailed clutch size, incubation time, fry development and first-food protocol were not reliably established for this population.",
-  communitySuitability: { verdict: "Conditional", reason: "Potentially compatible with peaceful fish that share its warm, oxygen-rich conditions, but adult size, cave competition and bottom-area needs require a large, well-filtered aquarium. Avoid large predators and aggressive cave competitors." },
+  id: "pleco-l012", reviewedOn: "2027-01-02",
+  identification: "Gainsboro Pleco — Ancistomus feldbergae (Oliveira, Rapp Py-Daniel, Zuanon & Rocha, 2012), Loricariidae. L012 and L013 are trade codes for the same Rio Xingu species. The mapping of the codes to adult and juvenile forms conflicts: the original 2012 description and FishBase list L012 as the juvenile form, while Catfish Codex describes L012 as adult and L013 as juvenile; Welsfans treats L012 as a synonym of L013 without resolving age mapping. Keep L013 as a searchable alias, but do not present either code as a definitive life-stage label. L163 is a similar Rio do Pará allocation whose identity remains unresolved pending specimen comparison.",
+  adultSizeAndFootprint: "FishBase and the original description report 17.08–17.1 cm standard length; aquarium sources commonly give about 20 cm total length. Standard length excludes the caudal fin and must not be presented as total length. Plan for an adult around 20 cm total length. Welsfans, L-Welse and Zoopet recommend approximately 150 cm aquarium length; Zoopet gives 300 L. Use a broad footprint, strong filtration and high oxygenation. No reliable male/female body-size difference is established.",
+  originAndHabitat: "Native to the Rio Xingu basin, Pará, Brazil; the type locality is near Ilha de Babaquara upstream of Altamira. The original description records shallow rapids with flat rocks over coarse sand and pebbles. Fish hide beneath rocks during the day and graze the upper rock surfaces at night. L163 is recorded from the Rio do Pará near Portel and remains a similar but unresolved locality form.",
+  waterAndStability: "Published temperature guidance clusters around 26–30°C: Welsfans, L-Welse and Zoopet all report this range, while Aquarist Atlas gives 25–30°C. Published pH ranges include 5.0–7.0 (Welsfans/Zoopet) and 5.5–7.5 (L-Welse); use approximately pH 5.5–7.0 as a practical overlap, not a proven optimum. No dependable species-specific GH, KH or TDS target was established. Maintain clean, stable, highly oxygenated water and avoid abrupt changes.",
+  flowOxygenSubstrate: "A shallow-rapids species that needs strong circulation and high oxygenation. Provide flat smooth rocks over coarse sand or fine pebbles, with secure crevices and shaded retreats. Mature rock surfaces and biofilm are important feeding surfaces. Keep décor stable and leave enough open space for movement; provide strong filtration and regular water changes.",
+  socialBehaviour: "Generally peaceful, but mature males can be territorial around caves and preferred resting sites. Welsfans recommends small groups while allowing individual keeping. Provide several caves and separate resting places; monitor male competition and ensure subordinate fish can reach food.",
+  dietAndHealth: "Primarily herbivorous epilithic diatom grazer. The original description reports diatoms at approximately 83% of stomach-content volume, with sponge fragments and sediment also present; Aquarist Atlas confirms this diet. In captivity provide mature biofilm on flat rocks, algae/spirulina wafers and suitable blanched vegetables. Complete sinking foods can supplement the diet; frozen or live invertebrates should be occasional extras, not the staple. This species is not a wood-eater and wood is not a dietary requirement.",
+  lifespanGrowthSourcing: "A reliable species-specific captive lifespan, growth curve and age at maturity were not established. FishBase reports an IUCN assessment of Least Concern dated 7 November 2018. Most aquarium specimens are reported as wild-caught from the Xingu trade; captive breeding has not been documented in standard hobby references. Confirm the locality and code because L163 is a similar-looking Rio do Pará form and trade labels can be confused.",
+  breeding: "ScotCat describes the species as a cave spawner, but Aquarist Atlas reports no documented captive breeding and says cave spawning is presumed from subfamily membership rather than observed for this species. Treat cave spawning and male guarding as an inference, not a confirmed L012 protocol. Courtship, egg count, incubation, fry development and first foods remain unverified.",
+  communitySuitability: { verdict: "Conditional", reason: "Potentially compatible with peaceful fish that tolerate strong current and high oxygen, but the species needs mature grazing surfaces, stable warm water and substantial bottom area. Avoid large predators and aggressive cave competitors." },
   southAfricaLegal: legalPending,
-  unresolved: ["Resolve the 17–20 cm adult-size range and establish a validated minimum footprint.", "Confirm GH/KH/TDS and nitrate guidance.", "Verify captive lifespan, growth and detailed fry-rearing stages.", "Check current South African import, possession and invasive-species requirements.", "Keep L163 separate unless new taxonomic evidence proves synonymy."],
+  unresolved: ["Resolve conflicting L012/L013 adult-versus-juvenile code mapping; original description and FishBase differ from Catfish Codex.", "Determine whether L163 is a distinct species or a geographically separate form of A. feldbergae through specimen comparison.", "Confirm GH, KH, TDS, nitrate guidance and exact preferred current.", "Verify captive lifespan, growth and age at maturity.", "Confirm captive breeding, spawning observations, clutch size, incubation and fry-rearing details.", "Check current South African import, possession and invasive-species requirements."],
   sources: [
+    { label: "Original 2012 description — Peckoltia feldbergae / Ancistomus feldbergae", url: "https://www.researchgate.net/publication/260098720_A_New_Species_of_the_Ornamental_Catfish_Genus_Peckoltia_Siluriformes_Loricariidae_from_Rio_Xingu_Basin_Brazilian_Amazon" },
+    { label: "Welsfans — Ancistomus feldbergae L013", url: "https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=98" },
+    { label: "L-Welse — Ancistomus feldbergae L012", url: "https://www.l-welse.com/reviewpost/showproduct.php?product=21" },
     { label: "ScotCat — Ancistomus feldbergae", url: "https://www.scotcat.com/loricariidae/ancistomus_feldbergae.htm" },
     { label: "Catfish Codex — Ancistomus feldbergae L012/L013", url: "https://catfishcodex.com/page-one/ancistomus/ancistomus-feldbergae/" },
+    { label: "Aquarist Atlas — Ancistomus feldbergae L012", url: "https://www.aquaristatlas.com/plecos/ancistomus-feldbergae/" },
+    { label: "FishBase — Ancistomus feldbergae", url: "https://www.fishbase.org/summary/67117" },
     { label: "Zoopet — Ancistomus feldbergae", url: "https://www.zoopet.com/fiskar/fisk.php?NR=1081" },
-    { label: "ScotCat — Ancistomus sp. L163 (separate form)", url: "https://www.scotcat.com/loricariidae/ancistomus_sp_l163.htm" }
-  ],
-  feedingNotes: plecoBatchFeeding(
-    "Varied omnivorous sinking foods, quality pellets/tablets, suitable frozen or live invertebrates such as insect larvae and small crustaceans, plus modest vegetable matter.",
-    "No measured L012-specific schedule is published; offer a modest regular meal and observe body condition and actual intake.",
-    "Growing juveniles need reliable access to small sinking foods and suitably sized invertebrates; an exact L013 schedule is not established.",
-    "A species-specific fry first-food schedule was not verified; do not copy timings from other Ancistomus.",
-    "Feed after lights dim if shy individuals are outcompeted; distribute food near more than one cave.",
-    "Confirm each fish feeds and remove uneaten animal foods promptly; keep caves and substrate free of trapped waste."
-  )
-});
+    { label: "L-Welse — Ancistomus cf. feldbergae L163", url: "https://www.l-welse.com/reviewpost/showproduct.php/product/177/cat/35" },
+    { label: "ScotCat — Ancistomus sp. L163", url: "https://www.scotcat.com/loricariidae/ancistomus_sp_l163.htm" }
+  ],  feedingNotes: plecoBatchFeeding(
+    "Primarily an epilithic diatom and aufwuchs grazer. Provide mature biofilm on flat rocks, algae and spirulina wafers, suitable vegetables and complete sinking foods; frozen/live invertebrates are occasional supplements, not the staple.",
+    "No controlled L012-specific schedule is published. Offer regular daily meals and maintain continuous access to mature grazing surfaces; adjust portions to body condition and actual intake.",
+    "Juveniles need reliable access to small sinking foods and grazing surfaces; a validated L013 age-specific schedule is not available.",
+    "No documented captive breeding or species-specific fry protocol was found; conditioning frequency and fry first foods remain unknown.",
+    "Feed near mature flat rocks and sheltered grazing areas; offer food after lights dim if shy fish are outcompeted.",
+    "Check that each fish feeds, remove uneaten vegetables and frozen foods promptly, and keep rock surfaces and substrate free of trapped waste."
+  )});
 
 FISH_RESEARCH_PROFILES["pleco-l021"] = createPlecoResearchDraft({
   id: "pleco-l021", reviewedOn: "2026-12-28",
