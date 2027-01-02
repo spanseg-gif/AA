@@ -116,8 +116,8 @@ export const TREATMENT_GUIDES: TreatmentGuide[] = [
     ],
     sources: [
       { label: 'Aquasabi — Mold on aquarium driftwood?', url: 'https://www.aquasabi.de/aquascaping-wiki-en_aquarium_mold-on-aquarium-driftwood' },
-      { label: 'Aquarium Arcanum — Driftwood and the white fuzz', url: 'https://www.aquariumarcanum.com/driftwood-choosing-preparing-and-the-white-fuzz/' },
-      { label: 'NeoMa Aquatics — Driftwood and white biofilm', url: 'https://neomaaquatics.com/en/guides/aquarium-driftwood-yellow-water-tannins-biofilm' }
+      { label: 'ADANA — Driftwood and white fungus after setup', url: 'https://adana.co.jp/en/contents/support/pdf/Lets_Start_with_A/Lets_Start_with_A.pdf#page=8' },
+      { label: 'Horizon Aquatics — Understanding biofilm on aquarium wood', url: 'https://www.horizonaquatics.co.uk/blogs/aquascaping-blogs/understanding-biofilm-on-aquarium-wood-what-it-is-why-its-nothing-to-fear' }
     ],
     correctiveActions: [
       'For typical biofilm on sound wood, either monitor it or gently brush and siphon it away. It may return while soluble organic compounds continue to leach from the wood.',
@@ -149,8 +149,8 @@ export const TREATMENT_GUIDES: TreatmentGuide[] = [
       'Do not remove every snail automatically. A modest population can be part of the aquarium clean-up community.'
     ],
     sources: [
-      { label: 'Practical Fishkeeping — Freshwater aquarium algae: identify, prevent and control', url: 'https://www.practicalfishkeeping.co.uk/features/freshwater-aquarium-algae-identify-prevent-and-control' },
-      { label: 'Aquarium Co-Op — Aquarium snail care and control', url: 'https://www.aquariumcoop.com/blogs/aquarium/aquarium-snails' }
+      { label: 'Practical Fishkeeping — How do I deal with aquarium snails?', url: 'https://www.practicalfishkeeping.co.uk/fishkeeping-answers/how-do-i-deal-with-aquarium-snails/' },
+      { label: 'ThinkFish — Controlling snails in an aquarium', url: 'https://www.thinkfish.co.uk/article/control-kill-and-prevent-snails-in-your-aquarium' }
     ],
     correctiveActions: [
       'Remove excess snails manually or use a suitable aquarium snail trap, checking it frequently and removing captured animals humanely and appropriately.',
@@ -184,8 +184,8 @@ export const TREATMENT_GUIDES: TreatmentGuide[] = [
       'Avoid blanket algaecide dosing or abrupt changes to lighting, CO2 or water chemistry. Correct the underlying husbandry gradually and protect livestock.'
     ],
     sources: [
-      { label: 'Practical Fishkeeping — Freshwater aquarium algae: identify, prevent and control', url: 'https://www.practicalfishkeeping.co.uk/features/freshwater-aquarium-algae-identify-prevent-and-control' },
-      { label: 'Aquasabi — Black beard algae', url: 'https://www.aquasabi.de/aquascaping-wiki-en_algae_bba-black-beard-algae' },
+      { label: 'Aquarium Calculators — Black beard algae identification', url: 'https://www.theaquariumcalculators.com/blog/black-beard-algae/' },
+      { label: 'NeoMa Aquatics — Aquarium algae types and solutions', url: 'https://neomaaquatics.com/en/guides/aquarium-algae-types-and-solutions' },
       { label: 'Aquasabi — Mold on aquarium driftwood?', url: 'https://www.aquasabi.de/aquascaping-wiki-en_aquarium_mold-on-aquarium-driftwood' }
     ],
     correctiveActions: [
@@ -198,6 +198,42 @@ export const TREATMENT_GUIDES: TreatmentGuide[] = [
       'Maintain healthy plant growth, remove deteriorating leaves, and keep filtration, circulation and substrate maintenance appropriate.',
       'Avoid overfeeding and remove decaying organic matter. Make changes gradually and monitor the response rather than repeatedly changing several variables at once.',
       'Inspect new plants and décor before introduction and monitor early growth so it can be identified and managed before spreading.'
+    ]
+  },
+  {
+    id: 'air-pump-not-working',
+    title: 'Air pump stopped working or is not bubbling',
+    whatItMeans: 'An air pump that stops, becomes unusually noisy or no longer produces bubbles may have lost power, failed mechanically, become disconnected, or be affected by a blocked, kinked or leaking airline, faulty check valve or clogged air stone. Bubbles are not the same as oxygen level: surface movement and gas exchange, filter circulation, stocking and temperature also matter.',
+    firstSteps: [
+      'Look at the fish immediately. If they are gasping at the surface, breathing rapidly or losing balance, treat this as urgent while checking the equipment.',
+      'Check the wall socket, plug, power switch and cable for an obvious safe-to-check interruption. Do not handle damaged wiring or electrical equipment with wet hands.',
+      'Check whether the pump is running or vibrating. If it runs but no bubbles appear, inspect the airline for kinks, disconnections, leaks, a blocked check valve or a clogged air stone.',
+      'If the pump is silent or unusually hot, unplug it before inspection and follow the manufacturer instructions. Do not open electrical equipment while connected.',
+      'Restore aeration using a safe working air pump or other suitable surface agitation. Make sure the replacement setup is appropriate for the tank and that electrical connections remain dry and protected by a drip loop.',
+      'Check temperature and test ammonia and nitrite promptly if fish are distressed or the failure may have reduced circulation or filtration. Do not assume bubbles alone prove the water is safe.'
+    ],
+    productType: 'This is an equipment fault, not a disease. Do not add medication or water-treatment chemicals to fix a failed pump.',
+    examples: [],
+    cautions: [
+      'If fish are in severe respiratory distress, prioritise safe aeration and water-quality checks; do not delay urgent action while troubleshooting a pump.',
+      'Never immerse, open or handle a mains-powered pump or plug with wet hands. Unplug before disconnecting airlines or inspecting equipment.',
+      'If a filter has stopped too, treat it as a separate circulation and biological-filtration risk and check ammonia and nitrite.'
+    ],
+    sources: [
+      { label: 'OATA — Freshwater aquarium care guide', url: 'https://ornamentalfish.org/wp-content/uploads/Freshwater-shrimp-and-snails.pdf' },
+      { label: 'Aquarium Co-Op — Air pump troubleshooting', url: 'https://www.aquariumcoop.com/blogs/aquarium/aquarium-air-pump' }
+    ],
+    correctiveActions: [
+      'Restore safe aeration immediately with a working pump, airline and air stone or suitable filter outlet surface agitation. Secure the airline and correct kinks or leaks.',
+      'Replace a failed air stone, check valve, airline or pump with aquarium-suitable equipment after confirming which part has failed.',
+      'If livestock are distressed, increase surface movement, check temperature and test ammonia and nitrite. Use an appropriate partial water change if test results or conditions require it.',
+      'If filtration has also stopped, restore it safely and monitor water quality closely; do not wash biological media under untreated tap water.'
+    ],
+    preventativeActions: [
+      'Check that bubbles or surface movement are present during routine observation, and listen for unusual pump noise or vibration.',
+      'Inspect airline connections, check valves and air stones periodically; clean or replace clogged components as appropriate.',
+      'Keep a suitable spare air pump or a practical backup aeration method available where loss of aeration would put livestock at risk.',
+      'Keep electrical connections dry, use a drip loop and protect plugs and equipment from splashes.'
     ]
   },
   {
