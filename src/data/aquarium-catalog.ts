@@ -440,14 +440,14 @@ function expandShrimpTradeListings(records: CatalogueResearchCandidate[]): Catal
       const id = `${record.id}-${slug(line.name)}`;
       const profile = record.profile ? {
         ...record.profile,
-        identification: `${line.name} is an ornamental trade colour or pattern name or selectively bred line within the ${record.commonName} group. ${record.profile.identification || ''}`.trim(),
+        identification: `${line.name} is a supplier-listed trade name or colour/pattern line within the ${record.commonName} group. ${record.profile.identification || ''}`.trim(),
       } : record.profile;
       expanded.push({
         ...record,
         id,
         commonName: record.id === 'caridina-bee-shrimp' ? `${line.name} (Bee shrimp)` : record.id === 'caridina-tiger-trade-shrimp' ? `${line.name} (Tiger Caridina)` : `${line.name} (Neocaridina shrimp)`,
         aliases: [...new Set([record.commonName, record.scientificName || '', ...line.aliases].filter(Boolean))],
-        summary: `${line.name} is a recognised ornamental trade colour or pattern name or line within the ${record.commonName} group. It retains the group's taxonomic identification and care requirements; it is not a separate species.`,
+        summary: `${line.name} is a supplier-listed trade name or colour/pattern line within the ${record.commonName} group. It retains the group's taxonomic identification and care requirements; it is not a separate species.`,
         profile,
         imageUrl: undefined,
         imageSourceUrl: undefined,
