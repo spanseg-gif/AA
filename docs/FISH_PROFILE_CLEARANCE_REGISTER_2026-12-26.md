@@ -1691,14 +1691,14 @@ Sources: ScotCat — https://www.scotcat.com/loricariidae/aphanotorulus_emargina
 - **Yellow Peacock Cichlid** — *Aulonocara baenschi* · Cichlids · Freshwater · `aulonocara-baenschi`
 - **Black Ruby Barb** — *Pethia nigrofasciata* · Barbs · Freshwater · `pethia-nigrofasciata`
 
-- **Hongi Cichlid** — *Labidochromis* sp. 'Hongi' · Cichlids · Freshwater · `labidochromis-sp-hongi`
-- **Dragon Blood Peacock** — hybrid trade form; no accepted binomial · Cichlids · Freshwater · `aulonocara-dragon-blood-hybrid`
+- **Hongi Cichlid** — *Labidochromis sp. 'Hongi'* · Cichlids · Freshwater · `labidochromis-sp-hongi`
+- **Dragon Blood Peacock** — *hybrid trade form; no accepted binomial* · Cichlids · Freshwater · `aulonocara-dragon-blood-hybrid`
 - **OB Peacock Cichlid** — hybrid trade form; no accepted binomial · Cichlids · Freshwater · `aulonocara-ob-peacock-hybrid`
-- **Polar Blue Peacock** — *Aulonocara* aquarium strain; parentage unpublished · Cichlids · Freshwater · `aulonocara-polar-blue-strain`
-- **Ruby Red Peacock** — *Aulonocara* line-bred aquarium strain · Cichlids · Freshwater · `aulonocara-ruby-red-strain`
-- **Strawberry Peacock** — *Aulonocara* hybrid; selectively bred trade line · Cichlids · Freshwater · `aulonocara-strawberry-hybrid`
-- **Taiwan Reef Cichlid** — *Protomelas* sp. 'Steveni Taiwan' · Cichlids · Freshwater · `protomelas-steveni-taiwan`
-- **Yellow Tail Acei** — *Pseudotropheus* sp. 'Acei' · Cichlids · Freshwater · `pseudotropheus-sp-acei`
+- **Polar Blue Peacock** — *Aulonocara aquarium strain; parentage unpublished* · Cichlids · Freshwater · `aulonocara-polar-blue-strain`
+- **Ruby Red Peacock** — *Aulonocara line-bred aquarium strain* · Cichlids · Freshwater · `aulonocara-ruby-red-strain`
+- **Strawberry Peacock** — *Aulonocara hybrid; selectively bred trade line* · Cichlids · Freshwater · `aulonocara-strawberry-hybrid`
+- **Taiwan Reef Cichlid** — *Protomelas sp. 'Steveni Taiwan'* · Cichlids · Freshwater · `protomelas-steveni-taiwan`
+- **Yellow Tail Acei** — *Pseudotropheus sp. 'Acei'* · Cichlids · Freshwater · `pseudotropheus-sp-acei`
 
 ## Verification status
 
