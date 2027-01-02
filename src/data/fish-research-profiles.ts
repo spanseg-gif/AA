@@ -10249,6 +10249,122 @@ FISH_RESEARCH_PROFILES["pleco-lda17"] = createPlecoResearchDraft({
   ]
 });
 
+FISH_RESEARCH_PROFILES["pleco-l319"] = createPlecoResearchDraft({
+  id: "pleco-l319", reviewedOn: "2027-01-02",
+  identification: "Small-spotted Snowball Pleco — Baryancistrus micropunctatus de Oliveira, Rapp Py-Daniel & Oyakawa, 2019. L319 is a formally described Jari-basin species and is distinct from the sympatric Baryancistrus hadrostomus L219/L323/L324. Its small, scattered body dots distinguish it from the large-mouthed, widely spaced-dot pattern of B. hadrostomus.",
+  adultSizeAndFootprint: "Published measurements are not directly comparable: Welsfans reports about 30 cm total length and a documented 189.9 mm standard length, while Aquarist Atlas gives 15 cm standard length. Use the larger total-length reference for planning and do not convert SL into TL. Welsfans gives a 200 cm aquarium-length reference; provide a very large, broad-bottom aquarium with strong filtration and oxygenation.",
+  originAndHabitat: "Endemic to the Jari River basin in northern Brazil, including the Jari/Iratapuru system. The type locality is downstream of Santo Antônio waterfall; records describe clear water and rocky, high-energy habitat. Welsfans notes a locality near a waterfall.",
+  waterAndStability: "Welsfans lists 26–30°C and pH 5.0–7.0. GH, KH and TDS are not established in the retrieved species-specific records. Maintain stable, clean, highly oxygenated water with ammonia and nitrite at 0 and low nitrate.",
+  flowOxygenSubstrate: "A rheophilic river species associated with waterfall/rock habitat. Provide strong, reliable circulation and high dissolved oxygen, secure smooth rockwork and sheltered retreats, while leaving enough open bottom area for feeding and movement. Prevent detritus accumulation behind rocks.",
+  socialBehaviour: "Welsfans recommends small-group keeping and says individual keeping is possible. It is recorded sympatrically with B. hadrostomus and Pseudacanthicus sp. L320 in the Jari system; sympatry does not guarantee compatibility in a confined aquarium. Provide substantial floor area and multiple feeding locations.",
+  dietAndHealth: "Welsfans classifies the diet as mostly vegetarian and records plant consumption. A periphyton/biofilm-grazing role is inferred from genus and microhabitat by Aquarist Atlas; published gut-content evidence was not located. Offer biofilm/aufwuchs, vegetable-rich sinking foods and appropriate prepared grazer foods; do not assume it is an obligate wood-eater.",
+  lifespanGrowthSourcing: "Described in 2019. Captive lifespan, growth curve and routine disease profile remain unverified. Preserve the L319 identity and Jari locality; do not confuse it with B. hadrostomus L219/L323/L324.",
+  breeding: "Captive breeding, clutch size, incubation, fry development and first foods remain unverified at species level. Do not copy a breeding protocol from another Baryancistrus.",
+  communitySuitability: { verdict: "Conditional", reason: "A very large, highly oxygenated, mature aquarium is required. Consider its large reported adult size, strong-flow habitat and bottom-space needs; avoid crowding and ensure peaceful tankmates do not monopolise food or retreats." },
+  southAfricaLegal: "Current South African import, possession, transport and invasive-species status has not been verified. Check current national and provincial requirements before acquisition or movement; never release aquarium fish.",
+  unresolved: [
+    "Resolve the published size discrepancy while preserving SL and TL measurements separately.",
+    "Find species-specific GH, KH, TDS and field water measurements.",
+    "Verify captive diet with published gut-content or feeding observations.",
+    "Find confirmed captive breeding, lifespan and growth data.",
+    "Verify current South African legal requirements."
+  ],
+  sources: [
+    { label: "de Oliveira et al. 2019 — original description, DOI 10.1643/CI-19-201", url: "https://doi.org/10.1643/CI-19-201" },
+    { label: "Welsfans — Baryancistrus micropunctatus L319", url: "https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=410" },
+    { label: "Aquarist Atlas — Baryancistrus micropunctatus", url: "https://www.cichlidatlas.com/plecos/baryancistrus-micropunctatus/" }
+  ],
+  feedingNotes: [
+    "Adult feeding frequency: Offer a modest daily feeding as a practical starting routine; species-specific feeding trials are not available.",
+    "Juvenile feeding frequency: Provide small daily meals during growth and verify that each fish reaches food; no species-specific schedule is published.",
+    "Fry feeding frequency: Species-specific fry first foods and feeding intervals are unknown; do not invent a schedule.",
+    "Suitable food types: Mostly plant/aufwuchs-oriented foods, biofilm and vegetable-rich sinking foods; the wild periphyton-grazer role is inferred rather than confirmed by gut-content study.",
+    "Feeding behaviour and method: Offer food across grazing surfaces and at several bottom locations; observe actual intake rather than assuming the fish is feeding.",
+    "Portion sizes: No measured species-specific ration is available. Start modestly and adjust to body condition and consumption.",
+    "Feeding access in community aquariums: Use multiple feeding points so subordinate fish are not excluded by dominant bottom-dwellers.",
+    "Leftover food and removal: Remove uneaten prepared foods promptly and siphon debris from rockwork and substrate.",
+    "Signs of underfeeding: Progressive thinning, hollow abdomen, poor growth, reduced activity or repeated failure to reach food.",
+    "Signs of overfeeding: Persistent leftovers, bloating, excess waste, fouled substrate or deteriorating water quality."
+  ]
+});
+
+FISH_RESEARCH_PROFILES["pleco-l489"] = createPlecoResearchDraft({
+  id: "pleco-l489", reviewedOn: "2027-01-02",
+  identification: "Jatapu Hypancistrus (L489) — Hypancistrus sp. L489 from the Rio Jatapu, Brazil. It is recorded syntopically with L429 but is retained as a separate L-number and form; resemblance to L404/L136 does not establish synonymy.",
+  adultSizeAndFootprint: "Catfish Codex reports a maximum of about 14 cm total length. No independent aquarium-footprint study was located; provide broad bottom area, secure rockwork and caves sized for adult fish rather than relying on a volume-only rule.",
+  originAndHabitat: "Discovered in the Rio Jatapu, Brazil, during a 2016 expedition. Catfish Codex reports that it occurs in the same locality as L429. The river system is not connected to the Rio Tacutu or Rio Negro populations associated with similar-looking L404/L136 forms.",
+  waterAndStability: "Catfish Codex recommends warm water around 27–30°C, soft and slightly acidic, with clean, well-oxygenated conditions. A verified species-specific pH range and GH/KH/TDS values were not provided; do not invent numeric limits.",
+  flowOxygenSubstrate: "Provide strong filtration, high oxygenation, clean water and steady circulation with calmer resting areas. Use smooth rockwork, wood and secure caves; prevent waste accumulation in crevices.",
+  socialBehaviour: "The available account describes Hypancistrus as generally peaceful but warns that males may quarrel over caves and females can be injured during breeding interactions. Provide multiple retreats and monitor individual condition. L489's long-term captive group behaviour is poorly documented.",
+  dietAndHealth: "The specialist account describes a carnivore-leaning diet including crustaceans, insect larvae and fish-based foods, with quality prepared foods that may contain some vegetable matter. Offer varied sinking foods and remove uneaten animal-based foods promptly.",
+  lifespanGrowthSourcing: "The 2016 discovery was reportedly brought to Germany but did not establish a continuing aquarium-trade population; Catfish Codex reports no commercial collection from the Rio Jatapu. Current captive availability, lifespan and growth curve are unverified.",
+  breeding: "Catfish Codex describes cave spawning with male brood care as the expected Hypancistrus pattern, but L489-specific successful captive breeding details were not verified. Treat this as genus-level guidance, not a confirmed L489 protocol.",
+  communitySuitability: { verdict: "Conditional", reason: "Only in a warm, clean, highly oxygenated aquarium with ample caves and feeding access. The limited captive history and potential cave competition make routine community suitability uncertain." },
+  southAfricaLegal: "Current South African import, possession, transport and invasive-species status has not been verified. Check current requirements before acquisition or movement; never release aquarium fish.",
+  unresolved: [
+    "Confirm whether any maintained captive population or later field collections have been documented.",
+    "Find L489-specific pH, GH, KH and TDS measurements.",
+    "Verify captive breeding and fry-rearing observations.",
+    "Establish captive lifespan and growth.",
+    "Verify current South African legal requirements."
+  ],
+  sources: [
+    { label: "Catfish Codex — Hypancistrus sp. L489", url: "https://catfishcodex.com/page-one/hypancistrus/hypancistrus-sp-l489/" },
+    { label: "Welsfans — L-number database", url: "https://www.suedamerikafans.de/en/wels-datenbank/l-nummern/" }
+  ],
+  feedingNotes: [
+    "Adult feeding frequency: Offer a modest daily feeding as a practical starting routine; no L489-specific feeding trial was found.",
+    "Juvenile feeding frequency: Offer small daily meals while growing and observe whether all fish reach the food.",
+    "Fry feeding frequency: No L489-specific fry schedule or first-food protocol was verified.",
+    "Suitable food types: Crustaceans, insect larvae, suitable fish-based foods and quality sinking preparations; include some vegetable matter in prepared foods.",
+    "Feeding behaviour and method: Place food near cave exits and across more than one bottom location so subordinate fish can feed.",
+    "Portion sizes: No measured species-specific ration is available. Start modestly and adjust to observed consumption and body condition.",
+    "Feeding access in community aquariums: Separate feeding points and ensure faster tankmates do not take all food before L489 reaches it.",
+    "Leftover food and removal: Remove uneaten frozen and prepared animal foods promptly and siphon waste from caves and rockwork.",
+    "Signs of underfeeding: Progressive thinning, hollow abdomen, poor growth, reduced activity or repeated failure to reach food.",
+    "Signs of overfeeding: Persistent leftovers, bloating, excess waste, fouled substrate or deteriorating water quality."
+  ]
+});
+
+FISH_RESEARCH_PROFILES["pleco-l498"] = createPlecoResearchDraft({
+  id: "pleco-l498", reviewedOn: "2027-01-02",
+  identification: "Madeira Peckoltia (L498) — Peckoltia cf. brevis L498, a provisional identification for a form recorded from the Rio Madeira in Brazil. Keep L498 separate from L405: specialist sources assign different collection details and retain separate L-numbers; shared basin and genus do not establish synonymy.",
+  adultSizeAndFootprint: "Welsfans reports approximately 14 cm total length and an 80 cm aquarium-length reference. Provide a structured bottom with several retreats and enough space for more than one fish if kept in a group.",
+  originAndHabitat: "Recorded from the Rio Madeira in Amazonas, Brazil; Welsfans gives a locality coordinate near -8.637, -63.906. The exact microhabitat and collection circumstances are not established in the retrieved account.",
+  waterAndStability: "Welsfans lists 26–30°C. A reliable L498-specific pH, GH, KH or TDS range was not found. Maintain stable, clean, well-oxygenated water and avoid importing water targets from L405 without evidence.",
+  flowOxygenSubstrate: "Provide effective filtration, good oxygenation and steady circulation, with sand or fine rounded substrate, wood/rock structure and secure retreats. Keep crevices accessible for maintenance and waste removal.",
+  socialBehaviour: "Welsfans recommends keeping small groups, while individual keeping is possible. Sex differences are described only at genus level through odontodes; do not turn that into a confirmed L498-specific sexing rule.",
+  dietAndHealth: "Welsfans classifies L498 as mostly omnivorous. Offer a varied sinking diet with vegetable and suitable animal components. Do not assume a specialised wood-eating diet.",
+  lifespanGrowthSourcing: "Species identity remains provisional as Peckoltia cf. brevis. Captive lifespan, growth curve and detailed sourcing history are not verified. Preserve L498 as a distinct trade/locality record.",
+  breeding: "Welsfans lists captive breeding as unknown. Provide caves and stable conditions, but do not claim a confirmed L498 spawning or fry protocol.",
+  communitySuitability: { verdict: "Conditional", reason: "Potentially suitable for a peaceful community with compatible warm-water conditions and adequate bottom space, but group housing requires multiple retreats and feeding points. Monitor competition and shrimp/invertebrate risk." },
+  southAfricaLegal: "Current South African import, possession, transport and invasive-species status has not been verified. Check current requirements before acquisition or movement; never release aquarium fish.",
+  unresolved: [
+    "Confirm the provisional Peckoltia cf. brevis identification with diagnostic material.",
+    "Find species-specific pH, GH, KH and TDS evidence.",
+    "Establish exact microhabitat and current locality records.",
+    "Find captive breeding, lifespan and growth data.",
+    "Verify current South African legal requirements."
+  ],
+  sources: [
+    { label: "Welsfans — Peckoltia cf. brevis L498", url: "https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=2480" },
+    { label: "Welsfans — Peckoltia genus comparison", url: "https://www.suedamerikafans.de/en/wels-datenbank/welsgattung/?gattung_name=Peckoltia" },
+    { label: "L-Welse — Peckoltia sp. L405, comparison record", url: "https://www.l-welse.com/reviewpost/showproduct.php/product/709" }
+  ],
+  feedingNotes: [
+    "Adult feeding frequency: Offer a modest daily feeding as a practical starting routine; adjust to body condition and observed intake.",
+    "Juvenile feeding frequency: Offer small daily meals during growth and ensure juveniles reach the food.",
+    "Fry feeding frequency: No verified L498-specific fry schedule or first-food protocol was found.",
+    "Suitable food types: Varied sinking foods with vegetable and suitable animal-based components; Welsfans classifies it as mostly omnivorous.",
+    "Feeding behaviour and method: Feed on the bottom near retreats and observe actual intake.",
+    "Portion sizes: No measured L498-specific ration is available. Start modestly and adjust to body condition and leftovers.",
+    "Feeding access in community aquariums: Use multiple feeding points so dominant bottom-dwellers cannot monopolise food.",
+    "Leftover food and removal: Remove uneaten frozen and prepared foods promptly and siphon debris from caves and substrate.",
+    "Signs of underfeeding: Progressive thinning, hollow abdomen, poor growth, reduced activity or repeated failure to reach food.",
+    "Signs of overfeeding: Persistent leftovers, bloating, excess waste, fouled substrate or deteriorating water quality."
+  ]
+});
+
 FISH_RESEARCH_PROFILES["pleco-l219"] = createPlecoResearchDraft({
   "id": "pleco-l219",
   "reviewedOn": "2026-12-28",
