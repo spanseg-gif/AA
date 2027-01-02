@@ -226,7 +226,8 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_28: Record<string, FishResearchProfi
       { label: "Seriously Fish — Protomelas taeniolatus", url: "https://www.seriouslyfish.com/species/protomelas-taeniolatus/" },
       { label: "FishBase — Protomelas taeniolatus", url: "https://www.fishbase.se/summary/2123" },
       { label: "AquaInfo — Protomelas taeniolatus / Red Empress", url: "https://aquainfo.nl/en/article/protomelas-taeniolatus-red-empress/" },
-      { label: "Fishkeeper — Red Empress Hap", url: "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/red-empress-hap" },\n      { label: "Nordiska Ciklidsällskapet — Protomelas taeniolatus species register", url: "https://ciklid.org/artregister/art.php?id=576" },
+      { label: "Fishkeeper — Red Empress Hap", url: "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/red-empress-hap" },
+      { label: "Nordiska Ciklidsällskapet — Protomelas taeniolatus species register", url: "https://ciklid.org/artregister/art.php?id=576" },
       { label: "Aquaholics Online — Red Empress Cichlid", url: "https://www.aquaholicsonline.com.au/Red-Empress-Cichlid-Protomelas-Taeniolatus-5cm" },
       { label: "Goliad Farms — Protomelas taeniolatus Red Empress", url: "https://goliadfarms.com/shop/protomelas-taeniolatus-red-empress/" },
       { label: "Tropical Fish & Aquariums — Red Empress Cichlid care sheet", url: "https://tropicalfishandaquariums.com/african-cichlids/red-empress-cichlid/" }
