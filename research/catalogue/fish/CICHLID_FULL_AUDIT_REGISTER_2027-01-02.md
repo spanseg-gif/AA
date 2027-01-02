@@ -122,6 +122,15 @@
 - Expanded shallow rocky/rock-sand habitat, aufwuchs grazing, sex dimorphism, male territoriality, harem arrangement, diet and maternal mouthbrooding. FishBase's note about cooperative protective stations is now interpreted more carefully: it may describe post-release fry guarding and does not necessarily contradict maternal mouthbrooding. The profile records maternal mouthbrooding as the established mode and cooperative post-release protection as a reported observation whose exact parental roles remain unresolved.
 - Audit remains **in progress**. The large adult-size discrepancy, named trade-form identity, adult group footprint and FishBase reproductive note need stronger primary evidence before sign-off.
 
+### Lake Malawi mbuna — Afra Cichlid (*Cynotilapia afra*)
+- Updated the existing profile in `src/data/freshwater-fish-research-batch-28.ts`; no duplicate record created.
+- Added identity checks: locality colour forms are not separate catalogue species, but should not be mixed for breeding. Diagnostic features include unicuspid teeth and flank bars continuing into the dorsal fin, distinguishing it from similar Pseudotropheus. Trade fish labelled only “Afra” remain locality-unresolved.
+- Adult size sources broadly converge but use different bases: FishBase and Seriously Fish both give about 10.1 cm SL; Mongabay reports males to 12 cm and females to 10 cm without specifying SL/TL; Greater Chicago Cichlid Association reports both sexes to about 4 inches. Profile keeps measurement labels and plans for a 10–12 cm overall adult rather than treating 12 cm as SL.
+- Aquarium footprint differs: Seriously Fish 100 × 30 cm (~90 L); Mongabay 100 cm length or 45–55 US gal; TF&A 55 US gal; breeder account describes a 50 breeder for a harem. Profile treats 90 L as a published lower reference and uses 120 × 45 cm as a cautious harem/group footprint.
+- Water ranges cross-checked: Seriously Fish 25–29°C/pH 7.5–8.5/GH 10–25; FishBase 23–27°C/pH 8.0–8.5/hardness from 15; Mongabay 23–27°C/pH 7.5–9.0/10–25 dH; TF&A 24–28°C/pH 7.5–8.5. Practical overlap is recorded without claiming a proven optimum.
+- Expanded ecology (territorial males graze rock biocover; more gregarious fish also feed on plankton), diet, locality separation, harem behaviour and maternal mouthbrooding. FishBase records maturity around 6–8 months. Seriously Fish and the Greater Chicago Cichlid Association both report 15–30 eggs and approximately three weeks' maternal incubation; the latter is an independent breeder account, not a controlled fecundity study.
+- Audit remains **in progress**; local colour-form identity, comfortable group footprint and KH/TDS remain unresolved.
+
 ## Source hierarchy and conflict handling
 
 Use species-specific peer-reviewed work, recognised taxonomic catalogues and specialist species accounts first; use OATA, aquaculture-extension material and reputable aquarium-care sources as supporting husbandry evidence; use TF&A as a comparison source, not the sole authority. A family guide is context only and must never replace an individual species range.
