@@ -3334,7 +3334,7 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
         "Food size, preparation and suitable prepared foods: Use appropriately sized sinking foods and prepare vegetables in manageable pieces; no L019-specific preparation protocol is published.",
         "Natural diet, feeding classification and feeding adaptations: Specialist accounts describe a mainly vegetarian grazer; captive foods should include plant matter, with animal foods as supplements.",
         "Feeding behaviour, food access and feeding management: Place plant foods on the bottom during its active period, use multiple feeding points where bottom-dwellers compete, confirm each fish reaches food and remove uneaten fresh/frozen food promptly."
-      ]]
+      ]
   }),
   'pleco-l032': createPlecoResearchDraft({
     id: "pleco-l032",
