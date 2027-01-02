@@ -947,3 +947,24 @@ The user-supplied Südamerikafans / Welsfans L-Wels database was checked directl
 - Welsfans — L350: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=441
 - ScotCat — L350: https://www.scotcat.com/loricariidae/peckoltia_pankimpuju.htm
 - Welsfans — L462: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=1614
+
+
+## 2027-01-02 — L001 Gold Spot Pleco combined audit
+
+- **Canonical identity:** retain one Gold Spot Pleco record as *Pterygoplichthys joselimaianus* (Weber, 1991). The current catalogue alias list is `Gold Spot Pleco`, `L001`, `L022`; no separate L022 record was found in the code search. ScotCat says L001 and L022 are probably the same species, while AquaInfo treats them as two numbers for this species. Keep the code supplied with each fish because colour forms are described differently. The TFA family guide's association of L001 with Adonis Pleco is a misallocation for AA's record; do not reassign L001 or add Adonis.
+- **Adult size:** keep source measurements separate. ScotCat reports about 40 cm total length; Welsfans reports about 50 cm total length and a documented 307 mm standard-length specimen; FishBase reports 39.5 cm standard length; Fishkeeper gives 35 cm and Fishkeeping 30 cm. Do not average standard length and total length or publish the smaller care-sheet figures as a settled maximum. Plan conservatively for a 40–50 cm total-length adult.
+- **Footprint and volume:** Welsfans lists 150 cm aquarium length; ScotCat recommends a large aquarium over 180 cm. Retain at least 180 cm length as the conservative adult planning recommendation. The existing 450–570 L planning range is an AA practical estimate based on a broad adult footprint, not a published species-specific minimum volume; dimensions and usable floor area matter more than litres alone.
+- **Water:** the overlap of Welsfans (26–30°C, pH 5.0–7.5), ScotCat (25–29°C, pH 6.5–7.2) and Fishkeeper (24–29°C, pH 6.5–7.8) supports a practical working range of 26–29°C and pH 6.5–7.2. Hardness is not settled: Fishkeeping reports GH 3–10 dGH, while Fishkeeper gives dH up to 20. No reliable species-specific KH or TDS target was found.
+- **Diet and feeding:** classify as an omnivorous grazer/forager with a plant-rich diet, complete sinking catfish foods and occasional animal-protein foods. Algae and biofilm are not sufficient alone. Daily deliberate feeding is a practical starting recommendation, not a measured species-specific schedule. The app's feeding notes now use exactly the nine approved feeding categories and retain portions, food preparation, competition/access, leftovers and under/overfeeding signs.
+- **Breeding:** natural nesting is associated with long tunnels in muddy riverbanks; commercial pond breeding is reported. Home-aquarium breeding is considered difficult. Maturity, courtship, clutch size, incubation, fry development and species-specific parental-care details remain unresolved.
+- **Other profile checks:** males are reported to have larger fins, especially the dorsal fin; do not invent separate male/female body-size ranges. Exact captive lifespan remains unknown. IUCN status is Least Concern in the cited 2022 assessment. South African legal status still needs separate verification.
+- **Image status:** the image-candidate attachment register names an exact-taxon Wikimedia image by Mark Barton under CC BY 3.0, but the current `research-image-candidates.json` and `catalogue-research.ts` do not contain a `pleco-l001` image assignment. Treat the candidate as a research lead, not proof that the image is attached to the live catalogue record.
+
+Sources:
+- ScotCat — *Pterygoplichthys joselimaianus*: https://www.scotcat.com/loricariidae/pterygoplichthys_joselimaianus.htm
+- Welsfans — L001: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=86
+- FishBase — *Pterygoplichthys joselimaianus*: https://www.fishbase.org/summary/Pterygoplichthys-joselimaianus
+- Fishkeeper — Marbled Sailfin Plec L001/L022: https://www.fishkeeper.co.uk/fish/freshwater/catfish/marbled-sailfin-plec-l001-l022
+- Fishkeeping — Gold Spot Pleco L001/L022: https://www.fishkeeping.co.uk/modules/caresheets/caresheet.php?caresheetID=94
+- AquaInfo — *Pterygoplichthys joselimaianus* L001/L022: https://aquainfo.nl/artikel/pterygoplichthys-joselimaianus-l001/
+- TFA — Adonis Pleco identity cross-check: https://tropicalfishandaquariums.com/plecos/adonis-pleco/
