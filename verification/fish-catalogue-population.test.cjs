@@ -828,19 +828,29 @@ test('Gainsboro Pleco L012/L013 has a full 12-section profile and exactly nine f
 });
 test('L011 Red-fin Thresher uses exactly the nine approved feeding categories', () => {
   const profiles = fs.readFileSync(path.join(root, 'src/data/fish-research-profiles.ts'), 'utf8');
-  const profileStart = profiles.indexOf("'pleco-l011': createPlecoResearchDraft({");
-  const profileEnd = profiles.indexOf("'pleco-l014':", profileStart);
+  const profileStart = profiles.indexOf("'pleco-l011': {");
+  const profileEnd = profiles.indexOf("'pleco-l142':", profileStart);
   assert.ok(profileStart >= 0 && profileEnd > profileStart, 'L011 profile block must exist');
   const profile = profiles.slice(profileStart, profileEnd);
   for (const field of [
-    '"identification":', '"adultSizeAndFootprint":', '"originAndHabitat":',
-    '"waterAndStability":', '"flowOxygenSubstrate":', '"socialBehaviour":',
-    '"dietAndHealth":', '"lifespanGrowthSourcing":', '"breeding":',
-    '"communitySuitability":', '"southAfricaLegal":', '"unresolved":', '"sources":'
+    'identification:', 'adultSizeAndFootprint:', 'originAndHabitat:',
+    'waterAndStability:', 'flowOxygenSubstrate:', 'socialBehaviour:',
+    'dietAndHealth:', 'lifespanGrowthSourcing:', 'breeding:',
+    'communitySuitability:', 'southAfricaLegal:', 'unresolved:', 'sources:',
+    'appliedResearchNotes:'
   ]) assert.ok(profile.includes(field), 'L011 missing profile field ' + field);
-  const feedingStart = profile.indexOf('"feedingNotes": [');
-  const feedingEnd = profile.indexOf('\n      ]', feedingStart);
-  assert.ok(feedingStart >= 0 && feedingEnd > feedingStart, 'L011 feeding notes must exist');
+  const sections = [
+    '1. Fish identification', '2. Physical characteristics',
+    '3. Aquarium size and environment', '4. Water parameters',
+    '5. Substrate and aquarium layout', '6. Feeding and nutrition',
+    '7. Behaviour and temperament', '8. Tankmates and compatibility',
+    '9. Breeding and reproduction', '10. Health and common problems',
+    '11. Special considerations', '12. Overall care assessment'
+  ];
+  for (const section of sections) assert.ok(profile.includes(section), 'L011 missing section ' + section);
+  const feedingStart = profile.indexOf("{ section: '6. Feeding and nutrition', notes: [");
+  const feedingEnd = profile.indexOf("{ section: '7. Behaviour and temperament'", feedingStart);
+  assert.ok(feedingStart >= 0 && feedingEnd > feedingStart, 'L011 feeding section must exist');
   const feeding = profile.slice(feedingStart, feedingEnd);
   const approved = [
     'Adult feeding frequency:',
@@ -854,7 +864,7 @@ test('L011 Red-fin Thresher uses exactly the nine approved feeding categories', 
     'Feeding behaviour, food access and feeding management:'
   ];
   for (const label of approved) assert.ok(feeding.includes(label), 'L011 missing approved feeding category ' + label);
-  assert.equal((feeding.match(/^\s*"/gm) || []).length, 9, 'L011 must contain exactly nine feeding notes');
+  assert.equal((feeding.match(/^\s*'/gm) || []).length, 9, 'L011 must contain exactly nine feeding notes');
 });
 
 test('L011 Red-fin Thresher uses exactly the nine approved feeding categories', () => {
