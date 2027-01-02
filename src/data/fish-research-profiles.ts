@@ -3017,9 +3017,9 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
 
   'pleco-l016': createPlecoResearchDraft({
       "id": "pleco-l016",
-      "identification": "Blue-spotted Pleco — Spectracanthicus punctatissimus (Steindachner, 1881). L016, L030 and L315 are associated with this species; Oligancistrus is treated as a synonym of Spectracanthicus. Keep distinct from L031 Parancistrus nudiventris, also traded as Peppermint Pleco.",
+      "identification": "Blue-spotted Pleco — Spectracanthicus punctatissimus (Steindachner, 1881). L016 (Altamira) and L030 (Belo Monte) are recognised locality forms of this species in the taxonomic revision. L315 is not confirmed as a synonym or locality form and must not be grouped automatically; Oligancistrus is treated as a synonym of Spectracanthicus. Keep distinct from L031 Parancistrus nudiventris, also traded as Peppermint Pleco.",
       "adultSizeAndFootprint": "FishBase reports 10.6 cm standard length; specialist aquarium references give around 15 cm total length. Plan around 12–15 cm TL with a long, well-oxygenated aquarium and secure retreats.",
-      "originAndHabitat": "Rio Xingu basin around Altamira, Pará, Brazil; rocky flowing water with high oxygenation. L016/L030/L315 are treated as one species.",
+      "originAndHabitat": "Rio Xingu basin, Pará, Brazil; the revision identifies L016 from Altamira and L030 from Belo Monte as locality forms. L315 remains an unresolved separate code pending reliable identification.",
       "waterAndStability": "Published temperature 26–30°C; pH 6.0–7.2. GH/KH/TDS not established. Maintain stable clean water and high oxygen; ammonia/nitrite 0 and nitrate low.",
       "flowOxygenSubstrate": "Strong current, reliable filtration, surface movement and smooth rock crevices with sheltered resting areas.",
       "socialBehaviour": "Small active bottom-dweller; provide separate retreats and monitor shelter competition. Males have broader heads and more developed odontodes behind gill covers and on pectoral spines.",
@@ -3032,6 +3032,7 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
       },
       "southAfricaLegal": "Current South African import, possession, transport and invasive-species status has not been verified. Check current national and provincial requirements before import, transport, sale or possession.",
       "unresolved": [
+        "L315 identity and relationship to S. punctatissimus; do not treat as a verified alias.",
         "Lifespan/growth; long-term footprint; GH/KH/TDS.",
         "Feeding schedules/portions; exact breeding/fry protocol.",
         "South African legal status."
