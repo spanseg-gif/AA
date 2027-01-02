@@ -109,8 +109,8 @@ export default function FaultFinding({ tanks = [] }: Props) {
 
       {showFish && <section className="fault-library-group">
         <h3>Fish health</h3>
-        {fish.map(item => (
-          <details className="fault-library-item" key={item.id}>
+        {fish.map((item, index) => (
+          <details className="fault-library-item" key={item.id} open={index === 0 && Boolean(needle)}>
             <summary><span><strong>{item.name}</strong><small>{item.kind} · {item.group}</small></span></summary>
             <p>{item.summary}</p>
             <h4>Signs</h4><p>{item.signs}</p>
@@ -126,8 +126,8 @@ export default function FaultFinding({ tanks = [] }: Props) {
 
       {showPlants && <section className="fault-library-group">
         <h3>Plant health</h3>
-        {plants.map(item => (
-          <details className="fault-library-item" key={item.id}>
+        {plants.map((item, index) => (
+          <details className="fault-library-item" key={item.id} open={index === 0 && Boolean(needle)}>
             <summary><span><strong>{item.name}</strong><small>{item.kind} · {item.group}</small></span></summary>
             <p>{item.summary}</p>
             <h4>Signs</h4><p>{item.signs}</p>
@@ -143,8 +143,8 @@ export default function FaultFinding({ tanks = [] }: Props) {
 
       {showWater && <section className="fault-library-group">
         <h3>Water and chemistry</h3>
-        {water.map(item => (
-          <details className="fault-library-item" key={item.id}>
+        {water.map((item, index) => (
+          <details className="fault-library-item" key={item.id} open={index === 0 && Boolean(needle)}>
             <summary><span><strong>{item.title}</strong><small>Water quality and chemistry</small></span></summary>
             <p>{item.whatItMeans}</p>
             <h4>What to check and do</h4>
