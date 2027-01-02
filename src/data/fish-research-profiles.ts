@@ -3152,14 +3152,13 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
       "feedingNotes": [
         "Adult feeding frequency: A deliberate daily feed is a practical husbandry baseline; no species-specific frequency trial was found.",
         "Juvenile feeding frequency: Offer suitable food daily and monitor body condition and access; no separate validated juvenile schedule was found.",
-        "Fry feeding frequency: Species-specific fry frequency and first foods are not established; do not copy a generic pleco schedule.",
-        "Suitable food types: Plant-focused sinking foods, courgette, cucumber and other vegetables; animal foods only as supplements.",
-        "Feeding behaviour and method: Vegetarian grazer/forager; place plant foods on the bottom during its active period.",
-        "Portion sizes: No measured species-specific portion is published; begin modestly and adjust to intake and body condition.",
-        "Feeding access in community aquariums: Use multiple feeding points where other bottom-dwellers compete and confirm that each fish reaches the food.",
-        "Leftover food and removal: Remove uneaten fresh or frozen food promptly, including food trapped in caves or rockwork.",
-        "Signs of underfeeding: Progressive thinning, hollow abdomen, sunken eyes, poor growth or failure to reach food.",
-        "Signs of overfeeding: Persistent leftovers, excess waste, rising nitrate, bloating or deteriorating water quality."
+        "Fry feeding frequency and first foods: Species-specific fry frequency and first foods are not established; do not copy a generic pleco schedule.",
+        "Breeding and recovery feeding: No species-specific conditioning, spawning-period or post-spawning recovery schedule is established.",
+        "Portion sizes and signs of inadequate or excessive feeding: No measured species-specific ration is published; begin modestly and adjust to intake and body condition. Underfeeding signs include progressive thinning, hollow abdomen, sunken eyes, poor growth or failure to reach food. Overfeeding signs include persistent leftovers, excess waste, rising nitrate, bloating or deteriorating water quality.",
+        "Food variety, suitable food types, rotation and nutritional balance: Plant-focused complete sinking foods and vegetables are the staple; frozen bloodworm, insect larvae and prawn/shrimp foods are supplementary variety, not the staple.",
+        "Food size, preparation and suitable prepared foods: Use appropriately sized sinking foods and vegetables; soften or portion larger foods where needed. No L019-specific preparation method is established.",
+        "Natural diet, feeding classification and feeding adaptations: Welsfans classifies L019 as mostly vegetarian, consistent with ScotCat's cucumber and courgette recommendation. Do not assume algae alone is a complete diet.",
+        "Feeding behaviour, food access and feeding management: Place plant foods on the bottom during its active period; use multiple feeding points where other bottom-dwellers compete, confirm each fish reaches food and remove uneaten food promptly."
       ]
     }),
 
