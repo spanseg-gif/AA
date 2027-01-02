@@ -319,7 +319,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_03: Record<string, Draft> = {
       'Predation and stress-related premature brood loss are key risks. Keep water stable and avoid handling brooding females unnecessarily.',
       'The name “eyebiter” can mislead: normal prey are small fish; eye consumption is reported as infrequent.'
     )
-  })
+  }),
   'pterophyllum-altum': profile('pterophyllum-altum', {
     reviewedOn: '2027-01-02',
     identification: 'Altum angelfish — Pterophyllum altum Pellegrin, 1903, family Cichlidae. Native to the upper Orinoco basin and adjacent upper Rio Negro tributaries in Colombia and Venezuela. Keep distinct from P. scalare and P. leopoldi; the exceptionally tall body and saddle-shaped head profile are useful identification features. Generic “angelfish” trade labels must not be assigned to P. altum without identity evidence.',
