@@ -179,6 +179,7 @@ https://tropicalfishandaquariums.com/central-american-cichlids/blood-dragon-cich
 https://tropicalfishandaquariums.com/central-american-cichlids/blood-parrot-cichlid/
 
 **Independent Denison Barb taxonomy/care cross-checks:**  
-https://www.seriouslyfish.com/species/dawkinsia-denisonii/  
+https://www.seriouslyfish.com/species/dawkinsia-denisonii/
+https://www.fishbase.org/summary/Sahyadria-denisonii.html  
 https://fluvalaquatics.com/us/wp-content/uploads/2024/01/Species-Spotlight_Denison-Barb_EN.pdf  
 https://www.fishi-pedia.com/fishes/sahyadria-denisonii
