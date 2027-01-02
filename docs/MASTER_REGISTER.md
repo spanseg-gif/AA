@@ -2464,3 +2464,13 @@ Batch 91 contains 15 unique Freshwater-only fish: Glowlight Danio, Three-spot Go
 - Applied additional profile notes for bladder-snail food-driven population growth, nerite algae starvation and larval salinity, Assassin Snail predation on small ornamental snails, and Malaysian Trumpet Snail livebearing reproduction.
 - Existing shared invertebrate baseline remains applied to the app; species-specific water ranges are not overwritten by TF&A's single-source editorial table.
 - Full comparison: `research/catalogue/invertebrates/TFA_FRESHWATER_SNAIL_CROSSCHECK_2027-01-02.md`.
+
+
+## Sex-specific size and identification audit — 2 January 2027
+
+- Confirmed that verified male/female size differences and visible sexual dimorphism belong in both **Identification** and **Adult size** where supported by species-specific evidence.
+- Added a concise Corydoradinae sex-identification note to the Identification section of Corydoradinae profiles: mature females are generally broader/deeper-bodied and often somewhat larger; species-level variation and additional characters must be checked individually.
+- Updated the profile renderer so supported Corydoradinae sex-difference notes are no longer stripped as if they were unverified claims.
+- Added Goldie Pleco L014 to the renderer's species-specific verified-sex-difference exception based on specialist documentation; this is not a genus-wide pleco rule.
+- Explicitly rejected a blanket claim that all male plecos are larger. Record species-specific differences such as head profile and odontode development only when sourced; publish separate male/female lengths only where comparable measurements exist.
+- Full audit and evidence: `research/catalogue/fish/SEX_SPECIFIC_SIZE_AND_IDENTIFICATION_AUDIT_2027-01-02.md`.
