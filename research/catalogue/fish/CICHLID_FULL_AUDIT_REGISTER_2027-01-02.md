@@ -405,3 +405,15 @@ The profile remains **research-incomplete** because comparable primary adult mor
 - Breeding now includes the shallow sand-pit display, 1 male:3–4 females, three-to-four-week maternal incubation, post-release fry foods and maternal refuge behaviour. AquaInfo's 15–50 is explicitly a released-fry count, not an egg-clutch estimate. Egg-clutch size remains unavailable.
 - The profile remains research-incomplete for egg-clutch count, captive lifespan/growth curve, KH/TDS and measured maintenance feeding ration/frequency. No false completion status applied.
 - Sources applied: AquaInfo, Seriously Fish, FishBase and GCCA.
+
+
+### South American dwarf cichlid — Red-edge Apisto / Viejita (*Apistogramma viejita*)
+- Expanded the existing profile in the active freshwater batch; no duplicate catalogue entry was created. Removed obsolete legal/provenance checklist wording.
+- Confirmed accepted identity and type locality using FishBase, GBIF/Catalogue of Life, Cichlid Room Companion and the original-description bibliography. It is a valid species from the upper Meta/Orinoco drainage in Colombia; “Rotsaum” and “Red-edge” are historical trade labels, not separate taxa.
+- Strengthened the critical trade-identification warning: many fish sold as *A. viejita* are actually *A. macmasteri*. A dark upper dorsal-fin edge in adult males is a key diagnostic feature; red colour or “Super Red” trade labels do not establish identity. Uncertain stock should remain *Apistogramma* sp.
+- Adult size sources conflict even though both report SL: Seriously Fish gives males about 50 mm and females 80 mm, while FishBase field-guide data lists 30 mm male/unsexed and 46 mm female. Nordiska lists around 8 cm. These are retained as separate evidence; no averaging. The 60 × 30 cm pair footprint is supported by Seriously Fish, with Nordiska independently listing 60 cm / 60 L.
+- Field habitat and chemistry expanded: shallow slow vegetated shorelines, often savannah; type locality clear water, approximately 28°C and conductivity below 50 µS/cm. Aquarium/field temperature overlap 24–28°C; pH references converge around 5.5–6.0. GH evidence differs: Seriously Fish gives 0–2 dGH while FishBase field-guide data lists 5 dH; preserved as a real source difference.
+- Added cave-roof egg placement, female egg/fry care, male territorial behaviour and occasional harem spawning. Seriously Fish reports 36–72 hour hatching and free swimming a few days later. A species-specific egg count and precise first-food schedule remain unavailable.
+- Added benthic invertebrate diet, live/frozen food variety, pellet acceptance, gentle filtration, leaf litter, shaded cover and sensitivity to organic waste. No measured adult ration/frequency or reliable captive lifespan/growth curve was found.
+- Profile remains research-incomplete for the conflicting size series, egg count, precise fry feeding schedule, captive lifespan/growth and KH/TDS/feeding ration data.
+- Sources applied: Seriously Fish, FishBase, Cichlid Room Companion, Nordiska Ciklidsällskapet and GBIF/Catalogue of Life.
