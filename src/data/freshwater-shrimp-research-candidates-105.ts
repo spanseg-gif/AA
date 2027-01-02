@@ -92,8 +92,8 @@ export const FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_105: CatalogueResearchCandida
       'https://mcmerwe.co.za/shop/orange-eye-red-tiger-shrimp/',
       'https://saturnshrimp.co.za/shop/livestock/freshwater-shrimp/caridina-shrimp/orange-eye-blonde-tiger/'
     ],
-      'ECAAC lists Red Fancy Tiger, Tangerine Tiger and Black Galaxy Tiger as Caridina cf. cantonensis trade lines. Do not automatically assign these to Caridina mariae: the 2014 taxonomic revision distinguishes C. mariae from C. cantonensis, and trade lines may have mixed or uncertain ancestry.',
     researchNotes: [
+      'ECAAC lists Red Fancy Tiger, Tangerine Tiger and Black Galaxy Tiger as Caridina cf. cantonensis trade lines. Do not automatically assign these to Caridina mariae: the 2014 taxonomic revision distinguishes C. mariae from C. cantonensis, and trade lines may have mixed or uncertain ancestry.',
       'Klotz and von Rintelen described Caridina mariae as a distinct species in 2014. The type material came from small freshwater streams and swampy areas in Guangdong, southern China; the paper also examined tiger shrimp from the aquarium trade.',
       'Seriously Fish summarises the 2014 revision: the traditional hobby assumption that Bee and Tiger shrimp were colour variants of one C. cantonensis species is not supported by the new species descriptions. The study associated C. mariae with Tiger shrimp and C. logemanni with the wild Bee shrimp form.',
       'The Wirbellose species account reports female size around 35 mm and male size around 25 mm, life expectancy around two years, temperature up to 27°C, GH around 10 and pH 6–7.5. These are source-specific care-sheet values, not a multi-source consensus.',
@@ -101,7 +101,7 @@ export const FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_105: CatalogueResearchCandida
       'A specialist account reports freshwater direct development and warns that crosses with related Bee/Tiger lines can obscure line identity. Keep breeder-line names as aliases, not separate species, unless independent evidence establishes another taxon.',
       'Do not apply Crystal Red/Taiwan Bee parameter ranges automatically. Tiger shrimp may be somewhat more tolerant, but the numeric aquarium range remains provisional and requires further independent corroboration.'
     ]
-  }
+  },
   {
     id: 'caridina-tiger-trade-shrimp',
     commonName: 'Tiger-pattern Shrimp (Caridina trade group)',
