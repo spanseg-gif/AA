@@ -805,10 +805,10 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Mato Grosso Bulldog Pleco (LDA41)** — *Chaetostoma sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda41`
 - **Spotted Peckoltia (LDA78)** — *Peckoltia brevis* · Plecos & suckermouth catfish · Freshwater · `pleco-lda78`
 - **Brilliant Bristlenose (L107)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l107`
-- **Broad-tail Cactus Pleco (L064)** — *Pseudacanthicus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l064`
+- **Giant Tocantins Cactus Pleco (L064)** — *Pseudacanthicus cf. major* · Plecos & suckermouth catfish · Freshwater · `pleco-l064`
 - **Brook Pleco (L238)** — *Delturus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l238`
 - **Brown Dot Peckoltia (L006)** — *Peckoltia oligospila* · Plecos & suckermouth catfish · Freshwater · `pleco-l006`
-- **Brown-finned Cactus Pleco (L063)** — *Pseudacanthicus cf. serratus* · Plecos & suckermouth catfish · Freshwater · `pleco-l063`
+- **Tocantins Cactus Pleco (L063)** — *Pseudacanthicus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l063`
 - **Bruno Pleco (L077)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l077`
 - **Atabapo Butterfly Pleco (L052)** — *Dekeyseria picta* · Plecos & suckermouth catfish · Freshwater · `pleco-l052`
 - **Rio Negro Butterfly Pleco (L168)** — *Dekeyseria picta* · Plecos & suckermouth catfish · Freshwater · `pleco-l168`
