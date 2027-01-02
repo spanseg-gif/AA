@@ -40,6 +40,7 @@ import { FRESHWATER_FISH_RESEARCH_BATCH_32 } from './freshwater-fish-research-ba
 import { FRESHWATER_FISH_RESEARCH_BATCH_34 } from './freshwater-fish-research-batch-34';
 import { FRESHWATER_FISH_RESEARCH_BATCH_112 } from './freshwater-fish-research-batch-112';
 import { FRESHWATER_FISH_RESEARCH_BATCH_113 } from './freshwater-fish-research-batch-113';
+import { FRESHWATER_FISH_RESEARCH_BATCH_43 } from './freshwater-fish-research-batch-43';
 export type FishResearchProfile = {
   id: string;
   status: 'researched-draft' | 'research-incomplete';
@@ -11759,6 +11760,7 @@ Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_31);
 Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_32);
 Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_112);
 Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_113);
+Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_43);
 
 
 const TFA_AFRICAN_CICHLID_BATCH_01_IDS = [
@@ -11946,7 +11948,7 @@ applyTfaGroupCrossCheck(["botia-lohachata"], "Tropical Fish & Aquariums — Yoyo
 ]);
 
 
-const TFA_LOACH_CROSSCHECK_IDS = ["homaloptera-orthogoniata","pangio-myersi","syncrossus-hymenophysa","acantopsis-dialuzona-trade-choirorhynchos","gastromyzon-ocellatus","gastromyzon-ornaticauda","botia-lohachata","gastromyzon-punctulatus","chromobotia-macracanthus","pangio-semicincta","petruichthys-rosy","ambastaia-sidthimunki","pangio-kuhlii","lepidocephalichthys-guntea","yasuhikotakia-morleti","botia-almorhae","botia-kubotai","misgurnus-anguillicaudatus","cobitis-taenia","sewellia-lineolata","yaoshania-pachychilus","schistura-balteata","mesonoemacheilus-triangularis","schistura-crimson","barbatula-barbatula","botia-striata"];
+const TFA_LOACH_CROSSCHECK_IDS = ["homaloptera-orthogoniata","pangio-myersi","syncrossus-hymenophysa","syncrossus-helodes","acantopsis-dialuzona-trade-choirorhynchos","gastromyzon-ocellatus","gastromyzon-ornaticauda","botia-lohachata","gastromyzon-punctulatus","chromobotia-macracanthus","pangio-semicincta","petruichthys-rosy","ambastaia-sidthimunki","pangio-kuhlii","lepidocephalichthys-guntea","yasuhikotakia-morleti","botia-almorhae","botia-kubotai","misgurnus-anguillicaudatus","cobitis-taenia","sewellia-lineolata","yaoshania-pachychilus","schistura-balteata","mesonoemacheilus-triangularis","schistura-crimson","barbatula-barbatula","botia-striata"];
 applyTfaGroupCrossCheck(TFA_LOACH_CROSSCHECK_IDS, "Tropical Fish & Aquariums — Loach group comparison", "https://tropicalfishandaquariums.com/loaches/", [
   "Loaches are not one uniform care group. Use the species-specific temperature, pH, hardness, adult size and footprint; cool-water stone/dojo/spined loaches and fast-stream hillstream species must not be treated like warm-water Botia or burrowing Pangio.",
   "Most loaches need a group, but the minimum varies by genus and species. Social Botia and shoaling Rosy Loaches need conspecific groups; territorial Schistura may require separate territories and should not be mixed casually.",
