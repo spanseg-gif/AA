@@ -53,6 +53,15 @@
 - Added peer-reviewed reproductive/population studies to the profile sources.
 - Kept the genus/species and hybrid identity caution intact.
 
+### Lake Malawi mbuna — Auratus Cichlid (*Melanochromis auratus*)
+- Expanded adult-size reporting to 110 mm standard length (SL), explicitly avoiding an unsupported conversion to total length.
+- Added the specialist 120 × 45 × 38 cm / approximately 205 L absolute-minimum footprint and clarified that a breeding harem needs additional room and escape routes.
+- Preserved water-source differences: Seriously Fish 24–28°C, pH 7.6–8.8, GH 10–25 dGH; TF&A 24–28°C, pH 7.5–8.5, GH 10–20 dGH; FishBase pH 7.0–8.5, GH 10–15 dGH. KH and TDS remain unresolved.
+- Expanded maternal mouthbrooding behaviour: male display/site preparation, female egg collection, the reported species-specific sperm-reception behaviour, FishBase maximum of about 40 eggs, several weeks of mouthbrooding, stress-related brood loss, post-release guarding and brine-shrimp nauplii as an early food.
+- Clarified that both sexes can be intolerant of conspecifics; a one-male/multiple-female ratio does not guarantee compatibility.
+- Connected the existing African cichlid research batch 28 to the canonical catalogue. Before this correction, the batch file existed but was not imported by the app's catalogue read model.
+- Status remains **in progress**; KH/TDS and reliable captive-trade size comparisons remain unresolved, and the full mbuna group is not signed off.
+
 ## Source hierarchy and conflict handling
 
 Use species-specific peer-reviewed work, recognised taxonomic catalogues and specialist species accounts first; use OATA, aquaculture-extension material and reputable aquarium-care sources as supporting husbandry evidence; use TF&A as a comparison source, not the sole authority. A family guide is context only and must never replace an individual species range.
