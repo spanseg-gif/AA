@@ -1387,3 +1387,24 @@ Sources:
 - L-Welse — *Pseudacanthicus pirarara* L025: https://www.l-welse.com/reviewpost/showproduct.php?cat=all&product=34
 - ScotCat — *Pseudacanthicus pirarara*: https://www.scotcat.com/loricariidae/pseudacanthicus_pirarara.htm
 - Fauna Tropica — *Pseudacanthicus pirarara* L025: https://www.faunatropica.eu/animals/fish/loricariidae/pseudacanthicus-pirarara-l25/
+
+
+## 2027-01-02 — L024/L025 cactus pleco combined audit
+
+- **L024 identity:** *Pseudacanthicus pitanga* (Chamon, 2015), Red-fin Cactus Pleco. LDA118 is retained as a searchable identifier based on specialist species references. Keep separate from L025.
+- **L025 identity:** *Pseudacanthicus pirarara* (Chamon & Sousa, 2016), Scarlet Cactus Pleco. Separate species and catalogue record from L024.
+- **Adult size and tank:** L024 Welsfans/L-Welse report over 40 cm TL with a 300 mm SL specimen; L025 Welsfans/L-Welse report over 40 cm TL with a 310 mm SL specimen. Use at least 200 cm aquarium length for both; no universal litre volume established.
+- **Water:** L024 sources overlap 26–29°C and pH 6.0–6.5; L025 sources overlap 26–30°C and pH 5.5–7.0. GH/KH are broad source limits, not optima; TDS unverified.
+- **Behaviour:** both are large cave-associated cactus plecos. Welsfans recommends small groups, but L-Welse reports territoriality around caves and competition among large bottom-dwellers; a single adult is lower risk unless the aquarium has a very large footprint and separate retreats.
+- **Diet:** animal-food biased; use quality sinking carnivore foods, shrimp, mussel, krill, Artemia and insect larvae. L024 is an omnivore/carnivore mix; L025 is predominantly carnivorous. Neither is an algae cleaner.
+- **Breeding:** captive cave spawning and male brood care are reported for both; L025 has repeated breeding reports, while precise clutch/incubation/fry details remain incomplete. L024 has no repeatable species-specific fry protocol.
+- **Feeding structure:** both profiles use exactly the nine approved feeding categories.
+- **Legal:** current South African legal status remains unverified for both.
+
+Sources:
+- L024 ScotCat — https://www.scotcat.com/loricariidae/pseudacanthicus_pitanga.htm
+- L024 Welsfans — https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=109
+- L024 L-Welse — https://www.l-welse.com/reviewpost/showproduct.php/product/33
+- L025 ScotCat — https://www.scotcat.com/loricariidae/pseudacanthicus_pirarara.htm
+- L025 Welsfans — https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=110
+- L025 L-Welse — https://www.l-welse.com/reviewpost/showproduct.php?cat=all&product=34
