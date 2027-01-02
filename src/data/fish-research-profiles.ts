@@ -3013,51 +3013,49 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
 
   'pleco-l014': createPlecoResearchDraft({
       "id": "pleco-l014",
+      "reviewedOn": "2027-01-02",
       "identification": "Goldie Pleco — Scobinancistrus aureatus (Burgess, 1994). L014 is a historical trade identifier; Sunshine Pleco is an established alternative common name. Sex identification (mature fish): males are generally larger and have a shorter, broader, more massive or squarer head; females have a longer, more pointed/flatter head and a fuller abdomen, especially when gravid. Males may show longer gill-cover and pectoral-fin odontodes, with a more robust pectoral-fin leading ray; females are generally smoother. Top-down and side views help. Juveniles cannot be sexed reliably by these features, and genital-papilla appearance alone is unreliable.",
-      "adultSizeAndFootprint": "About 30 cm standard length is reported; aquarium references give 30–40 cm total length. Specialist adult tank guidance reaches 180–200 cm length. Smaller footprints are only suggested when it is the sole bottom-dweller, not as a universal minimum.",
+      "adultSizeAndFootprint": "FishBase records 29 cm total length; ScotCat reports 30 cm total length and 300 mm standard length; Fauna Tropica reports 30–35 cm total length, while Welsfans and L-Welse report up to about 40 cm total length (often 30–35 cm in aquaria). Keep standard and total length separate and plan conservatively for a 35–40 cm adult. Welsfans lists 150 cm aquarium length; Fauna Tropica recommends 180–200 cm; ScotCat gives a 48 × 24 × 24 inch footprint (about 454 L). Use 180–200 cm length and about 450 L or more as a conservative adult plan, with a broad bottom area and strong filtration.",
       "originAndHabitat": "Endemic to Rio Xingu basin, Pará, Brazil, including Volta Grande and the mouth of Rio Iriri. Rocky substrate, stones, tree trunks and roots in flowing water. Brazilian recovery planning flags habitat impacts associated with Belo Monte.",
-      "waterAndStability": "Published temperature 25–29°C; pH 5.8–7.2. GH/KH/TDS not established. Maintain warm, stable, oxygen-rich water; ammonia/nitrite 0 and nitrate low.",
+      "waterAndStability": "Temperature sources overlap at 26–29°C (ScotCat 25–29°C, Welsfans 26–30°C, Fauna Tropica 26–32°C). pH sources overlap at approximately 5.8–7.0 (ScotCat 5.8–7.2, Welsfans 5.0–7.0, L-Welse 5.5–7.5). Hardness reports conflict: Welsfans gives GH 4–15 dGH and KH 7–8 dKH; L-Welse gives GH 0–20 dGH and KH 0–10 dKH; Akvaportalen describes very soft water below 5 dGH. Do not present a narrow GH/KH optimum. No reliable TDS target established. Maintain warm, stable, oxygen-rich water; ammonia 0, nitrite 0 and nitrate low.",
       "flowOxygenSubstrate": "Strong reliable filtration and high oxygenation; current with sheltered resting zones, smooth sand/rounded gravel, stable rocks, wood and numerous caves. Avoid pump/filter failure.",
       "socialBehaviour": "Often peaceful with suitable tankmates, but adults can become territorial around caves and other bottom-dwellers. More active at dusk/night; multiple adults need separate shelters.",
-      "dietAndHealth": "Predominantly carnivorous; natural diet includes snails and other animal prey. Offer sinking carnivore foods, insect larvae, shrimp, mussel and other frozen invertebrates. Vegetables are optional, not the dietary base.",
-      "lifespanGrowthSourcing": "Captive lifespan/growth uncertain. Juvenile spots and orange fins become smaller/less vivid as adults mature. Brazilian national recovery plan assessed it as Vulnerable; this is not a global IUCN status.",
-      "breeding": "Captive cave breeding with male brood care reported. One account reports around 150 eggs; treat as an observation, not guaranteed. Incubation/fry schedule unresolved.",
+      "dietAndHealth": "Carnivore-leaning omnivore. Welsfans records small crustaceans, sponge fragments and algae in habitat observations; Fauna Tropica reports snails and other animal foods, while ScotCat notes a preference for meaty foods such as mussels and prawns. Offer quality sinking foods, snails where appropriate, insect larvae, shrimp, mussel and other frozen invertebrates. Some vegetable matter may be accepted but should not be the dietary base. Maintain very effective filtration because adults are heavy eaters and produce substantial waste.",
+      "lifespanGrowthSourcing": "A reliable captive lifespan and growth rate have not been established. Juvenile spots and orange fins become smaller and less vivid as adults mature. FishBase and Welsfans report the species as Vulnerable (IUCN assessment dated 2018/2022); the Brazilian Xingu/Tapajós recovery plan also identifies conservation pressure associated with habitat loss from hydroelectric development.",
+      "breeding": "Captive cave breeding has been documented by Fauna Tropica and L-Welse, with male egg and fry care. L-Welse reports a clutch of about 150 eggs and one breeding yielding 81 juveniles; treat these as documented observations, not guaranteed output. ScotCat’s 2006 factsheet stated that aquarium breeding had not yet been documented at that time; later reports supersede that historical note. Detailed incubation and first-fry feeding schedules remain incomplete.",
       "communitySuitability": {
         "verdict": "Conditional",
         "reason": "Large size, high oxygen demand and territoriality require a spacious mature aquarium, multiple caves and feeding points. Avoid crowded bottom communities."
       },
       "southAfricaLegal": "Current South African import, possession, transport and invasive-species status has not been verified. Check current national and provincial requirements before import, transport, sale or possession.",
       "unresolved": [
-        "Captive lifespan/growth; adult TL range.",
-        "GH/KH/TDS; juvenile/fry schedules and portions.",
-        "Incubation and first fry foods.",
-        "South African legal status."
+        "Reliable captive lifespan, growth rate and age at maturity.",
+        "Exact maximum adult total length; published reports range from about 29 cm to 40 cm.",
+        "Resolution of GH/KH conflicts and any reliable TDS target.",
+        "Validated adult and juvenile feeding frequency, measured portions and fry first foods.",
+        "Exact incubation duration, fry development and first-food schedule.",
+        "Current South African import, possession and invasive-species rules."
       ],
       "sources": [
-        {
-          "label": "ScotCat — Scobinancistrus aureatus",
-          "url": "https://www.scotcat.com/factsheets/scobiancistrus_aureatus.htm"
-        },
-        {
-          "label": "Fauna Tropica — L014",
-          "url": "https://www.faunatropica.eu/animals/fish/loricariidae/scobinancistrus-aureatus-l14/"
-        },
-        {
-          "label": "Brazilian Ministry of Environment — Xingu/Tapajós recovery plan",
-          "url": "https://www.gov.br/mma/pt-br/composicao/sbc/dpes/planos-de-recuperacao-para-especies-aquaticas-ameacadas-de-extincao/plano_de_recuperacao_peixes_do_xingu_e_tapajos.pdf"
-        }
+        { "label": "ScotCat — Scobinancistrus aureatus", "url": "https://www.scotcat.com/loricariidae/scobinancistrus_aureatus.htm" },
+        { "label": "ScotCat factsheet — L014 size, care and historical breeding status", "url": "https://www.scotcat.com/factsheets/scobiancistrus_aureatus.htm" },
+        { "label": "Welsfans — Scobinancistrus aureatus L014", "url": "https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=99" },
+        { "label": "L-Welse — Scobinancistrus aureatus L014", "url": "https://www.l-welse.com/reviewpost/showproduct.php/product/23/cat/37" },
+        { "label": "Fauna Tropica — Scobinancistrus aureatus L014", "url": "https://www.faunatropica.eu/animals/fish/loricariidae/scobinancistrus-aureatus-l14/" },
+        { "label": "FishBase — Scobinancistrus aureatus", "url": "https://www.fishbase.org/summary/Scobinancistrus-aureatus" },
+        { "label": "Akvaportalen — Scobinancistrus aureatus husbandry and breeding", "url": "https://akvaportalen.no/scobinancistrus-aureatus-l014/" },
+        { "label": "Brazilian Ministry of Environment — Xingu/Tapajós recovery plan", "url": "https://www.gov.br/mma/pt-br/composicao/sbc/dpes/planos-de-recuperacao-para-especies-aquaticas-ameacadas-de-extincao/plano_de_recuperacao_peixes_do_xingu_e_tapajos.pdf" }
       ],
       "feedingNotes": [
-        "Adult feeding frequency: A deliberate daily feed is a practical husbandry baseline; no species-specific frequency trial was found.",
-        "Juvenile feeding frequency: Offer suitable food daily and monitor body condition and access; no separate validated juvenile schedule was found.",
-        "Fry feeding frequency: Species-specific fry frequency and first foods are not established; do not copy a generic pleco schedule.",
-        "Suitable food types: Sinking carnivore foods, snails, insect larvae, shrimp, mussel and other animal foods; vegetables only supplementary.",
-        "Feeding behaviour and method: Bottom forager, often active at dusk/night; place food near sheltered rockwork.",
-        "Portion sizes: No measured species-specific portion is published; begin modestly and adjust to intake and body condition.",
-        "Feeding access in community aquariums: Use multiple feeding points where other bottom-dwellers compete and confirm that each fish reaches the food.",
-        "Leftover food and removal: Remove uneaten fresh or frozen food promptly, including food trapped in caves or rockwork.",
-        "Signs of underfeeding: Progressive thinning, hollow abdomen, sunken eyes, poor growth or failure to reach food.",
-        "Signs of overfeeding: Persistent leftovers, excess waste, rising nitrate, bloating or deteriorating water quality."
+        "Adult feeding frequency: Provide a deliberate daily feeding routine, with the main meal after lighting is reduced if the fish is shy; observe intake and body condition. No controlled L014-specific frequency trial was found.",
+        "Juvenile feeding frequency: Provide daily access to appropriately sized sinking foods and suitable animal foods; a separate validated juvenile schedule has not been established.",
+        "Fry feeding frequency and first foods: Captive breeding is documented, but a dependable L014-specific first-food and fry-frequency schedule was not verified in the reviewed sources.",
+        "Breeding and recovery feeding: During conditioning or recovery, provide a varied protein-rich diet with complete sinking foods and suitable frozen/live invertebrates. No measured conditioning or post-spawning schedule is established.",
+        "Portion sizes and signs of inadequate or excessive feeding: Offer modest portions that are eaten during the feeding period and adjust to body condition; no validated gram-per-body-mass ration is available. Underfeeding signs include progressive thinning, hollow abdomen, sunken eyes, poor growth or failure to reach food. Overfeeding signs include persistent leftovers, excess waste and deteriorating water quality.",
+        "Food variety, suitable food types, rotation and nutritional balance: Carnivore-leaning omnivore. Rotate complete sinking foods with snails, insect larvae, shrimp, mussels, fish meat and other suitable frozen invertebrates. Vegetable matter can be offered as a supplement but is not the dietary base.",
+        "Food size, preparation and suitable prepared foods: Use appropriately sized sinking catfish pellets, tablets or wafers; thaw frozen foods and cut large pieces into manageable portions. Remove shells or hard debris if they remain uneaten.",
+        "Natural diet, feeding classification and feeding adaptations: Welsfans reports small crustaceans, sponge fragments and algae; Fauna Tropica reports snails as a major natural prey item. Treat it as a carnivore-leaning omnivore, not an algae-only grazer.",
+        "Feeding behaviour, food access and feeding management: A bottom-forager, often active at dusk or night. Target-feed near sheltered rockwork, provide multiple feeding points where bottom-dwellers compete, and remove uneaten meaty foods promptly from caves and substrate."
       ]
     }),
 
