@@ -391,6 +391,9 @@ function expandShrimpTradeListings(records: CatalogueResearchCandidate[]): Catal
       { name: 'Chocolate Shrimp', aliases: ['Chocolate Neocaridina', 'Chocolate'] },
       { name: 'Blue Sushi Shrimp', aliases: ['Blue Sushi Neocaridina', 'Blue Sushi'] },
     ],
+    'neocaridina-snowball-shrimp': [
+      { name: 'Blue Pearl Shrimp', aliases: ['Blue Pearl/Pol Shrimp', 'Pol Shrimp', 'Blue Pearl'] },
+    ],
     'caridina-bee-shrimp': [
       { name: 'Crystal Red Shrimp', aliases: ['Red Bee Shrimp', 'Crystal Red Bee', 'Crystal Red', 'Red Bee Grade SSSS', 'Crystal Red Mosura', 'Mosura Crystal Red', 'Crystal Red Hinomaru', 'Hinomaru Crystal Red'] },
       { name: 'Crystal Black Shrimp', aliases: ['Black Bee Shrimp', 'Crystal Black Bee', 'Crystal Black'] },
