@@ -115,7 +115,6 @@ export const CHEMISTRY_DIRECTORY: ChemistryDirectoryCategory[] = [
     label: 'Shrimp, Snail and Invertebrate Safety',
     description: 'Check exact species and active ingredients before using any additive or treatment.',
     subcategories: [
-      { id: 'medication-safety', label: 'Medication compatibility', description: 'Risks from fish medicines and other treatments in mixed tanks.' },
       { id: 'copper-pesticides', label: 'Copper and pesticide risks', description: 'Ingredient-specific risks to shrimp, snails and other invertebrates.' },
       { id: 'invertebrate-minerals', label: 'Minerals and moulting support', description: 'GH, KH, TDS and mineral needs; avoid unnecessary supplementation.' },
     ],
