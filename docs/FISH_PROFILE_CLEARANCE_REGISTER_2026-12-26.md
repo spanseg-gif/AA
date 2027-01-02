@@ -677,6 +677,7 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Black-bellied Limia** — *Limia melanogaster* · Other livebearers · Freshwater · `limia-melanogaster`
 - **Giant kuhli loach / Myer's loach** — *Pangio myersi* · Loaches · Freshwater · `pangio-myersi`
 - **Green tiger loach** — *Syncrossus hymenophysa* · Loaches · Freshwater · `syncrossus-hymenophysa`
+- **Tiger Botia** — *Syncrossus helodes* · Loaches · Freshwater · `syncrossus-helodes`
 - **Horseface loach (supplier identity unresolved)** — *Acantopsis dialuzona (provisional; supplier label “Acanthopsis choirorhynchus”)* · Loaches · Freshwater · `acantopsis-dialuzona-trade-choirorhynchos`
 - **Ocellated hillstream loach** — *Gastromyzon ocellatus* · Loaches · Freshwater · `gastromyzon-ocellatus`
 - **Ornate-tail hillstream loach** — *Gastromyzon ornaticauda* · Loaches · Freshwater · `gastromyzon-ornaticauda`
