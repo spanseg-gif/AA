@@ -685,3 +685,36 @@ Sources:
 - Welsfans — L424, “identical?” comparison with L163: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=902
 - Seriously Fish — L163 identity, L013 confusion and SL measurement: https://www.seriouslyfish.com/species/ancistomus-sp-l163
 - Oliveira et al. (2012), description of *Ancistomus feldbergae*; distribution context is also summarised by Welsfans: https://www.suedamerikafans.de/en/wels-datenbank/welsgattung/?gattung_name=Ancistomus
+
+
+
+## 2027-01-02 — L294, L426/LDA31 and L102/L501 identity cross-check
+
+### L240/L241 and L294 — Orinoco versus Brazilian Vampire Plecos
+- The current catalogue correctly retains **L240 and L241 together** under the canonical Orinoco Vampire Pleco record (pleco-l240), with both codes searchable. The existing merge is supported by the current research note: both are Venezuelan upper-Orinoco forms and Fauna Tropica treats them as one variable trade identity, while the reported phenotype differences remain noted.
+- **L294 remains separate** as Galaxy Vampire Pleco (pleco-l294). Seriously Fish lists L294 as a fourth undescribed *Leporacanthicus cf. galaxias* variant, originating in Brazil, and says very little reliable information is available. It is not a synonym of L240/L241 or the described *L. galaxias* L029. Do not create a speculative alias or merge it based only on genus and trade-name similarity.
+- Size: the described *L. galaxias* has reported maxima of 25 cm SL (Seriously Fish) and 30 cm in ScotCat; those figures must not be transferred automatically to L294, for which species-specific size evidence remains inadequate.
+
+### L426 and LDA31 — two Panaqolus cf. albomaculatus locality forms
+- **Keep L426 and LDA31 separate.** Welsfans lists both as *Panaqolus cf. albomaculatus*, but records different localities: L426 from the Río Marañón (between the Río Tigre confluence and Yurimaguas, Loreto), while LDA31 is from the Río San Alejandro in the Ucayali system. Welsfans gives approximately 15 cm TL and a 100 cm aquarium length for L426, versus approximately 14 cm TL and an 80 cm aquarium length for LDA31.
+- The locality difference is material. LDA31's original hobby account independently records the San Alejandro locality and approximately 12–15 cm adult length. The 2013 aquarium-club paper also treats LDA31 as a separate San Alejandro form. Do not merge these as aliases without taxonomic evidence that the two geographically distinct populations are conspecific and represent one trade identity.
+- L426 is already represented by pleco-l426; LDA31 remains its own pleco-lda31 catalogue record. No alias mapping should connect them.
+
+### L102 and L501 — Snowball versus Mitu Hypancistrus
+- **Keep L102 and L501 separate.** L102 is the Rio Negro (Brazil) Snowball form, usually with larger white spots and a compact body. L501 is the Mitu/Cuduari rapids form in Colombia, often with smaller orange-pink spots and a different dorsal-fin pattern. Aquarium Glaser explicitly separates the forms by locality and appearance, while noting that imported batches can show transitional pattern variation.
+- Catfish Codex says it is possible that L102 and L501 may both be forms of *H. inspector*, but stresses the morphological differences and advises against mixing types. The species identity therefore remains qualified: retain L102 as *Hypancistrus cf. inspector* and L501 as *Hypancistrus cf. inspector* only if the app's current working label requires it, but never use one L-number as an alias for the other.
+- The described *H. inspector* type locality is the Casiquiare region, distinct from the Rio Negro L102 and Mitu L501 trade localities. Do not upgrade either trade form to unqualified *H. inspector* solely from the shared common name “Snowball/Inspector”.
+- Size evidence varies: L102 is commonly reported around 15 cm, with some accounts up to 18–20 cm; Seriously Fish gives 160 mm SL. L501 trade specimens are often reported around 10–15 cm, while broader group sources mention up to 20 cm. Keep SL and TL separate and avoid copying the upper group figure into L501's confirmed maximum.
+
+Sources:
+- Seriously Fish — *Leporacanthicus galaxias*, L007/L240/L241/L294 variant distinction and sparse L294 information: https://www.seriouslyfish.com/species/leporacanthicus-galaxias
+- ScotCat — *Leporacanthicus galaxias*, morphology and size context: https://www.scotcat.com/factsheets/leporacanthicus_galaxias.html
+- Welsfans — *Panaqolus* genus list, L426 and LDA31 localities, lengths and aquarium lengths: https://www.suedamerikafans.de/en/wels-datenbank/welsgattung/?gattung_name=Panaqolus
+- Welsfans — LDA31 detailed record: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=67
+- Welse.net — LDA31 hobby account, Río San Alejandro and 12–15 cm: https://www.welse.net/seiten/lda31.htm
+- Aquarium club 2013 paper — LDA31 San Alejandro form and size: https://aquarienverein-helmstedt.de/onewebmedia/ACARA-Post/ACARA-Post-2013/Acara-Post%202013.pdf
+- Catfish Codex — *H. inspector* identity debate and L102/L501 caution: https://catfishcodex.com/page-one/hypancistrus/hypancistrus-inspector/
+- Catfish Codex — L102: https://catfishcodex.com/page-one/hypancistrus/hypancistrus-cf-inspector-l102/
+- Seriously Fish — *Hypancistrus inspector* L102, 160 mm SL and habitat: https://www.seriouslyfish.com/species/hypancistrus-inspector
+- Aquarium Glaser — L102 Rio Negro form: https://www.aquariumglaser.de/en/fisharchive/hypancistrus-inspector-l102-snowball-pleco-2/
+- Aquarium Glaser — L501 Mitu/Cuduari form: https://www.aquariumglaser.de/en/10-catfishes/10b-catfishes-suckermouths-plecos-and-l-numbers/l501-hypanacistrus-sp-mitu-2/
