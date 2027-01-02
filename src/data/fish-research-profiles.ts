@@ -2548,7 +2548,6 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
       'Natural diet, feeding classification and feeding adaptations: The species description records algae as the main food, with bryozoans and chironomid larvae also consumed. This is an aufwuchs grazer rather than an obligate wood-eater; natural biofilm may supplement but not replace a deliberate prepared diet.',
       'Feeding behaviour, food access and feeding management: A bottom grazer that often feeds more actively after lights dim. Place food near sheltered grazing areas, provide multiple feeding locations so territorial adults cannot monopolise the only food source, and remove frozen/prepared leftovers promptly.'
     ]
-    ]
   }),
   'pleco-l075': createPlecoResearchDraft({
     id: "pleco-l075",
