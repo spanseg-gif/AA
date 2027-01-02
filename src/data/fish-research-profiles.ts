@@ -3033,6 +3033,7 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
       "southAfricaLegal": "Current South African import, possession, transport and invasive-species status has not been verified. Check current national and provincial requirements before import, transport, sale or possession.",
       "unresolved": [
         "L315 identity and relationship to S. punctatissimus; do not treat as a verified alias.",
+        "L315 relationship remains disputed: ScotCat (2019) and Aquarist Atlas associate it with S. punctatissimus; Welsfans and older specialist trade documentation retain L315 as Spectracanthicus sp. L315. Keep it unmerged pending stronger taxonomic resolution.",
         "Lifespan/growth; long-term footprint; GH/KH/TDS.",
         "Feeding schedules/portions; exact breeding/fry protocol.",
         "South African legal status."
@@ -3049,6 +3050,18 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
         {
           "label": "Chamon & Rapp Py-Daniel (2014) — Spectracanthicus revision",
           "url": "https://www.scielo.br/j/ni/a/VggmyGcj3f9pF7NP6SzKQVk/?ilang=pt_BR&lang=en"
+        },
+        {
+          "label": "Welsfans — Spectracanthicus L-number overview",
+          "url": "https://www.suedamerikafans.de/en/wels-datenbank/welsgattung/?gattung_name=Spectracanthicus"
+        },
+        {
+          "label": "Aquarist Atlas — Pleco L-number reference",
+          "url": "https://www.aquaristatlas.com/plecos/l-numbers/"
+        },
+        {
+          "label": "Historical L315 identification — Spectracanthicus sp. L315",
+          "url": "https://indofishexporter.com/2010/02/15/spectracanthicus-sp-l315-pleco/"
         }
       ],
       "feedingNotes": [
