@@ -159,5 +159,21 @@ export const FISH_APPEARANCE_PROFILES: Record<string, FishAppearanceProfile> = {
     ]
   },
 
+  'panaqolus-albivermis': {
+    sexDifferences: 'In mature L204, males develop a much denser, bristly growth of odontodes along the caudal peduncle and rear body; the tail-side growth is the clearest reported feature. Males may also have a broader head and longer interopercular spines. Females are generally fuller and rounder through the abdomen, especially when in breeding condition. Juveniles are difficult to sex; specialist reports place reliable visual differentiation only after substantial growth (around 8–10 cm in some accounts), so do not apply the adult traits to small fish.',
+    notes: [
+      'Odontodes are not an absolute yes/no test: females may show some body odontodes when not in breeding condition, while males show a much denser and more conspicuous tail-peduncle growth. Compare mature fish of similar size and use several features.',
+      'One detailed breeder account describes male pectoral fins as shorter and rounder and female fins as longer and more pointed; other specialist accounts do not establish this as a consistent diagnostic feature. Treat fin shape as supporting observation only, not a stand-alone sexing rule.',
+      'Do not infer sex from colour intensity alone; pattern and contrast also change with age.'
+    ],
+    photos: [],
+    sources: [
+      { label: 'Journal of the Catfish Study Group — Panaqolus albivermis breeding and sexing account', url: 'https://www.catfishstudygroup.org/pdf/journal/2017_1.pdf#page=10' },
+      { label: 'AquaInfo — Panaqolus albivermis L204', url: 'https://aquainfo.nl/en/article/panaqolus-albivermis-l204/' },
+      { label: 'ScotCat — Panaqolus albivermis', url: 'https://www.scotcat.com/loricariidae/panaqolus_albivermis.htm' },
+      { label: 'L-Welse — Panaqolus albivermis L204', url: 'https://www.l-welse.com/reviewpost/showproduct.php/product/219' }
+    ]
+  },
+
 
 };
