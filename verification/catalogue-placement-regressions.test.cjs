@@ -295,8 +295,8 @@ test('L219, L323 and L324 resolve to one canonical Baryancistrus hadrostomus rec
 test('L062-L064 corrected whiptail and Tocantins cactus identities are present in the live inventory source', () => {
   assert.equal(byId.get('pleco-l062')?.commonName, 'Amapá Grande Whiptail');
   assert.equal(byId.get('pleco-l062')?.group, 'Whiptails & twig catfish');
-  assert.equal(byId.get('pleco-l063')?.commonName, 'Tocantins Cactus Pleco');
+  assert.equal(byId.get('pleco-l063')?.commonName, 'Tocantins Cactus Pleco (L063)');
   assert.equal(byId.get('pleco-l063')?.scientificName, 'Pseudacanthicus sp.');
-  assert.equal(byId.get('pleco-l064')?.commonName, 'Giant Tocantins Cactus Pleco');
+  assert.equal(byId.get('pleco-l064')?.commonName, 'Giant Tocantins Cactus Pleco (L064)');
   assert.equal(byId.get('pleco-l064')?.scientificName, 'Pseudacanthicus cf. major');
 });
