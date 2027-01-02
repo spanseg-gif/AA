@@ -3247,6 +3247,82 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
       ]
     }),
 
+  'pleco-l012': createPlecoResearchDraft({
+      "id": "pleco-l012",
+      "reviewedOn": "2027-01-02",
+      "identification": "Gainsboro Pleco — Ancistomus feldbergae (Oliveira, Rapp Py-Daniel, Zuanon & Rocha, 2012), Loricariidae. L012 is the adult form and L013 the juvenile form of the same described species; keep both codes searchable on one catalogue entry. The accepted genus is Ancistomus; Peckoltia feldbergae is a former combination/synonym. L163 is a separate Rio do Pará form and remains a separate catalogue record despite Catfish Codex treating it as a variety of A. feldbergae; Seriously Fish distinguishes L163 from L013 by its persistent spotted pattern as it matures.",
+      "adultSizeAndFootprint": "Welsfans reports about 20 cm total length and documents 131.1 mm standard length; ScotCat reports 17 cm and FishBase records a maximum of 17.08 cm standard length. Keep standard and total length separate and plan conservatively for an adult approaching 20 cm total length. Welsfans and L-Welse recommend a 150 cm aquarium length; ZooPet lists 150 cm and 300 L. Use 150 cm length and around 300 L as a conservative source-backed planning guide, with a broad bottom footprint, strong filtration and several retreats. No separate male/female adult body-size range is established.",
+      "originAndHabitat": "Endemic to the Rio Xingu basin, Pará, Brazil, including the Rio Xingu near Altamira, the Rio Iriri and connected tributaries. The type locality is near Ilha de Babaquara upstream of Altamira. FishBase describes shallow rapids over coarse sand, pebbles and small-to-medium flat rocks; fish shelter under rocks during the day and forage on epilithon at night. L012 and L013 are age/appearance trade codes for the same species, not separate localities.",
+      "waterAndStability": "Temperature sources overlap at 26–29°C (ScotCat 25–29°C; Welsfans and L-Welse 26–30°C). pH sources overlap at approximately 6.0–7.0 (ScotCat 6.0–7.5; Welsfans 5.0–7.0; L-Welse 5.5–7.5). Maintain stable, clean, oxygen-rich water. GH, KH and TDS targets are not reliably established in the reviewed species-specific sources. Ammonia 0, nitrite 0 and low nitrate.",
+      "flowOxygenSubstrate": "A riverine fish from shallow rapids with strong flow over coarse sand, pebbles and flat rocks. Provide strong circulation, high dissolved oxygen and efficient filtration, with smooth stones and secure rockwork. Use caves and shaded retreats; keep heavy décor stable and provide open bottom space for foraging.",
+      "socialBehaviour": "Generally peaceful and suitable for a community of appropriately sized, peaceful fish. Adult males can be territorial toward other males and compete for caves; provide several shelters and break sightlines with wood or rockwork. Welsfans and L-Welse support group keeping when the aquarium is large enough. A single fish or carefully planned group can be kept; avoid crowding the bottom.",
+      "dietAndHealth": "Primarily an aufwuchs/epilithon grazer with an omnivorous captive feeding response. FishBase reports stomach contents dominated by diatoms (about 83% of volume), with sponge fragments/spicules and fine sediment; Welsfans also records diatoms and sponge fragments. Catfish Codex describes the species as omnivorous. Offer algae/aufwuchs-focused prepared foods, suitable vegetables and complete sinking foods; occasional frozen/live invertebrates may supplement but should not displace the natural grazing component. No L012-specific disease predisposition or medication sensitivity was established.",
+      "lifespanGrowthSourcing": "A reliable species-specific captive lifespan and growth rate have not been established. The fish reaches around 17–20 cm depending on measurement basis and source. It is assessed as Least Concern in FishBase (2018), with a wide Xingu-basin distribution; this conservation status is not a South African legal determination. Verify the code and age form: juveniles are often sold as L013 and mature fish as L012.",
+      "breeding": "L-Welse and ZooPet describe the species as a cave spawner with male brood care; detailed species-specific clutch size, incubation time, fry development and first foods remain poorly documented. Provide a secure cave with a single defendable entrance if attempting breeding. Do not assume a precise egg count or fry schedule without a reliable report.",
+      "communitySuitability": {
+        "verdict": "Conditional",
+        "reason": "Generally peaceful, but it needs a large, well-oxygenated aquarium with strong current, a broad bottom footprint and several caves. Suitable with peaceful fish that tolerate the same warm, flowing conditions. Adult males may compete for shelters."
+      },
+      "southAfricaLegal": "Current South African import, possession, transport and invasive-species status for Ancistomus feldbergae has not been verified. Do not infer legality from Brazilian conservation status or aquarium-trade availability. Check current national and provincial requirements before import, transport, sale or possession. Never release aquarium fish into natural waterways.",
+      "unresolved": [
+        "Reliable captive lifespan, growth rate and age at maturity.",
+        "Independent GH, KH and TDS targets.",
+        "Validated adult/juvenile feeding frequencies, measured portions and fry first foods.",
+        "Exact clutch size, incubation period and fry development details.",
+        "Confirm how consistently L012/L013 age forms are assigned in trade; preserve both as aliases.",
+        "Current South African import, possession and invasive-species rules."
+      ],
+      "sources": [
+        {
+          "label": "ScotCat — Ancistomus feldbergae L012/L013",
+          "url": "https://www.scotcat.com/loricariidae/ancistomus_feldbergae.htm"
+        },
+        {
+          "label": "Welsfans — Ancistomus feldbergae L012",
+          "url": "https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=97"
+        },
+        {
+          "label": "Welsfans — Ancistomus feldbergae L013",
+          "url": "https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=98"
+        },
+        {
+          "label": "L-Welse — Ancistomus feldbergae L012",
+          "url": "https://www.l-welse.com/reviewpost/showproduct.php?product=21"
+        },
+        {
+          "label": "L-Welse — Ancistomus feldbergae L013",
+          "url": "https://www.l-welse.com/reviewpost/showproduct.php/product/22/cat/35"
+        },
+        {
+          "label": "FishBase — Ancistomus feldbergae",
+          "url": "https://fishbase.se/Fieldguide/FieldGuideSummary.php?c_code=076&genusname=Ancistomus&speciesname=feldbergae"
+        },
+        {
+          "label": "Eschmeyer's Catalog of Fishes — Ancistomus feldbergae",
+          "url": "https://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatget.asp?spid=72435"
+        },
+        {
+          "label": "Catfish Codex — Ancistomus feldbergae L012/L013/L163 comparison",
+          "url": "https://catfishcodex.com/page-one/ancistomus/ancistomus-feldbergae/"
+        },
+        {
+          "label": "ZooPet — Ancistomus feldbergae",
+          "url": "https://www.zoopet.com/fiskar/fisk.php?NR=1081"
+        }
+      ],
+      "feedingNotes": [
+        "Adult feeding frequency: Offer a deliberate daily feeding routine with access to grazing surfaces; observe actual intake and body condition. No controlled L012-specific feeding-frequency trial was found.",
+        "Juvenile feeding frequency: Provide daily access to fine algae/aufwuchs foods and suitable sinking foods; no validated L013-specific schedule was found.",
+        "Fry feeding frequency and first foods: No dependable L012/L013-specific first-food or fry-feeding schedule was verified; do not copy an unverified generic pleco protocol.",
+        "Breeding and recovery feeding: During conditioning or recovery, provide varied aufwuchs-based prepared foods, suitable vegetables and complete sinking foods. No measured conditioning or post-spawning schedule is established.",
+        "Portion sizes and signs of inadequate or excessive feeding: Offer modest portions and maintain accessible grazing surfaces; no measured ration is available. Underfeeding signs include thinning, hollow abdomen, poor growth or failure to access food. Overfeeding signs include persistent leftovers, excess waste and deteriorating water quality.",
+        "Food variety, suitable food types, rotation and nutritional balance: Use algae/aufwuchs-focused wafers, diatom/vegetable-based foods, blanched vegetables and complete sinking foods. Occasional frozen/live invertebrates may supplement the diet; avoid an animal-protein-only or algae-only routine.",
+        "Food size, preparation and suitable prepared foods: Use appropriately sized sinking wafers, tablets or pellets; soften larger items if needed. Wash and cut vegetables into manageable pieces and secure them on the bottom.",
+        "Natural diet, feeding classification and feeding adaptations: Primarily feeds on epilithon/aufwuchs in shallow rapids; FishBase reports diatoms as the dominant gut-content component, with sponge fragments/spicules and fine sediment. Captive diet is omnivorous in practice but should retain a strong grazing component.",
+        "Feeding behaviour, food access and feeding management: Forages on rock surfaces at night and hides beneath rocks during the day. Provide grazing surfaces and bottom feeding points; in groups ensure subordinate fish reach food. Remove uneaten vegetables and prepared foods promptly."
+      ]
+    }),
+
   'pleco-l014': createPlecoResearchDraft({
       "id": "pleco-l014",
       "identification": "Goldie Pleco — Scobinancistrus aureatus (Burgess, 1994). L014 is a historical trade identifier; Sunshine Pleco is an established alternative common name. Sex identification (mature fish): males are generally larger and have a shorter, broader, more massive or squarer head; females have a longer, more pointed/flatter head and a fuller abdomen, especially when gravid. Males may show longer gill-cover and pectoral-fin odontodes, with a more robust pectoral-fin leading ray; females are generally smoother. Top-down and side views help. Juveniles cannot be sexed reliably by these features, and genital-papilla appearance alone is unreliable.",
