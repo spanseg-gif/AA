@@ -395,3 +395,13 @@ The profile remains **research-incomplete** because comparable primary adult mor
 - Profile remains research-incomplete for the conflicting comparable size series, KH/TDS, captive lifespan/growth and a fixed feeding ration/frequency.
 - Sources applied: Seriously Fish, FishBase, US Fish and Wildlife Service ecological risk summary.
 
+
+
+### Lake Malawi predator — Malawi Hawk / Aristocratic Hap (*Aristochromis christyi*) — further checklist reconciliation
+- Extended the active profile using AquaInfo alongside Seriously Fish, FishBase and GCCA; no duplicate species row was created.
+- Aquarium length is now independently supported at 180–200 cm: Seriously Fish gives 180 × 60 cm, GCCA supports at least six feet, and AquaInfo recommends at least 200 cm for one male with two or three females. The 60 cm width and 648 L figure remain specific to the Seriously Fish recommendation.
+- Water values were reconciled across field and aquarium sources: 24–26°C common temperature overlap, with AquaInfo's pH 7.5–8.0 and GH 12–16 dGH narrowing the practical target relative to broader field/specialist ranges. This remains a practical overlap, not a proven optimum; KH/TDS remain unavailable.
+- Added AquaInfo's feeding and conditioning observations: fish, shrimp and mussels; two daily feeds during adult conditioning and occasional live food. This is not presented as a year-round maintenance frequency. Existing sources also support frozen meaty foods and prepared carnivore pellets; live feeder fish are not recommended as a routine staple.
+- Breeding now includes the shallow sand-pit display, 1 male:3–4 females, three-to-four-week maternal incubation, post-release fry foods and maternal refuge behaviour. AquaInfo's 15–50 is explicitly a released-fry count, not an egg-clutch estimate. Egg-clutch size remains unavailable.
+- The profile remains research-incomplete for egg-clutch count, captive lifespan/growth curve, KH/TDS and measured maintenance feeding ration/frequency. No false completion status applied.
+- Sources applied: AquaInfo, Seriously Fish, FishBase and GCCA.
