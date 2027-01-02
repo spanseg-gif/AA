@@ -5,6 +5,26 @@ import type { FishDetailedProfile } from './fish-preview';
  * Trade colour names inherit their parent species profile; they are not new species.
  * Unknown aquarium data is stated explicitly rather than inferred from genus-level care.
  */
+const UNRESOLVED_CARIDINA_TRADE_PROFILE: FishDetailedProfile = {
+  identification: 'This is a selectively bred Caridina trade line. The commercial name describes its colour or pattern, but does not establish a confirmed species or pedigree. Keep the trade name distinct and do not assign a species solely from appearance.',
+  origin: 'The commercial breeding origin is incompletely documented; the wild source and parental species are not established for all stock sold under this name.',
+  habitat: 'A species-level wild habitat cannot be assigned until the exact taxon is confirmed. Do not infer lake, stream or locality requirements from the genus name alone.',
+  aquariumRequirements: 'No independently corroborated minimum aquarium volume or footprint is established for this exact trade line. Before stocking, obtain the breeder’s actual temperature, pH, GH, KH and TDS values and acclimate gradually. A fully cycled, mature, stable aquarium with protected filter intakes, oxygenation and grazing cover is a cautious general shrimp setup, not a verified species-specific prescription.',
+  substrate: 'No trade-line-specific substrate requirement is established. Confirm the breeder’s setup; do not assume active buffering soil or inert substrate without matching the stock’s source water.',
+  filtration: 'Use mature biological filtration and protect intakes with a sponge or fine pre-filter. Exact flow requirements are not verified for this trade line.',
+  lighting: 'No trade-line-specific lighting requirement is established. Provide ordinary aquarium lighting and shaded refuges.',
+  waterParameters: 'No multi-source, species-specific pH, GH, KH or TDS consensus is available for this unresolved trade line. Do not copy Neocaridina, Bee, Tiger or Sulawesi values automatically. Keep ammonia and nitrite at 0, nitrate low and copper out of the aquarium.',
+  temperature: 'Not established for this exact trade line. Confirm the breeder’s stable holding temperature before purchase and avoid abrupt changes.',
+  feeding: 'Atyid shrimp commonly graze biofilm and fine organic material, but the exact diet of this unidentified line is not confirmed. Offer small amounts of suitable shrimp food only after checking the breeder’s feeding routine; remove leftovers and avoid overfeeding.',
+  suitableTankmates: 'No verified tankmate list is available. A dedicated shrimp aquarium is safest until identity, adult size and water requirements are confirmed.',
+  incompatibleSpecies: 'Avoid obvious shrimp predators, crayfish and crabs. Do not mix with other Caridina lines or use a community compatibility verdict while the identity and breeding relationships remain unresolved.',
+  commonProblems: 'Misidentification, unknown breeder lineage, abrupt acclimation, copper exposure, unstable water, failed moults and predation. Line-specific disease and lifespan information are not established.',
+  communitySuitability: { verdict: 'Unverified', reason: 'Species identity and care requirements are unresolved; do not make a confident community or stocking recommendation.' },
+  reproduction: { breedingConditions: 'No verified breeding protocol for this exact trade line. Do not assume direct freshwater development or a brackish larval stage until the parent species is established.', eggsOrYoung: 'Clutch size, incubation time and larval type are not established for this trade identity.', parentalCare: 'Not established for this trade identity.' },
+  southAfricaStatus: 'A South African seller listing establishes use of the trade name only. It does not prove species identity, captive-bred provenance, legal import clearance or the lineage of an individual shipment.',
+  researchStatus: 'This is a complete cautionary trade profile, not a completed species-level care sheet. Species identity, breeder pedigree and safe numerical care values remain unresolved and must not be invented.'
+};
+
 export const CATALOGUE_SHRIMP_PROFILES: Partial<Record<string, FishDetailedProfile>> = {
   'neocaridina-davidi': {
     identification: 'Cherry Shrimp is the common red selectively bred form of Neocaridina davidi. Blue Dream, Blue Velvet, Blue Jelly, yellow, orange, chocolate, green, black, Bloody Mary, Sakura, Fire Red and Rili names are colour or pattern lines of this same species, not separate species. Colour intensity and grade vary between breeders.',
@@ -480,5 +500,50 @@ export const CATALOGUE_SHRIMP_PROFILES: Partial<Record<string, FishDetailedProfi
     reproduction: { breedingConditions: 'No verified Snow Zebra breeding protocol is available. Do not copy Caridina dennerli clutch or incubation details until the species identity is confirmed.', eggsOrYoung: 'Not established for this trade identity.', parentalCare: 'Not established for this trade identity.' },
     southAfricaStatus: 'No confirmed South African stock identity, captive-bred provenance or lawful import clearance has been verified for this trade name.',
     researchStatus: 'Trade name only; exact species, lake locality and breeding biology remain unresolved. The water and tank guidance is a provisional Sulawesi group framework, not a species-specific care sheet.'
+  },
+  'caridina-tangerine-tiger': {
+    ...UNRESOLVED_CARIDINA_TRADE_PROFILE,
+    identification: 'Tangerine Tiger is an orange tiger-patterned Caridina trade form. Sources disagree about whether commercial stock should be called C. cantonensis or C. serrata; retain the trade identity until breeder or specimen evidence resolves it.',
+    researchStatus: 'Tangerine Tiger is not automatically the same species as C. mariae Tiger Shrimp. Some aquarium sources assign C. cantonensis, while other retailers use C. serrata.'
+  },
+  'caridina-racoon-tiger': {
+    ...UNRESOLVED_CARIDINA_TRADE_PROFILE,
+    identification: 'Racoon Tiger is a South African Caridina trade name with no confirmed species-level identification. One specialist source suggests C. haivanensis, but this has not been verified for the local stock.',
+    researchStatus: 'Do not assign C. haivanensis, C. mariae, C. serrata or C. cantonensis as fact. The seller describes a Caridina trade shrimp but does not provide diagnostic evidence.'
+  },
+  'caridina-orange-eye-orange-devil': {
+    ...UNRESOLVED_CARIDINA_TRADE_PROFILE,
+    identification: 'Orange Eye Orange Devil is a selectively bred orange-bodied, orange-eyed Caridina trade line. Its species and pedigree are not established.',
+    researchStatus: 'Keep separate from Orange Eye Red Devil and Yellow King Kong; similar names and eye colour do not establish shared ancestry.'
+  },
+  'caridina-yellow-king-kong': {
+    ...UNRESOLVED_CARIDINA_TRADE_PROFILE,
+    identification: 'Yellow King Kong is a selectively bred yellow Caridina trade line. A seller reports Taiwan Bee × Tangerine Tiger ancestry, but the pedigree and parent taxonomy are not independently verified.',
+    researchStatus: 'Do not confuse with yellow Neocaridina. Keep the hybrid trade attribution provisional and separate from confirmed Bee species.'
+  },
+  'caridina-dragon-blood': {
+    ...UNRESOLVED_CARIDINA_TRADE_PROFILE,
+    identification: 'Dragon Blood, also sold as Blue Calceo, is a blue-striped Caridina hybrid trade line with unresolved parent species.',
+    researchStatus: 'Do not assign it to C. mariae, C. serrata or C. cantonensis as a pure species; seller descriptions do not establish its pedigree.'
+  },
+  'caridina-blue-aura': {
+    ...UNRESOLVED_CARIDINA_TRADE_PROFILE,
+    identification: 'Blue Aura is a pale blue Caridina trade line. A South African seller attributes it to C. serrata, while other specialist references use C. cantonensis for similar Aura Blue trade shrimp.',
+    researchStatus: 'Do not merge with Aura Blue Tiger/Blue Tiger or Tangerine Tiger based on similar names. Preserve the seller attribution as provisional.'
+  },
+  'caridina-orange-eye-royal-blue': {
+    ...UNRESOLVED_CARIDINA_TRADE_PROFILE,
+    identification: 'Orange Eye Royal Blue Tiger is a selectively bred solid dark-blue, orange-eyed Caridina trade line, provisionally sold as C. cf. cantonensis.',
+    researchStatus: 'The seller describes selection from Orange Eye Blue Tiger stock, but this is not a documented pedigree or confirmed species identification.'
+  },
+  'caridina-orange-eye-red-devil': {
+    ...UNRESOLVED_CARIDINA_TRADE_PROFILE,
+    identification: 'Orange Eye Red Devil is a selectively bred red Caridina trade line with orange eyes, provisionally attributed to C. cf. cantonensis by the seller.',
+    researchStatus: 'The stated relationship to Extreme Red King Kong is seller-reported; keep separate from Orange Eye Orange Devil and Yellow King Kong.'
+  },
+  'bumblebee-shrimp-trade-form': {
+    ...UNRESOLVED_CARIDINA_TRADE_PROFILE,
+    identification: 'Bumblebee Shrimp is a small, banded freshwater shrimp sold under a trade name that may include Caridina breviata, C. venusta or Paracaridina zijinica. The exact species of individual shop stock is not established.',
+    researchStatus: 'TFA lists C. breviata and provides a provisional working range, while specialist shrimp sources warn that the Bumblebee trade name is applied to more than one taxon. Do not silently identify all stock as C. breviata.'
   },
 };
