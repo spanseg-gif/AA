@@ -71,12 +71,12 @@ export const FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_105: CatalogueResearchCandida
   },
   {
     id: 'caridina-mariae',
-    commonName: 'Tiger Shrimp',
+    commonName: 'Tiger Shrimp (Caridina mariae)',
     scientificName: 'Caridina mariae Klotz & von Rintelen, 2014',
     category: 'Crustaceans',
     subcategory: 'Caridina shrimp',
     waterTypes: ['Freshwater'],
-    aliases: ['Tiger Dwarf Shrimp', 'Orange Eye Red Tiger Shrimp', 'Orange Eye Blonde Tiger', 'Orange Eye Blue Tiger', 'Caridina cf. cantonensis Tiger'],
+    aliases: ['Tiger Dwarf Shrimp', 'Orange Eye Red Tiger Shrimp', 'Orange Eye Blonde Tiger', 'Orange Eye Blue Tiger'],
     summary: 'A distinct freshwater Caridina species with natural tiger-like transverse markings. Commercial blue, orange-eye and red-striped forms are trade morphs; names alone do not prove pure species lineage.',
     caution: 'Older hobby literature often grouped Tiger and Bee shrimp under C. cantonensis or C. cf. cantonensis. The 2014 taxonomic revision described C. mariae as distinct. Do not merge Tiger Shrimp into the Bee colour-line catalogue; keep Tangerine Tiger and hybrid Tibee names provisional unless breeder provenance establishes the lineage.',
     sourceUrl: 'https://doi.org/10.11646/zootaxa.3889.2.1',
@@ -92,6 +92,7 @@ export const FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_105: CatalogueResearchCandida
       'https://mcmerwe.co.za/shop/orange-eye-red-tiger-shrimp/',
       'https://saturnshrimp.co.za/shop/livestock/freshwater-shrimp/caridina-shrimp/orange-eye-blonde-tiger/'
     ],
+      'ECAAC lists Red Fancy Tiger, Tangerine Tiger and Black Galaxy Tiger as Caridina cf. cantonensis trade lines. Do not automatically assign these to Caridina mariae: the 2014 taxonomic revision distinguishes C. mariae from C. cantonensis, and trade lines may have mixed or uncertain ancestry.',
     researchNotes: [
       'Klotz and von Rintelen described Caridina mariae as a distinct species in 2014. The type material came from small freshwater streams and swampy areas in Guangdong, southern China; the paper also examined tiger shrimp from the aquarium trade.',
       'Seriously Fish summarises the 2014 revision: the traditional hobby assumption that Bee and Tiger shrimp were colour variants of one C. cantonensis species is not supported by the new species descriptions. The study associated C. mariae with Tiger shrimp and C. logemanni with the wild Bee shrimp form.',
@@ -101,4 +102,33 @@ export const FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_105: CatalogueResearchCandida
       'Do not apply Crystal Red/Taiwan Bee parameter ranges automatically. Tiger shrimp may be somewhat more tolerant, but the numeric aquarium range remains provisional and requires further independent corroboration.'
     ]
   }
+  {
+    id: 'caridina-tiger-trade-shrimp',
+    commonName: 'Tiger-pattern Shrimp (Caridina trade group)',
+    scientificName: 'Caridina cf. cantonensis (trade identification; exact lineage unresolved)',
+    category: 'Crustaceans',
+    subcategory: 'Caridina shrimp',
+    waterTypes: ['Freshwater'],
+    aliases: ['Caridina Tiger Shrimp', 'Caridina cf. cantonensis Tiger', 'Red Fancy Tiger', 'Tangerine Tiger', 'Black Galaxy Tiger'],
+    summary: 'A commercial group of tiger-pattern Caridina lines listed by the Eastern Cape Aquarium & Aquascaping Club under Caridina cf. cantonensis. These trade forms are distinct from the species-level Caridina mariae record; exact ancestry and species identity are not established for every line.',
+    caution: 'Do not merge this trade group with Tiger Shrimp (Caridina mariae). ECAAC uses Caridina cf. cantonensis for Red Fancy Tiger, Tangerine Tiger and Black Galaxy Tiger, but “cf.” signals comparison rather than confirmed identification. Trade lines may have hybrid ancestry; retain their names as commercial forms until breeder provenance or diagnostic evidence resolves the identity.',
+    sourceUrl: 'https://www.ecaac.co.za/freshwater-shrimp-keeping',
+    batch: 105,
+    reviewedOn: '2027-01-02',
+    status: 'Research candidate — not verified for stocking advice',
+    references: [
+      'https://www.ecaac.co.za/freshwater-shrimp-keeping',
+      'https://doi.org/10.11646/zootaxa.3889.2.1',
+      'https://www.seriouslyfish.com/articles/new-shrimp-from-hong-kong-and-southern-china/',
+      'https://www.tropicalfishandaquariums.com/shrimp/'
+    ],
+    researchNotes: [
+      'ECAAC identifies Red Fancy Tiger as a red-base Tiger line with irregular fancy markings, Tangerine Tiger as an orange/tangerine-base striped Tiger line, and Black Galaxy Tiger as a black-based Tiger line with scattered galaxy-style white speckling.',
+      'ECAAC labels all three Caridina cf. cantonensis. The “cf.” is important: this is a provisional trade identification, not proof that every line is a pure C. cantonensis population.',
+      'The 2014 taxonomic revision describes Caridina mariae as a distinct species associated with Tiger shrimp in the hobby, while other trade sources continue to use C. cf. cantonensis for Tiger-pattern lines. Preserve the disagreement and keep these commercial forms separate from the confirmed C. mariae species record.',
+      'ECAAC gives a broad Caridina guide range of 22–26°C, pH 6.0–7.0, GH 4–8 dGH and KH 0–3 dKH. These are broad local hobby targets, not validated species-specific optima for every Tiger line.',
+      'As dwarf Caridina, these trade forms are expected to graze biofilm and accept fine shrimp foods, but line-specific breeding behaviour and compatibility need breeder evidence. Do not apply Neocaridina tap-water care.',
+      'No verified South African captive-bred provenance or lawful import clearance is established for any individual Tiger line.'
+    ]
+  },
 ];
