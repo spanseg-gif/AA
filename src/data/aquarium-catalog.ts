@@ -639,7 +639,7 @@ const registeredFishAliasOverrides: Record<string, string[]> = {
   'neolamprologus-multifasciatus': ['Multies Shell Dweller', 'Multi Shell Dweller'],
   'rocio-octofasciata-trade-archocentrus': ['Jack Dempsey cichlid', 'Cichlasoma octofasciatum', 'Archocentrus octofasciatus'],
   'copadichromis-borleyi': ['Kadango', 'Red Kadango (trade name)'],
-  'cyprichromis-leptosoma-kitumba': ['Kitumba sardine cichlid', 'Sardine cichlid (Kitumba)'],
+  'cyprichromis-leptosoma-kitumba': ['Brilliant Jumbo Kitumba', 'Kitumba Jumbo Sardine Cichlid', 'Jumbo Kitumba', 'Leptosoma Kitumba (trade name)'],
   'amphilophus-lyonsi': ["Lyons' cichlid"],
   'dimidiochromis-compressiceps': ['Malawi eye-biter', 'Malawi eyebiter'],
   'pleco-l009': ['Smoky Peckoltia', 'L009'],
