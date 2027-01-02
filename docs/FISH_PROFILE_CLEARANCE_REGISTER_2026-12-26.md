@@ -948,9 +948,7 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Jamanxim Oligancistrus (L363)** — *Oligancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l363`
 - **Jari Ancistrus (L344)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l344`
 - **Jari Arabesque Pleco (L318)** — *Hypancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l318`
-- **Jari Baryancistrus (L319)** — *Baryancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l319`
-- **Jari Baryancistrus (L323)** — *Baryancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l323`
-- **Jari Baryancistrus (L324)** — *Baryancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l324`
+- **Small-spotted Snowball Pleco (L319)** — *Baryancistrus micropunctatus* · Plecos & suckermouth catfish · Freshwater · `pleco-l319`
 - **Jari Cactus Pleco (L343)** — *Pseudacanthicus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l343`
 - **Jari Hypancistrus (L410)** — *Hypancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l410`
 - **Monte Dourado Pleco (L411)** — *Hypancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l411`
@@ -2259,14 +2257,14 @@ Ten existing pleco research-candidate records now have species-level research ap
 - **Aripuanã Royal Panaque** — *Panaque cf. armbrusteri* L488 · `pleco-l488`
 - **Atabapo Vampire Pleco** — *Leporacanthicus* sp. L473 · `pleco-l473`
 - **Bahian Pareiorhaphis** — *Pareiorhaphis bahianus* LDA17 · `pleco-lda17`
-- **Baryancistrus Hadrostomus** — *Baryancistrus hadrostomus* L219/L323/L324 · `pleco-l219`
+- **Baryancistrus Hadrostomus (L219)** — *Baryancistrus hadrostomus* · searchable L-number aliases: L323 and L324 · `pleco-l219`
 - **Nova Marabá Baryancistrus** — *Baryancistrus* sp. L084 · `pleco-l084`
 - **Belém Cactus Pleco** — *Pseudacanthicus* sp. LDA85 · `pleco-lda85`
 - **Belém Hypostomus** — *Hypostomus* sp. LDA83 · `pleco-lda83`
 - **Big White-spot Bulldog Pleco** — *Dolichancistrus setosus* L225 · `pleco-l225`
 - **Big White-spot Pleco** — *Baryancistrus* sp. L142/LDA33 · `pleco-l142`
 
-Identity safeguards: L004/L005 are one Tocantins population; L028 and L073 remain separate locality records. L219/L323/L324 are consolidated under the formally described *Baryancistrus hadrostomus*. L142/LDA33 remain one trade identity. L488 remains provisional (*Panaque cf. armbrusteri*), while LDA83/LDA85 remain undescribed at species level. Conflicting measurements and missing evidence remain explicit.
+Identity safeguards: L004/L005 are one Tocantins population; L028 and L073 remain separate locality records. L219/L323/L324 are one *Baryancistrus hadrostomus* identity, with L323 and L324 searchable aliases under canonical L219; L319 is the separate *Baryancistrus micropunctatus*. L142/LDA33 remain one trade identity. L488 remains provisional (*Panaque cf. armbrusteri*), while LDA83/LDA85 remain undescribed at species level. Conflicting measurements and missing evidence remain explicit.
 
 All ten profiles use the shared helper, including ten distinct Feeding fields, bottom-only References, a community-suitability verdict/reason, unresolved evidence and unverified South African legal status. No images were cleared and no water-type assignments were changed.
 
