@@ -144,5 +144,20 @@ export const FISH_APPEARANCE_PROFILES: Record<string, FishAppearanceProfile> = {
       { label: 'Seriously Fish — Alestopetersius caudalis', url: 'https://www.seriouslyfish.com/species/alestopetersius-caudalis' }
     ]
   }
+  'peckoltia-compta': {
+    sexDifferences: 'In mature L134, males tend to have a larger, broader head, with the body widest around the shoulders; females tend to have a smaller head and a fuller, rounder abdomen, with the widest body area farther back between the pectoral and pelvic fins. Gravid females show this more clearly. Males may develop longer odontodes along the sides of the tail, but their prominence varies between individuals and can be subtle. Gill-cover odontodes occur in both sexes, and pectoral-fin odontodes are not a dependable stand-alone sexing feature. Snout odontodes are not a reported male trait for this species. Do not rely on genital-papilla shape alone, and do not try to sex juveniles from these adult traits.',
+    notes: [
+      'Sources differ on how useful pectoral-fin odontodes are: some hobby references describe them as more developed in males, while the detailed Fauna Tropica comparison reports them as similar in both sexes. Prioritise the combined head/body proportions and variable tail-side odontodes rather than one spine or papilla feature.',
+      'Body fullness can also reflect feeding condition or reproductive state; compare several mature fish from above and from the side.'
+    ],
+    photos: [],
+    sources: [
+      { label: 'Fauna Tropica — Peckoltia compta L134 (illustrated male/female comparison)', url: 'https://www.faunatropica.eu/animals/fish/loricariidae/peckoltia-compta-l134/' },
+      { label: 'ScotCat — Peckoltia compta (L134)', url: 'https://www.scotcat.com/loricariidae/peckoltia_compta.htm' },
+      { label: 'L-Welse — Peckoltia compta L134', url: 'https://www.l-welse.com/reviewpost/showproduct.php/product/146' },
+      { label: 'Aquarium Glaser — L134 Peckoltia compta (sexing limitations)', url: 'https://www.aquariumglaser.de/en/10-catfishes/l134-peckoltia-compta-2/' }
+    ]
+  },
+
 
 };
