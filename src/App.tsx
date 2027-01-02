@@ -550,6 +550,7 @@ function SearchableOrganismPicker({ records, value, label, onChange }: Searchabl
         type="search"
         value={query}
         onFocus={() => setOpen(true)}
+        onBlur={() => setOpen(false)}
         onChange={event => { setQuery(event.target.value); setOpen(true); if (value) onChange(''); }}
         placeholder="Search common name, scientific name or alias…"
         autoComplete="off"
