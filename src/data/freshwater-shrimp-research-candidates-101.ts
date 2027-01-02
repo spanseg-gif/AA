@@ -5,7 +5,7 @@ export const FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_101: CatalogueResearchCandida
     id: 'caridina-multidentata',
     commonName: 'Amano Shrimp',
     scientificName: 'Caridina multidentata Stimpson, 1860',
-    category: 'Crustaceans', subcategory: 'Amano shrimp', waterTypes: ['Freshwater'],
+    category: 'Crustaceans', subcategory: 'Caridina shrimp', waterTypes: ['Freshwater'],
     aliases: ['Yamato Shrimp', 'Japanese Shrimp', 'Algae Shrimp', 'Caridina japonica', 'Sun Orange Amano Shrimp', 'Orange Amano Shrimp', 'Orange Amano'],
     summary: 'A freshwater East Asian atyid shrimp known for grazing algae and biofilm. Caridina japonica is an older synonym of the accepted name.',
     caution: 'Adults live in freshwater rivers, but the planktonic larval phase requires brackish or marine conditions, so a self-sustaining freshwater aquarium colony should not be promised. It is a grazer and omnivore, not a guaranteed cure for algae. Wild-caught sourcing occurs in the trade; verify the source details. ',
