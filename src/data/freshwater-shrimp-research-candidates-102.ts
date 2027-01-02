@@ -31,7 +31,7 @@ export const FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_102: CatalogueResearchCandida
     summary: 'A freshwater shrimp endemic to Lake Towuti, Sulawesi, with red-and-white striping and a hard-substrate habitat.',
     caution: 'Critically Endangered in the accessible GBIF/IUCN-linked record. Do not encourage wild collection. It resembles the sponge-associated Caridina spongicola, but the two are not interchangeable: C. woltereckae lives on hard substrate, while C. spongicola is an obligate freshwater-sponge associate and should not be merged into this entry. Captive-bred provenance must be independently documented. ',
     sourceUrl: 'https://www.gbif.org/taxon/8VKH4',
-    references: ['https://www.gbif.org/taxon/8VKH4', 'https://www.practicalfishkeeping.co.uk/features/the-jewels-of-sulawesi', 'https://tropicalfishandaquariums.com/shrimp/sulawesi-shrimp/'],
+    references: ['https://www.gbif.org/taxon/8VKH4', 'https://www.practicalfishkeeping.co.uk/features/the-jewels-of-sulawesi', 'https://tropicalfishandaquariums.com/shrimp/sulawesi-shrimp/', 'https://www.keybiodiversityareas.org/en/site/factsheet/16384/assessment'],
     batch: 102, reviewedOn: '2026-12-31', status: 'Research candidate — not verified for stocking advice',
     researchNotes: [
       'GBIF accepts Caridina woltereckae Cai, Wowor & Choy, 2009 and identifies it as a Lake Towuti endemic; its accessible record displays Critically Endangered.',
@@ -51,7 +51,7 @@ export const FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_102: CatalogueResearchCandida
     summary: 'A freshwater shrimp endemic to Lake Towuti, Sulawesi, with variable red, orange and yellow markings and a hard-substrate habitat.',
     caution: 'This is a specialised lake-endemic shrimp, not a general-purpose freshwater community shrimp. Its natural habitat includes deeper rocky and woody substrates; maintain a stable, clean, warm and alkaline system only after species-specific water research. Do not encourage wild collection or assume a shop trade name proves identity. ',
     sourceUrl: 'https://www.fws.gov/sites/default/files/documents/Ecological-Risk-Screening-Summary-Red-Goldflake-Shrimp.pdf',
-    references: ['https://www.fws.gov/sites/default/files/documents/Ecological-Risk-Screening-Summary-Red-Goldflake-Shrimp.pdf', 'https://www.practicalfishkeeping.co.uk/features/the-jewels-of-sulawesi', 'https://tropicalfishandaquariums.com/shrimp/sulawesi-shrimp/'],
+    references: ['https://www.fws.gov/sites/default/files/documents/Ecological-Risk-Screening-Summary-Red-Goldflake-Shrimp.pdf', 'https://www.practicalfishkeeping.co.uk/features/the-jewels-of-sulawesi', 'https://tropicalfishandaquariums.com/shrimp/sulawesi-shrimp/', 'https://www.keybiodiversityareas.org/en/site/factsheet/44817/assessment'],
     batch: 102, reviewedOn: '2026-12-31', status: 'Research candidate — not verified for stocking advice',
     researchNotes: [
       'The US Fish and Wildlife Service ecological risk screening identifies Caridina spinata as an accepted species.',
@@ -71,7 +71,7 @@ export const FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_102: CatalogueResearchCandida
     summary: 'A freshwater shrimp from the Malili lake system of Sulawesi, recognised by red-and-white striping and pale feeding appendages.',
     caution: 'The accessible GBIF record lists this species as Critically Endangered. Do not encourage wild collection. It is a specialist lake shrimp, and trade specimens should not be assumed to be exact species matches from a red-striped appearance alone. Captive-bred provenance must be documented. ',
     sourceUrl: 'https://www.gbif.org/taxon/8VKFT',
-    references: ['https://www.gbif.org/taxon/8VKFT', 'https://www.practicalfishkeeping.co.uk/features/the-jewels-of-sulawesi', 'https://www.iucnredlist.org/search?query=Caridina%20striata&searchType=species'],
+    references: ['https://www.gbif.org/taxon/8VKFT', 'https://www.practicalfishkeeping.co.uk/features/the-jewels-of-sulawesi', 'https://www.iucnredlist.org/search?query=Caridina%20striata&searchType=species', 'https://www.keybiodiversityareas.org/en/site/factsheet/44817/assessment'],
     batch: 102, reviewedOn: '2026-12-31', status: 'Research candidate — not verified for stocking advice',
     researchNotes: [
       'GBIF accepts Caridina striata von Rintelen & Cai, 2009 and its accessible record identifies it as Critically Endangered.',
