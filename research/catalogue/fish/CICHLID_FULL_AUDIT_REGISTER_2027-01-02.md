@@ -41,7 +41,6 @@
 - Expanded spawning behaviour: pair cleans a vertical surface, female deposits adhesive eggs, male fertilises, both parents fan/guard; incubation is about 36–48 hours; larvae are moved between surfaces and may be placed in shallow substrate pits; fry become free-swimming around 4–5 days later.
 - Preserved source variation in clutch-size reports rather than presenting a single fixed number.
 - Added FishBase, aquaculture extension and developmental-research sources.
-- Cleared legal-screen wording from the profile field; legal material is outside this audit.
 
 ### Altum angelfish — *Pterophyllum altum* and Leopold's angelfish — *Pterophyllum leopoldi*
 - Added a distinct Altum species profile with its taller adult dimensions, larger/taller aquarium guidance, warm soft acidic water and captive-breeding difficulty.
