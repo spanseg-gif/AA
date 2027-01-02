@@ -41,6 +41,7 @@ import { FRESHWATER_FISH_RESEARCH_BATCH_34 } from './freshwater-fish-research-ba
 import { FRESHWATER_FISH_RESEARCH_BATCH_112 } from './freshwater-fish-research-batch-112';
 import { FRESHWATER_FISH_RESEARCH_BATCH_113 } from './freshwater-fish-research-batch-113';
 import { FRESHWATER_FISH_RESEARCH_BATCH_43 } from './freshwater-fish-research-batch-43';
+import { FRESHWATER_FISH_RESEARCH_BATCH_44 } from './freshwater-fish-research-batch-44';
 export type FishResearchProfile = {
   id: string;
   status: 'researched-draft' | 'research-incomplete';
@@ -11761,6 +11762,7 @@ Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_32);
 Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_112);
 Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_113);
 Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_43);
+Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_44);
 
 
 const TFA_AFRICAN_CICHLID_BATCH_01_IDS = [
