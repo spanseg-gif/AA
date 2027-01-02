@@ -2621,7 +2621,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = ([
     scientificName: 'Neocaridina davidi',
     category: 'Crustaceans',
     subcategory: 'Neocaridina shrimp',
-    waterTypes: ['Freshwater'],
+    waterTypes: ['Freshwater', 'AquaMarindo Freshwater March List', 'QPS Thailand February List', 'AZOO Taiwan Ordered List'],
     aliases: [
       'Neocaridina Shrimp', 'Neocaridina denticulata', 'Neocaridina heteropoda', 'Red Cherry Shrimp', 'Red Cherry A Grade', 'Cherry Neocaridina',
       'Blue Dream Shrimp', 'Dream Blue Shrimp', 'Blue Neocaridina',
