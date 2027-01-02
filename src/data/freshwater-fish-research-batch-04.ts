@@ -97,9 +97,9 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_04: Record<string, Draft> = {
     )
   }),
   'botia-lohachata': profile('botia-lohachata', {
-    reviewedOn: '2026-12-28',
+    reviewedOn: '2027-01-02',
     identification: 'Reticulate loach — Botia lohachata Chaudhuri, 1912, family Botiidae. Also sold as Pakistani loach or Y-loach, although “Pakistani” is a misleading trade name because verified records are from India, Nepal, Bangladesh and Pakistan-region reports that need careful locality interpretation. Taxonomic and trade identity within the B. almorhae/lohachata/Kosi/Teesta complex is confused; do not silently substitute B. almorhae or merge distinct locality forms.',
-    adultSizeAndFootprint: 'FishBase reports a maximum around 15.4 cm total length; an aquarium care sheet gives 10–13 cm. Plan for at least 15 cm. A dependable species-specific minimum footprint and maximum captive lifespan were not established consistently in the reviewed sources.',
+    adultSizeAndFootprint: 'Aquarium Glaser reports that captive adults commonly remain around 8–10 cm, while literature maximums reach about 15 cm total length. Other aquarium references give 10–13 cm. Plan for the larger 15 cm figure rather than the usual captive size. A long aquarium of at least 120 cm is recommended by a specialist retailer; another retailer lists 30 US gallons (114 L) as a minimum. These are lower estimates, not a verified footprint for a full group of 10 or more; provide more floor area for a proper group. Exact width and a reliable group-volume standard remain unresolved.',
     originAndHabitat: 'Reported from South Asian freshwater drainages, including India, Nepal and Bangladesh. Habitat descriptions include river channels and slower pools over sand, gravel and rocky substrates. Do not use the name “Pakistani loach” as proof of Pakistani origin.',
     waterAndStability: 'FishBase gives 24–30°C, pH 6.0–8.0 and hardness 5–12 dH. A commercial care sheet gives 24–28°C and pH 6.5–7.5. These overlapping values are a provisional guide; species-specific captive tolerance and KH/TDS need stronger evidence.',
     flowOxygenSubstrate: 'Provide a mature, well-oxygenated aquarium with soft sand or smooth fine gravel, rounded stones, wood and multiple secure retreats. Avoid sharp décor and narrow gaps where a loach can become trapped. Keep the aquarium covered.',
@@ -114,7 +114,9 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_04: Record<string, Draft> = {
       { label: 'FishBase — Botia lohachata', url: 'https://www.fishbase.org/summary/SpeciesSummary.php?id=12253&lang=English' },
       { label: 'ITIS — Botia lohachata', url: 'https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=640128' },
       { label: 'Seriously Fish — Botia almorhae species complex and B. lohachata notes', url: 'https://www.seriouslyfish.com/species/botia-almorhae' },
-      { label: 'Aquarium Industries — Reticulate loach care sheet', url: 'https://aquariumindustries.com.au/wp-content/uploads/2015/03/Reticulate-Loach.pdf' }
+      { label: 'Aquarium Industries — Reticulate loach care sheet', url: 'https://aquariumindustries.com.au/wp-content/uploads/2015/03/Reticulate-Loach.pdf' },
+      { label: 'Aquarium Glaser — Botia lohachata adult size and trade identity', url: 'https://www.aquariumglaser.de/en/07-carp-like-fishes-1-loaches/botia-lohachata-2/' },
+      { label: 'LiveAquaria — Lohachata Botia Loach care details', url: 'https://www.liveaquaria.com/products/lohachata-botia-loach' }
     ],
     appliedResearchNotes: notes(
       'Common name: Reticulate loach. Scientific name: Botia lohachata Chaudhuri, 1912. Pakistani loach and Y-loach are trade names; Pakistani is a misleading geographic label. Do not merge B. lohachata with B. almorhae, Kosi or Teesta forms.',
@@ -264,9 +266,9 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_04: Record<string, Draft> = {
     )
   }),
   'syncrossus-hymenophysa': profile('syncrossus-hymenophysa', {
-    reviewedOn: '2026-12-28',
+    reviewedOn: '2027-01-02',
     identification: 'Green tiger loach — Syncrossus hymenophysa (Bleeker, 1852), family Botiidae. A large, strongly patterned Southeast Asian tiger loach. It is distinct from Syncrossus helodes; stripe direction and body markings are used to separate them.',
-    adultSizeAndFootprint: 'Can reach about 21 cm standard length. A specialist profile recommends a minimum base around 150 × 45 cm for long-term care. This is a large, active loach and should not be planned for a small community aquarium.',
+    adultSizeAndFootprint: 'Adults commonly reach about 15–21 cm total length in aquarium trade reports; FishBase and Seriously Fish record a maximum of 210 mm standard length. Do not confuse standard length with total length. Seriously Fish recommends a minimum base of 150 × 45 cm (about 304 L) for long-term care. Keep at least 5–6 together; groups of 10 or more need a substantially larger aquarium. TFA’s Tiger Botia guide is for the different species Syncrossus helodes, not this Green Tiger Loach, so its 473 L group recommendation must not be copied across.',
     originAndHabitat: 'Occurs in mainland Southeast Asian river systems, including the Mekong and other regional drainages. It uses structured river habitats with rocks, wood and cover; detailed locality-level ecology varies across its range.',
     waterAndStability: 'Published aquarium guidance: 25–30°C and pH 5.0–7.5. Loaches Online recommends soft water around or below 12 dH. Maintain high oxygen, stable mature water and low organic waste.',
     flowOxygenSubstrate: 'Provide smooth sand or fine gravel, rounded rocks, wood, caves and many secure retreats. Seal gaps where fish could become trapped and use a tight-fitting lid. Good oxygenation and moderate flow are important.',
@@ -279,7 +281,9 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_04: Record<string, Draft> = {
     unresolved: ['Confirm range-wide locality data and captive lifespan.', 'Verify whether any documented captive breeding has occurred since the specialist sources were written.', 'Confirm exact GH/KH/TDS tolerance and group size in large aquaria.', 'Check South African import and possession requirements.'],
     sources: [
       { label: 'Seriously Fish — Syncrossus hymenophysa', url: 'https://www.seriouslyfish.com/species/syncrossus-hymenophysa' },
-      { label: 'Loaches Online — Syncrossus hymenophysa', url: 'https://www.loaches.com/species-index/syncrossus-hymenophysa' }
+      { label: 'Loaches Online — Syncrossus hymenophysa', url: 'https://www.loaches.com/species-index/syncrossus-hymenophysa' },
+      { label: 'FishBase — Syncrossus hymenophysa maximum standard length', url: 'https://www.fishbase.org/summary/10892' },
+      { label: 'Tropical Fish & Aquariums — Tiger Botia guide (S. helodes; identity distinction only)', url: 'https://tropicalfishandaquariums.com/loaches/tiger-botia/' }
     ],
     appliedResearchNotes: notes(
       'Common name: Green tiger loach. Scientific name: Syncrossus hymenophysa (Bleeker, 1852). Distinguish from S. helodes using stripe orientation and body markings.',
