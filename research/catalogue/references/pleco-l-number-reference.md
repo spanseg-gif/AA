@@ -1055,3 +1055,24 @@ Sources:
 - L-Welse — Hypancistrus sp. L005: https://www.l-welse.com/reviewpost/showproduct.php/product/14
 - AquaInfo — Angelicus Pleco L004: https://aquainfo.nl/en/article/hypancistrus-sp-angelicus-pleco-l004/
 - Catfish Codex — L004/L005/L028/L073 locality forms: https://catfishcodex.com/page-one/hypancistrus/hypancistrus-sp-l4-l5-l28-l73/
+
+
+## 2027-01-02 — Galaxy Pleco L007/L029 combined audit
+
+- **Catalogue decision retained:** one public Galaxy Pleco record remains the explicit AA/user preference. Catalogue aliases stay `Galaxy Pleco`, `Galaxy Vampire Pleco`, `Tusken Pleco`, `L007`, `L029`; there is no separate `pleco-l029` record. This is a search/catalogue grouping, not a claim that all sources establish biological synonymy.
+- **Identity conflict:** Seriously Fish's 2026 revision identifies L029 as *Leporacanthicus galaxias* and L007 as an undescribed *Leporacanthicus cf. galaxias* variant with larger spots, shorter snout and a higher dorsal fin. The Brazilian 2012 ornamental-fish list likewise lists L007 as *L. cf. galaxias* and L029 as *L. galaxias*. ScotCat notes the differences may instead reflect juvenile/adult variation and illustrates them together as *L. galaxias*. Welsfans currently treats L007 and L029 as the same *L. galaxias*. Preserve this disagreement in the combined profile; do not remove the L029 alias or claim certainty.
+- **Adult size and footprint:** L029 is reported by Seriously Fish at 250 mm standard length and a 120 × 45 × 45 cm base (about 243 L). ScotCat and Welsfans report about 30 cm total length; Welsfans documents 113.7 mm standard length and recommends 150 cm aquarium length. L007 size reports are less consistent and do not always state the measurement basis. Retain code-specific measurements and plan conservatively for a large adult; do not mix SL and TL.
+- **Water:** L007-specific Welsfans/L-Welse guidance is around 26–29°C (L-Welse up to 30°C) and pH 5.5–7.5. L029 has conflicting temperatures: Seriously Fish 22–26°C, ScotCat 25–29°C and Welsfans 26–29°C. Keep the L029 outlier visible instead of forcing one false consensus. pH reports for L029 overlap around 6.0–7.0; Seriously Fish gives GH 0–10 dGH. No dependable KH/TDS target is established.
+- **Diet and feeding:** treat the grouped fish as carnivorous bottom-feeders, with suitable sinking carnivore foods and animal foods such as shrimp, krill, mussel, snails and other aquatic invertebrates. Some sources allow limited vegetable/mixed foods, but algae-only feeding is inappropriate. The app profile now uses exactly the nine approved feeding categories and includes portions, food preparation, access, leftovers and under/overfeeding signs.
+- **Behaviour and breeding:** territoriality toward conspecifics and similar bottom-dwellers is possible; provide substantial floor area, separated shelters and multiple feeding stations. L029 has been bred in the hobby and is reported to excavate riverbank burrows in nature. L007-specific captive breeding and fry details remain unverified; do not transfer L029 breeding claims to L007 as confirmed facts.
+- **Other gaps:** reliable captive lifespan, L007-specific growth and sex-size ranges, code-specific GH/KH/TDS, disease predispositions and current South African legal status remain unresolved. IUCN Least Concern (2023) is for described *L. galaxias*; do not automatically apply that assessment to the L007 cf. form.
+- **Image status:** no L007/L029 image candidate was found in the current image-candidate registry during this audit. Do not use a similar *Leporacanthicus* species image without exact identity and rights evidence.
+
+Sources:
+- Seriously Fish — *Leporacanthicus galaxias*, L029 and cf. variants: https://www.seriouslyfish.com/species/leporacanthicus-galaxias
+- ScotCat — *Leporacanthicus galaxias*: https://www.scotcat.com/loricariidae/leporacanthicus_galaxias.htm
+- ScotCat — L007/L029 juvenile-adult discussion: https://www.scotcat.com/factsheets/leporacanthicus_galaxias.html
+- Welsfans — L007: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=92
+- Welsfans — L029: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=117
+- L-Welse — L007: https://www.l-welse.com/reviewpost/showproduct.php/product/16/cat/36
+- Brazilian 2012 ornamental-fish positive list: https://www.gov.br/ibama/pt-br/centrais-de-conteudo/arquivos/arquivos-pdf/ini-20mpa-mma-20n01-2012-20-20peixes-20ornamentais-20continentais-pdf
