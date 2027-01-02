@@ -55,7 +55,9 @@ export const FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_105: CatalogueResearchCandida
     status: 'Research candidate — not verified for stocking advice',
     references: [
       'https://tropicalfishandaquariums.com/shrimp/bumblebee-shrimp/',
-      'https://www.gbif.org/species/search?q=Caridina%20breviata',
+      'https://www.gbif.org/species/6454940',
+      'https://www.itis.gov/servlet/SingleRpt/SingleRpt?print_version=PRT&search_topic=TSN&search_value=1173904&source=to_print',
+      'https://www.mendeley.com/catalogue/011603316-2/',
       'https://www.tropicalfishandaquariums.com/shrimp/',
       'https://www.ecaac.co.za/freshwater-shrimp-keeping'
     ],
