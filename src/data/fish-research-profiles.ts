@@ -1909,9 +1909,7 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
       { label: 'Fishkeeper — Marbled Sailfin Plec L001/L022', url: 'https://www.fishkeeper.co.uk/fish/freshwater/catfish/marbled-sailfin-plec-l001-l022' },
       { label: 'Welsfans — Pterygoplichthys joselimaianus L001', url: 'https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=86' },
       { label: 'Welsfans — Pterygoplichthys joselimaianus L022', url: 'https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=107' },
-      { label: 'FishBase — Pterygoplichthys joselimaianus', url: 'https://www.fishbase.org/summary/Pterygoplichthys-joselimaianus' },
-      { label: 'AquaInfo — Pterygoplichthys joselimaianus L001/L022', url: 'https://aquainfo.nl/artikel/pterygoplichthys-joselimaianus-l001/' },
-      { label: 'FishBase — Pterygoplichthys joselimaianus', url: 'https://www.fishbase.org/summary/Pterygoplichthys-joselimaianus' }
+      { label: 'AquaInfo — Pterygoplichthys joselimaianus L001/L022', url: 'https://aquainfo.nl/artikel/pterygoplichthys-joselimaianus-l001/' }
     ]
   },
   'pleco-l002': {
