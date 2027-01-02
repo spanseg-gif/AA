@@ -1844,3 +1844,16 @@ figure.fish-additional-photo-tile { cursor: default; }
 .fault-library-product-note{padding:10px;border-radius:8px;background:#f4f8f5}
 .fault-library-empty{padding:12px;color:#74847b;font-size:13px}
 @media(max-width:600px){.fault-library-filters{gap:6px}.fault-library-filters button{font-size:11px;padding:7px 9px}.fault-library-item summary{padding:11px}.fault-library-item>p,.fault-library-item>h4,.fault-library-item>ul{margin-left:11px;margin-right:11px}}
+
+
+/* Optional saved-tank context in the independent Fault Finding guide */
+.fault-tank-reference,.fault-problem-entry{display:grid;gap:8px;margin:16px 0;text-align:left}
+.fault-tank-reference>label,.fault-problem-entry>label{font-size:13px;font-weight:700;color:#31594d}
+.fault-tank-reference select,.fault-problem-entry textarea{width:100%;min-width:0;padding:11px 12px;border:1px solid #d7e6dc;border-radius:9px;background:#fff;color:#24483f;font:inherit}
+.fault-tank-context{display:grid;gap:6px;padding:12px;border:1px solid #dce9e0;border-radius:10px;background:#f8fbf8;text-align:left}
+.fault-tank-context strong{font-size:13px;color:#24483f}
+.fault-tank-context p{margin:0;font-size:12px;line-height:1.5;color:#43584e;overflow-wrap:anywhere}
+.fault-tank-context small{font-size:11px;line-height:1.45;color:#697a70}
+.fault-problem-entry textarea{resize:vertical;line-height:1.45}
+.fault-problem-entry button{justify-self:start;min-height:36px;padding:8px 13px;border:1px solid #a9c9b5;border-radius:8px;background:#e9f3ed;color:#24483f;font:600 12px 'DM Sans';cursor:pointer}
+.fault-problem-entry button:disabled{opacity:.5;cursor:not-allowed}
