@@ -334,3 +334,15 @@ Expanded the existing Batch 07 profile using FishBase, AquaInfo and Mongabay alo
 - **Layout/social:** retained soft sand, open sandy areas, rock piles/caves, mild male breeding territories, multiple females per male, and avoidance of boisterous mbuna. Colour forms should not be mixed where hybridisation is possible.
 
 The profile remains **research-incomplete** because comparable primary adult morphometrics, KH/TDS, species-specific feeding schedule/portion and captive lifespan/growth evidence remain unavailable. Do not count this as fully completed yet.
+
+### Lake Malawi peacock — Eureka Red Peacock (*Aulonocara jacobfreibergi*)
+- Updated the existing species profile in src/data/freshwater-fish-research-batch-07.ts; no new catalogue species row was created. The batch is already imported into the canonical catalogue.
+- Confirmed the Eureka Red fish is a line-bred ornamental strain associated with the Otter Point population, not a separate species or verified wild locality. Kept the naturally occurring Undu Reef Lemon Jake form distinct.
+- Expanded identity and geographic variation using Seriously Fish, FishBase, Malawi.si, Practical Fishkeeping and NVC. Cave-associated breeding behaviour varies by locality; the profile no longer implies every population has identical habitat.
+- Adult-size evidence now distinguishes 170 mm SL (Seriously Fish), 15 cm TL (FishBase), and smaller locality-form typical-size observations (Malawi.si); these are not averaged or converted. Male size and colour dimorphism are recorded without inventing a single universal sex-size range.
+- Aquarium guidance now uses the specialist 120 × 60 cm base for an adult harem/group, with NVC independently supporting 120 cm length for a smaller trio setup. Smaller retail/breeding recommendations are not presented as equivalent adult-group housing.
+- Water comparison expanded: the shared practical overlap is about 25–26°C, pH 7.5–8.0 and GH 10–19 dGH. This is a cross-source overlap, not a proven optimum. KH/TDS remain unavailable.
+- Added fine-sand benthic feeding, locality-dependent cave/rock habitat, filtration and water-quality sensitivity, female-biased social structure, cave/rock spawning, maternal egg collection and fertilisation, FishBase’s reported maximum of about 50 eggs, approximately three-to-four-week maternal holding, stress-related brood loss and yolk-sac/Artemia fry-feeding stages.
+- The former unresolved four-week holding-period flag is removed as a discrepancy: Seriously Fish reports up to four weeks and NVC about three weeks, supporting a practical three-to-four-week window. The profile remains research-incomplete only for genuinely unavailable KH/TDS, captive lifespan/growth data and a typical clutch-size range.
+- Sources applied: Seriously Fish, FishBase, Malawi.si, NVC, Practical Fishkeeping and Tropical Fish Keeping; TF&A retained as the project’s supporting comparison source.
+
