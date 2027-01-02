@@ -371,7 +371,7 @@ export const CATALOGUE_SHRIMP_PROFILES: Partial<Record<string, FishDetailedProfi
     identification: 'Sulawesi Red Line Shrimp is Caridina striata, a Malili lake shrimp with red-and-white markings and pale feeding appendages. Do not identify it solely from a striped photograph; similar species occur in the same region.',
     origin: 'Lake Towuti and Lake Mahalona in the Malili lake system, Sulawesi, Indonesia.',
     habitat: 'Rocky and hard-substrate lake habitats.',
-    aquariumRequirements: 'Specialist conservation-sensitive species. No final species-specific minimum or parameter consensus is available. The general Sulawesi guide offers a provisional group framework (27–29°C, pH 7.5–8.3, 38 L minimum, 76 L preferred, 10+ shrimp and about three months of maturation), but confirm the species' exact lake and requirements before stocking.',
+    aquariumRequirements: 'Specialist conservation-sensitive species. No final species-specific minimum or parameter consensus is available. The general Sulawesi guide offers a provisional group framework (27–29°C, pH 7.5–8.3, 38 L minimum, 76 L preferred, 10+ shrimp and about three months of maturation), but confirm the species-specific lake and requirements before stocking.',
     substrate: 'Hard rock surfaces and stable lake-style hardscape are documented habitat features.',
     filtration: 'Stable, clean, oxygenated filtration is prudent; exact flow is not verified.',
     lighting: 'No validated species-specific lighting target established.',
