@@ -1910,7 +1910,9 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
       { label: 'Eschmeyer’s Catalog of Fishes — Pterygoplichthys joselimaianus', url: 'https://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatget.asp?spid=58211' },
       { label: 'Fishkeeping — Gold Spot Pleco L001/L022 care sheet', url: 'https://www.fishkeeping.co.uk/modules/caresheets/caresheet.php?caresheetID=94' },
       { label: 'Plazi / Zenodo — Taxonomic treatment and type locality', url: 'https://zenodo.org/records/12820482' }
-    ]
+
+      { label: 'Welsfans — Pterygoplichthys joselimaianus L022', url: 'https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=107' },
+      { label: 'Fishkeeper — Marbled Sailfin Plec L001/L022', url: 'https://www.fishkeeper.co.uk/fish/freshwater/catfish/marbled-sailfin-plec-l001-l022' },    ]
   },
   'pleco-l002': {
     ...createPendingFishResearchProfile('pleco-l002'),
