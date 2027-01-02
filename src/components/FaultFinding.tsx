@@ -34,6 +34,11 @@ export default function FaultFinding({ tanks = [] }: Props) {
     .replace(/\b(dying|die|dead|wilting|wilt)\b/g, 'deteriorat')
     .replace(/\byellowing\b/g, 'yellow')
     .replace(/\bgreening\b/g, 'green')
+    .replace(/\bsnails\b/g, 'snail')
+    .replace(/\bdriftwood\b/g, 'wood')
+    .replace(/\bfluff(y)?\b/g, 'biofilm')
+    .replace(/\bfilm\b/g, 'biofilm')
+    .replace(/\bwhite\s+algae\b/g, 'white biofilm')
     .replace(/\bsalt[- ]grain(s)?\b/g, ' white spot ')
     .replace(/\bgrains?\s+of\s+salt\b/g, ' white spot ')
     .replace(/\bwhitespot\b/g, 'white spot');
