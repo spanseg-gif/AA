@@ -1689,6 +1689,52 @@ function App() {
                     </article>
 
                   </div>
+                  <div className="selection-block cichlid-feeding-guide">
+                    <h2>Cichlid Feeding Guide</h2>
+                    <p>Cichlids do not all eat the same diet. Choose the staple food by the fish's natural feeding type and exact species, not simply because the label says “cichlid food”. This is a group-level overview; the individual fish profile remains the guide for each species.</p>
+                    <div className="feeding-guild-grid">
+                      <article>
+                        <h3>Mbuna and other algae-grazing African cichlids</h3>
+                        <p>Many Mbuna and Tropheus are adapted to grazing algae, aufwuchs and other plant material. Use a suitable complete herbivore or algae-rich cichlid staple, with fibre and plant ingredients. Suitable vegetable foods can add variety.</p>
+                        <small><b>Take care:</b> Avoid making rich, fatty or heavily meaty foods the staple for fish adapted to a plant-rich diet. Not every African cichlid is a herbivore.</small>
+                      </article>
+                      <article>
+                        <h3>Peacocks, many haps and other animal-food feeders</h3>
+                        <p>Many Peacocks and Haplochromine cichlids feed on small animals such as insect larvae and crustaceans. Use a quality, appropriately sized omnivore or carnivore pellet, with suitable frozen foods such as mysis or brine shrimp as variety where the species can digest them.</p>
+                        <small><b>Take care:</b> Their needs differ from algae-grazing Mbuna. Check the exact species rather than treating all African cichlids alike.</small>
+                      </article>
+                      <article>
+                        <h3>Other Lake Tanganyika cichlids</h3>
+                        <p>Tanganyika cichlids include grazers, plankton feeders, insect and crustacean feeders, and predators. Match the food to the species' natural feeding behaviour: algae-rich foods for grazers, fine particles for plankton feeders, and suitable animal-based foods for predators.</p>
+                        <small><b>Take care:</b> “Tanganyika cichlid” is not a single diet. Mouth size and feeding zone matter too.</small>
+                      </article>
+                      <article>
+                        <h3>South and Central American cichlids</h3>
+                        <p>Many are omnivores or carnivores, but diets range from plant and detritus matter to insects, crustaceans and fish. A suitable complete cichlid pellet can form the staple for many species; add vegetable or animal-food variety only where it matches the species.</p>
+                        <small><b>Take care:</b> Large predatory species need food sized for their mouths and natural prey type. Do not use feeder fish as a routine food.</small>
+                      </article>
+                      <article>
+                        <h3>Dwarf cichlids</h3>
+                        <p>Many dwarf cichlids pick small invertebrates from the substrate and vegetation. Offer fine micro pellets or granules and suitably sized frozen foods such as daphnia, brine shrimp or bloodworm as part of a varied diet.</p>
+                        <small><b>Take care:</b> Food must be small enough to swallow. Larger tankmates can outcompete them, so watch that they are actually eating.</small>
+                      </article>
+                      <article>
+                        <h3>Angelfish and Discus</h3>
+                        <p>Use a suitable complete flake, granule or pellet as a staple, with appropriately sized frozen foods such as brine shrimp, mysis or bloodworm for variety. Choose sinking speed and particle size to suit the fish.</p>
+                        <small><b>Take care:</b> Discus and Angelfish have different species-specific needs; do not treat one feeding schedule or one food as suitable for both in every situation.</small>
+                      </article>
+                    </div>
+                    <h3>Practical feeding routine</h3>
+                    <ul>
+                      <li>Use a complete staple formulated for the correct dietary group, then rotate suitable foods for variety.</li>
+                      <li>Feed small portions that the fish can finish within a few minutes. Adults are often fed once or twice daily; growing juveniles may need smaller, more frequent meals. Follow the species profile and food label.</li>
+                      <li>Spread food across more than one area when needed so shy or subordinate fish can feed.</li>
+                      <li>Remove uneaten food promptly and reduce the next portion if leftovers regularly remain.</li>
+                      <li>Do not impose a weekly fasting day as a universal rule. Feeding frequency depends on species, age, condition and breeding status.</li>
+                    </ul>
+                    <div className="chemistry-caution"><AlertCircle size={17}/><span><strong>Important:</strong> Incorrect food type, oversized food and overfeeding can contribute to digestive problems and poor water quality. Watch body condition, appetite, competition and waste, and return to the individual species profile when in doubt.</span></div>
+                    <div className="guide-sources"><strong>References:</strong><a href="https://tropicalfishandaquariums.com/cichlids/cichlid-food/" target="_blank" rel="noreferrer">Tropical Fish &amp; Aquariums</a><a href="https://ornamentalfish.org/what-we-do/advice-information/care-sheets/caresheets-tropical-freshwater-fish/how-to-look-after-african-malawi-cichlids/" target="_blank" rel="noreferrer">OATA</a><a href="https://www.aqueon.com/-/media/project/oneweb/aqueon/files/us/care-sheets/fish/aq_newworldcichlids_cs_may20_hq.pdf" target="_blank" rel="noreferrer">Aqueon</a><a href="https://s7d1.scene7.com/is/content/PETCO/public/finallib/ecom-team/petco/Caresheets/aquatic/caresheet-freshwater-angels-discus-2016.pdf" target="_blank" rel="noreferrer">Petco Angelfish &amp; Discus care sheet</a></div>
+                  </div>
                   <div className="selection-block feeding-guilds">
                     <h2>What do different fish actually eat?</h2>
                     <p>Start with the feeding guild, then confirm the exact species. A fish that swims at the bottom is not automatically an algae eater.</p>
