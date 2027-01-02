@@ -2517,3 +2517,12 @@ Batch 91 contains 15 unique Freshwater-only fish: Glowlight Danio, Three-spot Go
 - L-Welse describes distinct pattern traits and provides cave-spawning notes for L424. Seriously Fish treats L163 as undescribed *Ancistomus* sp. and warns about confusion with the Xingu L013 form.
 - The app retains qualified *Ancistomus cf. feldbergae* labels rather than asserting the described Xingu species. Source-specific size differences (L163 110 mm SL vs about 15 cm TL; L424 about 20 cm TL) are preserved.
 - Full source notes are in `research/catalogue/references/pleco-l-number-reference.md`.
+
+
+
+## Pleco identity audit — L294, L426/LDA31 and L102/L501 — 2 January 2027
+
+- Verified existing L240/L241 as one Orinoco Vampire Pleco trade identity under pleco-l240; retained phenotype variation notes. L294 remains separate as a Brazilian *Leporacanthicus cf. galaxias* variant; reliable species-specific information is sparse, so no alias or size assumption is added.
+- Kept L426 and LDA31 as separate *Panaqolus cf. albomaculatus* locality forms: L426 from the Río Marañón (about 15 cm TL; Welsfans aquarium-length reference 100 cm) and LDA31 from the Río San Alejandro (about 14 cm TL; 80 cm reference). Same provisional species comparison does not establish synonymy.
+- Kept L102 (Rio Negro Snowball) and L501 (Mitu/Cuduari form) separate. Some sources consider both potentially related to *H. inspector*, but locality and morphology differ and specialist sources advise against mixing. No alias connection was added; scientific identity remains qualified.
+- Detailed source URLs, measurement cautions and uncertainty are recorded in research/catalogue/references/pleco-l-number-reference.md.
