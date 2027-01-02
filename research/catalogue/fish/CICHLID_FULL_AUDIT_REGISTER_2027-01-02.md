@@ -572,3 +572,16 @@ The profile remains **research-incomplete** because comparable primary adult mor
 - Breeding: obligate shell spawner; 10–20 eggs reported along inner shell whorl. Female provides direct brood care and excludes male after fertilisation. Seriously Fish: hatch ~3 days, free swimming ~day10. A 2024 experimental study found mothers keep fry inside the shell until about day9 after egg laying, consistent with the protected in-shell phase. Fry accept Artemia nauplii/microworm.
 - Sources applied: Seriously Fish, Tanganyika.si, Practical Fishkeeping, TropicalFreshwaterFish, Aquarium Co-Op, TFH Magazine, Heg & Bachar (2005), 2011 Tanganyika parental-care review, and 2024 experimental brood-care timing study.
 - Profile status: researched-draft. Remaining gaps: comparable female maximum size, validated colony stocking formula, controlled lifespan/growth, and species-specific KH/TDS.
+
+
+### Tanganyikan shell-dweller — Brevis Shell Dweller (*Neolamprologus brevis*, catalogue key `lamprologus-brevis`)
+- Expanded the existing active profile; retained the existing catalogue identity and aliases. No duplicate created.
+- Identity: *Neolamprologus brevis* Boulenger, 1899 in current Seriously Fish/Tanganyika.si usage; *Lamprologus brevis* remains a common historical combination. Distinguish from *L. ocellatus* by vertical flank bars. Trade/locality forms such as Sunspot, Katabe, Sambia, Ikola and Congo are not separate species.
+- Size: Seriously Fish 60 mm SL, sex unspecified; Tanganyika.si males up to 5 cm TL, females rarely above 4 cm TL. Adult males consistently slightly larger; measurement bases remain separate.
+- Habitat: widespread Lake Tanganyika; typically sandy/muddy bottoms with scattered, relatively scarce shells, usually >5 m and recorded to ~40 m; pairs may share one shell. Some local shell patches occur in rocky habitats.
+- Water: Seriously Fish 23–27°C/pH7.5–9/GH8–25; Aquariophilie.org 22–26°C/pH8–9.2/GH12–19. Practical overlap 23–26°C, pH8–9, GH12–19 dGH. KH/TDS not established.
+- Aquarium: Seriously Fish pair baseline 45×30 cm / 40 L; Tanganyika.si recommends 60 L for a pair; Aquarium Co-Op recommends 20 US gal or more. Profile uses 60 L and ~60 cm floor length as conservative pair setup; colony dimensions remain unvalidated.
+- Social/diet: pair usually shares one shell; vigorous defence around a small territory. Carnivorous plankton feeder; wild pairs hover above the shell and capture drifting zooplankton. Aquarium foods include small Cyclops, Artemia, Daphnia and other tiny invertebrates.
+- Breeding: serially monogamous shell spawner; female lays inside shared shell and male fertilises. Parental care reports conflict: Seriously Fish describes female-only direct care after fertilisation; NVC and Aquarium Glaser describe both parents guarding/caring. No reliable clutch-size or developmental timetable established.
+- Sources applied: Seriously Fish, Tanganyika.si, NVC, Aquarium Co-Op, Aquarium Glaser, 2012 field study on alternative reproductive tactics, 2011 Tanganyika parental-care review and Aquariophilie.org.
+- Profile status: researched-draft. Remaining gaps: KH/TDS, colony footprint, clutch/development schedule, parental-care reconciliation, captive lifespan/growth.
