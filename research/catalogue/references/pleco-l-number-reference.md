@@ -668,3 +668,20 @@ Sources:
 - Welsfans — Hypancistrus genus comparison, L454/L474/L527 localities, lengths and aquarium references: https://www.suedamerikafans.de/en/wels-datenbank/welsgattung/?gattung_name=hypancistrus
 - Welsfans — L454 detailed profile and breeding record: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=1065
 - Armbruster et al. (2007), original *Hypancistrus* species descriptions: https://webhome.auburn.edu/~armbrjw/Hypancistrus4.pdf
+
+
+## 2027-01-02 — L163 versus L424 Portel Ancistomus
+
+- **Keep L163 and L424 as separate catalogue records for now.** Both are reported from the Rio do Pará near Portel and both are provisionally compared with *Ancistomus feldbergae*, but the available specialist evidence does not establish that they are the same form.
+- L-Welse distinguishes L424 from the Xingu L012/L013 form by its more strongly contrasted, sharper and more colourful pattern, and documents cave spawning with male egg guarding. It separately lists L163 as a Rio do Pará form and describes its stronger colours/larger spots relative to L012/L013. Welsfans marks L163 and L424 as “identical?” in each other's similar-species lists, which is a question, not confirmation.
+- Seriously Fish treats L163 as an undescribed *Ancistomus* sp. and notes that it is often confused with L013; L163 retains its spots as it matures while L013 tends to become duller. This supports careful separation from the Xingu L012/L013 record, not a merge.
+- **Taxonomic label:** retain *Ancistomus cf. feldbergae* as a provisional comparison for L163/L424 where currently used, not an unqualified *A. feldbergae*. The formally described *A. feldbergae* (L012/L013) is associated with the Xingu/Iriri system; Portel forms need further taxonomic comparison.
+- **Size conflict:** Welsfans lists about 15 cm total length for L163 and 20 cm for L424; Seriously Fish gives L163 110 mm standard length. Do not compare SL and TL as identical measures or flatten these values into one range.
+
+Sources:
+- L-Welse — L163, locality, trade misidentification and breeding notes: https://www.l-welse.com/reviewpost/showproduct.php/product/177/cat/35
+- L-Welse — L424, distinct pattern and cave-breeding notes: https://www.l-welse.com/reviewpost/showproduct.php/product/1422/cat/35
+- Welsfans — L163, “identical?” comparison with L424: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=253
+- Welsfans — L424, “identical?” comparison with L163: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=902
+- Seriously Fish — L163 identity, L013 confusion and SL measurement: https://www.seriouslyfish.com/species/ancistomus-sp-l163
+- Oliveira et al. (2012), description of *Ancistomus feldbergae*; distribution context is also summarised by Welsfans: https://www.suedamerikafans.de/en/wels-datenbank/welsgattung/?gattung_name=Ancistomus
