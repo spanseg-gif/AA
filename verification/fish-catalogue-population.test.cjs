@@ -858,6 +858,39 @@ test('Candy Stripe Peckoltia L015 has exactly nine approved feeding categories',
   for (const label of approved) assert.ok(feeding.includes(label), 'L015 missing approved feeding category ' + label);
   assert.equal((feeding.match(/^\s*"/gm) || []).length, 9, 'L015 must contain exactly nine feeding notes');
 });
+test('Guamá Angelicus L028 has a separate nine-category profile', () => {
+  const profiles = fs.readFileSync(path.join(root, 'src/data/fish-research-profiles.ts'), 'utf8');
+  const start = profiles.indexOf("'pleco-l028': {");
+  const end = profiles.indexOf("'pleco-l073': {", start);
+  assert.ok(start >= 0 && end > start, 'L028 profile block must exist');
+  const profile = profiles.slice(start, end);
+  for (const field of [
+    'identification:', 'adultSizeAndFootprint:', 'originAndHabitat:',
+    'waterAndStability:', 'flowOxygenSubstrate:', 'socialBehaviour:',
+    'dietAndHealth:', 'lifespanGrowthSourcing:', 'breeding:',
+    'communitySuitability:', 'southAfricaLegal:', 'unresolved:', 'sources:', 'feedingNotes:'
+  ]) assert.ok(profile.includes(field), 'L028 missing profile field ' + field);
+  const feedingStart = profile.indexOf('feedingNotes: [');
+  const feedingEnd = profile.indexOf('\n      ]', feedingStart);
+  const feeding = profile.slice(feedingStart, feedingEnd).split('\n').slice(1).join('\n');
+  const approved = [
+    'Adult feeding frequency:',
+    'Juvenile feeding frequency:',
+    'Fry feeding frequency and first foods:',
+    'Breeding and recovery feeding:',
+    'Portion sizes and signs of inadequate or excessive feeding:',
+    'Food variety, suitable food types, rotation and nutritional balance:',
+    'Food size, preparation and suitable prepared foods:',
+    'Natural diet, feeding classification and feeding adaptations:',
+    'Feeding behaviour, food access and feeding management:'
+  ];
+  for (const label of approved) assert.ok(feeding.includes(label), 'L028 missing feeding category ' + label);
+  assert.equal((feeding.match(/^\s*'/gm) || []).length, 9, 'L028 must contain exactly nine feeding notes');
+  assert.ok(profile.includes('Rio Guamá near Ourém'));
+  assert.ok(catalogue.includes("'pleco-l028': ['Guamá Angelicus Pleco', 'L028']"));
+  assert.ok(catalogue.includes("'pleco-l073': ['Portel Angelicus Pleco', 'L073']"));
+  assert.ok(!catalogue.includes("'pleco-l004': ['Angelicus Pleco', 'Tocantins Angelicus Pleco', 'L004', 'L005', 'L028'"));
+});
 test('Cactus Plecos L024 and L025 retain separate nine-category profiles', () => {
   const profiles = fs.readFileSync(path.join(root, 'src/data/fish-research-profiles.ts'), 'utf8');
   const entries = [
