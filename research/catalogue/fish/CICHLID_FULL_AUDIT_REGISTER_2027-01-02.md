@@ -131,6 +131,15 @@
 - Expanded ecology (territorial males graze rock biocover; more gregarious fish also feed on plankton), diet, locality separation, harem behaviour and maternal mouthbrooding. FishBase records maturity around 6–8 months. Seriously Fish and the Greater Chicago Cichlid Association both report 15–30 eggs and approximately three weeks' maternal incubation; the latter is an independent breeder account, not a controlled fecundity study.
 - Audit remains **in progress**; local colour-form identity, comfortable group footprint and KH/TDS remain unresolved.
 
+### Lake Malawi mbuna — Johanni Cichlid (*Pseudotropheus johannii*)
+- Updated the existing profile in `src/data/freshwater-fish-research-batch-28.ts`; no duplicate record created.
+- Taxonomy discrepancy: current Seriously Fish and FishBase use *Pseudotropheus johannii*; TF&A still titles its care sheet *Melanochromis johannii*. The older combination remains a searchable synonym, not the primary name. Added identity cautions against *P. cyaneorhabdos* (Maingano) and other similar mbuna.
+- Adult-size comparison: FishBase 10.0 cm TL; Seriously Fish 12 cm SL; Mongabay 12 cm male/10.5 cm female without measurement basis; Malawi.si reports wild maxima around 11 cm male/9 cm female and notes captive fish may grow larger; AquaInfo gives males about 10 cm with females slightly smaller. Profile preserves measurement distinctions and uses 10–12 cm as a cautious overall adult planning estimate.
+- Aquarium recommendations range from Seriously Fish 90 × 45 cm (~154 L), Nordiska Ciklidsällskapet 100 cm/200 L, TF&A 55 US gal minimum/75 preferred, to Malawi.si 300 L. Profile recommends 100–120 cm length and around 200–300 L for a harem or mixed group, with the larger end for more tankmates.
+- Water comparison expanded: Seriously Fish 23–27°C/pH 7.6–8.8/GH 10–25; FishBase 22–25°C/pH 8.0/hardness 9–19; AquaInfo 22–26°C/pH 7.5–8.5/GH 12–16; Nordiska 23–28°C/pH 7.5–8.5; TF&A 24–28°C/pH 7.8–8.6/GH 8–15/KH 8–12. Shared practical overlap recorded without presenting it as a proven optimum.
+- Expanded distribution, rocky/intermediate habitat, strong male/female colour dimorphism, harem behaviour, egg-spot fertilisation, approximately three-week maternal mouthbrooding and post-release female guarding. Plant tolerance differs between Seriously Fish and AquaInfo and is now explicitly treated as variable rather than a fixed rule.
+- Audit remains **in progress**; measurement basis, comfortable group footprint and local trade identity require further confirmation.
+
 ## Source hierarchy and conflict handling
 
 Use species-specific peer-reviewed work, recognised taxonomic catalogues and specialist species accounts first; use OATA, aquaculture-extension material and reputable aquarium-care sources as supporting husbandry evidence; use TF&A as a comparison source, not the sole authority. A family guide is context only and must never replace an individual species range.
