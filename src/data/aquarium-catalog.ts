@@ -378,7 +378,6 @@ function expandShrimpTradeListings(records: CatalogueResearchCandidate[]): Catal
       { name: 'Dark Red Shrimp', aliases: ['Dark Red Neocaridina', 'Dark Red'] },
       { name: 'Yellow Rili Shrimp', aliases: ['Yellow Rili Neocaridina', 'Yellow Rili'] },
       { name: 'Yellow Sakura Shrimp', aliases: ['Yellow Sakura Neocaridina', 'Yellow Sakura'] },
-      { name: 'Blue Rili Shrimp', aliases: ['Blue Rili Neocaridina', 'Blue Rili'] },
       { name: 'Green Rili Shrimp', aliases: ['Green Rili Neocaridina', 'Green Rili'] },
       { name: 'Green Jade Shrimp', aliases: ['Green Jade Neocaridina', 'Green Jade'] },
       { name: 'Snow White Shrimp', aliases: ['Snowhite Neocaridina', 'Whitepearl Neocaridina', 'Snowhite / Whitepearl'] },
