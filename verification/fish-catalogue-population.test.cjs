@@ -498,11 +498,29 @@ test('confirmed duplicate allocations remain searchable aliases on canonical rec
   assert.match(app, /\[record\.commonName, record\.scientificName \|\| '', \.\.\.record\.aliases\]/);
 });
 
-test('L001 and L002 pleco research drafts apply the full 12-section checklist and distinct feeding fields', () => {
+test('L001 and L002 pleco research drafts apply the full 12-section checklist and approved feeding structure', () => {
   const profiles = fs.readFileSync(path.join(root, 'src/data/fish-research-profiles.ts'), 'utf8');
   for (const id of ['pleco-l001', 'pleco-l002']) {
     assert.match(profiles, new RegExp("'" + id + "': \\{"));
   }
+  const l001Start = profiles.indexOf("'pleco-l001': {");
+  const l002Start = profiles.indexOf("'pleco-l002': {", l001Start);
+  const l001 = profiles.slice(l001Start, l002Start);
+  const approvedL001FeedingLabels = [
+    'Adult feeding frequency:',
+    'Juvenile feeding frequency:',
+    'Fry feeding frequency and first foods:',
+    'Breeding and recovery feeding:',
+    'Portion sizes and signs of inadequate or excessive feeding:',
+    'Food variety, suitable food types, rotation and nutritional balance:',
+    'Food size, preparation and suitable prepared foods:',
+    'Natural diet, feeding classification and feeding adaptations:',
+    'Feeding behaviour, food access and feeding management:',
+  ];
+  for (const label of approvedL001FeedingLabels) {
+    assert.ok(l001.includes(label), 'Missing approved L001 feeding category: ' + label);
+  }
+  const l002 = profiles.slice(l002Start);
   for (const label of [
     'Adult feeding frequency:',
     'Juvenile feeding frequency:',
@@ -514,10 +532,9 @@ test('L001 and L002 pleco research drafts apply the full 12-section checklist an
     'Leftover food and removal:',
     'Signs of underfeeding:',
     'Signs of overfeeding:',
-  ]) assert.ok(profiles.includes(label), 'Missing required feeding field: ' + label);
-  assert.match(profiles, /section: '12\. Overall care assessment'/);
+  ]) assert.ok(l002.includes(label), 'Missing L002 feeding field: ' + label);
+  assert.match(l001, /section: '12\\. Overall care assessment'/);
 });
-
 test('every canonical fish is constructed from the register and receives a photo slot', () => {
   assert.match(catalogue, /const registeredFishRecords: CanonicalCatalogueRecord\[\] = fishRegisterEntries\.map/);
   assert.match(catalogue, /export const FISH_CATALOGUE_RECORDS: CanonicalCatalogueRecord\[\] = registeredFishRecords/);
