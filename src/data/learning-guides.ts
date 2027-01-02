@@ -9,6 +9,9 @@ export type TreatmentGuide = {
   sources: { label: string; url: string }[];
   correctiveActions?: string[];
   preventativeActions?: string[];
+  category?: string;
+  searchTerms?: string[];
+  visualComparison?: { label: string; appearance: string; usualLocation: string; distinguishingClue: string }[];
 };
 
 export const TREATMENT_GUIDES: TreatmentGuide[] = [
@@ -39,7 +42,10 @@ export const TREATMENT_GUIDES: TreatmentGuide[] = [
       { label: 'University of Florida IFAS — Ich and white-spot infections', url: 'https://ask.ifas.ufl.edu/publication/FA006.pdf' },
       { label: 'Merck Veterinary Manual — Parasitic diseases of fish', url: 'https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish/parasitic-diseases-of-fish' },
       { label: 'sera Costapur F manufacturer label and ingredients', url: 'https://www.sera.de/en/product/freshwater-aquarium/sera-costapur-f/' }
-    ]
+    ],
+    correctiveActions: ['If Ich is confirmed or strongly supported, use a treatment protocol appropriate to freshwater or marine water and every inhabitant; follow the complete label or aquatic-veterinary plan.','Maintain strong aeration, test ammonia and nitrite, remove debris as directed and correct water-quality faults. Do not automatically raise temperature or add salt.','Keep affected systems and equipment separate from other aquariums to reduce transfer risk.'],
+    preventativeActions: ['Quarantine new fish and observe them before adding them to the established aquarium; use separate nets and wet equipment where practical.','Maintain stable, species-appropriate water quality and avoid sudden temperature or chemistry changes.','Do not add new livestock during an unresolved outbreak; confirm the cause before choosing a treatment.']
+
   },
   {
     id: 'high-ph',
@@ -67,7 +73,10 @@ export const TREATMENT_GUIDES: TreatmentGuide[] = [
     sources: [
       { label: 'Seachem — pH in freshwater aquariums', url: 'https://seachem.zendesk.com/hc/en-us/articles/360022456273-Article-pH-in-fish-only-freshwater-aquariums' },
       { label: 'Seachem — preparing freshwater aquarium water', url: 'https://seachem.zendesk.com/hc/en-us/articles/360036380633-Article-Preparing-water-for-freshwater-aquariums' }
-    ]
+    ],
+    correctiveActions: ['Confirm pH with a reliable test and measure KH/alkalinity; test source water separately and compare it with the aquarium.','Identify and remove a confirmed unwanted source of carbonate release only after checking the needs of all inhabitants.','If a lower mineral level is genuinely required, prepare and test replacement water separately and make gradual, controlled changes. Do not pour acid buffer into the stocked tank to chase a number.'],
+    preventativeActions: ['Check source-water pH and KH before filling or topping up the aquarium.','Choose substrate, rocks and decorations that suit the intended species and desired water chemistry.','Record pH and KH trends and keep changes gradual; a stable naturally higher pH can be safer than repeated correction.']
+
   },
   {
     id: 'green-water',
@@ -93,7 +102,10 @@ export const TREATMENT_GUIDES: TreatmentGuide[] = [
       { label: 'Aqueon — Green water in a fish tank: causes and cures', url: 'https://www.aqueon.com/articles/green-water----causes-and-cures' },
       { label: 'Aqueon — Prevention and control of nuisance algae', url: 'https://www.aqueon.com/articles/prevention-and-control-of-nuisance-algae' },
       { label: 'Aquatic Arts — Why is my aquarium water green?', url: 'https://aquaticarts.com/pages/guides/aquarium-troubleshooting-water-quality-appearance-why-is-my-aquarium-water-green' }
-    ]
+    ],
+    correctiveActions: ['Reduce unnecessary light and exclude direct sunlight while keeping a consistent schedule appropriate to the plants and animals.','Remove uneaten food and decaying material, keep filtration running and maintain normal partial water changes.','If needed, use a correctly sized UV clarifier as a control for suspended algae; continue correcting the lighting and nutrient conditions that allowed the bloom.','If fish gasp or water quality is poor, increase aeration and address ammonia/nitrite immediately rather than focusing only on the green colour.'],
+    preventativeActions: ['Use a consistent lighting schedule and exclude direct sunlight.','Feed measured portions, remove leftovers and maintain routine substrate and filter maintenance without sterilising the biofilter.','Keep plant growth, nutrient inputs, stocking and waste removal in balance; monitor changes after increasing light or fertiliser.']
+
   },
   {
     id: 'driftwood-white-biofilm',
@@ -166,6 +178,7 @@ export const TREATMENT_GUIDES: TreatmentGuide[] = [
   },
   {
     id: 'algae-identification',
+    searchTerms: ['white algae', 'white fluff', 'white slime', 'biofilm', 'black beard algae', 'black brush algae', 'BBA', 'green hair algae', 'filamentous algae'],
     title: 'White growth, black algae or other algae — identify what it looks like',
     whatItMeans: '“White algae” is not a precise identification. White or translucent fluff on new driftwood is often biofilm; hard white crust may be mineral deposits; growth on fish or wounds is a separate health concern. Black beard or black brush algae commonly forms short, dense, dark grey, black, purple or sometimes reddish tufts firmly attached to plant edges, wood, rocks or equipment. Other dark growths can look similar, so colour alone is not enough to confirm the type.',
     firstSteps: [
@@ -198,10 +211,18 @@ export const TREATMENT_GUIDES: TreatmentGuide[] = [
       'Maintain healthy plant growth, remove deteriorating leaves, and keep filtration, circulation and substrate maintenance appropriate.',
       'Avoid overfeeding and remove decaying organic matter. Make changes gradually and monitor the response rather than repeatedly changing several variables at once.',
       'Inspect new plants and décor before introduction and monitor early growth so it can be identified and managed before spreading.'
-    ]
+    ],
+    visualComparison: [
+      { label: 'Driftwood biofilm', appearance: 'Soft white, grey or translucent fluff, slime or jelly-like film.', usualLocation: 'Often limited to recently added submerged wood, especially cut ends and crevices.', distinguishingClue: 'Usually brushes or siphons away relatively easily; it is not a firm black tuft.' },
+      { label: 'Black beard / brush algae', appearance: 'Short, dense, bristly tufts that look like a dark beard or brush; colour may appear charcoal, black, grey, purple or reddish.', usualLocation: 'Often grips leaf edges, slow-growing leaves, rocks, wood and equipment.', distinguishingClue: 'Firmly attached and much shorter and denser than long hair algae.' },
+      { label: 'Green hair algae', appearance: 'Long, fine green threads or wispy strands, sometimes forming tangled clumps.', usualLocation: 'Often grows on plant leaves, décor and areas where filaments can catch.', distinguishingClue: 'Clearly filamentous and longer than the compact tufts of black beard algae.' }
+    ],
+
   },
   {
     id: 'air-pump-not-working',
+    searchTerms: ['air pump', 'no bubbles', 'not bubbling', 'air stone', 'airline', 'no aeration', 'pump noise'],
+    category: 'Equipment & filtration',
     title: 'Air pump stopped working or is not bubbling',
     whatItMeans: 'An air pump that stops, becomes unusually noisy or no longer produces bubbles may have lost power, failed mechanically, become disconnected, or be affected by a blocked, kinked or leaking airline, faulty check valve or clogged air stone. Bubbles are not the same as oxygen level: surface movement and gas exchange, filter circulation, stocking and temperature also matter.',
     firstSteps: [
@@ -261,7 +282,10 @@ export const TREATMENT_GUIDES: TreatmentGuide[] = [
     sources: [
       { label: 'Seachem — Clarity product information', url: 'https://www.seachem.com/clarity.php' },
       { label: 'Seachem — Purigen product information', url: 'https://www.seachem.com/purigen.php' }
-    ]
+    ],
+    correctiveActions: ['Identify whether cloudiness is white/grey, green, brown, suspended particles or a surface film; photograph it in consistent lighting.','Test ammonia and nitrite, check that the filter is running and remove dead organisms, uneaten food and loose debris.','For a new-tank bacterial bloom with stable readings and normal livestock, keep filtration running and avoid repeated deep-cleaning; for unsafe readings, use matched partial water changes and increased aeration.','If cloudiness follows substrate disturbance, allow mechanical filtration to collect particles and service only the clogged mechanical stage while protecting established biological media.'],
+    preventativeActions: ['Establish and preserve biological filtration before increasing livestock; add animals gradually.','Avoid overfeeding and remove decaying material during routine maintenance.','Rinse reusable filter media gently using removed aquarium water or suitable dechlorinated water, and avoid replacing all established media at once.','Prepare substrate and décor before use and avoid unnecessary disturbance of the whole substrate bed.']
+
   },
   {
     id: 'high-tds',
@@ -288,7 +312,10 @@ export const TREATMENT_GUIDES: TreatmentGuide[] = [
     sources: [
       { label: 'Seachem — Equilibrium', url: 'https://www.seachem.com/equilibrium.php' },
       { label: 'Seachem — Replenish', url: 'https://www.seachem.com/replenish.php' }
-    ]
+    ],
+    correctiveActions: ['Repeat the TDS or conductivity reading with a calibrated meter, rinse the probe as instructed and test source water for comparison.','Check GH, KH, nitrate and the source of dissolved solids; TDS does not identify which minerals or contaminants are present.','Review evaporation top-ups, mineral additives, buffers, salt, fertiliser and accumulated waste. Correct the identified source gradually using water matched to the aquarium.','Do not use a “TDS remover” or sudden large dilution as a substitute for identifying the dissolved material.'],
+    preventativeActions: ['Use a consistent source-water and remineralisation method and record TDS/conductivity alongside GH and KH.','Replace evaporated water with appropriate low-mineral top-up water where suitable; evaporation leaves most dissolved minerals behind.','Measure additives rather than dosing by guesswork and maintain routine water changes appropriate to the system.']
+
   },
   {
     id: 'ammonia',
@@ -307,7 +334,10 @@ export const TREATMENT_GUIDES: TreatmentGuide[] = [
       { name: 'Stability', brand: 'Seachem', url: 'https://www.seachem.com/stability.php', note: 'Bacterial support product; it does not instantly prove a tank is cycled.' }
     ],
     cautions: ['Do not rely on bottled bacteria or detoxifier alone while fish remain exposed to unsafe water.', 'Never deep-clean biological filter media in untreated tap water or replace all media at once.'],
-    sources: [{ label: 'Seachem — Prime', url: 'https://www.seachem.com/prime.php' }, { label: 'Seachem — Stability', url: 'https://www.seachem.com/stability.php' }]
+    sources: [{ label: 'Seachem — Prime', url: 'https://www.seachem.com/prime.php' }, { label: 'Seachem — Stability', url: 'https://www.seachem.com/stability.php' }],
+    correctiveActions: ['Confirm the result with a reliable test and check both ammonia and nitrite; note units, pH, temperature and salinity because ammonia toxicity varies with conditions.','Increase aeration, stop adding livestock, remove dead organisms and uneaten food, and verify that the filter is running with water flowing through the media.','Make an appropriately matched partial water change using a conditioner suitable for the source water. Retest and repeat as needed based on readings and livestock condition.','Feed lightly while the biofilter recovers, test daily and seek experienced or aquatic-veterinary help if fish are distressed or readings remain detectable.'],
+    preventativeActions: ['Cycle the aquarium and confirm ammonia and nitrite remain at zero before adding livestock; add animals gradually.','Preserve established biological media: do not wash it in untreated tap water, dry it out or replace all of it at once.','Avoid overstocking and overfeeding; maintain reliable filter flow, aeration and regular water testing.','After filter maintenance, medication, power cuts or a major stocking change, monitor ammonia and nitrite more closely.']
+
   }
 ];
 
