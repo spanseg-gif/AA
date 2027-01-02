@@ -2188,7 +2188,7 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
         'Feeding behaviour, food access and feeding management: Feed on the bottom near caves and sheltered areas, preferably with low disturbance. Use more than one feeding point and ensure subordinate fish can reach food without entering a dominant male territory; remove leftovers and siphon waste promptly.'
       ]
     }),
-    reviewedOn: '2026-12-28'
+    reviewedOn: '2027-01-02'
   },
   'pleco-l073': {
     ...createPlecoResearchDraft({
