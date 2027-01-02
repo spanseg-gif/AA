@@ -764,6 +764,37 @@ test('L009 Smoky Peckoltia uses exactly the nine approved feeding categories', (
   assert.equal((feeding.match(/^\s*"/gm) || []).length, 9, 'L009 must contain exactly nine feeding notes');
 });
 
+test('Goldie Pleco L014 has a full profile and exactly nine approved feeding categories', () => {
+  const profiles = fs.readFileSync(path.join(root, 'src/data/fish-research-profiles.ts'), 'utf8');
+  const start = profiles.indexOf("'pleco-l014': createPlecoResearchDraft({");
+  const end = profiles.indexOf("'pleco-l015':", start);
+  assert.ok(start >= 0 && end > start, 'L014 profile block must exist');
+  const profile = profiles.slice(start, end);
+  for (const field of [
+    '"identification":', '"adultSizeAndFootprint":', '"originAndHabitat":',
+    '"waterAndStability":', '"flowOxygenSubstrate":', '"socialBehaviour":',
+    '"dietAndHealth":', '"lifespanGrowthSourcing":', '"breeding":',
+    '"communitySuitability":', '"southAfricaLegal":', '"unresolved":', '"sources":'
+  ]) assert.ok(profile.includes(field), 'L014 missing profile field ' + field);
+  const feedingStart = profile.indexOf('"feedingNotes": [');
+  const feedingEnd = profile.indexOf('\n      ]', feedingStart);
+  assert.ok(feedingStart >= 0 && feedingEnd > feedingStart, 'L014 feeding notes must exist');
+  const feeding = profile.slice(feedingStart, feedingEnd).split('\n').slice(1).join('\n');
+  const approved = [
+    'Adult feeding frequency:',
+    'Juvenile feeding frequency:',
+    'Fry feeding frequency and first foods:',
+    'Breeding and recovery feeding:',
+    'Portion sizes and signs of inadequate or excessive feeding:',
+    'Food variety, suitable food types, rotation and nutritional balance:',
+    'Food size, preparation and suitable prepared foods:',
+    'Natural diet, feeding classification and feeding adaptations:',
+    'Feeding behaviour, food access and feeding management:'
+  ];
+  for (const label of approved) assert.ok(feeding.includes(label), 'L014 missing approved feeding category ' + label);
+  assert.equal((feeding.match(/^\s*"/gm) || []).length, 9, 'L014 must contain exactly nine feeding notes');
+  assert.ok(profile.includes('"reviewedOn": "2027-01-02"'));
+});
 test('Gainsboro Pleco L012/L013 has a full 12-section profile and exactly nine feeding categories', () => {
   const profiles = fs.readFileSync(path.join(root, 'src/data/fish-research-profiles.ts'), 'utf8');
   const start = profiles.indexOf("'pleco-l012': createPlecoResearchDraft({");
