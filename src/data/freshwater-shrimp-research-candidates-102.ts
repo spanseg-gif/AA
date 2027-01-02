@@ -11,6 +11,7 @@ export const FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_102: CatalogueResearchCandida
     summary: 'A freshwater shrimp endemic to Lake Poso, Sulawesi, recognised by blue appendages and blue markings on the tail fan.',
     caution: 'A lake-endemic Sulawesi species with specialised, stable, warm and alkaline-water requirements. Do not treat the older trade label “Caridina ensifera blue” as a separate species or use colour alone to authenticate a specimen. Conservation status and captive-bred specimen provenance require careful checking. ',
     sourceUrl: 'https://www.practicalfishkeeping.co.uk/fishkeeping-news/eight-new-shrimps-described-from-sulawesi/',
+    references: ['https://www.practicalfishkeeping.co.uk/fishkeeping-news/eight-new-shrimps-described-from-sulawesi/', 'https://www.theshrimpfarm.com/posts/blue-leg-poso-shrimp-care/', 'https://tropicalfishandaquariums.com/shrimp/sulawesi-shrimp/'],
     batch: 102, reviewedOn: '2026-12-31', status: 'Research candidate — not verified for stocking advice',
     researchNotes: [
       'The 2009 revision describes Caridina caerulea as a distinct Lake Poso endemic. Older aquarium labels used Caridina ensifera blue; do not create a second entry for that trade combination.',
@@ -30,6 +31,7 @@ export const FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_102: CatalogueResearchCandida
     summary: 'A freshwater shrimp endemic to Lake Towuti, Sulawesi, with red-and-white striping and a hard-substrate habitat.',
     caution: 'Critically Endangered in the accessible GBIF/IUCN-linked record. Do not encourage wild collection. It resembles the sponge-associated Caridina spongicola, but the two are not interchangeable: C. woltereckae lives on hard substrate, while C. spongicola is an obligate freshwater-sponge associate and should not be merged into this entry. Captive-bred provenance must be independently documented. ',
     sourceUrl: 'https://www.gbif.org/taxon/8VKH4',
+    references: ['https://www.gbif.org/taxon/8VKH4', 'https://www.practicalfishkeeping.co.uk/features/the-jewels-of-sulawesi', 'https://tropicalfishandaquariums.com/shrimp/sulawesi-shrimp/'],
     batch: 102, reviewedOn: '2026-12-31', status: 'Research candidate — not verified for stocking advice',
     researchNotes: [
       'GBIF accepts Caridina woltereckae Cai, Wowor & Choy, 2009 and identifies it as a Lake Towuti endemic; its accessible record displays Critically Endangered.',
@@ -49,6 +51,7 @@ export const FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_102: CatalogueResearchCandida
     summary: 'A freshwater shrimp endemic to Lake Towuti, Sulawesi, with variable red, orange and yellow markings and a hard-substrate habitat.',
     caution: 'This is a specialised lake-endemic shrimp, not a general-purpose freshwater community shrimp. Its natural habitat includes deeper rocky and woody substrates; maintain a stable, clean, warm and alkaline system only after species-specific water research. Do not encourage wild collection or assume a shop trade name proves identity. ',
     sourceUrl: 'https://www.fws.gov/sites/default/files/documents/Ecological-Risk-Screening-Summary-Red-Goldflake-Shrimp.pdf',
+    references: ['https://www.fws.gov/sites/default/files/documents/Ecological-Risk-Screening-Summary-Red-Goldflake-Shrimp.pdf', 'https://www.practicalfishkeeping.co.uk/features/the-jewels-of-sulawesi', 'https://tropicalfishandaquariums.com/shrimp/sulawesi-shrimp/'],
     batch: 102, reviewedOn: '2026-12-31', status: 'Research candidate — not verified for stocking advice',
     researchNotes: [
       'The US Fish and Wildlife Service ecological risk screening identifies Caridina spinata as an accepted species.',
@@ -68,6 +71,7 @@ export const FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_102: CatalogueResearchCandida
     summary: 'A freshwater shrimp from the Malili lake system of Sulawesi, recognised by red-and-white striping and pale feeding appendages.',
     caution: 'The accessible GBIF record lists this species as Critically Endangered. Do not encourage wild collection. It is a specialist lake shrimp, and trade specimens should not be assumed to be exact species matches from a red-striped appearance alone. Captive-bred provenance must be documented. ',
     sourceUrl: 'https://www.gbif.org/taxon/8VKFT',
+    references: ['https://www.gbif.org/taxon/8VKFT', 'https://www.practicalfishkeeping.co.uk/features/the-jewels-of-sulawesi', 'https://www.iucnredlist.org/search?query=Caridina%20striata&searchType=species'],
     batch: 102, reviewedOn: '2026-12-31', status: 'Research candidate — not verified for stocking advice',
     researchNotes: [
       'GBIF accepts Caridina striata von Rintelen & Cai, 2009 and its accessible record identifies it as Critically Endangered.',
@@ -87,6 +91,7 @@ export const FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_102: CatalogueResearchCandida
     summary: 'A very small freshwater shrimp described from the Malili lake system of Sulawesi, found among rocks in Lake Towuti and Lake Matano.',
     caution: 'Conservation-sensitive Sulawesi lake endemic. A Key Biodiversity Areas assessment reports Endangered status for the Matano population. Do not encourage wild collection or assume that a small shrimp is suitable for a nano community tank; its specialised habitat and conservation status take priority over size. Captive-bred provenance must be verified. ',
     sourceUrl: 'https://www.keybiodiversityareas.org/en/site/factsheet/16384/assessment',
+    references: ['https://www.keybiodiversityareas.org/en/site/factsheet/16384/assessment', 'https://www.practicalfishkeeping.co.uk/features/the-jewels-of-sulawesi', 'https://sulawesikeepers.org/wp-content/uploads/2025/12/Sulawesi-Keepers-Annual-Report-2024.pdf#page=13'],
     batch: 102, reviewedOn: '2026-12-31', status: 'Research candidate — not verified for stocking advice',
     researchNotes: [
       'Caridina parvula was described in the 2009 systematic revision of Sulawesi lake Caridina.',
