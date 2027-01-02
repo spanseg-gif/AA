@@ -263,6 +263,16 @@ The Tiger Pleco profile remains **research-incomplete** because several species-
 - Sources: Seriously Fish — https://www.seriouslyfish.com/species/leporacanthicus-galaxias ; ScotCat — https://www.scotcat.com/loricariidae/leporacanthicus_galaxias.htm ; Brazilian 2012 list — https://www.gov.br/ibama/pt-br/centrais-de-conteudo/arquivos/arquivos-pdf/ini-20mpa-mma-20n01-2012-20-20peixes-20ornamentais-20continentais-pdf
 
 
+### L007/L029 combined profile refresh — 2 January 2027
+
+- Retain the established single public Galaxy Pleco entry with both L007 and L029 searchable. This follows the existing AA catalogue decision; it is not a claim that the two codes are definitively identical.
+- Seriously Fish (revised 2026) treats L029 as *Leporacanthicus galaxias* and L007 as an undescribed *L. cf. galaxias* variant with larger spots, a shorter snout and a higher dorsal fin. L-Welse also distinguishes L007 from L029 by locality and morphology (L007: Rio Guamá; L029: Rio Tocantins). ScotCat records the same concern but notes that the differences may reflect juvenile/adult variation. Welsfans cross-lists the codes as *L. galaxias* synonyms and records both under the same broader locality range. Preserve this disagreement and specimen provenance.
+- Adult planning range remains approximately 25–30 cm TL. L-Welse gives L007 up to 25 cm; Welsfans gives approximately 30 cm for both codes. Use a 150 cm aquarium length as the conservative shared recommendation; Seriously Fish gives a 120 × 45 cm base for L029.
+- Water guidance: L007-specific L-Welse/Welsfans values are 26–29°C and pH 5.5–7.5; ScotCat reports 25–29°C and pH 6.0–7.2 for *L. galaxias*. Seriously Fish's revised L029 page gives 22–26°C and pH 5.6–7.0, while Welsfans gives 26–29°C for L029. Keep the L029 temperature disagreement visible rather than averaging incompatible forms.
+- The app profile retains exactly the nine approved feeding categories. Diet remains predominantly carnivorous, with snails and other aquatic invertebrates central to the reported feeding ecology. Captive breeding is reported for L029, but not established for L007.
+- No rights-cleared exact-taxon image candidate was attached in this audit. Do not reuse photographer-permission-only images as if they were openly licensed.
+- Sources: Seriously Fish L029 — https://www.seriouslyfish.com/species/leporacanthicus-galaxias ; Welsfans L007 — https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=92 ; Welsfans L029 — https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=117 ; L-Welse L007 — https://www.l-welse.com/reviewpost/showproduct.php/product/16/cat/36 ; ScotCat — https://www.scotcat.com/loricariidae/leporacanthicus_galaxias.htm
+
 ### L142/LDA033 versus L172 cross-reference correction — 27 December 2026
 
 - L142 and LDA033 are the same Baryancistrus sp. record, as documented by ScotCat: https://www.scotcat.com/loricariidae/baryancistrus_lda33.htm
