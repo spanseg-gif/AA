@@ -143,7 +143,7 @@ export const FISH_APPEARANCE_PROFILES: Record<string, FishAppearanceProfile> = {
     sources: [
       { label: 'Seriously Fish — Alestopetersius caudalis', url: 'https://www.seriouslyfish.com/species/alestopetersius-caudalis' }
     ]
-  }
+  },
   'peckoltia-compta': {
     sexDifferences: 'In mature L134, males tend to have a larger, broader head, with the body widest around the shoulders; females tend to have a smaller head and a fuller, rounder abdomen, with the widest body area farther back between the pectoral and pelvic fins. Gravid females show this more clearly. Males may develop longer odontodes along the sides of the tail, but their prominence varies between individuals and can be subtle. Gill-cover odontodes occur in both sexes, and pectoral-fin odontodes are not a dependable stand-alone sexing feature. Snout odontodes are not a reported male trait for this species. Do not rely on genital-papilla shape alone, and do not try to sex juveniles from these adult traits.',
     notes: [
