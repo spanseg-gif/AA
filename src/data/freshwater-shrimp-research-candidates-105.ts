@@ -29,7 +29,7 @@ export const FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_105: CatalogueResearchCandida
       'https://www.abyssaquatics.co.uk/product/snowball-shrimp/',
       'https://www.aquaholicsonline.com.au/snowball-cherry-shrimp-neocaridina-palmata',
       'https://www.tropicalfishandaquariums.com/shrimp/'
-    , 'https://tropicalfishandaquariums.com/shrimp/'],
+    , 'https://tropicalfishandaquariums.com/shrimp/', 'AquaMarindo Freshwater March List'],
     researchNotes: [
       'The Shrimp Farm identifies Snowball and Blue Pearl shrimp as Neocaridina palmata, while WoRMS and ITIS list both N. palmata and N. zhangjiajiensis as valid species. Another specialist shrimp retailer retains N. zhangjiajiensis for Blue Pearl because it says the proposed reassignment was unofficial. The aquarium trade-line identity is therefore unresolved; do not present the names as settled synonyms.',
       'AZAqua identifies White Pearl/Snowball shrimp as N. palmata and lists N. zhangjiajiensis as a synonym; this is a specialist aquarium interpretation, not universal taxonomic consensus. GBIF currently accepts N. zhangjiajiensis as a taxon record, demonstrating that taxonomic databases and aquarium-specialist usage are not fully aligned; preserve the discrepancy rather than silently deleting the historical name.',
