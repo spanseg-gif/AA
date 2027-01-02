@@ -3181,47 +3181,46 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
 
   'pleco-l015': createPlecoResearchDraft({
       "id": "pleco-l015",
-      "identification": "Candy Stripe Peckoltia — Peckoltia cf. vittata. Some references use P. vittata without qualification; retain cf. because aquarium-trade identity may vary. L015 is the trade code.",
-      "adultSizeAndFootprint": "Approximately 12–14 cm total length. A 100 × 40 cm base is a planning reference for multiple specimens or a mixed bottom community, not a universal minimum.",
-      "originAndHabitat": "Associated with lower Rio Xingu basin, Pará, Brazil; flowing, warm, oxygen-rich water. Trade/locality records vary, so retain specimen provenance.",
-      "waterAndStability": "Published ranges overlap around 24–28°C and pH 5.5–7.5. GH/KH/TDS limits are not established; maintain stable, clean, oxygen-rich water.",
-      "flowOxygenSubstrate": "Good circulation with sheltered resting areas; smooth substrate, wood, rocks, plants and secure caves. Keep feeding areas accessible and clean.",
-      "socialBehaviour": "Generally peaceful but may defend caves and bottom territory. Not a schooling fish; group keeping needs several retreats and sufficient floor space.",
-      "dietAndHealth": "Omnivorous; offer sinking foods, insect larvae, shrimp and other frozen foods, plus vegetable matter and biofilm. Not an algae-only cleaner.",
-      "lifespanGrowthSourcing": "Captive lifespan unknown; commercial sources sometimes quote around eight years but this is not a verified study. South African legal status unverified.",
-      "breeding": "Captive cave spawning and male brood care reported; one hobbyist account reports 10–50 eggs, not a guaranteed clutch. Incubation and first fry foods unresolved.",
+      "reviewedOn": "2027-01-02",
+      "identification": "Candy Stripe Peckoltia — Peckoltia cf. vittata, Loricariidae. L015 is the Rio Xingu trade form. AquaInfo treats it as P. vittata, while Catfish Codex and the 2008 IBAMA Xingu expedition report retain cf. because the original description and similar regional forms make exact assignment uncertain. Keep Peckoltia cf. vittata as the cautious app identification. L140, L214 and other similar Peckoltia forms remain separate locality/code records; similarity is not proof of synonymy.",
+      "adultSizeAndFootprint": "Welsfans and L-Welse report about 13 cm total length; Catfish Codex gives 12 cm and several aquarium sources report up to 14 cm. Plan for 12–14 cm total length. Welsfans and L-Welse list 80 cm aquarium length; 100 cm or more is a more comfortable planning length for groups or a mixed bottom-dweller community. No dependable minimum litre volume or exact footprint width is established; do not invent a volume from length alone.",
+      "originAndHabitat": "Native to the Rio Xingu in Pará, Brazil, with Welsfans/L-Welse records near Altamira. The 2008 IBAMA expedition observed the form upstream and downstream of Cachoeira Grande. It is associated with clear, warm, flowing water. Retain locality information because similar Peckoltia forms from other rivers can be difficult to distinguish when provenance is lost.",
+      "waterAndStability": "Welsfans and L-Welse both report 26–30°C and pH 5.0–7.0; use these as the narrower specialist reference. AquaInfo gives broader tolerance ranges of 22–30°C and pH 5.0–7.5. AquaInfo reports GH 2–20 dGH, but this is not independently confirmed. No reliable KH or TDS target is established. Maintain stable, clean, oxygen-rich water and avoid abrupt changes.",
+      "flowOxygenSubstrate": "Provide good water movement and oxygenation without eliminating sheltered resting areas. Use smooth sand or rounded gravel, stable wood, rocks, plants and secure caves. Keep feeding areas accessible and remove waste from caves and substrate.",
+      "socialBehaviour": "Generally peaceful. Welsfans recommends small groups and says individual keeping is possible; L-Welse describes moderate intraspecific aggression when hiding places are limited. Provide several caves and visual breaks. A single fish is suitable; groups need sufficient floor space and multiple retreats.",
+      "dietAndHealth": "Omnivorous and accepts a varied diet. Use complete sinking foods, algae wafers, insect larvae, shrimp and other suitable frozen foods, with vegetable matter as part of the rotation. It may graze biofilm but should not be treated as an algae-only cleaner. No L015-specific disease predisposition or medication sensitivity was established.",
+      "lifespanGrowthSourcing": "A reliable species-specific captive lifespan and growth rate have not been established. Commercial sources sometimes quote around eight years, but this is not a verified study. The 2008 IBAMA report described ornamental use as permitted under the Brazilian rules then in force; this is historical Brazilian export information, not a current South African legal determination.",
+      "breeding": "Captive cave spawning and male brood care are reported by Catfish Codex; a clutch of approximately 10–50 eggs is described as an observation, not a guaranteed count. Welsfans records repeated breeding reports. Exact incubation time, fry development and first-food schedule remain unresolved.",
       "communitySuitability": {
         "verdict": "Conditional",
         "reason": "Generally suitable with peaceful community fish if warm oxygen-rich water and bottom feeding access are maintained. Manage cave and food competition."
       },
       "southAfricaLegal": "Current South African import, possession, transport and invasive-species status has not been verified. Check current national and provincial requirements before import, transport, sale or possession.",
       "unresolved": [
-        "Confirm species-level status of L015.",
-        "Lifespan/growth; GH/KH/TDS.",
-        "Feeding schedules/portions; incubation/fry foods.",
-        "South African legal status."
+        "Species-level assignment of the Rio Xingu L015 form to Peckoltia vittata; preserve cf. pending stronger taxonomic evidence.",
+        "Reliable captive lifespan, growth rate and age at maturity.",
+        "Independent confirmation of GH and any KH/TDS targets.",
+        "Validated feeding frequency, measured portions, incubation duration and fry first foods.",
+        "Current South African import, possession and invasive-species rules."
       ],
       "sources": [
-        {
-          "label": "Catfish Codex — Peckoltia cf. vittata L015",
-          "url": "https://catfishcodex.com/page-one/peckoltia/peckoltia-cf-vittata/"
-        },
-        {
-          "label": "AquaInfo — Candy Striped Pleco L015",
-          "url": "https://aquainfo.nl/en/article/peckoltia-vittata-candy-striped-pleco-l015/"
-        }
+        { "label": "Welsfans — Peckoltia (cf.) vittata L015", "url": "https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=100" },
+        { "label": "L-Welse — Peckoltia cf. vittata L015", "url": "https://www.l-welse.com/reviewpost/showproduct.php/product/24/cat/37" },
+        { "label": "Catfish Codex — Peckoltia cf. vittata L015", "url": "https://catfishcodex.com/page-one/peckoltia/peckoltia-cf-vittata/" },
+        { "label": "AquaInfo — Peckoltia vittata L015", "url": "https://aquainfo.nl/en/article/peckoltia-vittata-candy-striped-pleco-l015/" },
+        { "label": "IBAMA — 2008 Xingu ornamental fish expedition report", "url": "https://www.gov.br/ibama/pt-br/phocadownload/peixesornamentais/2008/2008-relatorio_xingu.pdf" },
+        { "label": "Heimrich — L015 care, adult size and sexing", "url": "https://www.heimrich.de/zierfische/fische/welse/851-l015-zierbinden-zwergschilderwels-peckoltia-vittata" }
       ],
       "feedingNotes": [
-        "Adult feeding frequency: A deliberate daily feed is a practical husbandry baseline; no species-specific frequency trial was found.",
-        "Juvenile feeding frequency: Offer suitable food daily and monitor body condition and access; no separate validated juvenile schedule was found.",
-        "Fry feeding frequency: Species-specific fry frequency and first foods are not established; do not copy a generic pleco schedule.",
-        "Suitable food types: Complete sinking foods, insect larvae, shrimp and other frozen foods, plus some vegetable matter and biofilm.",
-        "Feeding behaviour and method: Omnivorous bottom-forager; offer sinking foods near shelters and confirm access.",
-        "Portion sizes: No measured species-specific portion is published; begin modestly and adjust to intake and body condition.",
-        "Feeding access in community aquariums: Use multiple feeding points where other bottom-dwellers compete and confirm that each fish reaches the food.",
-        "Leftover food and removal: Remove uneaten fresh or frozen food promptly, including food trapped in caves or rockwork.",
-        "Signs of underfeeding: Progressive thinning, hollow abdomen, sunken eyes, poor growth or failure to reach food.",
-        "Signs of overfeeding: Persistent leftovers, excess waste, rising nitrate, bloating or deteriorating water quality."
+        "Adult feeding frequency: Offer a deliberate daily feeding routine and observe actual intake and body condition; no controlled L015-specific frequency trial was found.",
+        "Juvenile feeding frequency: Provide daily access to appropriately sized sinking foods and vegetable matter; no validated L015-specific juvenile schedule was found.",
+        "Fry feeding frequency and first foods: Captive breeding is reported, but a dependable L015-specific first-food and fry-frequency schedule was not established.",
+        "Breeding and recovery feeding: During conditioning or recovery, provide varied complete sinking foods and suitable live/frozen foods; no measured conditioning or post-spawning schedule is available.",
+        "Portion sizes and signs of inadequate or excessive feeding: Offer modest portions consumed during the feeding period and adjust to body condition. Underfeeding signs include progressive thinning, hollow abdomen, poor growth or failure to access food. Overfeeding signs include persistent leftovers, excess waste and deteriorating water quality.",
+        "Food variety, suitable food types, rotation and nutritional balance: Omnivorous. Rotate complete sinking catfish foods and algae wafers with insect larvae, shrimp and other suitable frozen foods, vegetables and biofilm grazing. Do not rely on algae alone.",
+        "Food size, preparation and suitable prepared foods: Use appropriately sized sinking pellets, tablets or wafers; thaw frozen foods and wash/cut vegetables into manageable pieces.",
+        "Natural diet, feeding classification and feeding adaptations: Welsfans classifies L015 as mostly omnivorous; the 2008 IBAMA report confirms it as a Rio Xingu ornamental species but does not establish a detailed wild diet. Treat the omnivore classification as a broad guide.",
+        "Feeding behaviour, food access and feeding management: Bottom-foraging Peckoltia. Place food near sheltered areas and confirm that each fish gets access. Use more than one feeding point in groups and remove uneaten fresh or frozen food promptly."
       ]
     }),
 
