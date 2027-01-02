@@ -833,3 +833,14 @@ Sources:
 ### L319/L219/L323/L324 confirmation
 - The 2019 species description and specialist databases support *Baryancistrus micropunctatus* as L319 and *B. hadrostomus* as L219/L323/L324. Welsfans explicitly records L319 as sympatric with L323/L324, so these are not one species. The L323/L324 aliases remain on L219; L319 remains its own canonical species.
 - References: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=410 ; https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=414 ; https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=415 ; https://doi.org/10.1643/CI-19-201
+
+
+### Tapajós Ancistrus L213 and L309 — retain as separate locality forms
+- L213 is the Pimental White-spotted Ancistrus from Pimental on the Rio Tapajós; L-Welse gives 10–12 cm and describes white tail-fin tips with no white dorsal-fin seam. L309 is recorded upstream of São Luís on the Rio Tapajós; specialist accounts describe a flatter-bodied, relatively small Ancistrus with a distinctive variable pattern and a notably short male tentacle beard. The two have different locality references and diagnostic descriptions. They remain separate L-number identities; the shared Tapajós basin is not evidence of synonymy.
+- L213 references: https://www.l-welse.com/reviewpost/showproduct.php/product/228 ; https://www.welse.net/seiten/l_nummern_liste201bis300.htm
+- L309 references: https://www.l-welse.com/reviewpost/showproduct.php/product/324 ; https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=399 ; https://www.aquariumglaser.de/en/10-catfishes/10b-catfishes-suckermouths-plecos-and-l-numbers/ancistrus_sp_l309_en/
+
+### Snowflake Bristlenose L530 and Purus Bristlenose LDA93 — retain as separate identities
+- L530 is a small, slender, densely white-spotted *Ancistrus* from the Rio Negro basin, with a black body and fins; specialist references give about 10–12 cm and 25–29°C. LDA93 is the larger Purus Bristlenose, described with a distinctive high black mark at the dorsal-fin base, changing honeycomb/spot pattern and an elongated lower caudal lobe; specialist references give 15–18 cm standard length and a 100 cm aquarium-length reference. LDA93 has sometimes been misidentified as L089, but that does not make it L530. Keep L530 and LDA93 separate.
+- L530 references: https://www.ancistrus.at/en/ancistrus/ancistrus-sp-l530/ ; https://www.ancistrus.at/en/2025/07/19/four-new-l-numbers-for-long-known-ancistrus-species/
+- LDA93 references: https://www.ancistrus.at/en/ancistrus/ancistrus-sp-lda093/ ; https://www.suedamerikafans.de/en/wels-datenbank/lda-nummern/
