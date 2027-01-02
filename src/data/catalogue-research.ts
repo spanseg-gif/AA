@@ -2630,7 +2630,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = ([
       'Black Neocaridina Shrimp', 'Black Shrimp', 'Black Sakura', 'Black Chocolate Shrimp', 'Black Diamond Shrimp',
       'Bloody Mary Shrimp', 'Bloody Mary Neocaridina', 'Supreme Red Shrimp',
       'Red Rili Shrimp', 'Rili Red Shrimp', 'Red Rili Neocaridina', 'Orange Rili Shrimp',
-      'Snowball Shrimp', 'Blue Jelly Shrimp', 'Blue Velvet Shrimp',
+      'Blue Jelly Shrimp', 'Blue Velvet Shrimp',
       'Orange Pumpkin Shrimp', 'Sunkist Orange Shrimp', 'Orange Sunkist Shrimp', 'Orange Sakura Shrimp',
       'Yellow Neon Shrimp', 'Golden Back Shrimp'
     ],
@@ -2654,7 +2654,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = ([
       'https://aquamarket.co.za/freshwater-shrimp/',
       'https://www.glassandgill.co.za/products/rili-red-shrimp'
     ,
-      'https://tropicalfishandaquariums.com/shrimp/'],
+      'https://tropicalfishandaquariums.com/shrimp/cherry-shrimp/'],
     researchNotes: [
       'ITIS currently lists Neocaridina davidi (Bouvier, 1904) as a valid species and gives Caridina davidi, Neocaridina heteropoda and Neocaridina denticulata davidi among its synonyms.',
       'A 2024 integrative-taxonomy paper argues that N. davidi, N. denticulata, N. denticulata sinensis and N. heteropoda should be treated within a single species and proposes retaining the name N. denticulata. This conflicts with ITIS and the prevailing aquarium-trade usage of N. davidi. Preserve the disagreement; use N. davidi as the familiar aquarium-trade identification and flag the species-complex taxonomy as disputed.',
@@ -2666,6 +2666,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = ([
       'South African trade check (1 January 2027): Art’s Fish Room lists Cherry/Sakura, Bloody Mary, Fire Red, Orange Rili, Yellow Neon/Golden Back, Blue Dream/Blue Velvet, Blue Jelly, Snowball, Orange Pumpkin and Orange Sunkist within its Neocaridina collection. Silverstream explicitly identifies its Red Cherry, Blue, Orange, Bloody Mary, 24K Yellow, Black Chocolate/Black Diamond, Orange Sakura and Red Rili products as Neocaridina davidi. Saturn Shrimp lists Bloody Mary, Blue Dream, Blue Jelly, High Grade Sakura Cherry, Orange Rili, Snowball, Sunkist Orange/Pumpkin and Yellow 24K/Fire Yellow in its Neocaridina category. Added these trade names as searchable aliases only; seller category labels do not prove that every individual animal has verified lineage or grade.',
       'OATA describes general tropical freshwater shrimp care and warns that small shrimp may be eaten by common aquarium fish. Use this as broad group guidance only; complete species-specific compatibility and care values remain to be reconciled.',
       'The same iNaturalist observation had been assigned to all six colour-line records. It confirms the observation taxon Neocaridina davidi but does not verify any of the named captive colour grades. Retain it only as a provisional species-level image candidate, not as a photograph of every morph.',
+      'Supplier-list audit: AZOO, Aquamarindo and QPS identify additional Neocaridina trade labels including Black Rili, Black Cherry, Black Coco Cherry, Black Velvet, Blue Carbon, Blue Diamond, Blue Rili, Chocolate Cherry, Green Fire, Yellow Cherry, Orange Fire, Orange Sakura, Red Dimeri, Red Fire, Red Sakura, Yellow Rili, Yellow Sakura, Aura Blue, Sushi, Orange, Dark Blue, Chocolate, Blue Sushi and Pumpkin. These are searchable supplier trade labels, not independently verified genetic strains; each inherits the N. davidi species-level care unless later evidence establishes another species.',
       'Tropical Fish & Aquariums independently lists Cherry, Blue Dream, Yellow Neocaridina and Rili under the same scientific name, Neocaridina davidi. It gives 20–26°C, pH 7.0–7.8, 10+ shrimp and a 5 US gallon editorial starting estimate. This supports keeping colour and pattern morphs as aliases under one species profile, not separate species records. The site’s values are a comparison source, not a substitute for a multi-source water consensus.',
     ],
     imageUrl: 'https://inaturalist-open-data.s3.amazonaws.com/photos/774522740/medium.jpg',
@@ -2726,7 +2727,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = ([
       'https://www.theshrimpfarm.com/posts/dwarf-shrimp-scientific-names/',
       'https://niade.com/critters/tangerine-tiger-shrimp-are-caridina-cantonensis/'
     ,
-      'https://tropicalfishandaquariums.com/shrimp/'],
+      'https://tropicalfishandaquariums.com/shrimp/crystal-red-shrimp/'],
     researchNotes: [
       'The 2014 Klotz and von Rintelen study used morphology and mitochondrial DNA to describe Caridina logemanni, C. mariae and C. conghuensis as distinct species. Its ornamental-shrimp sampling also found trade-line specimens clustering with C. cantonensis; this does not prove that every current commercial colony has the same ancestry.',
       'The 2014 paper’s ornamental samples grouped with C. cantonensis, while The Shrimp Farm’s newer specialist guide argues that captive Bee Shrimp correspond to C. logemanni and may carry mixed ancestry. These interpretations are not fully aligned; neither supports assigning one definitive species name to every current commercial line. Retain the trade-complex identification until breeder provenance or specimen-level evidence is available.',
@@ -4974,7 +4975,7 @@ const MARINE_ANEMONE_RESEARCH_CANDIDATES_106 = ([
     aliases: ['Asian Glass Shrimp', 'Riceland Prawn', 'Lanchester’s Glass Shrimp'],
     summary: 'A larger, long-armed freshwater prawn from Southeast Asia. It is an opportunistic omnivore and predator rather than a harmless algae-cleaning dwarf shrimp.',
     caution: 'Trade identification must be checked: transparent “ghost” or “glass” shrimp are frequently sold under mixed common names, and similar Macrobrachium species can be confused. Do not place with dwarf shrimp, tiny fish, fry, slow fish or small snails. A secure lid and hides are important. The species is freshwater; do not assign brackish water merely because some other Macrobrachium species have brackish larval requirements.',
-    sourceUrl: 'https://tropicalfishandaquariums.com/shrimp/',
+    sourceUrl: 'https://tropicalfishandaquariums.com/shrimp/whisker-shrimp/',
     references: [
       'https://tropicalfishandaquariums.com/shrimp/',
       'https://www.theshrimpfarm.com/posts/whisker-shrimp-care/',
