@@ -976,7 +976,7 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Large-snouted Pleco (L126)** — *Lithoxancistrus orinoco* · Plecos & suckermouth catfish · Freshwater · `pleco-l126`
 
 - **Large-spotted Hypostomus (L233 / LDA09)** — *Hypostomus fuscomaculatus* · Plecos & suckermouth catfish · Freshwater · `pleco-l233`
-- **White-spotted Delta-tail Catfish (L033)** — *Lasiancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l033`
+- **Lasiancistrus Pleco (L033)** — *Lasiancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l033`
 - **Altamira Pseudancistrus (L143)** — *Pseudancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l143`
 - **Lajeado Lasiancistrus (L337)** — *Lasiancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l337`
 - **Lemon-spotted Pleco (L220)** — *Pseudancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l220`
@@ -2642,7 +2642,7 @@ The three species-specific profile/research legal notes have been updated to sta
 
 The following names replace labels that were only an L-number plus a genus. Where a specialist source supplies a common name or a direct translation of a German trade synonym, that name is used. Where no established English common name is published, the catalogue uses a descriptive locality-based working name. These locality-based labels are not presented as standardised trade names.
 
-- **Direct specialist-name translations:** L060 Filament Pleco; L033 White-spotted Delta-tail Catfish; L080 Tiger Dwarf Pleco; L130 Itaituba Pleco; L132 Cupari Pleco; L208 Orange-fin False Shield Pleco; L210 Rondônia False Shield Pleco; L332 White-rimmed Broadhead Pleco.
+- **Direct specialist-name translations:** L060 Filament Pleco; L033 Lasiancistrus Pleco; L080 Tiger Dwarf Pleco; L130 Itaituba Pleco; L132 Cupari Pleco; L208 Orange-fin False Shield Pleco; L210 Rondônia False Shield Pleco; L332 White-rimmed Broadhead Pleco.
 - **Locality-based working names:** L054/L055/L057 (Rio Araguari), L061 (Rio Pantanari), L078 (Rio Parnaíba), L084 (Nova Marabá/Rio Tocantins), L105 (Orinoco), L117–L119 (Guyana), L139 (Tapajós region near Itaituba), L143 (Altamira/Rio Xingu), L170 (Rio Abacaxis), L175 (Rio Xingu), L179 (Rio Tocantins), L192 (Guárico), L205 (Ucayali), L296/L298/L297 (Rio Aripuanã), L331 (Magdalena), L337 (Rio Lajeado), L341 (Tarapoto), L356 (Ilha Marajó).
 - **Taxonomic corrections:** L105, L296 and L341 are placed in *Panaqolus*, not *Panaque*; L139 is labelled *Cochliodon* sp.; L143 is *Pseudancistrus* sp., not *Lasiancistrus*; L175 is *Oligancistrus* sp., not *Spectracanthicus*.
 - L358 is Jamanxim Peckoltia, a locality-based working name from the Rio Jamanxim. No established English trade name was found.
