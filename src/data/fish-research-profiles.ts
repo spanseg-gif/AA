@@ -38,6 +38,7 @@ import { FRESHWATER_FISH_RESEARCH_BATCH_30 } from './freshwater-fish-research-ba
 import { FRESHWATER_FISH_RESEARCH_BATCH_31 } from './freshwater-fish-research-batch-31';
 import { FRESHWATER_FISH_RESEARCH_BATCH_32 } from './freshwater-fish-research-batch-32';
 import { FRESHWATER_FISH_RESEARCH_BATCH_34 } from './freshwater-fish-research-batch-34';
+import { FRESHWATER_FISH_RESEARCH_BATCH_112 } from './freshwater-fish-research-batch-112';
 export type FishResearchProfile = {
   id: string;
   status: 'researched-draft' | 'research-incomplete';
@@ -11755,6 +11756,89 @@ Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_29);
 Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_30);
 Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_31);
 Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_32);
+Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_112);
+
+
+const TFA_AFRICAN_CICHLID_BATCH_01_IDS = [
+  "cynotilapia-afra", "anomalochromis-thomasi", "melanochromis-auratus",
+  "paracyprichromis-nigripinnis", "pseudotropheus-crabro", "maylandia-callainos",
+  "chindongo-demasoni", "aulonocara-stuartgranti", "sciaenochromis-fryeri",
+  "labidochromis-caeruleus", "dimidiochromis-compressiceps", "nimbochromis-venustus",
+  "rubricatochromis-bimaculatus", "pseudotropheus-johannii", "maylandia-lombardoi",
+  "nimbochromis-livingstonii", "chindongo-socolofi", "protomelas-taeniolatus",
+  "maylandia-estherae", "placidochromis-phenochilus", "pterophyllum-altum",
+  "cyrtocara-moorii", "pseudotropheus-crabro", "aulonocara-jacobfreibergi",
+  "fossorochromis-rostratus", "steatocranus-casuarius", "ptychochromis-oligacanthus",
+  "pseudotropheus-cyaneorhabdos", "paretroplus-menarambo", "aulonocara-hueseri",
+  "iodotropheus-sprengerae", "chindongo-saulosi", "nimbochromis-fuscotaeniatus",
+  "aulonocara-maylandi", "aulonocara-baenschi"
+];
+applyTfaGroupCrossCheck(
+  TFA_AFRICAN_CICHLID_BATCH_01_IDS,
+  "Tropical Fish & Aquariums — African cichlid batch 01 comparison",
+  "https://tropicalfishandaquariums.com/african-cichlids/",
+  [
+    "African cichlids are not one interchangeable care group. Lake Malawi mbuna, Malawi haps/peacocks, Lake Tanganyika species, West African river cichlids and Madagascar cichlids need separate water, substrate, social and diet guidance.",
+    "Mbuna generally need hard, alkaline water, substantial rockwork and species-appropriate groups; aggression and colour-based rivalry vary by species. Do not apply a single harem ratio or stocking density to every mbuna.",
+    "Malawi haps and peacocks often need more open sand and swimming room than rock-dwelling mbuna. Large predatory haps can swallow smaller fish; adult size and tank footprint must be checked before compatibility is shown.",
+    "Tanganyika species require their own lake-specific water and habitat profiles. Do not copy Malawi pH, temperature, group or tankmate advice to Paracyprichromis or other Tanganyika fish.",
+    "West African river and Madagascar cichlids in this batch have different water chemistry and habitat needs from Rift Lake species. Keep them in their own researched freshwater profiles.",
+    "TF&A's care-sheet tank volumes and water ranges are editorial starting guidance. Use species-specific multi-source consensus before promoting a minimum tank size or narrow parameter range."
+  ]
+);
+const TFA_BARBS_BATCH_01_IDS = [
+  "dawkinsia-arulius", "oliotius-oligolepis", "puntius-titteya", "barbodes-everetti", "pethia-nigrofasciata"
+];
+applyTfaGroupCrossCheck(
+  TFA_BARBS_BATCH_01_IDS,
+  "Tropical Fish & Aquariums — barb batch 01 comparison",
+  "https://tropicalfishandaquariums.com/barbs/",
+  [
+    "Barbs are active schooling fish; keep a proper same-species group rather than counting mixed species as one school. TF&A gives six as a baseline and eight to ten as a stronger group for many common species, subject to the actual species and tank footprint.",
+    "Barb care differs by habitat. Western Ghats hill-stream species need high oxygen and current; Sri Lankan and peat-swamp species may prefer softer water; cooler-water species should not be forced into a generic tropical temperature.",
+    "Most barbs are omnivores. Rotate quality prepared foods with vegetable matter and appropriately sized frozen/live invertebrates; feed measured portions once or twice daily and remove leftovers.",
+    "Most barbs scatter eggs and provide no parental care. Protect eggs from adults and use species-specific spawning temperatures and fry first foods.",
+    "Fin-nipping risk depends on species, group size and tankmates. Do not apply tiger-barb warnings to calm species such as cherry, checker or black ruby barbs without evidence."
+  ]
+);
+const TFA_BATCH_01_SPECIES_NOTES: Array<{id:string;url:string;notes:string[]}> = [
+  { id:"cynotilapia-afra", url:"https://tropicalfishandaquariums.com/african-cichlids/afra-cichlid/", notes:["TF&A reports adults around 8–10 cm, 24–28°C and pH 7.8–8.6, with one male and 3–4 females or a larger group. Its care guide stresses rock caves and avoiding other blue-barred mbuna; treat its 55 US gal starting volume as editorial guidance pending AA's independent footprint review."] },
+  { id:"paracyprichromis-nigripinnis", url:"https://tropicalfishandaquariums.com/african-cichlids/blue-neon-cichlid/", notes:["TF&A reports about 9–11 cm, 24–27°C and pH 8.0–9.0, recommending a group of 10+ in a tall rock-wall aquarium. Its feeding advice uses small live/frozen foods several times daily; this is a Tanganyika species and must not inherit Malawi mbuna care."] },
+  { id:"maylandia-callainos", url:"https://tropicalfishandaquariums.com/african-cichlids/cobalt-blue-zebra/", notes:["TF&A reports about 10–13 cm, 24–28°C and pH 7.8–8.6. It warns of aggression toward other blue fish and recommends a male with several females; preserve this colour-based rivalry note in compatibility rather than treating the fish as a generic peaceful zebra."] },
+  { id:"chindongo-demasoni", url:"https://tropicalfishandaquariums.com/african-cichlids/demasoni-cichlid/", notes:["TF&A reports about 6–8 cm and recommends a group of 12 or more, not a pair or trio, because aggression is intense. Its suggested staple is spirulina-based; avoid other blue-and-barred mbuna."] },
+  { id:"sciaenochromis-fryeri", url:"https://tropicalfishandaquariums.com/african-cichlids/electric-blue-ahli/", notes:["TF&A reports about 14–16 cm, 24–28°C and pH 7.8–8.6. It describes the species as a predatory hap; small fish are prey, so compatibility must account for adult mouth size."] },
+  { id:"labidochromis-caeruleus", url:"https://tropicalfishandaquariums.com/african-cichlids/electric-yellow-lab/", notes:["TF&A reports about 8–10 cm and 24–28°C, with pH 7.6–8.5 in its at-a-glance guidance. It describes this as one of the more peaceful common mbuna and gives 40 US gal for a small group, with a larger system for a mixed mbuna setup."] },
+  { id:"dimidiochromis-compressiceps", url:"https://tropicalfishandaquariums.com/african-cichlids/eyebiter-cichlid/", notes:["TF&A reports about 20–25 cm, 24–28°C and pH 7.8–8.6, with a 125 US gal starting figure and a 180 US gal long-tank preference. It is a predator; choose only tankmates too large to swallow."] },
+  { id:"nimbochromis-venustus", url:"https://tropicalfishandaquariums.com/african-cichlids/giraffe-cichlid/", notes:["TF&A reports about 20–25 cm, 24–28°C and pH 7.8–8.6, recommending at least 125 US gal and ideally 180 US gal. It may tolerate large tankmates but eats fish it can swallow; this must be reflected in compatibility."] },
+  { id:"rubricatochromis-bimaculatus", url:"https://tropicalfishandaquariums.com/african-cichlids/jewel-cichlid/", notes:["TF&A uses the former combination Hemichromis bimaculatus. GBIF and FishBase identify that as a synonym of the accepted Rubricatochromis bimaculatus, which is already AA's Three-spot Jewel Cichlid. Do not add a duplicate Jewel Cichlid record; retain Hemichromis bimaculatus as a searchable synonym. TF&A reports 10–13 cm, 23–27°C and pH 6.5–7.5, with strong territoriality during breeding."] },
+  { id:"pseudotropheus-johannii", url:"https://tropicalfishandaquariums.com/african-cichlids/johanni-cichlid/", notes:["TF&A uses Melanochromis johannii, while AA uses Pseudotropheus johannii. The two combinations refer to the same species. TF&A reports 8–10 cm, 24–28°C and pH 7.8–8.6, and describes an aggressive mbuna with blue males and yellow-orange females."] },
+  { id:"maylandia-lombardoi", url:"https://tropicalfishandaquariums.com/african-cichlids/kenyi-cichlid/", notes:["TF&A reports about 10–13 cm, 24–28°C and pH 7.8–8.6. Kenyi is highly territorial; it recommends one male with 3–4 females, rock caves and a plant-based pellet. Do not use the adult male size as a species-wide sex-size difference without further confirmation."] },
+  { id:"nimbochromis-livingstonii", url:"https://tropicalfishandaquariums.com/african-cichlids/livingstoni-cichlid/", notes:["TF&A reports about 18–25 cm, 24–28°C and pH 7.8–8.6, recommending at least 125 US gal and ideally 180 US gal. It is a large predator that eats fish it can swallow; provide fine sand and a long tank."] },
+  { id:"chindongo-socolofi", url:"https://tropicalfishandaquariums.com/african-cichlids/pindani-cichlid/", notes:["TF&A reports about 9–13 cm, 24–28°C and pH 7.8–8.6. It recommends one male with 3–4 females or a carefully stocked mbuna community, a spirulina-based staple and avoiding other plain-blue mbuna."] },
+  { id:"protomelas-taeniolatus", url:"https://tropicalfishandaquariums.com/african-cichlids/red-empress-cichlid/", notes:["TF&A reports about 13–15 cm, 24–28°C and pH 7.8–8.6, recommending at least 284 L (75 US gal). It describes a fairly peaceful hap with open swimming space and a varied cichlid pellet diet."] },
+  { id:"maylandia-estherae", url:"https://tropicalfishandaquariums.com/african-cichlids/red-zebra-cichlid/", notes:["TF&A reports about 10–13 cm, 24–28°C and pH 7.8–8.6. It describes the red zebra as calmer than the blue zebra but still a robust mbuna; use rock caves, a female-biased group and a spirulina-based staple."] },
+  { id:"placidochromis-phenochilus", url:"https://tropicalfishandaquariums.com/african-cichlids/star-sapphire-cichlid/", notes:["TF&A uses Star Sapphire for Placidochromis phenochilus, the same species AA already lists as Mdoka White Lips. Keep one canonical species record and preserve locality/trade-form distinctions as aliases or notes, not duplicate fish. TF&A reports 18–23 cm, 24–28°C and pH 7.8–8.6, describing a comparatively calm hap."] },
+  { id:"aulonocara-stuartgranti", url:"https://tropicalfishandaquariums.com/african-cichlids/flametail-peacock/", notes:["TF&A identifies Ngara Flametail as a wild colour form of Aulonocara stuartgranti, not a separate species. Keep it under AA's Grant's Peacock record; the guide reports males about 11.5–14 cm and females about 9–10 cm. Do not create a second species entry for the locality form."] },
+  { id:"pterophyllum-altum", url:"https://tropicalfishandaquariums.com/angelfish/altum-angelfish/", notes:["TF&A reports a body length of about 15–18 cm and height of 25–33 cm, recommends a group of five or more, and gives 28–30°C in very soft acidic water. The exceptional body height means tank height and turning room matter, not only litres."] },
+  { id:"dawkinsia-arulius", url:"https://tropicalfishandaquariums.com/barbs/arulius-barb/", notes:["TF&A compares Arulius Barb at about 9–11.5 cm and 20–25°C, with a long tank and a proper group. It is active and may nip slow, long-finned tankmates; its cooler hill-stream temperature should not be replaced with a generic tropical barb range."] },
+  { id:"oliotius-oligolepis", url:"https://tropicalfishandaquariums.com/barbs/checker-barb/", notes:["TF&A spells the common name Checker Barb, while AA displays Checkered Barb; both point to Oliotius oligolepis. It reports about 4–5 cm, 22–26°C and pH 6.0–7.5, with six or more fish and a planted aquarium. Retain both common-name spellings as searchable aliases, not duplicate entries."] },
+  { id:"puntius-titteya", url:"https://tropicalfishandaquariums.com/barbs/cherry-barb/", notes:["TF&A reports Cherry Barb at about 4–5 cm and 23–26°C, with a peaceful temperament and a group of six or more. Its group-level barb guide recommends measured omnivore feeding and a long planted aquarium."] },
+  { id:"barbodes-everetti", url:"https://tropicalfishandaquariums.com/barbs/clown-barb/", notes:["TF&A reports Clown Barb at about 9–10 cm, 24–28°C and pH 6.0–7.0, recommending a group of six or more and a long aquarium. It may graze soft plants; avoid pairing it with very small shrimp or tiny fish."] }
+];
+for (const item of TFA_BATCH_01_SPECIES_NOTES) {
+  const current = FISH_RESEARCH_PROFILES[item.id] ?? createPendingFishResearchProfile(item.id);
+  const label = "Tropical Fish & Aquariums — species guide comparison (2027-01-02)";
+  const existingNotes = current.appliedResearchNotes ?? [];
+  const existingSources = current.sources ?? [];
+  const hasNotes = existingNotes.some((entry) => entry.section === label);
+  FISH_RESEARCH_PROFILES[item.id] = {
+    ...current,
+    sources: existingSources.some((source) => source.url === item.url)
+      ? existingSources
+      : [...existingSources, { label: "Tropical Fish & Aquariums — species care guide", url: item.url }],
+    appliedResearchNotes: hasNotes ? existingNotes : [...existingNotes, { section: label, notes: item.notes }]
+  };
+}
 
 // Apply the relevant TF&A catfish-guide research across all existing Corydoras/Aspidoras profiles.
 const TFA_CORYDORAS_CROSSCHECK_IDS = ["corydoras-adolfoi","hoplisoma-axelrodi","hoplisoma-metae","scleromystax-barbatus","osteogaster-aenea","aspidoras-raimundi","brochis-splendens","osteogaster-sp-cw010","hoplisoma-julii","corydoras-septentrionalis","hoplisoma-oiapoquense","osteogaster-cw023","hoplisoma-panda","hoplisoma-paleatum","gastrodermus-pygmaeus","osteogaster-rabauti","hoplisoma-simile","brochis-arcuata","hoplisoma-sterbai","gastrodermus-hastatus","hoplisoma-trilineatum","corydoras-elisae","corydoras-acutus","brochis-agassizii","hoplisoma-armatum","hoplisoma-cruziense","brochis-delphax","hoplisoma-duplicareum","gastrodermus-elegans","hoplisoma-griseum","hoplisoma-guianense","hoplisoma-habrosum","corydoras-ornatus","brochis-robineae","osteogaster-sp-cw009","brochis-haraldschultzi","brochis-imitator","hoplisoma-kanei","brochis-leopardus","hoplisoma-leucomelas","hoplisoma-loxozonum","osteogaster-melanotaenia","hoplisoma-melini","gastrodermus-napoensis","hoplisoma-nattereri","brochis-pantanalensis","hoplisoma-punctatum","brochis-reticulata","hoplisoma-schwartzi","brochis-seussi","corydoras-simulatus","gastrodermus-undulatus","osteogaster-zygata"];
