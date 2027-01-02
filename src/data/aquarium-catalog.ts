@@ -340,6 +340,83 @@ function mergeResearchCandidatesByIdentity(records: CatalogueResearchCandidate[]
   return [...byId.values()];
 }
 
+
+/**
+ * Publish established ornamental shrimp colour/pattern lines as independently
+ * searchable catalogue listings while retaining their shared taxonomic record.
+ * These are trade forms, not invented species. Variety photos are deliberately
+ * left unset until an image actually depicts that exact line.
+ */
+function expandShrimpTradeListings(records: CatalogueResearchCandidate[]): CatalogueResearchCandidate[] {
+  const variants: Record<string, Array<{ name: string; aliases: string[] }>> = {
+    'neocaridina-davidi': [
+      { name: 'Blue Dream Shrimp', aliases: ['Dream Blue Shrimp', 'Blue Neocaridina'] },
+      { name: 'Blue Velvet Shrimp', aliases: ['Blue Velvet Neocaridina'] },
+      { name: 'Blue Jelly Shrimp', aliases: ['Blue Jelly Neocaridina'] },
+      { name: 'Yellow Goldenback Shrimp', aliases: ['Yellow Golden Back', 'Yellow Goldenback', 'Golden Back Shrimp', '24K Yellow', '24k Yellow', 'Yellow Sakura', 'Yellow Fire Shrimp', 'Yellow Neon Shrimp'] },
+      { name: 'Bloody Mary Shrimp', aliases: ['Bloody Mary Neocaridina', 'Supreme Red Shrimp'] },
+      { name: 'Sakura Red Shrimp', aliases: ['Sakura Red', 'Sakura Shrimp', 'Fire Red Shrimp', 'Fire Reds', 'Deep Red Shrimp'] },
+      { name: 'Red Rili Shrimp', aliases: ['Rili Red Shrimp', 'Red Rili Neocaridina'] },
+      { name: 'Orange Rili Shrimp', aliases: ['Orange Rili Neocaridina'] },
+      { name: 'Snowball Shrimp', aliases: ['White Neocaridina Shrimp'] },
+      { name: 'Black Rose Shrimp', aliases: ['Black Neocaridina Shrimp', 'Black Shrimp', 'Black Sakura', 'Black Chocolate Shrimp', 'Black Diamond Shrimp'] },
+      { name: 'Orange Sunkist Shrimp', aliases: ['Orange Pumpkin Shrimp', 'Sunkist Orange Shrimp', 'Orange Sakura Shrimp'] },
+    ],
+    'caridina-bee-shrimp': [
+      { name: 'Crystal Red Shrimp', aliases: ['Red Bee Shrimp', 'Crystal Red Bee'] },
+      { name: 'Crystal Black Shrimp', aliases: ['Black Bee Shrimp', 'Crystal Black Bee'] },
+      { name: 'Blue Bolt Shrimp', aliases: ['Blue Bolt Taiwan Bee', 'Extreme Blue Bolt', 'Deep Blue Bolt Shrimp'] },
+      { name: 'Red Bolt Shrimp', aliases: ['Red Steel Shrimp'] },
+      { name: 'King Kong Shrimp', aliases: ['Black King Kong Shrimp', 'Black King Kong', 'BKK Shrimp', 'Extreme Black King Kong Shrimp'] },
+      { name: 'Red King Kong Shrimp', aliases: ['Extreme Red King Kong Shrimp'] },
+      { name: 'Panda Shrimp', aliases: ['Black Panda Shrimp', 'Panda Taiwan Bee'] },
+      { name: 'Red Panda Shrimp', aliases: ['Wine Red Panda'] },
+      { name: 'Wine Red Shrimp', aliases: ['Wine Red Taiwan Bee Shrimp', 'Red Wine Taiwan Bee'] },
+      { name: 'Golden Bee Shrimp', aliases: ['Golden Bee', 'White Bee Shrimp'] },
+      { name: 'Pure Red Line Shrimp', aliases: ['PRL Shrimp', 'Pure Red Line Crystal'] },
+      { name: 'Pure Black Line Shrimp', aliases: ['PBL Shrimp'] },
+      { name: 'Red Galaxy Pinto Shrimp', aliases: ['Red Galaxy Shrimp', 'Red Galaxy Fishbone Pinto'] },
+      { name: 'Black Galaxy Pinto Shrimp', aliases: ['Black Pinto Shrimp', 'Black Galaxy Pinto', 'Black Galaxy Zebra Pinto', 'Black Fishbone Pinto'] },
+      { name: 'Black Stardust Shrimp', aliases: ['Red Stardust BOA'] },
+    ],
+  };
+  const expanded: CatalogueResearchCandidate[] = [];
+  for (const record of records) {
+    const lines = variants[record.id];
+    if (!lines) { expanded.push(record); continue; }
+    const claimed = new Set(lines.flatMap(line => [line.name, ...line.aliases].map(value => value.toLowerCase())));
+    const parent = {
+      ...record,
+      aliases: (record.aliases || []).filter(alias => !claimed.has(alias.toLowerCase())),
+    };
+    expanded.push(parent);
+    for (const line of lines) {
+      const id = `${record.id}-${slug(line.name)}`;
+      const profile = record.profile ? {
+        ...record.profile,
+        identification: `${line.name} is a selectively bred ornamental colour or pattern line of the ${record.commonName} trade group. ${record.profile.identification || ''}`.trim(),
+      } : record.profile;
+      expanded.push({
+        ...record,
+        id,
+        commonName: line.name,
+        aliases: [...new Set([record.commonName, record.scientificName || '', ...line.aliases].filter(Boolean))],
+        summary: `${line.name} is a recognised ornamental trade colour or pattern line within the ${record.commonName} group. It retains the group's taxonomic identification and care requirements; it is not a separate species.`,
+        profile,
+        imageUrl: undefined,
+        imageSourceUrl: undefined,
+        imageCredit: undefined,
+        imageLicense: undefined,
+        imageStatus: undefined,
+        imageReviewedAt: undefined,
+        imageNotes: `No variety-specific image assigned. Do not reuse a photograph of a different shrimp colour line as an exact image for this listing.`,
+        researchNotes: [...(record.researchNotes || []), `Catalogue presentation: listed separately as ${line.name} for direct name search. This is a trade colour/pattern line, not a separate species; retain the parent taxonomic uncertainty and shared husbandry evidence.`],
+      });
+    }
+  }
+  return expanded;
+}
+
 const existingSpeciesIds = new Set(speciesRecords.map(record => record.id));
 // Hold records out of the public aquarium catalogue when the stored evidence
 // explicitly fails to establish aquarium suitability or requires a non-aquarium habitat.
@@ -347,12 +424,12 @@ const aquariumScopeExcludedResearchIds = new Set([
   'za-marine-diloma-tabularis',
   'za-marine-nassarius-arcularius-plicatus',
 ]);
-const researchRecords: CanonicalCatalogueRecord[] = mergeResearchCandidatesByIdentity([
+const researchRecords: CanonicalCatalogueRecord[] = expandShrimpTradeListings(mergeResearchCandidatesByIdentity([
   ...ALL_RESEARCH_CANDIDATES,
   ...FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_101,
   ...FRESHWATER_MOLLUSC_RESEARCH_CANDIDATES_104,
   ...FRESHWATER_MOLLUSC_RESEARCH_CANDIDATES_107,
-])
+]))
   .filter(record => !existingSpeciesIds.has(record.id) && !aquariumScopeExcludedResearchIds.has(record.id))
   .map(record => {
     const inferredPrimaryWaterType = (['Freshwater', 'Brackish', 'Marine'] as const).find(waterType => record.waterTypes?.includes(waterType));
