@@ -3439,15 +3439,16 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
 
   'pleco-l024': createPlecoResearchDraft({
       "id": "pleco-l024",
+      "reviewedOn": "2027-01-02",
       "identification": "Red-fin Cactus Pleco — Pseudacanthicus pitanga Chamon, 2015. L024 is the established trade code; LDA118 is also used for this species in current species-reference material. Keep separate from L025 P. pirarara.",
-      "adultSizeAndFootprint": "Specialist sources report around 35 cm; other records exceed 40 cm TL. Plan for 35–40+ cm. Adult aquarium recommendations range from 150 to 200 cm length.",
+      "adultSizeAndFootprint": "Welsfans reports more than 40 cm total length and a documented 300 mm standard-length specimen; L-Welse also reports over 40 cm TL. Use 200 cm aquarium length as the conservative adult recommendation. A very large broad-footprint tank with secure caves, open swimming space and heavy filtration is required; no universal minimum volume in litres is established. Mature males tend to have a broader head, heavier build, larger fins and more odontodes on the first pectoral ray; do not publish a separate sex-specific maximum length.",
       "originAndHabitat": "Rio Tocantins basin, Pará, Brazil; deep, oxygen-rich water and rocky habitat. Local forms vary in red/orange fin colour; retain provenance.",
-      "waterAndStability": "Published temperature 25–30°C; pH 6.0–7.5. GH/KH/TDS unknown. Maintain stable warm water, high oxygen, ammonia/nitrite 0 and low nitrate.",
+      "waterAndStability": "Welsfans reports 25–29°C and pH 6.0–7.0; L-Welse reports 26–30°C and pH 5.5–6.5. Use 26–29°C and pH 6.0–6.5 as the conservative overlap. L-Welse reports GH 0–20 dGH and KH 0–5 dKH; these are broad limits, not optima. No reliable TDS target is established. Maintain clean, stable, highly oxygenated water.",
       "flowOxygenSubstrate": "Strong filtration, high oxygenation and current; large footprint, secure caves, smooth rocks, shaded retreats and open swimming space. Secure heavy décor and use a lid.",
-      "socialBehaviour": "Territorial toward its own kind and other large plecos, especially around caves. Often hides by day and forages after dark; single adult is lower risk.",
-      "dietAndHealth": "Predominantly carnivorous; natural foods include fish carrion, crustaceans, worms and insect larvae. Offer sinking carnivore foods, shrimp, mussel, krill and Artemia; plants are supplementary.",
+      "socialBehaviour": "Welsfans recommends small groups but says individual keeping is possible. L-Welse describes a quiet, hiding fish that can become territorial or aggressive around caves, including toward other large loricariids. Provide several caves and visual breaks; a single adult is the lower-risk default unless the aquarium has a very large footprint.",
+      "dietAndHealth": "Animal-food biased omnivore/carnivore. Offer quality sinking carnivore foods, shrimp, mussel, krill, Artemia and insect larvae; L-Welse reports acceptance of prepared foods as well. Plant matter is supplementary. It is not an algae cleaner; large adults produce substantial waste and have sharp odontodes.",
       "lifespanGrowthSourcing": "Captive lifespan/growth unknown. Heavily armoured with sharp odontodes; handle carefully. L024 can be confused with L025; confirm code and provenance. South African legal status unverified.",
-      "breeding": "Species-specific captive breeding evidence is limited; do not invent cave spawning, clutch or fry details.",
+      "breeding": "Captive breeding is reported in the genus and L-Welse describes Pseudacanthicus as cave spawners with male brood care. For L024, male care of eggs in appropriately sized caves is reported, but no repeatable species-specific clutch size, incubation duration or fry-first-food protocol was established. Do not invent exact values.",
       "communitySuitability": {
         "verdict": "Conditional",
         "reason": "Only for a very large mature aquarium with heavy filtration and carefully planned bottom territories. Avoid cramped mixed-pleco setups."
@@ -3471,32 +3472,40 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
           "label": "Fishkeep — Pseudacanthicus pitanga and LDA118",
           "url": "https://fishkeep.ing/species/pseudacanthicus-pitanga/"
         }
+        {
+          "label": "Welsfans — Pseudacanthicus pitanga L024",
+          "url": "https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=109"
+        },
+        {
+          "label": "L-Welse — Pseudacanthicus pitanga L024",
+          "url": "https://www.l-welse.com/reviewpost/showproduct.php/product/33"
+        }
       ],
       "feedingNotes": [
-        "Adult feeding frequency: A deliberate daily feed is a practical husbandry baseline; no species-specific frequency trial was found.",
-        "Juvenile feeding frequency: Offer suitable food daily and monitor body condition and access; no separate validated juvenile schedule was found.",
-        "Fry feeding frequency: Species-specific fry frequency and first foods are not established; do not copy a generic pleco schedule.",
-        "Suitable food types: Carnivore sinking foods, shrimp, mussel, krill, Artemia and insect larvae; plant matter supplementary.",
-        "Feeding behaviour and method: Mostly nocturnal/crepuscular; place food near retreats as lighting dims.",
-        "Portion sizes: No measured species-specific portion is published; begin modestly and adjust to intake and body condition.",
-        "Feeding access in community aquariums: Use multiple feeding points where other bottom-dwellers compete and confirm that each fish reaches the food.",
-        "Leftover food and removal: Remove uneaten fresh or frozen food promptly, including food trapped in caves or rockwork.",
-        "Signs of underfeeding: Progressive thinning, hollow abdomen, sunken eyes, poor growth or failure to reach food.",
-        "Signs of overfeeding: Persistent leftovers, excess waste, rising nitrate, bloating or deteriorating water quality."
+        "Adult feeding frequency: Provide a deliberate daily feed as a practical starting point; no L024-specific frequency trial is established. Offer food as lighting dims when the fish is active.",
+        "Juvenile feeding frequency: Offer suitable foods daily and monitor growth and body condition; no validated age-specific schedule is published.",
+        "Fry feeding frequency and first foods: Captive breeding is reported, but L024-specific fry first foods and feeding frequency are not reliably documented.",
+        "Breeding and recovery feeding: During conditioning, maintain a varied animal-protein diet with suitable sinking foods and fresh/frozen invertebrates; no measured conditioning schedule is established.",
+        "Portion sizes and signs of inadequate or excessive feeding: Offer modest portions that are consumed without persistent leftovers and adjust to body condition. Underfeeding signs include progressive thinning, hollow abdomen and poor growth. Overfeeding signs include uneaten protein-rich foods, excess waste and deteriorating water quality.",
+        "Food variety, suitable food types, rotation and nutritional balance: Carnivore-leaning omnivore. Use quality sinking carnivore foods, shrimp, mussel, krill, Artemia, insect larvae and other suitable animal foods; L-Welse also records acceptance of prepared omnivore foods. Plant matter is supplementary, not the staple.",
+        "Food size, preparation and suitable prepared foods: Use appropriately sized sinking pellets/tablets and manageable pieces of thawed shrimp, mussel or other frozen foods. Remove uneaten protein-rich food promptly.",
+        "Natural diet, feeding classification and feeding adaptations: Welsfans classifies L024 as predominantly carnivorous; L-Welse calls it omnivorous. Treat it as animal-food biased and do not describe it as an algae cleaner.",
+        "Feeding behaviour, food access and feeding management: A shy, nocturnal/crepuscular cave dweller. Target food near retreats after lights dim, use multiple feeding points where several large fish are kept, and remove leftovers promptly."
       ]
     }),
 
   'pleco-l025': createPlecoResearchDraft({
       "id": "pleco-l025",
+      "reviewedOn": "2027-01-02",
       "identification": "Scarlet Cactus Pleco — Pseudacanthicus pirarara Chamon & Sousa, 2016. L025 is the established trade code; formally described from the Rio Xingu basin. Keep distinct from L024 P. pitanga.",
-      "adultSizeAndFootprint": "More than 40 cm total length is reported; documented standard length about 31 cm. Specialist database recommends around 200 cm aquarium length. Plan for a very large adult and broad floor area.",
+      "adultSizeAndFootprint": "Welsfans reports more than 40 cm total length and a documented 310 mm standard-length specimen; L-Welse reports over 40 cm TL. Use at least 200 cm aquarium length with a broad footprint, strong filtration and secure caves. No reliable universal minimum volume in litres is established. Mature males often have a broader head, stronger odontodes, larger dorsal/pectoral fins and more intense colour; these are sexing tendencies, not a separate male/female size range.",
       "originAndHabitat": "Rio Xingu, Rio Iriri and Rio Bacajá basins, Pará, Brazil; fast-flowing water with rocky substrate and hiding places.",
-      "waterAndStability": "Published temperature 26–30°C; pH about 5.0–7.0. GH/KH/TDS unknown. Maintain stable clean water, high oxygen, ammonia/nitrite 0 and low nitrate.",
+      "waterAndStability": "Welsfans reports 26–30°C and pH 5.0–7.0; L-Welse reports 26–30°C, pH 5.5–7.0, GH 0–20 dGH and KH 0–5 dKH. Use 26–30°C and pH 5.5–7.0 as the practical overlap. These hardness values are broad single-source limits, not optima; no reliable TDS target is established. Maintain stable, clean, strongly oxygenated water.",
       "flowOxygenSubstrate": "Powerful filtration, high oxygen and strong current with calmer shelters; stable rocks, large caves and open swimming space. Secure heavy décor and provide a lid.",
-      "socialBehaviour": "Territorial toward other large bottom-dwellers and conspecifics. Individual keeping is lower risk; groups need very large systems and multiple caves.",
-      "dietAndHealth": "Carnivorous; quality sinking carnivore foods, shrimp, krill, mussel, Artemia and insect larvae. Not an algae cleaner; remove leftovers promptly.",
+      "socialBehaviour": "Welsfans recommends small groups, but large adults can become territorial toward other large bottom-dwellers in undersized aquaria. L-Welse reports peaceful behaviour toward free-swimming fish and smaller catfish, with territoriality increasing among large plecos when space is limited. Provide several large caves and separate bottom territories; individual keeping is lower risk.",
+      "dietAndHealth": "Predominantly carnivorous/scavenging. Offer quality sinking carnivore foods, shrimp, krill, mussel, Artemia, insect larvae and other suitable animal proteins. L-Welse reports fish flesh used for conditioning; it should be offered carefully and removed promptly. Do not treat it as an algae cleaner.",
       "lifespanGrowthSourcing": "Captive lifespan/growth unknown. Adult exceeds 40 cm TL in specialist sources. Confirm L025 code and Xingu/Iriri provenance. South African legal status unverified.",
-      "breeding": "Captive breeding is reported in specialist databases, but species-specific courtship, clutch, incubation and fry protocol not established.",
+      "breeding": "Captive breeding is reported repeatedly in specialist sources. L-Welse describes cave spawning, male brood care and maturity from around 15 cm in some fish. Large clean breeding aquaria, high oxygenation, strong current, protein-rich conditioning foods and substantial fresh water changes are reported as helpful. Exact clutch size, incubation duration and fry-first-food schedule remain unresolved.",
       "communitySuitability": {
         "verdict": "Conditional",
         "reason": "Only for very large mature aquaria with heavy filtration, high oxygen and separated bottom territories. Unsuitable for small or crowded pleco communities."
@@ -3520,18 +3529,25 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
           "label": "Fauna Tropica — Pseudacanthicus pirarara L025",
           "url": "https://www.faunatropica.eu/animals/fish/loricariidae/pseudacanthicus-pirarara-l25/"
         }
+        {
+          "label": "Welsfans — Pseudacanthicus pirarara L025",
+          "url": "https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=110"
+        },
+        {
+          "label": "L-Welse — Pseudacanthicus pirarara L025",
+          "url": "https://www.l-welse.com/reviewpost/showproduct.php?cat=all&product=34"
+        }
       ],
       "feedingNotes": [
-        "Adult feeding frequency: A deliberate daily feed is a practical husbandry baseline; no species-specific frequency trial was found.",
-        "Juvenile feeding frequency: Offer suitable food daily and monitor body condition and access; no separate validated juvenile schedule was found.",
-        "Fry feeding frequency: Species-specific fry frequency and first foods are not established; do not copy a generic pleco schedule.",
-        "Suitable food types: Carnivore sinking pellets/tablets, shrimp, krill, mussel, Artemia and insect larvae.",
-        "Feeding behaviour and method: Carnivorous bottom-forager; offer sinking food near shelters, often after lights dim.",
-        "Portion sizes: No measured species-specific portion is published; begin modestly and adjust to intake and body condition.",
-        "Feeding access in community aquariums: Use multiple feeding points where other bottom-dwellers compete and confirm that each fish reaches the food.",
-        "Leftover food and removal: Remove uneaten fresh or frozen food promptly, including food trapped in caves or rockwork.",
-        "Signs of underfeeding: Progressive thinning, hollow abdomen, sunken eyes, poor growth or failure to reach food.",
-        "Signs of overfeeding: Persistent leftovers, excess waste, rising nitrate, bloating or deteriorating water quality."
+        "Adult feeding frequency: Provide a deliberate daily feed as a practical baseline; no controlled L025-specific feeding-frequency trial is published. Feed when active after lights dim and adjust to body condition.",
+        "Juvenile feeding frequency: Offer suitable foods daily and monitor growth and body condition; no validated age-specific schedule is established.",
+        "Fry feeding frequency and first foods: Captive breeding is reported, but a validated L025 fry-first-food and age-based feeding schedule is not published. Use suitably sized high-quality grow-out foods in a separate protected setup.",
+        "Breeding and recovery feeding: L-Welse recommends heavy conditioning with high-quality protein-rich foods and fresh water changes; no measured conditioning or post-spawning schedule is established.",
+        "Portion sizes and signs of inadequate or excessive feeding: Offer portions consumed without persistent leftovers and adjust to body condition; no gram-based ration is available. Underfeeding signs include thinning, hollow abdomen and poor growth. Overfeeding signs include uneaten meat, excess waste and deteriorating water quality.",
+        "Food variety, suitable food types, rotation and nutritional balance: Predominantly carnivorous. Use quality sinking carnivore foods, fish flesh where appropriate, shrimp, krill, mussel, Artemia and insect larvae. Small vegetable amounts may be accepted but should not be the staple.",
+        "Food size, preparation and suitable prepared foods: Use sinking pellets/tablets and manageable pieces of fresh or thawed frozen foods; remove uneaten meat promptly to prevent ammonia and water-quality problems.",
+        "Natural diet, feeding classification and feeding adaptations: Welsfans classifies L025 as predominantly carnivorous; L-Welse describes protein-rich foods as important for conditioning. Do not treat it as an algae grazer.",
+        "Feeding behaviour, food access and feeding management: A large bottom-dweller that may become territorial around caves. Use several feeding stations and separated retreats in large systems; remove leftovers promptly and monitor waste load."
       ]
     }),
   'pleco-l026': createPlecoResearchDraft({
