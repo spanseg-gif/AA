@@ -1700,7 +1700,6 @@ Sources: ScotCat — https://www.scotcat.com/loricariidae/aphanotorulus_emargina
 - **Taiwan Reef Cichlid** — *Protomelas sp. 'Steveni Taiwan'* · Cichlids · Freshwater · `protomelas-steveni-taiwan`
 - **Yellow Tail Acei** — *Pseudotropheus sp. 'Acei'* · Cichlids · Freshwater · `pseudotropheus-sp-acei`
 
-- **Denison Barb (Roseline Shark)** — *Dawkinsia denisonii* · Barbs · Freshwater · `dawkinsia-denisonii`
 
 ## Verification status
 
