@@ -1354,3 +1354,36 @@ Sources:
 - FishBase — https://www.fishbase.se/Summary/SpeciesSummary.php?AT=L020&ID=67309
 - AquaInfo — https://aquainfo.nl/en/article/spectracanthicus-zuanoni-l020/
 - Aquarium Glaser — https://www.aquariumglaser.de/en/10-catfishes/spectracanthicus-oligancistrus-zuanoni-l-354-2/
+
+
+## 2027-01-02 — L024 Red-fin Cactus Pleco combined audit
+
+- **Identity:** retain *Pseudacanthicus pitanga* Chamon, 2015 as L024. LDA118 is an associated code in Fishkeep's current species reference; keep it searchable only if the catalogue alias policy has that confirmed. L024 is distinct from L025 *P. pirarara* despite similar red/orange fins and shared genus.
+- **Adult size and footprint:** Welsfans reports over 40 cm TL and a documented 300 mm SL specimen; L-Welse also reports over 40 cm TL. Both specialist databases recommend 200 cm aquarium length. Use 200 cm as the conservative adult recommendation, with broad floor area, secure caves and heavy filtration.
+- **Water:** Welsfans reports 25–29°C and pH 6.0–7.0; L-Welse reports 26–30°C and pH 5.5–6.5. Use 26–29°C and pH 6.0–6.5 as the conservative overlap. L-Welse gives GH 0–20 dGH and KH 0–5 dKH; no reliable TDS target is established.
+- **Diet and behaviour:** Welsfans classifies it as predominantly carnivorous; L-Welse calls it omnivorous and records acceptance of prepared foods. Treat it as animal-food biased: sinking carnivore foods, shrimp, mussel, krill, Artemia and insect larvae, with plant matter supplementary. Welsfans recommends small groups but individual keeping is possible; L-Welse warns that large adults can become territorial around caves.
+- **Breeding and sexing:** L-Welse describes cave spawning and male brood care for the genus and reports L024 breeding, but no reliable clutch size, incubation or fry-first-food protocol was established. Males tend to have a broader head, heavier body, larger fins and more odontodes on the first pectoral ray; do not publish a sex-specific maximum length without evidence.
+- **Other gaps:** captive lifespan/growth, validated feeding schedules and portions, exact fry protocol, TDS and current South African legal status remain unresolved.
+- **Image status:** no verified L024 image assignment was confirmed in the current image-candidate registry during this audit.
+
+Sources:
+- Welsfans — *Pseudacanthicus pitanga* L024: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=109
+- L-Welse — *Pseudacanthicus pitanga* L024: https://www.l-welse.com/reviewpost/showproduct.php/product/33
+- Fauna Tropica — *Pseudacanthicus pitanga* L024: https://www.faunatropica.eu/animals/fish/loricariidae/pseudacanthicus-pitanga-l24/
+- Fishkeep — *Pseudacanthicus pitanga* and LDA118: https://fishkeep.ing/species/pseudacanthicus-pitanga/
+
+## 2027-01-02 — L025 Scarlet Cactus Pleco combined audit
+
+- **Identity:** retain *Pseudacanthicus pirarara* Chamon & Sousa, 2016 as L025. It is a separate described species from L024 *P. pitanga*; confirm the code because trade fish can look similar.
+- **Adult size and footprint:** Welsfans reports over 40 cm TL and a documented 310 mm SL specimen; L-Welse reports over 40 cm TL. Both recommend at least 200 cm aquarium length. Use 200 cm with broad floor area, large caves and heavy filtration; no verified universal minimum volume in litres is established.
+- **Water:** Welsfans reports 26–30°C and pH 5.0–7.0; L-Welse reports 26–30°C, pH 5.5–7.0, GH 0–20 dGH and KH 0–5 dKH. Use 26–30°C and pH 5.5–7.0 as the practical overlap. No dependable TDS target is established.
+- **Diet and behaviour:** predominantly carnivorous/scavenging. Provide sinking carnivore foods, shrimp, krill, mussel, Artemia and insect larvae; L-Welse reports fish flesh used for conditioning, but it must be offered carefully and removed promptly. Welsfans recommends small groups; large adults can become territorial toward other large bottom-dwellers if space is limited.
+- **Breeding:** repeated captive breeding is reported. L-Welse describes cave spawning and male brood care; some fish may reach maturity around 15 cm. Large clean breeding aquaria, strong current, high oxygenation, protein-rich conditioning and substantial fresh water changes are reported as helpful. Exact clutch size, incubation and fry-first-food details remain unresolved.
+- **Sexing and other gaps:** males tend to have broader heads, stronger odontodes, larger dorsal/pectoral fins and stronger colour; no separate male/female length range is established. Captive lifespan/growth, precise fry protocol, measured feeding portions and current South African legal status remain unresolved.
+- **Image status:** no verified L025 image assignment was confirmed in the current image-candidate registry during this audit.
+
+Sources:
+- Welsfans — *Pseudacanthicus pirarara* L025: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=110
+- L-Welse — *Pseudacanthicus pirarara* L025: https://www.l-welse.com/reviewpost/showproduct.php?cat=all&product=34
+- ScotCat — *Pseudacanthicus pirarara*: https://www.scotcat.com/loricariidae/pseudacanthicus_pirarara.htm
+- Fauna Tropica — *Pseudacanthicus pirarara* L025: https://www.faunatropica.eu/animals/fish/loricariidae/pseudacanthicus-pirarara-l25/
