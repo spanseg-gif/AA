@@ -7,6 +7,8 @@ export type TreatmentGuide = {
   examples: { name: string; brand: string; url: string; note: string }[];
   cautions: string[];
   sources: { label: string; url: string }[];
+  correctiveActions?: string[];
+  preventativeActions?: string[];
 };
 
 export const TREATMENT_GUIDES: TreatmentGuide[] = [
@@ -65,6 +67,174 @@ export const TREATMENT_GUIDES: TreatmentGuide[] = [
     sources: [
       { label: 'Seachem — pH in freshwater aquariums', url: 'https://seachem.zendesk.com/hc/en-us/articles/360022456273-Article-pH-in-fish-only-freshwater-aquariums' },
       { label: 'Seachem — preparing freshwater aquarium water', url: 'https://seachem.zendesk.com/hc/en-us/articles/360036380633-Article-Preparing-water-for-freshwater-aquariums' }
+    ]
+  },
+  {
+    id: 'green-water',
+    title: 'Green water — suspended algae bloom',
+    whatItMeans: 'Water that looks green throughout the tank is commonly caused by microscopic algae suspended in the water, rather than algae growing on the glass or plants. A green colour alone does not prove the aquarium is unsafe, but it does mean the cause should be investigated. Green water is different from a dark green slippery coating, which may be cyanobacteria.',
+    firstSteps: [
+      'Check whether the water itself stays green when viewed through the tank, even after wiping a small area of glass. If the green wipes away, attached algae may be contributing instead.',
+      'Check ammonia and nitrite, and review nitrate and phosphate if tests are available. Observe fish for gasping or unusual behaviour.',
+      'Look for direct sunlight, a long or intense lighting period, recent increases in fertiliser, overfeeding, excess waste, a new or cycling aquarium, or nutrient-rich source water.',
+      'Reduce unnecessary light and prevent direct sunlight. Use a consistent, appropriate lighting schedule for the plants and animals; do not abruptly black out a planted aquarium without considering plant stress and oxygen.',
+      'Remove excess food and decaying material, keep filtration running and maintain normal, appropriate water changes. Avoid repeated drastic changes or deep-cleaning all filter media.',
+      'A correctly selected and installed UV clarifier can help control free-floating algae because it passes through the unit. It does not correct the light or nutrient conditions that caused the bloom.',
+      'Avoid algaecides or chemical flocculants as a first response. A sudden algae die-off can add decaying material and worsen water quality; product safety also varies with fish, plants and invertebrates.'
+    ],
+    productType: 'Green water is usually a suspended-algae problem, not something to treat with fish medication. A UV clarifier is an optional control tool, not a substitute for identifying the cause and correcting lighting and nutrient inputs.',
+    examples: [],
+    cautions: [
+      'Do not assume every green appearance is suspended algae. Green film on glass, algae on leaves and dark slippery cyanobacteria require different identification.',
+      'Do not stop normal water-quality maintenance or ignore ammonia and nitrite because the water is green.',
+      'Do not use a blanket blackout or algae-killing chemical without considering live plants, oxygen, livestock and the risk from decaying algae.'
+    ],
+    sources: [
+      { label: 'Aqueon — Green water in a fish tank: causes and cures', url: 'https://www.aqueon.com/articles/green-water----causes-and-cures' },
+      { label: 'Aqueon — Prevention and control of nuisance algae', url: 'https://www.aqueon.com/articles/prevention-and-control-of-nuisance-algae' },
+      { label: 'Aquatic Arts — Why is my aquarium water green?', url: 'https://aquaticarts.com/pages/guides/aquarium-troubleshooting-water-quality-appearance-why-is-my-aquarium-water-green' }
+    ]
+  },
+  {
+    id: 'driftwood-white-biofilm',
+    title: 'White fluff or film growing on driftwood',
+    whatItMeans: 'A soft white, grey or translucent fluffy, slimy or jelly-like coating that appears on submerged driftwood is often a microbial biofilm, especially on recently added wood. It is not automatically white algae or a fish fungus. Colour alone cannot confirm the organism. Hard, crusty deposits, foul-smelling or crumbling wood, growth on fish or eggs, or distressed livestock need a different investigation.',
+    firstSteps: [
+      'Check whether the growth is attached only to the wood, especially fresh cut ends, or whether it is on fish, eggs, plants or other surfaces. Note whether it is cottony, slippery, jelly-like, hard or powdery.',
+      'Establish when the wood was added and whether it was cleaned or disturbed recently. Photograph the same area so you can compare changes over several days.',
+      'If fish behave normally and water tests are stable, a small localised coating on sound wood can usually be monitored. Some shrimp and snails may graze it, but do not add animals as a cleaning treatment.',
+      'For appearance or heavy local build-up, gently brush the wood with a dedicated aquarium brush and siphon away loosened material during routine maintenance. Do not use household detergents or disinfectants.',
+      'If the coating is extensive, the water becomes cloudy or animals breathe rapidly, increase aeration and promptly check ammonia, nitrite, temperature and general water quality. Inspect the wood for softening, crumbling or a foul smell.',
+      'If growth is on an animal, wound or eggs, or livestock show illness, do not assume it is ordinary driftwood biofilm; seek an appropriate fish-health assessment.'
+    ],
+    productType: 'Usually no medication or algae treatment is needed for typical localised driftwood biofilm. Identify the material and check livestock and water conditions before considering any product.',
+    examples: [],
+    cautions: [
+      'Do not label all white fuzz as harmless. Location, texture, wood condition, water quality and livestock behaviour matter.',
+      'Do not use algaecides, antifungal medication, bleach, soap or household cleaning products on wood in an established aquarium.',
+      'Do not remove or aggressively boil/clean wood in a stocked tank without considering livestock disturbance and safe re-preparation.'
+    ],
+    sources: [
+      { label: 'Aquasabi — Mold on aquarium driftwood?', url: 'https://www.aquasabi.de/aquascaping-wiki-en_aquarium_mold-on-aquarium-driftwood' },
+      { label: 'ADANA — Driftwood and white fungus after setup', url: 'https://adana.co.jp/en/contents/support/pdf/Lets_Start_with_A/Lets_Start_with_A.pdf#page=8' },
+      { label: 'Horizon Aquatics — Understanding biofilm on aquarium wood', url: 'https://www.horizonaquatics.co.uk/blogs/aquascaping-blogs/understanding-biofilm-on-aquarium-wood-what-it-is-why-its-nothing-to-fear' }
+    ],
+    correctiveActions: [
+      'For typical biofilm on sound wood, either monitor it or gently brush and siphon it away. It may return while soluble organic compounds continue to leach from the wood.',
+      'If water quality or animal behaviour changes, restore good aeration, test ammonia and nitrite, remove loose decaying material and make an appropriately matched partial water change if readings or conditions require it.',
+      'If wood is foul-smelling, soft or crumbling, remove it for inspection and replace it only with aquarium-safe wood that has been properly prepared.'
+    ],
+    preventativeActions: [
+      'Prepare and inspect new aquarium wood before adding it; understand that soaking or pre-cleaning may reduce loose material but does not guarantee biofilm will not form.',
+      'Maintain normal water changes, remove loose organic waste and keep filtration and aeration appropriate for the aquarium.',
+      'Monitor newly added wood and livestock during the first weeks. Avoid unnecessary chemical treatments for a localised coating.'
+    ]
+  },
+  {
+    id: 'snail-population',
+    title: 'Too many snails in my aquarium',
+    whatItMeans: 'A sudden increase in small aquarium snails is commonly associated with abundant available food and organic material, although snails may also arrive as eggs or juveniles on plants and décor. Snails are not automatically harmful: many graze algae and detritus. A large population can indicate that food or waste is readily available, but it does not prove overfeeding by itself.',
+    firstSteps: [
+      'If possible, identify the snail type from a clear photo. Common hitchhikers include bladder, pond and ramshorn snails; different snails have different habits.',
+      'Check whether the population is genuinely increasing and whether there is uneaten food, dead plant material, accumulated detritus or an excess of algae.',
+      'Review how much food is offered, whether all fish get access to it, and whether leftovers remain after feeding.',
+      'Inspect new plants, decorations and equipment for snails or egg clutches before moving them between aquariums.',
+      'Check whether fish, shrimp or other inhabitants are eating normally and whether any animals are dead or decaying.'
+    ],
+    productType: 'Start with husbandry and physical removal. Traps may help collect snails, but chemical snail-killers can also harm shrimp and other invertebrates and may create a water-quality problem when many snails die together.',
+    examples: [],
+    cautions: [
+      'Do not add a snail-eating fish or loach just to solve the problem; its adult size, diet, social needs and compatibility must suit the aquarium long-term.',
+      'Do not use copper-based or other snail-killing treatments without verifying safety for every fish, shrimp, snail and other invertebrate in the system.',
+      'Do not remove every snail automatically. A modest population can be part of the aquarium clean-up community.'
+    ],
+    sources: [
+      { label: 'Practical Fishkeeping — How do I deal with aquarium snails?', url: 'https://www.practicalfishkeeping.co.uk/fishkeeping-answers/how-do-i-deal-with-aquarium-snails/' },
+      { label: 'ThinkFish — Controlling snails in an aquarium', url: 'https://www.thinkfish.co.uk/article/control-kill-and-prevent-snails-in-your-aquarium' }
+    ],
+    correctiveActions: [
+      'Remove excess snails manually or use a suitable aquarium snail trap, checking it frequently and removing captured animals humanely and appropriately.',
+      'Remove uneaten food, dead leaves and accumulated organic waste. Adjust feeding so portions are consumed without persistent leftovers, while ensuring shy and bottom-feeding fish still receive their share.',
+      'If considering population-control animals or products, first check compatibility, adult requirements and invertebrate safety. Avoid sudden mass die-offs that can foul the water.'
+    ],
+    preventativeActions: [
+      'Feed measured portions and observe whether food is actually eaten; remove persistent leftovers.',
+      'Regularly remove decaying plant matter and accumulated waste while maintaining biological filter media.',
+      'Inspect and, where appropriate, quarantine or separately rinse new plants and décor before introduction; look for both tiny snails and egg clutches.',
+      'Monitor snail numbers during routine maintenance and respond early rather than allowing an unwanted population to build up.'
+    ]
+  },
+  {
+    id: 'algae-identification',
+    title: 'White growth, black algae or other algae — identify what it looks like',
+    whatItMeans: '“White algae” is not a precise identification. White or translucent fluff on new driftwood is often biofilm; hard white crust may be mineral deposits; growth on fish or wounds is a separate health concern. Black beard or black brush algae commonly forms short, dense, dark grey, black, purple or sometimes reddish tufts firmly attached to plant edges, wood, rocks or equipment. Other dark growths can look similar, so colour alone is not enough to confirm the type.',
+    firstSteps: [
+      'Describe the colour in good light: white/translucent, grey, black, dark green, purple or reddish. Note whether it is fluffy, slimy, powdery, crusty, short-bristled, branching or long and hair-like.',
+      'Identify where it grows: only on new driftwood, on plant leaf edges, on glass, on rocks, on filter outlets, across the substrate, or on fish/eggs.',
+      'Check whether it wipes or brushes away easily or is firmly attached. Do not scrape living fish or plant tissue to test it.',
+      'Photograph the growth close-up and include a wider tank view. Note when it appeared and whether lighting, fertiliser, CO2, feeding, stocking or maintenance recently changed.',
+      'For suspected algae, review the light schedule, direct sunlight, plant condition, circulation, filter maintenance and organic waste. Test water quality where relevant rather than assuming one nitrate or phosphate value explains the growth.',
+      'If the growth is on an animal, wound or eggs, or is accompanied by illness, investigate it as a possible health issue rather than an algae problem.'
+    ],
+    productType: 'Do not choose an algae treatment until the growth is reasonably identified. Different algae, biofilms, mineral deposits and animal-health problems need different responses; some chemical treatments are unsafe for plants, shrimp, snails or fish.',
+    examples: [],
+    cautions: [
+      'Black beard algae is a red-algae group despite often appearing black, grey, purple or dark green. The common name describes its appearance.',
+      'A dark colour does not prove black beard algae, and white fuzz does not prove a separate “white algae” species.',
+      'Avoid blanket algaecide dosing or abrupt changes to lighting, CO2 or water chemistry. Correct the underlying husbandry gradually and protect livestock.'
+    ],
+    sources: [
+      { label: 'Aquarium Calculators — Black beard algae identification', url: 'https://www.theaquariumcalculators.com/blog/black-beard-algae/' },
+      { label: 'NeoMa Aquatics — Aquarium algae types and solutions', url: 'https://neomaaquatics.com/en/guides/aquarium-algae-types-and-solutions' },
+      { label: 'Aquasabi — Mold on aquarium driftwood?', url: 'https://www.aquasabi.de/aquascaping-wiki-en_aquarium_mold-on-aquarium-driftwood' }
+    ],
+    correctiveActions: [
+      'For confirmed or strongly suspected black beard algae, manually remove accessible tufts, trim heavily affected leaves where appropriate, and clean removable hardscape or equipment outside the aquarium using aquarium-safe methods.',
+      'Review and stabilise lighting, plant growth, circulation and maintenance; remove decaying material and accumulated waste. In CO2-injected tanks, check consistency rather than simply increasing CO2.',
+      'For white driftwood biofilm, follow the separate driftwood guide. For hard white mineral crust, identify the deposit before cleaning. For growth on animals or wounds, use the relevant health investigation.'
+    ],
+    preventativeActions: [
+      'Keep a consistent lighting schedule appropriate for the plants and avoid unnecessary direct sunlight.',
+      'Maintain healthy plant growth, remove deteriorating leaves, and keep filtration, circulation and substrate maintenance appropriate.',
+      'Avoid overfeeding and remove decaying organic matter. Make changes gradually and monitor the response rather than repeatedly changing several variables at once.',
+      'Inspect new plants and décor before introduction and monitor early growth so it can be identified and managed before spreading.'
+    ]
+  },
+  {
+    id: 'air-pump-not-working',
+    title: 'Air pump stopped working or is not bubbling',
+    whatItMeans: 'An air pump that stops, becomes unusually noisy or no longer produces bubbles may have lost power, failed mechanically, become disconnected, or be affected by a blocked, kinked or leaking airline, faulty check valve or clogged air stone. Bubbles are not the same as oxygen level: surface movement and gas exchange, filter circulation, stocking and temperature also matter.',
+    firstSteps: [
+      'Look at the fish immediately. If they are gasping at the surface, breathing rapidly or losing balance, treat this as urgent while checking the equipment.',
+      'Check the wall socket, plug, power switch and cable for an obvious safe-to-check interruption. Do not handle damaged wiring or electrical equipment with wet hands.',
+      'Check whether the pump is running or vibrating. If it runs but no bubbles appear, inspect the airline for kinks, disconnections, leaks, a blocked check valve or a clogged air stone.',
+      'If the pump is silent or unusually hot, unplug it before inspection and follow the manufacturer instructions. Do not open electrical equipment while connected.',
+      'Restore aeration using a safe working air pump or other suitable surface agitation. Make sure the replacement setup is appropriate for the tank and that electrical connections remain dry and protected by a drip loop.',
+      'Check temperature and test ammonia and nitrite promptly if fish are distressed or the failure may have reduced circulation or filtration. Do not assume bubbles alone prove the water is safe.'
+    ],
+    productType: 'This is an equipment fault, not a disease. Do not add medication or water-treatment chemicals to fix a failed pump.',
+    examples: [],
+    cautions: [
+      'If fish are in severe respiratory distress, prioritise safe aeration and water-quality checks; do not delay urgent action while troubleshooting a pump.',
+      'Never immerse, open or handle a mains-powered pump or plug with wet hands. Unplug before disconnecting airlines or inspecting equipment.',
+      'If a filter has stopped too, treat it as a separate circulation and biological-filtration risk and check ammonia and nitrite.'
+    ],
+    sources: [
+      { label: 'Interpet — Aeration FAQs and air-pump troubleshooting', url: 'https://interpet.co.uk/Support/Got-a-question/Aeration/' },
+      { label: 'Aqua One — Air pump instruction manual and troubleshooting', url: 'https://www.aquaone.com.au/manual/2014068_A1_Air%20Pump_Precision_05012016.pdf#page=4' },
+      { label: 'Aquarium Co-Op — How to use an aquarium air pump', url: 'https://www.aquariumcoop.com/blogs/aquarium/aquarium-air-pump' }
+    ],
+    correctiveActions: [
+      'Restore safe aeration immediately with a working pump, airline and air stone or suitable filter outlet surface agitation. Secure the airline and correct kinks or leaks.',
+      'Replace a failed air stone, check valve, airline or pump with aquarium-suitable equipment after confirming which part has failed.',
+      'If livestock are distressed, increase surface movement, check temperature and test ammonia and nitrite. Use an appropriate partial water change if test results or conditions require it.',
+      'If filtration has also stopped, restore it safely and monitor water quality closely; do not wash biological media under untreated tap water.'
+    ],
+    preventativeActions: [
+      'Check that bubbles or surface movement are present during routine observation, and listen for unusual pump noise or vibration.',
+      'Inspect airline connections, check valves and air stones periodically; clean or replace clogged components as appropriate.',
+      'Keep a suitable spare air pump or a practical backup aeration method available where loss of aeration would put livestock at risk.',
+      'Keep electrical connections dry, use a drip loop and protect plugs and equipment from splashes.'
     ]
   },
   {
