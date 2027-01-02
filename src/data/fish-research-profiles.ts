@@ -2353,6 +2353,126 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
   
   
   
+'pleco-l011': {
+    ...createPendingFishResearchProfile('pleco-l011'),
+    reviewedOn: '2027-01-02',
+    identification: 'Red-fin Thresher Pleco — Aphanotorulus cf. emarginatus (Valenciennes, 1840), Loricariidae; formerly Squaliforma cf. emarginata. AA currently groups L011, L035, L108, L116 and L131 in one searchable locality-form record. ScotCat and Seriously Fish group these codes under Aphanotorulus emarginatus, but Welsfans treats L108 separately as Aphanotorulus cf. horridus from the Rio Napo. The 2016 Ray and Armbruster revision recognises A. emarginatus and A. horridus as distinct species with lower- and upper-Amazon distributions. Retain the existing user-approved catalogue grouping for now, but do not claim all five locality forms are a confirmed single biological species.',
+    adultSizeAndFootprint: 'Adult-size sources conflict: ScotCat gives about 40 cm total length; Welsfans lists approximately 50 cm total length; FishBase reports 33.6 cm total length for Aphanotorulus emarginatus; Seriously Fish reports 40 cm standard length, which excludes the caudal fin. Plan conservatively for a fish approaching 50 cm total length. Welsfans recommends a 200 cm aquarium; ScotCat recommends more than 150 cm; Seriously Fish gives a 120 × 45 cm base as just adequate for one fish. Use 200 cm length and a broad floor area as the safer adult plan, with powerful filtration. No reliable species-specific male/female body-size difference is established.',
+    originAndHabitat: 'The grouped locality records are: L011 — Rio Xingu near Altamira, Pará, Brazil; L035 — Rio Araguaia near Marabá; L108 — Rio Napo near Coca, Ecuador; L116 — Rio Trombetas near Oriximiná; L131 — Rio Tapajós, Pará. These are separate drainage/locality records and must remain searchable. Welsfans currently places L108 under Aphanotorulus cf. horridus, while ScotCat and Seriously Fish include it in the A. emarginatus group. Habitat descriptions report flowing, clear, highly oxygenated water over sandy areas with rocks and stones.',
+    waterAndStability: 'The best-supported overlap is approximately 26–27°C and pH 6.4–7.2. Seriously Fish gives 25–28°C and pH 6.4–7.2; ScotCat gives 25–29°C and pH 6.0–7.5; Welsfans gives 25–29°C and pH 5.0–7.5; FishBase records 24–27°C for A. emarginatus. Seriously Fish reports GH 5–10 dGH. No reliable species-specific KH or TDS target was established. Keep water stable, clean and highly oxygenated; ammonia 0, nitrite 0 and nitrate low.',
+    flowOxygenSubstrate: 'A riverine fish from flowing, oxygen-rich water. Use a strong, steady current, high gas exchange and powerful filtration. Provide a spacious sandy or smooth fine-gravel base with scattered smooth rocks, large driftwood and shaded retreats. Arrange décor so much of the bottom remains open for movement. Remove accumulated waste because adults are messy eaters.',
+    socialBehaviour: 'Generally peaceful and described as non-territorial. Welsfans recommends keeping small groups but says individual keeping is possible; Seriously Fish reports that it can be kept in groups or with other peaceful loricariids. Its large adult size may intimidate smaller bottom-dwellers, and all fish need access to food and resting areas.',
+    dietAndHealth: 'Omnivorous and an unfussy feeder. Offer varied sinking prepared foods with vegetables such as cucumber, courgette and blanched spinach, plus suitable live or frozen foods. FishBase describes feeding at night on sandbanks after sheltering under roots and rocks; use this as natural-history context, not a complete captive diet. The species produces substantial waste, so strong filtration, regular water changes and prompt removal of leftovers are essential.',
+    lifespanGrowthSourcing: 'Welsfans reports a maximum age of 23 years, but this is a database record rather than a verified captive-lifespan study. A reliable growth curve and age at maturity were not established. Large adults may be sold as juveniles under 10 cm; plan for the adult size and tank footprint before acquisition. IUCN Least Concern is reported for Aphanotorulus emarginatus, but this should not automatically be extended to every uncertain locality form, especially the L108 cf. horridus allocation.',
+    breeding: 'Welsfans lists breeding as unknown and Seriously Fish reports no breeding in the hobby. No dependable L011-specific courtship, spawning site, egg count, incubation, parental-care or fry-rearing protocol was established. Do not transfer cave-spawning or clutch details from other loricariid genera.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Peaceful temperament is favourable, but the adult may reach 40–50 cm, is a heavy waste producer and requires strong current, high oxygen and a very large footprint. Suitable only for a spacious, mature aquarium with robust tankmates and reliable feeding access; smaller bottom-dwellers may be intimidated.' },
+    southAfricaLegal: 'Current South African import, possession, transport and invasive-species status for the L011 locality group has not been verified. Historical Brazilian export-list entries do not establish current South African legality. Check current national and provincial requirements before import, transport, sale or possession. Never release aquarium fish into natural waterways.',
+    unresolved: [
+      'Whether L108 belongs with Aphanotorulus emarginatus or should be separated as Aphanotorulus cf. horridus; Welsfans and the 2016 taxonomic distribution evidence conflict with ScotCat/Seriously Fish grouping.',
+      'Whether L131 should remain consolidated with L011 or be retained as a distinct Tapajós locality record; Welsfans maintains a separate L131 entry while AA currently keeps it as an alias by user decision.',
+      'Exact maximum adult size and measurement basis: reports range from 33.6 cm TL to 50 cm TL, with 40 cm SL also reported.',
+      'Reliable captive lifespan and growth curve; Welsfans reports 23 years but independent confirmation is lacking.',
+      'Species-specific KH, TDS and narrower hardness requirements.',
+      'Confirmed captive breeding, courtship, spawning, clutch size, incubation and fry first foods.',
+      'Adult, juvenile and fry feeding frequency and measured portions.',
+      'Current South African import, possession and invasive-species rules.'
+    ],
+    appliedResearchNotes: [
+      { section: '1. Fish identification', notes: [
+        'Common name: Red-fin Thresher Pleco; also called Thresher Pleco or Delta-tail Shark Pleco.',
+        'Scientific identity used by AA: Aphanotorulus cf. emarginatus; older literature uses Squaliforma cf. emarginata.',
+        'AA groups L011, L035, L108, L116 and L131 in one searchable record, preserving each locality code.',
+        'Welsfans treats L108 as Aphanotorulus cf. horridus; ScotCat and Seriously Fish group it with A. emarginatus. Keep this conflict visible.',
+        'The 2016 Ray and Armbruster revision recognises A. emarginatus and A. horridus as distinct species.'
+      ] },
+      { section: '2. Physical characteristics', notes: [
+        'Adult size reports range from 33.6 cm TL (FishBase) and 40 cm TL (ScotCat) to about 50 cm TL (Welsfans).',
+        'Seriously Fish reports 40 cm standard length; do not compare SL directly with total length.',
+        'Males develop stronger odontodes on pectoral fins and posterior body scutes.',
+        'No reliable male/female adult body-size range established.'
+      ] },
+      { section: '3. Aquarium size and environment', notes: [
+        'Welsfans recommends a 200 cm aquarium; ScotCat recommends more than 150 cm.',
+        'Seriously Fish gives a 120 × 45 cm base as just adequate for one fish, but a much larger tank is needed for more than one.',
+        'For conservative long-term adult care, plan for at least 200 cm length and a broad floor area.',
+        'Use powerful filtration and regular maintenance because adults produce substantial waste.'
+      ] },
+      { section: '4. Water parameters', notes: [
+        'Temperature: practical overlap approximately 26–27°C; published sources span 24–29°C.',
+        'pH: practical overlap approximately 6.4–7.2; wider reports extend to 5.0–7.5.',
+        'GH: Seriously Fish reports 5–10 dGH; no broader consensus established.',
+        'KH and TDS: no reliable species-specific targets established.',
+        'Ammonia 0; nitrite 0; keep nitrate low and maintain high oxygenation.'
+      ] },
+      { section: '5. Substrate and aquarium layout', notes: [
+        'Use sand or smooth fine gravel with scattered smooth rocks and large driftwood.',
+        'Provide shaded retreats and arrange décor to leave most of the bottom open.',
+        'Maintain strong, steady current and high gas exchange.',
+        'Secure heavy décor and avoid waste-collecting dead spots.'
+      ] },
+      { section: '6. Feeding and nutrition', notes: [
+        'Adult feeding frequency: Provide a deliberate daily feeding routine with regular access to suitable sinking foods; exact L011-specific feeds per day are not established.',
+        'Juvenile feeding frequency: Ensure juveniles receive food every day and are not outcompeted by larger bottom-dwellers; no validated age-specific schedule is available.',
+        'Fry feeding frequency and first foods: No reliable L011 fry-rearing or first-food schedule was found.',
+        'Breeding and recovery feeding: No L011-specific conditioning or post-spawning schedule is documented; maintain a varied omnivorous diet if conditioning is attempted.',
+        'Portion sizes and signs of inadequate or excessive feeding: Offer modest portions consumed during the feeding period. Underfeeding signs include a hollow abdomen, thinning, poor growth or failure to reach food; overfeeding signs include persistent leftovers, excess waste and deteriorating water quality.',
+        'Food variety, suitable food types, rotation and nutritional balance: Rotate complete sinking foods with cucumber, courgette, blanched spinach and other suitable vegetables, plus appropriate live or frozen foods. Do not rely on a single food type.',
+        'Food size, preparation and suitable prepared foods: Use sinking pellets, tablets or wafers sized for the fish. Wash and cut vegetables into manageable pieces; thaw frozen foods before feeding and remove uneaten portions promptly.',
+        'Natural diet, feeding classification and feeding adaptations: Omnivorous benthic forager. FishBase describes nocturnal feeding on sandbanks after sheltering beneath roots and rocks; this is natural-history context, not a complete captive ration.',
+        'Feeding behaviour, food access and feeding management: Feed near sheltered bottom areas, including after lights dim if the fish is shy. Use multiple feeding points where groups or other bottom-dwellers compete and check that each fish receives food.'
+      ] },
+      { section: '7. Behaviour and temperament', notes: [
+        'Generally peaceful and described as non-territorial.',
+        'Welsfans recommends small groups but says individual keeping is possible.',
+        'Seriously Fish reports it can be kept with other peaceful loricariids.',
+        'Large adults may intimidate smaller bottom-dwellers through size and feeding activity.'
+      ] },
+      { section: '8. Tankmates and compatibility', notes: [
+        'Potential tankmates include robust peaceful fish occupying other water zones and tolerating warm, oxygen-rich flowing water.',
+        'Other peaceful loricariids are possible only with substantial bottom area and separate resting places.',
+        'Avoid small, timid bottom-dwellers that may be intimidated or outcompeted.',
+        'Ensure all fish receive food and that filtration handles the combined waste load.'
+      ] },
+      { section: '9. Breeding and reproduction', notes: [
+        'Welsfans lists breeding as unknown; Seriously Fish reports no breeding in the hobby.',
+        'No reliable L011-specific spawning site, courtship, egg count, incubation or parental-care details were found.',
+        'Fry first foods and rearing schedule remain unknown.',
+        'Do not infer a cave-spawning method from unrelated loricariid species.'
+      ] },
+      { section: '10. Health and common problems', notes: [
+        'No L011-specific disease predisposition or medication sensitivity established.',
+        'Poor oxygenation and organic waste accumulation are major avoidable husbandry risks.',
+        'Check body condition in imported juveniles; a hollow abdomen or sunken eyes can indicate emaciation.',
+        'Maintain efficient filtration, routine water changes and prompt removal of uneaten food.'
+      ] },
+      { section: '11. Special considerations', notes: [
+        'This is a large adult pleco, not a small algae-cleaner; plan for a 40–50 cm fish.',
+        'The L108 identity conflict and L131 locality treatment remain unresolved; keep all code provenance visible.',
+        'The IUCN Least Concern assessment for A. emarginatus should not automatically be extended to every uncertain locality form.',
+        'Current South African legal status remains unverified.'
+      ] },
+      { section: '12. Overall care assessment', notes: [
+        'Care level: advanced mainly because of adult size, high oxygen demand, strong flow and heavy waste output.',
+        'Community suitability: Conditional; peaceful temperament does not remove the large-footprint requirement.',
+        'Main challenges: planning a 200 cm adult aquarium, maintaining oxygen-rich water and ensuring consistent feeding.',
+        'Do not acquire a juvenile without a long-term adult housing plan.'
+      ] }
+    ],
+    sources: [
+      { label: 'Welsfans — Aphanotorulus cf. emarginatus L011', url: 'https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=96' },
+      { label: 'Welsfans — Aphanotorulus emarginatus group', url: 'https://www.suedamerikafans.de/en/wels-datenbank/arten-gruppe/?artgruppe_name=Aphanotorulus+emarginatus' },
+      { label: 'Welsfans — Aphanotorulus cf. horridus L108', url: 'https://www.suedamerikafans.de/wels-datenbank/welsart/?art=196' },
+      { label: 'Welsfans — Aphanotorulus cf. emarginatus L116', url: 'https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=200' },
+      { label: 'Welsfans — Squaliforma cf. emarginata L131', url: 'https://www.suedamerikafans.de/wels-datenbank/welsart/?art=219' },
+      { label: 'ScotCat — Aphanotorulus emarginatus', url: 'https://www.scotcat.com/loricariidae/aphanotorulus_emarginatus.htm' },
+      { label: 'Seriously Fish — Aphanotorulus emarginatus', url: 'https://www.seriouslyfish.com/species/aphanotorulus-emarginatus' },
+      { label: 'FishBase — Aphanotorulus emarginatus', url: 'https://www.fishbase.org/summary/25737' },
+      { label: 'FishBase — Aphanotorulus horridus', url: 'https://fishbase.org/summary/Aphanotorulus-horridus' },
+      { label: 'Ray & Armbruster 2016 — Zootaxa 4072(5):501–539', url: 'https://doi.org/10.11646/zootaxa.4072.5.1' },
+      { label: 'Welse.net — L-number list 1–100', url: 'https://www.welse.net/seiten/l_nummern_liste1bis100.htm' }
+    ]
+  },
+
   'pleco-l142': {
     ...createPendingFishResearchProfile('pleco-l142'),
     reviewedOn: '2026-12-27',
