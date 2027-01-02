@@ -181,14 +181,16 @@ The Tiger Pleco profile remains **research-incomplete** because several species-
 
 ## Kieser Pleco L003 — research reconciliation — updated 2 January 2027
 
-- **Canonical identity:** Kieser Pleco, `Baryancistrus` sp. L003, from the Rio Tocantins drainage near Cametá, Pará, Brazil. Do not assign a binomial or merge with `Baryancistrus niveatus` (L026).
-- **Adult size:** specialist sources report approximately 25 cm and approximately 30 cm total length. AA records the range rather than choosing one as definitive.
-- **Water:** temperature recommendations range from 24–30°C; 26–28°C is the three-source overlap (ScotCat 26–30°C, Welsfans 25–29°C and L-Welse 24–28°C). pH reports vary from 5.5–7.5 to 6.5–7.2. GH, KH and TDS remain unverified.
-- **Aquarium:** Welsfans lists 150 cm aquarium length. Treat as a starting reference, not a universal minimum; footprint, filtration, oxygenation and shelter matter.
-- **Behaviour and feeding:** adult Baryancistrus can be highly territorial, especially with other Baryancistrus. L003 diet references describe a predominantly vegetarian grazer; frozen animal foods are supplementary.
-- **Sexing:** mature males are reported to have a broader/longer head and longer pectoral-fin spines. No reliable sex-specific adult body-size difference established.
-- **Breeding and lifespan:** Welsfans lists breeding as unknown; no dependable L003-specific captive breeding details, fry data or lifespan figure established. Do not infer cave spawning from other pleco genera.
-- **Feeding structure:** the profile now uses exactly the nine approved feeding categories, retaining daily routine guidance as practical advice while clearly marking juvenile-specific schedules, fry first foods, portions and breeding/recovery schedules as unverified.
+- **Canonical identity:** Kieser Pleco, *Baryancistrus* sp. L003, from the Rio Tocantins drainage near Cametá, Pará, Brazil. The species remains undescribed. Keep L003 as its own catalogue record; do not assign a binomial.
+- **L003/L026 relationship:** ScotCat and Welsfans treat L003 and *Baryancistrus niveatus* (L026) as separate allocations that are often confused. L-Welse explicitly questions whether they may be identical. The 2012 Brazilian export list lists them separately, but both entries show the same MZUSP voucher number (108198), which does not resolve the biological identity. Keep the catalogue records separate while displaying the disagreement; do not claim the distinction is conclusively proven.
+- **Adult size:** approximately 25–30 cm total length; ScotCat reports 25 cm, Welsfans about 30 cm and L-Welse over 20 cm. Retain the range rather than selecting one source as a definitive maximum.
+- **Aquarium:** Welsfans and L-Welse list 150 cm aquarium length. Treat this as a published planning recommendation, not a universal minimum; a broad footprint, strong filtration, high oxygenation and secure retreats are essential.
+- **Water:** practical temperature overlap 26–28°C; pH overlap 6.5–7.2. GH, KH and TDS remain unverified.
+- **Diet:** predominantly vegetarian/aufwuchs grazer. Provide plant-based sinking foods and vegetables; frozen bloodworm, insect larvae and prawn/shrimp foods are supplementary. L-Welse recommends several small feedings per day for Baryancistrus; this is specialist husbandry guidance, not a controlled L003 feeding trial.
+- **Behaviour:** adults can be highly territorial toward conspecifics and other Baryancistrus. Welsfans allows small groups or individual keeping; ScotCat warns of adult territoriality. A single specimen is the lower-risk default.
+- **Sexing:** mature males are reported to have a broader/longer head and longer pectoral-fin spines. No reliable sex-specific adult body-size difference is established.
+- **Breeding and lifespan:** Welsfans lists breeding as unknown; no dependable L003-specific captive breeding details, fry data, lifespan or growth curve established. Do not infer a cave-spawning protocol from genus-level descriptions.
+- **Feeding structure:** the app profile contains all 12 sections and exactly the nine approved feeding categories. Fry first foods and life-stage-specific measured portions remain unresolved.
 - **Legal:** the Brazilian 2012 positive list is historical export context only; it does not determine current South African legal status.
 
 ### L003 source list
