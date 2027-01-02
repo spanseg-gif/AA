@@ -801,3 +801,35 @@ Sources:
 - Welsfans — *Peckoltia cf. brevis* L498: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=2480
 - Welsfans — L401–L500 index, including L498: https://www.suedamerikafans.de/wels-datenbank/l-nummern/?db_lnr_bis=500&db_lnr_von=401
 - Südamerikafans — DATZ 12/2016 review introducing the L498 Madeira form: https://www.suedamerikafans.de/en/datz-122016-wels-presseschau/
+
+
+## 2027-01-02 — Cross-check of remaining pleco identity pairs discussed in the audit
+
+### Jatapu Hypancistrus L429 and L489 — retain as separate records
+- Both are recorded from the Rio Jatapu system and are reported syntopic, but specialist references describe different pattern forms: L429 has a brown ground colour with orange spots; L489 is grey-brown with pale yellowish spotting across the body and fins. L-Welse gives L429 about 12 cm, 26–30°C and pH 6.0–7.5; L489 about 15 cm, 26–30°C and pH 6.8–7.5. The same river/locality is not evidence of synonymy. Keep both records and their existing separate profiles.
+- L429 references: https://www.l-welse.com/reviewpost/showproduct.php/product/1465/cat/30 ; https://www.suedamerikafans.de/en/datz-112009-wels-presseschau/
+- L489 references: https://www.l-welse.com/reviewpost/showproduct.php/product/2271/cat/30 ; Welsfans L-number index: https://www.suedamerikafans.de/en/wels-datenbank/l-nummern/
+
+### Madeira Peckoltia L405 and L498 — retain as separate records
+- L405 is *Peckoltia* sp. from the Rio Madeira near Porto Velho, Rondônia; L-Welse gives about 15 cm and a 100 cm aquarium-length reference. L498 is *Peckoltia cf. brevis* from the Rio Madeira in Amazonas; Welsfans gives about 14 cm and an 80 cm aquarium-length reference. The provisional *cf. brevis* placement belongs only to L498. Shared drainage and genus do not establish identity. Keep both entries and preserve their locality distinction.
+- L405 reference: https://www.l-welse.com/reviewpost/showproduct.php/product/709
+- L498 references: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=2480 ; https://www.suedamerikafans.de/en/wels-datenbank/welsgattung/?gattung_name=peckoltia
+
+### LDA11 and LDA24 — separate codes; correct the LDA11 locality label
+- LDA24 is *Hypostomus* sp. recorded from Recife, Pernambuco, Brazil; Welsfans gives over 20 cm, a 150 cm aquarium-length reference and 25–29°C.
+- LDA11 is not the Recife record. Welsfans currently lists *Hypostomus* sp. LDA11 from Mato Grosso (exact locality unknown), over 30 cm, 150 cm aquarium length and 23–28°C. An older LDA-number list instead labels LDA11 *Chaetostoma* sp. “Marbled Mato Grosso”. This is a real source conflict in genus assignment, but both sources associate it with Mato Grosso rather than Recife. Keep the LDA11 and LDA24 records separate; revise the LDA11 display label away from “Recife Hypostomus” to a neutral Mato Grosso LDA11 label and retain the *Hypostomus* versus *Chaetostoma* disagreement as unresolved. Do not publish the Recife locality for LDA11.
+- LDA11 references: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=56 ; https://www.welse.net/seiten/ldanumrn.php
+- LDA24 reference: https://www.suedamerikafans.de/en/wels-datenbank/lda-nummern/
+
+### Saucipata Ancistrus L511 and L512 — retain as separate code records
+- Both are *Ancistrus* sp. associated with the Río Saucipata area in Peru. L511 is recorded from the Río Saucipata itself; L512 is only given as “somewhere near” the Río Saucipata, with its exact collection point deliberately withheld in the original DATZ reporting. Welsfans lists each at about 10 cm, 60 cm aquarium length and 20–23°C. The DATZ summary distinguishes the codes and notes a green appearance in L512 juveniles under favourable lighting. There is not enough evidence to declare them synonyms or the same population; preserve both records and the uncertainty around L512 locality.
+- References: https://www.suedamerikafans.de/en/datz-august-2018-wels-presseschau/ ; https://www.suedamerikafans.de/en/wels-datenbank/l-nummern/ ; https://l-welse.com/index.php?page=l6
+
+### Tapajós Peckoltia LDA62 and LDA87 — do not merge
+- Both are separately listed as *Peckoltia* sp. from the Rio Tapajós. Welsfans gives LDA62 about 12 cm and an 80 cm aquarium-length reference; LDA87 about 15 cm and 100 cm. No source located establishes them as synonyms. Keep LDA87 separate from the L140/White Tiger Peckoltia identity group.
+- **Important allocation conflict:** ScotCat explicitly treats L140, LDA061 and LDA062 as one *Peckoltia* identity, while Welsfans lists LDA62 as its own Tapajós entry and lists LDA61 as a separate Xingu entry that is merely similar to L140. AA currently links LDA61/LDA62 to L140 based on ScotCat. Preserve that current alias mapping provisionally, but mark LDA62's allocation as disputed and do not silently create a second LDA62 record or claim the conflict is resolved. LDA87 remains a distinct record.
+- References: ScotCat L140: https://www.scotcat.com/loricariidae/peckoltia_sp_l140.htm ; Welsfans LDA62: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=599 ; Welsfans LDA87: https://www.suedamerikafans.de/en/wels-datenbank/wels-literatur-quellen-details/?db_link_limit=&meta=&quelle=6624 ; Welsfans LDA index: https://www.suedamerikafans.de/en/wels-datenbank/lda-nummern/ ; L-Welse forum historical LDA list: https://www.l-welse.com/forum/showthread.php?page=3&s=599c025f6d0a177c990df3c2a01f2f31&t=147
+
+### L319/L219/L323/L324 confirmation
+- The 2019 species description and specialist databases support *Baryancistrus micropunctatus* as L319 and *B. hadrostomus* as L219/L323/L324. Welsfans explicitly records L319 as sympatric with L323/L324, so these are not one species. The L323/L324 aliases remain on L219; L319 remains its own canonical species.
+- References: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=410 ; https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=414 ; https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=415 ; https://doi.org/10.1643/CI-19-201
