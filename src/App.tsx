@@ -1901,7 +1901,7 @@ function App() {
               {active === 'Medical Care' && <Medical />}
 
               {active === 'Fault Finding' && (
-                <FaultFinding tanks={tanks} selectedTankId={selectedTankId} onSelectTank={setSelectedTankId} onOpenMyAquarium={() => navigate('My Aquarium')} onOpenPlantHealth={() => navigate('Plant Health')} />
+                <FaultFinding />
               )}
 
               {active === 'Plant Health' && <AquaticPlantHealth />}
