@@ -412,7 +412,7 @@ test('confirmed duplicate allocations remain searchable aliases on canonical rec
     "'pleco-l014': ['Goldie Pleco', 'Sunshine Pleco', 'L014']",
     "'pleco-l015': ['Candy Stripe Peckoltia', 'Candy Stripe Pleco', 'L015']",
     "'pleco-l016': ['Blue-spotted Pleco', 'Peppermint Pleco (L016)', 'L016', 'L030']",
-    "'pleco-l017': ['Wolverine Pleco', 'L017']",
+    "'pleco-l017': ['Wolverine Pleco', 'L017', 'LDA15']",
     "'pleco-l019': ['Xingu Baryancistrus', 'L019']",
     "'pleco-l020': ['Polka-dot Pleco', 'Brick Pleco', 'L020', 'L20', 'L354']",
     "'pleco-l024': ['Red-fin Cactus Pleco', 'Flame Pleco', 'L024', 'LDA118']",
@@ -992,6 +992,38 @@ test('L011 Red-fin Thresher uses exactly the nine approved feeding categories', 
   ];
   for (const label of approved) assert.ok(feeding.includes(label), 'L011 missing approved feeding category ' + label);
   assert.equal((feeding.match(/^\s*'[^']+:/gm) || []).length, 9, 'L011 must contain exactly nine feeding notes');
+});
+
+test('L017 Wolverine Pleco uses exactly the nine approved feeding categories', () => {
+  const profiles = fs.readFileSync(path.join(root, 'src/data/fish-research-profiles.ts'), 'utf8');
+  const profileStart = profiles.indexOf("'pleco-l017': createPlecoResearchDraft({");
+  const profileEnd = profiles.indexOf("'pleco-l018':", profileStart);
+  assert.ok(profileStart >= 0 && profileEnd > profileStart, 'L017 profile block must exist');
+  const profile = profiles.slice(profileStart, profileEnd);
+  for (const field of [
+    '"identification":', '"adultSizeAndFootprint":', '"originAndHabitat":',
+    '"waterAndStability":', '"flowOxygenSubstrate":', '"socialBehaviour":',
+    '"dietAndHealth":', '"lifespanGrowthSourcing":', '"breeding":',
+    '"communitySuitability":', '"southAfricaLegal":', '"unresolved":',
+    '"sources":', '"feedingNotes":'
+  ]) assert.ok(profile.includes(field), 'L017 missing profile field ' + field);
+  const feedingStart = profile.indexOf('"feedingNotes": [');
+  const feedingEnd = profile.indexOf('\n      ]', feedingStart);
+  assert.ok(feedingStart >= 0 && feedingEnd > feedingStart, 'L017 feeding notes must exist');
+  const feeding = profile.slice(feedingStart, feedingEnd);
+  const approved = [
+    'Adult feeding frequency:',
+    'Juvenile feeding frequency:',
+    'Fry feeding frequency and first foods:',
+    'Breeding and recovery feeding:',
+    'Portion sizes and signs of inadequate or excessive feeding:',
+    'Food variety, suitable food types, rotation and nutritional balance:',
+    'Food size, preparation and suitable prepared foods:',
+    'Natural diet, feeding classification and feeding adaptations:',
+    'Feeding behaviour, food access and feeding management:'
+  ];
+  for (const label of approved) assert.ok(feeding.includes(label), 'L017 missing approved feeding category ' + label);
+  assert.equal((feeding.match(/^\s*"/gm) || []).length, 9, 'L017 must contain exactly nine feeding notes');
 });
 
 test('every canonical fish is constructed from the register and receives a photo slot', () => {
