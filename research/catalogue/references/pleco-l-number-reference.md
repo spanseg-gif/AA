@@ -42,7 +42,7 @@ The four user-supplied sources were checked together. The following already-regi
 | App record | Common name | Scientific identity | Identifier handling |
 |---|---|---|---|
 | `hypancistrus-zebra` | Zebra Pleco | *Hypancistrus zebra* | L046 is the principal trade identifier; L098 is recorded as a historical/variant allocation in some lists. |
-| `pleco-l018` | Gold Nugget Pleco | *Baryancistrus xanthellus* | L018, L085, L177 and LDA060 are linked identifiers for this species; do not create separate species records for each code. |
+| `pleco-l018` | Gold Nugget Pleco | *Baryancistrus xanthellus* | L018, L081, L085, L177 and LDA060 are linked identifiers for this species; do not create separate species records for each code. L081 was historically treated as a potentially undescribed small-spot form in some older hobby references, but later specialist treatments identify it as *B. xanthellus*. |
 | `pleco-l075` | Para Pleco | *Peckoltia sabaji* | L075 is retained as its trade identifier. |
 
 These three species were already present in the GitHub fish publication register, so no duplicate catalogue records were created. Their search aliases are added to the canonical app records. L-numbers remain searchable identifiers, not formal taxonomic names.
