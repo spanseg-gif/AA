@@ -100,17 +100,6 @@ export const CHEMISTRY_DIRECTORY: ChemistryDirectoryCategory[] = [
     ],
   },
   {
-    id: 'fish-health',
-    label: 'Fish Health Treatments',
-    description: 'Identify likely causes before selecting medication; water quality problems can mimic disease.',
-    subcategories: [
-      { id: 'parasites', label: 'Parasite treatments', description: 'Treatments labelled for specific external or internal parasites.' },
-      { id: 'bacterial', label: 'Bacterial-condition treatments', description: 'Products labelled for particular bacterial conditions and their limitations.' },
-      { id: 'fungal', label: 'Fungal-condition treatments', description: 'Treatments for confirmed or strongly suspected fungal conditions.' },
-      { id: 'supportive', label: 'Supportive care', description: 'Quarantine, oxygenation, stable water and supportive husbandry.' },
-    ],
-  },
-  {
     id: 'plant-care',
     label: 'Plant Nutrition and Treatments',
     description: 'Plant fertilisers and treatments, with attention to dose and animal safety.',
