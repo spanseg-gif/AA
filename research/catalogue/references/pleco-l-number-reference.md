@@ -1227,3 +1227,24 @@ Sources:
 - Catfish Codex — https://catfishcodex.com/page-one/peckoltia/peckoltia-cf-vittata/
 - AquaInfo — https://aquainfo.nl/en/article/peckoltia-vittata-candy-striped-pleco-l015/
 - IBAMA 2008 Xingu report — https://www.gov.br/ibama/pt-br/phocadownload/peixesornamentais/2008/2008-relatorio_xingu.pdf
+
+
+## 2027-01-02 — L015 Candy Stripe Peckoltia combined audit
+
+- **Identity:** retain one Candy Stripe Peckoltia record as *Peckoltia cf. vittata* L015 from the Rio Xingu near Altamira, Pará, Brazil. Do not remove the “cf.” qualifier: the original *P. vittata* type material came from widely separated localities, and Welsfans notes genetic differences between those populations. The aquarium-trade L015 form is not proven to represent every fish sold as *P. vittata*.
+- **Adult size and footprint:** Welsfans and L-Welse report about 13 cm TL; Catfish Codex gives 12 cm and other aquarium sources up to 14 cm. Retain 12–14 cm TL. Welsfans/L-Welse list an 80 cm aquarium-length baseline; 100 cm or more is a more comfortable planning length for a group or mixed bottom community. No reliable minimum volume in litres or exact footprint width is established.
+- **Water:** Welsfans and L-Welse report 26–30°C and pH 5.0–7.0. AquaInfo reports broader tolerance (22–30°C, pH 5.0–7.5); use 26–30°C and pH 5.5–7.0 as conservative working values. AquaInfo reports GH 2–20 dGH, but independent confirmation is limited; KH/TDS remain unknown.
+- **Social behaviour:** Welsfans recommends small groups and says individual keeping is possible. L-Welse reports cave/territory competition when shelters are limited. Provide several caves, visual breaks and multiple feeding points; no obligatory shoal size is established.
+- **Diet and feeding:** omnivorous bottom-forager with a preference for meaty foods. Rotate complete sinking foods with insect larvae, Artemia, shrimp and other suitable frozen foods, plus some vegetables and biofilm grazing. It is not an efficient algae-only cleaner.
+- **Breeding:** cave spawner with male brood care. L-Welse reports 10–50 eggs in a tight cave and male guarding until fry leave. Suitable first external foods include Artemia nauplii, frozen Cyclops and Bosmids in mouth-sized portions; use a protected grow-out space with many small shelters. Exact incubation duration and fry-age feeding frequency remain unresolved.
+- **Sexing:** mature males develop longer odontodes behind the gill covers and on the body, a broader head and slimmer waist; females have a fuller abdomen and shorter odontodes. Do not create unsupported male/female adult-size ranges.
+- **Other gaps:** reliable captive lifespan, growth curve, independent GH confirmation, KH/TDS, measured portions, incubation duration and current South African legal status remain unresolved.
+- **Image status:** no L015 image candidate was found in the current image-candidate registry during this audit; do not substitute a visually similar Peckoltia without exact identity and rights evidence.
+
+Sources:
+- Welsfans — Peckoltia (cf.) vittata L015: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=100
+- L-Welse — Peckoltia cf. vittata L015: https://www.l-welse.com/reviewpost/showproduct.php/product/24/cat/37
+- Catfish Codex — Peckoltia cf. vittata L015: https://catfishcodex.com/page-one/peckoltia/peckoltia-cf-vittata/
+- AquaInfo — Candy Striped Pleco L015: https://aquainfo.nl/en/article/peckoltia-vittata-candy-striped-pleco-l015/
+- Aquatropics — L015 care sheet: https://aquatropics.co.uk/shop/l015-peckoltia-vittata-candy-stripe-peckoltia-cf-vittata-candy-stripe-6-7cm/
+- Abyss Aquatics — L015 feeding and sexing notes: https://www.abyssaquatics.co.uk/product/candy-stripe-pleco-l015/
